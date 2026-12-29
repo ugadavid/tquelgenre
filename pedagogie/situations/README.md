@@ -28,4 +28,4 @@
 - Cartes, aides, variantes acceptées et épreuves de réemploi.
 - Origine des exemples, état de relecture, observations et questions ouvertes.
 
-Le premier cas envisagé est **13.06**. Avant la visite, localiser la fuite et prévenir le propriétaire. Pendant la visite, comprendre le diagnostic et discuter du prix. Après, lire la facture ou déclarer le sinistre. Garder comme variantes le rendez-vous manqué, le plafond du voisin endommagé et le justificatif manquant. La fiche détaillée reste à construire.
+[13.06 · Appeler un plombier pour une fuite](13-06/README.md) est le premier spécimen rédigé. Les durées et les variantes restent à éprouver.

@@ -307,7 +307,7 @@ Pour suivre une fuite d’eau, passer de **13.06** à **13.09** pour le devis, p
 | 13.03 | Trier mes déchets |
 | 13.04 | Entretenir mes équipements |
 | 13.05 | Réaliser de petits travaux |
-| 13.06 | Appeler un plombier pour une fuite |
+| 13.06 | [Appeler un plombier pour une fuite](situations/13-06/README.md) |
 | 13.07 | Signaler une panne électrique |
 | 13.08 | Faire réparer mon chauffage |
 | 13.09 | Demander un devis à un artisan |

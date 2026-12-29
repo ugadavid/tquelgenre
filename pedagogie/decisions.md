@@ -19,3 +19,7 @@ Les huit entrées et les 300 situations constituent une première carte de trava
 Une demande libre pourrait faire retrouver des sens déjà relus dans le corpus, éventuellement avec l’aide d’Aiguillage. Le même scénario pourrait soutenir les prépositions, les temps verbaux, la politesse, la prononciation, la compréhension orale ou la rédaction d’un courrier. Aucun développement de ces pistes n’est engagé.
 
 Pour toute révision, dater le changement, expliquer le problème observé et la décision, puis relier les documents concernés. Conserver la raison d’un choix abandonné.
+
+## 29 décembre 2026 · TQG-PED-002
+
+[13.06](situations/13-06/README.md) met à l’essai les priorités par action. La déclaration se fait dès le signalement des dégâts. Une facture rectifiée et deux relevés alternatifs permettent de distinguer intervention, franchise et indemnité. Les documents sont fictifs. L’efficacité pédagogique, les durées et la sélection des cartes restent à vérifier auprès des apprenants. Aucun changement dans le Labo.
