@@ -40,8 +40,10 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Maintenir puis relâcher un coin inférieur | Le verso conserve la matière. Les deux curieuses détournent les yeux. Aucun OK ni KO. |
 | Tapoter deux fois le même nez, puis attendre la fin du nettoyage | Une seule scène du chiffon, avec le son si activé. Tester ensuite un appui simple sur le panneau, qui doit bien compter comme choix simulé. |
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
-| Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis vingt-cinq surprises puis neuf duos. Le changement arrête la scène. |
+| Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis vingt-six surprises puis neuf duos. Le changement arrête la scène. |
 | Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
+| Rejouer Retour | Les mascottes courent, plaquent leurs mains sur la vitre puis regardent le cœur dans la buée. Vérifier le réglage Retour et le nettoyage après interruption. |
+| Revenir après deux heures, page ouverte | Retour est réservé à cette durée ou plus. Deux longues absences consécutives ne répètent pas la scène. |
 | Rejouer Attente | Sur deux petits bancs, elles guettent le joueur, joues dans les mains. La rose bondit en premier et la bleue fait un dernier saut. Vérifier les bras, le réglage Attente et le retrait des accessoires après interruption. |
 | Rejouer Réconfort | La rose sèche la larme de la bleue en deux gestes. La bleue sourit la première. Elles se serrent puis regagnent leur place. Vérifier le réglage Réconfort et le retrait des accessoires après interruption. |
 | Rejouer Cadeau | La bleue offre une marguerite. La rose rougit et la cache derrière son dos. La fleur dépasse près de sa tête. Vérifier le réglage Cadeau et le retrait de la fleur après interruption. |
@@ -67,7 +69,7 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Rejouer Selfie | Les deux tirent la langue. Un seul flash et un déclic pendant la pose, puis elles cachent le téléphone. Couper le son ou mettre Déclencheur à zéro conserve le flash seul. Interrompre avant la pose annule les deux. |
 | Rejouer Sieste | Les mascottes sont côte à côte. La première tentative échoue, la seconde réveille la dormeuse. Les deux reprennent leur place. |
 | Quitter l’onglet 2 s puis 6 s sur « éclair » | Seul le second retour déclenche une scène. Attente, réconfort, cadeau, câlin, secret, cartons, évasion, portrait, dispute, espionnage, dessin interdit, sabotage, échange de places, bulles, concert, yoga, lecture, maquillage, goûter, partie de cartes, cinéma, selfie, sieste, danse ou chifoumi. Refaire une absence de 6 s pour voir une scène différente. Carte, score et album restent identiques. |
-| Chez MBolo, couper **En automatique** et revenir après 6 s | Aucune surprise spontanée. Les vingt-cinq boutons de **Surprises** fonctionnent à la demande. Toucher la carte interrompt la scène. |
+| Chez MBolo, couper **En automatique** et revenir après 6 s | Aucune surprise spontanée. Les vingt-six boutons de **Surprises** fonctionnent à la demande. Toucher la carte interrompt la scène. |
 | Couper **En automatique** | Tourner le téléphone ne lance plus la scène. Le bouton **Bascule** reste disponible si les animations sont permises. |
 
 En partie réelle, déplacer la carte d’un côté à l’autre avant de répondre. Les regards doivent suivre le geste sans indiquer le genre attendu. Vérifier également que le jeu reste utilisable avec les mascottes masquées et avec la réduction des animations du système.

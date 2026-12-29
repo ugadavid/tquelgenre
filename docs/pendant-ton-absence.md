@@ -40,11 +40,11 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 - [x] 23 · Cadeau. Une fleur offerte, un rougissement, puis la fleur cachée derrière le dos.
 - [x] 24 · Consolation. L’une est triste, sa complice la réconforte doucement. Laisser le geste aller à son terme.
 - [x] 25 · Attente. Assises, joues dans les mains, elles guettent le joueur et bondissent de joie.
-- [ ] 26 · Tu nous as manqué. Après une très longue absence, elles courent à la vitre, visage et petites mains plaqués contre elle.
+- [x] 26 · Tu nous as manqué. Après une très longue absence, elles courent à la vitre, visage et petites mains plaqués contre elle.
 
 ## Choisir une scène
 
-En 0.1.1.73, après au moins cinq secondes, le jeu tire au sort une des vingt-cinq premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.74, après au moins cinq secondes, le jeu tire au sort une des vingt-cinq premières scènes en excluant la dernière jouée automatiquement. Après au moins deux heures, « Tu nous as manqué » remplace ce tirage sauf si elle était la dernière surprise automatique. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 

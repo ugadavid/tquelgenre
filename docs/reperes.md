@@ -70,5 +70,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 71 | [Cadeau](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.71#surprises) · Une marguerite mal dissimulée. |
 | 72 | [Réconfort](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.72#surprises) · Un mouchoir pour la bleue. |
 | 73 | [Attente](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.73#surprises) · Elles bondissent à ton retour. |
+| 74 | [Tu nous as manqué](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.74#surprises) · Les 26 surprises sont jouables. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
