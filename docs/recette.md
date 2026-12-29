@@ -76,7 +76,7 @@ En partie réelle, déplacer la carte d’un côté à l’autre avant de répon
 
 ## Album et son
 
-Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.75#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
+Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
 
 
 1. Dans [Fêtes](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprise), essayer **Fiesta** puis **Surprise**. Vérifier les deux photos dans **Essais MBolo**. Le nombre de cases remplies dans **Mes parties** doit rester identique.
@@ -90,3 +90,7 @@ Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo
 Noter l’adresse complète, la version, le navigateur, l’appareil, l’orientation, le mode de jeu et les réglages qui influencent la scène. Décrire le geste, le résultat attendu et le résultat observé. Préciser si l’essai a été réalisé sur un appareil ou en simulation. Un refus de vibration, par exemple, se vérifie sur le téléphone.
 
 Les écrans **M. et Mme Erreur** dans [Personnaliser → Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/#labo) simulent les codes 404, 500, 503 et 504. Ils permettent de vérifier le rendu et le retour au jeu indépendamment de l’état du serveur.
+
+## Première rencontre
+
+Ouvrir le Labo sans fragment avec un profil vierge. Passer la scène, recharger et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#bienvenue). Vérifier la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.

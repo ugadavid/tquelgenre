@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.75#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.76#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -149,3 +149,7 @@ Dans `escapeScene`, la trappe, le seau et les fonds temporaires sont retirés à
 ## Collection des absences
 
 `absenceAlbum` associe des captures WebP du Labo aux identifiants de `surprises`. `resume` appelle `record` uniquement en partie. Une clé `tquelgenre.swipe.labo.absences.v1.` suivie de l’identifiant conserve le premier horodatage. Ces souvenirs sont indépendants des photos secrètes et du calcul des récompenses. `#absence` ouvre la collection dans les essais. `friendship.replayAlbum` utilise la scène originale et rend la main à l’album à son terme.
+
+## Bienvenue chez nous !
+
+`welcomeTour` réutilise `mountFriend` avec des identifiants SVG distincts. La clé `tquelgenre.swipe.labo.bienvenue.v1` conserve uniquement le fait que la présentation a été fermée. Le lien `#bienvenue` force son ouverture. Les autres liens directs la contournent. L’animation et le bus Web Audio sont arrêtés à la fermeture. Le prénom est affiché par `textContent` et ne fait partie ni des réglages ni de l’album.

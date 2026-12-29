@@ -72,5 +72,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 73 | [Attente](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.73#surprises) · Elles bondissent à ton retour. |
 | 74 | [Tu nous as manqué](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.74#surprises) · Les 26 surprises sont jouables. |
 | 75 | [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.75#absence) · 26 photos, 28 légendes et replay chez MBolo. |
+| 76 | [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#bienvenue) · Première rencontre avec Plume et Bulle. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
