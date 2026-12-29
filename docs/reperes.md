@@ -105,5 +105,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 106 | [Ça va briller !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.106#hesitation) · Scène 16, Plume baisse ses lunettes pour lire le mot. |
 | 107 | [Une petite faute de frappe](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.107#accueil) · Cinquième souvenir, Miette traverse la partie avec son autocollant. |
 | 108 | [Le déménagement](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.108#hesitation) · Scène 7, la chaise se replie sur Plume. |
+| 109 | [On est là !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.109#hesitation) · Scène 8, Bulle présente « PRÊTS ! » à l’envers. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
