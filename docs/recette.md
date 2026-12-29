@@ -42,7 +42,7 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
 | Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis dix-neuf surprises puis neuf duos. Le changement arrête la scène. |
 | Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
-| Rejouer Évasion | La bleue porte la rose, à moitié hors du cadre. La rose retombe sur la bleue puis chacune regagne son côté. Contrôler le son Chute et le retrait du décor après interruption. |
+| Rejouer Évasion | Debout sur un seau retourné, la bleue porte la rose, à moitié hors du cadre. Le seau bascule et la rose retombe sur la bleue puis chacune regagne son côté. Contrôler le son Chute et le retrait du décor après interruption. |
 | Rejouer Portrait | La caricature pivote et laisse place à un cœur qui bat deux fois, avec deux empreintes. Vérifier le son Chevalet et le retour de la carte après interruption. |
 | Rejouer Dispute deux fois | Dispute silencieuse, accolade sans pattes en double et deux sourires avec un tintement. Un seul regard noir sous le cœur. La mascotte qui le lance change au second essai. Interrompre restaure les fonds et les pattes. |
 | Rejouer Espions deux fois | Le coin change de côté. Le pli affiche trois points d’interrogation. La carte se referme avant les sifflements. Interrompre pendant le pli doit libérer la carte. |
