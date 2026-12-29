@@ -69,5 +69,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 70 | [Câlin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.70#surprises) · Un cœur revient au dernier regard. |
 | 71 | [Cadeau](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.71#surprises) · Une marguerite mal dissimulée. |
 | 72 | [Réconfort](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.72#surprises) · Un mouchoir pour la bleue. |
+| 73 | [Attente](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.73#surprises) · Elles bondissent à ton retour. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
