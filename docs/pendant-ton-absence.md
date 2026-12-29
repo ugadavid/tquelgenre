@@ -28,7 +28,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 - [x] 14 · Sabotage. La bleue pousse la frontière pour agrandir son territoire. La rose l’aide avant de comprendre et de renvoyer la frontière dans l’autre sens.
 - [x] 15 · Dessin interdit. Elles effacent lunettes et moustache sur l’illustration. Un bout de moustache résiste et repousse après le second gommage.
 - [x] 16 · Espionnage. Elles soulèvent ensemble le coin de la carte pour lire la réponse, le lâchent et sifflotent en regardant le plafond.
-- [ ] 17 · Dispute. Nez contre nez, grands gestes silencieux. À ton arrivée, accolade et sourires hypocrites.
+- [x] 17 · Dispute. Nez contre nez, grands gestes silencieux. À ton arrivée, accolade et sourires hypocrites. L’une lance encore un regard noir sans cesser de sourire.
 - [ ] 18 · Portrait du joueur. Sur un chevalet, une caricature ridicule. Elles retournent la toile et révèlent un cœur.
 - [ ] 19 · Tentative d’évasion. La bleue fait la courte échelle. La rose, déjà à moitié sortie par le haut, lui retombe dessus. Elles se redressent comme si de rien n’était.
 - [ ] 20 · Remplacement. Deux doublures en carton immobiles. Un œil dépasse, puis deux. Les vraies surgissent, éjectent les cartons et reprennent le travail.
@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.62, après au moins cinq secondes, le jeu tire au sort une des seize premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.63, après au moins cinq secondes, le jeu tire au sort une des dix-sept premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 

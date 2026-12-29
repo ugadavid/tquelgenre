@@ -59,5 +59,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 60 | [Sabotage](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.60#surprises) · La bleue déplace la frontière avec l’aide de la rose. |
 | 61 | [Dessin interdit](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.61#surprises) · Deux gommes et une demi-moustache tenace. |
 | 62 | [Espionnage](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.62#surprises) · Un coin soulevé et deux sifflements innocents. |
+| 63 | [Dispute](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.63#surprises) · Une accolade, deux sourires et un regard noir. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
