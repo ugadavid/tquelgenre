@@ -2,6 +2,8 @@
 
 **TQG-PED-021 · [Les dimensions du Jardin](jardin/README.md)** · Monde, langue, personne et suivi éditorial. [Cas de vérification](jardin/cas.md).
 
+**TQG-PED-022 · [Le Jardin interactif](jardin/022/README.md)** · [Cartographie des 27 familles](jardin/022/TQG-PED-022-Cartographie.md) et premier classement des 144 cartes.
+
 **TQG-PED-020 · [Coulisses par situation](php020/README.md)** · Les sept espaces et le jeu utilisent la situation active.
 
 **TQG-PED-019 · [Import intelligent et garage](php019/README.md)** · Création des fiches et jeu privé 17.09.
