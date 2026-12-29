@@ -1,6 +1,6 @@
 # Pris sur le fait !
 
-[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.110#hesitation)
+[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.111#hesitation)
 
 « Oups ! Il nous a vus ! » Le clic du joueur fait partie de la scène. Garder la position et les accessoires de l’instant où il intervient. Plusieurs réactions peuvent correspondre à la même bêtise.
 
@@ -9,7 +9,7 @@
 - Un seul appui sur Jouer ou Reprendre suffit. La réaction dure entre 0,5 et 1,2 seconde. Hors bêtise, la partie démarre immédiatement.
 - Respecter le silence, les volumes et les mouvements réduits. Interrompre les effets et les sons de la scène surprise.
 - Chez MBolo, proposer « Pris sur le fait ! » pendant la scène pour choisir le moment du clic. Rejouer doit permettre d’essayer un autre moment, sans score ni effet sur la série.
-- Les lignes suivantes constituent le carnet de création. Les scènes 5, 6, 7, 8, 9, 10, 14, 16 et 18 sont jouables.
+- Les lignes suivantes constituent le carnet de création. Les scènes 5, 6, 7, 8, 9, 10, 11, 14, 16 et 18 sont jouables.
 
 ## Les 19 réactions
 
@@ -25,7 +25,7 @@
 | 08 | On est là ! | Bulle retourne le panneau. « PRÊTS ! » apparaît, toujours à l’envers. Plume regarde Bulle puis le joueur, une goutte de sueur sur la tempe. |
 | 09 | Le pique-nique | Plume et Bulle avalent tout. Miette tire deux fois et s’enfuit avec la nappe entière. L’assiette fait un tour en l’air et retombe devant les deux complices. |
 | 10 | La nuit tombe ! | Le soleil se rallume brutalement. Bulle porte encore son bonnet de nuit. |
-| 11 | La civilisation | Le duo cache la maison derrière son dos. La cheminée continue de fumer. |
+| 11 | La civilisation | Plume et Bulle se serrent pour cacher la maison. La cheminée dépasse entre leurs têtes et laisse échapper trois bouffées de fumée. |
 | 12 | L’installation définitive | Miette retourne la pancarte. « Population : 4 ». Elle vient de compter le joueur ! |
 | 13 | Par ici ! | Plume ne peut plus rétracter son bras. Bulle l’aide à l’enrouler. |
 | 14 | Le trampoline | Le bouton disparaît. Bulle regarde ses pieds dans le vide, puis le joueur, et tombe. |
