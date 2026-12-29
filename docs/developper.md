@@ -1,0 +1,79 @@
+[Accueil du dépôt](../README.md) · [Guide de jeu](jouer.md) · [Recette](recette.md)
+
+# Travailler sur le Labo
+
+## Démarrer en local
+
+Depuis la racine du dépôt, lance un serveur statique lié à la machine locale. Avec Python 3 sous Windows, utilise PowerShell.
+
+```powershell
+py -3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Sous macOS ou Linux, utilise `python3 -m http.server 8000 --bind 127.0.0.1`. Ouvre ensuite l’une de ces adresses. **Ctrl+C** arrête le serveur.
+
+| Adresse locale | Premier écran attendu |
+| --- | --- |
+| `http://127.0.0.1:8000/swipe/labo/` | « éclair », carte 01 / 16, avec l’album et les réglages |
+| `http://127.0.0.1:8000/swipe/labo/#bascule` | MBolo et les scènes de Complicité avec les réglages d’origine |
+| `http://127.0.0.1:8000/swipe/` | Première maquette, sans les réglages du Labo |
+
+Aucune compilation ni installation de paquets pour ces deux pages. Le serveur local n’est accessible que sur l’ordinateur qui l’exécute. Pour essayer la version publiée sur téléphone, [ouvrir le Labo sur GitHub Pages](https://ugadavid.github.io/tquelgenre/swipe/labo/).
+
+## Où intervenir ?
+
+Le [Labo](../swipe/labo/index.html) et le [prototype](../swipe/index.html) sont **deux documents autonomes**. Chacun embarque ses styles, ses scripts et ses ressources. Modifier l’un ne met pas l’autre à jour. Pour une évolution du Labo, travaille dans `swipe/labo/index.html`.
+
+Le fichier du Labo dépasse 10 Mo. Ouvre-le dans un éditeur local et recherche les noms ci-dessous. Les longues chaînes de données contiennent notamment les images et les polices. Évite de reformater tout le document pour un changement ciblé.
+
+| Pour modifier… | Chercher dans le fichier |
+| --- | --- |
+| Un mot, l’article ou l’illustration | `words`, `pictures`, `draw`, `info` |
+| Le geste et le pli du papier | `holdPaper`, `paintCurl`, `changeDrag`, `release`, `launch` |
+| Une réponse, le bilan ou la reprise | `ui`, `round`, `play`, `showLog`, `showFinish` |
+| Les options et la lisibilité | `defaults`, `readOptions`, `setOptions`, `themes`, `stocks`, `typefaces`, `inks`, `fitLetters` |
+| Une scène du duo | `friendship`, `pairSceneList`, `cast`, `watchRotation`, `balance` |
+| Les tenues et le décor | `automaticSuit`, `daylightAt`, `outfitFor`, `dress`, `scenery` |
+| Les effets sonores et les vibrations | `arm`, `volumeDefaults`, `answerSound`, `pulses`, `pulse` |
+| Les fêtes et les photos | `earnedParty`, `showParty`, `souvenirs`, `souvenirPNG` |
+| La collection et le feuilletage | `discoveries`, `hiddenShots`, `goldOutcomes`, `scrapbook`, `leaves` |
+
+### Suivre une réponse
+
+1. `round` prépare la série. Au chargement, « éclair » précède les autres cartes mélangées. `draw` affiche le mot ou l’image selon `ui.image`.
+2. `release` distingue un pli, un retournement, un geste annulé et un envoi. Un mouvement court et lent revient au centre. Un geste bref et rapide peut suffire à valider.
+3. `play(g)` reçoit le côté choisi. **0 = gauche = féminin**, **1 = droite = masculin**. Seule la fin du vol actif autorise la comptabilisation. Pendant cet intervalle, une deuxième réponse doit rester sans effet.
+4. Si `ui.trial` est vrai, MBolo simule le résultat selon le côté. En partie, `play` compare le côté à `t.gender`, ajoute une entrée à `ui.log`, avance `ui.idx` et met à jour `ui.yes` ou `ui.no`.
+5. Le bilan permet de relancer `round` sur les seuls mots manqués. Vérifie que le nombre de réponses et la somme des deux compteurs correspondent à l’index dans la série courante.
+
+### Corriger une carte
+
+Dans `words`, chaque ligne contient le mot, le genre numérique, une phrase et une astuce. Son **indice dans le tableau** devient son identifiant et désigne l’entrée de `pictures`. Déplacer une ligne seule peut donc associer une guitare à la photo d’un vélo. Vérifie la carte retournée et la fiche après modification.
+
+La taille de la série intervient dans les défis, les légendes des photos et les célébrations. Avant d’ajouter un dix-septième mot, recherche aussi `16/16`, `0/16` et `rareOutcomes`. Plusieurs règles utilisent explicitement le nombre 16.
+
+## Ce qui reste dans le navigateur
+
+L’état de la partie vit en mémoire. Un rechargement crée une nouvelle série. Les entrées suivantes utilisent `localStorage` avec le préfixe commun `tquelgenre.swipe.labo.`.
+
+| Suffixe | Contenu |
+| --- | --- |
+| `prefs.v1` | Réglages, dont volumes et apparence |
+| `album.v1.<groupe>.<identifiant>.<type>` | Première prise de la case, enregistrée sous la forme `[palette, horodatage en millisecondes]`. Groupes `play` et `demo` séparés. |
+| `chifoumi.v1` et `afterZero.v1` | Progression partielle de deux défis |
+
+L’album recompose les images à la demande. Une case n’est donc pas une copie du PNG. Si l’écriture échoue, les nouvelles prises peuvent rester temporaires. **Par défaut** restaure les réglages et laisse les collections en place.
+
+Le stockage dépend de l’origine et du profil du navigateur. Les adresses locales et GitHub Pages ont des collections distinctes. Sur GitHub Pages, plusieurs projets peuvent partager la même origine. Pour vérifier un premier lancement, utilise un profil de test séparé et préserve les données du profil habituel.
+
+## Liens directs et ressources
+
+Les fragments d’adresse sont lus au chargement, autour de `initWardrobe` et de `friendship.boot`. Ouvre un lien dans un nouvel onglet pour conserver une série en cours. Plusieurs liens ouvrent le même panneau. Par exemple, `#vitre` et `#bascule` affichent les scènes puis attendent le choix du joueur.
+
+Le Labo utilise HTML, CSS, JavaScript, SVG, Canvas, Web Animations et Web Audio. Il utilise le vibreur quand le navigateur le permet. La rotation dépend de l’orientation de l’écran, avec repli sur les signaux disponibles.
+
+Les six polices sont Nunito, Caveat, Fraunces, Barlow Condensed, Lora Italic et DM Mono. Leurs mentions et les textes de la SIL Open Font License 1.1 figurent à la fin du HTML. Le [duo du README](mascottes.webp) reprend l’image intégrée aux deux versions tactiles. Les [crédits du site universitaire](../credits_et_sources.html) concernent le projet d’origine.
+
+## Avant de livrer
+
+Relire le diff, vérifier la balise `application-version` du Labo et suivre les [contrôles adaptés au changement](recette.md). Si une commande ou une règle de jeu évolue, mettre à jour le [guide](jouer.md) et les contrôles correspondants. Une modification documentaire seule ne change pas la version du jeu.

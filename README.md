@@ -1,27 +1,28 @@
-Icônes
-Tableau de bord
-Alyona
-Accueil, cathégorie et jeux	-> à la racine
-Page de feedback		-> à la racine
+# TQuel Genre ?
 
-Renommage d'à peu près tout :(
+<p align="center">
+  <a href="https://ugadavid.github.io/tquelgenre/swipe/labo/"><img src="docs/mascottes.webp" width="216" alt="Jouer avec les deux mascottes, la rose à gauche et la bleue à droite"></a>
+</p>
 
-Pages
+**Un mot, un geste.** Glisse la carte à gauche pour le féminin, à droite pour le masculin. Tu hésites sur « éclair » ? Touche la carte pour voir son image ou ouvre sa fiche pour retrouver l’article et un exemple.
 
-categorie.html         Ok
-choixdemots.html
-index.html              Ok
-jeux.html               Ok
-pagefeedback.html
-regles.html             Ok
-tableau_de_bord.html    Ok
+**[Jouer au Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/)** · [Essayer avec MBolo, sans score](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices) · [Lire le mode d’emploi](docs/jouer.md)
 
+Une série compte **16 mots**. À la fin, tu peux rejouer uniquement tes erreurs. Les explications restent à portée de main et tu choisis quand les lire.
 
+## Trois portes d’entrée
 
+| Je veux… | Ouvrir | Code |
+| --- | --- | --- |
+| Jouer à la version en développement, personnaliser les cartes ou feuilleter mon album | [Le Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/) | [swipe/labo/index.html](swipe/labo/index.html) |
+| Retrouver la première maquette du glissé | [Le prototype tactile](https://ugadavid.github.io/tquelgenre/swipe/) | [swipe/index.html](swipe/index.html) |
+| Explorer le projet universitaire, ses catégories et ses trois jeux | [Le site d’origine](https://ugadavid.github.io/tquelgenre/) | [index.html](index.html) |
 
+Le Labo et le prototype se jouent sans compte, sur téléphone ou ordinateur. Le Labo conserve les réglages et l’album dans le navigateur. **Recharger la page relance la partie.** Pour garder une photo en dehors de ce navigateur, télécharge son PNG.
 
+## Faire un tour en coulisses
 
-
----------------------------------------------------------------------------------------------------------------
-
-
+- [Jouer et personnaliser](docs/jouer.md) · Gestes, clavier, MBolo, mascottes et photos, sans dévoiler les secrets.
+- [Se repérer dans le code](docs/developper.md) · Démarrage local, chemin d’une réponse, données et ressources.
+- [Vérifier une modification](docs/recette.md) · Parcours courts sur téléphone et ordinateur, avec les résultats attendus.
+- [Retrouver l’histoire du projet](docs/reperes.md) · Site d’origine, crédits et évolutions du Labo reliées aux commits.

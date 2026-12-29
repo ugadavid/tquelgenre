@@ -1,0 +1,75 @@
+[Accueil du dépôt](../README.md) · [Ouvrir le jeu](https://ugadavid.github.io/tquelgenre/swipe/labo/)
+
+# Jouer à TQuel Genre ?
+
+## Présentation
+
+La première carte affiche **éclair**. Glisse-la à droite. Tu viens de répondre « un éclair ». Le compteur vert monte à 1 et le mot suivant apparaît. Touche le résultat en bas de l’écran pour relire l’exemple avec son article.
+
+Si tu veux juste découvrir les gestes, [ouvre la carte d’essai MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices). Glisse-la à gauche pour simuler un **KO**, à droite pour un **OK**. Pour essayer depuis une partie en cours, utilise **Personnaliser le jeu → Tester le glissé avec MBolo**. **Retour au jeu** te rend ta carte et ton score. Les réglages que tu as choisis restent actifs.
+
+Les liens de ce guide ouvrent le Labo à un endroit précis. Si tu as déjà commencé une série, préfère les commandes du jeu pour la conserver.
+
+### Retrouver un mot
+
+Touche les compteurs en haut pour ouvrir **Mes réponses**. Les réponses les plus récentes sont en haut. Choisis un mot pour revoir son image, son article, une phrase et une astuce.
+
+- **Continuer** reprend la série en cours.
+- **Recommencer la série** mélange les cartes et remet les compteurs à zéro après confirmation si tu as déjà répondu.
+- Au bilan, **Rejouer les erreurs** propose seulement les mots manqués. **Nouvelle série** reprend les 16 mots.
+
+### Mettre le jeu à ton goût
+
+Le bouton aux deux curseurs, en haut à droite, ouvre **Personnaliser**. [Tenues](https://ugadavid.github.io/tquelgenre/swipe/labo/#tenues) habille les mascottes et **Décor** permet de les animer, de les figer ou de les masquer. **Par moments** garde le décor animé pour les quatre premières secondes et les célébrations de bonnes réponses.
+
+| Envie | Où aller |
+| --- | --- |
+| Une ambiance du matin au soir | **Tenues → Classique**, puis [Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/#labo) → **Tenues du jour**. Choisis une lumière ou l’heure locale. Les déguisements de fête gardent la priorité. |
+| Des mots plus grands | [Police](https://ugadavid.github.io/tquelgenre/swipe/labo/#polices) → règle la taille de 70 à 140 %. Essaie « cœur » puis « bibliothèque » avec **Changer de mot**. Les mots longs s’ajustent à la carte. |
+| Une carte en bois ou en verre | [Carte](https://ugadavid.github.io/tquelgenre/swipe/labo/#cartes) → choisis une matière. Maintiens un coin inférieur pour voir le pli. |
+| Une trajectoire différente | Chez MBolo, **Lancer** propose Classique, Élastique, Comète, Tornade, Magie et Express. |
+| Un geste moins ample | Chez MBolo, **Geste → Distance de validation**. La vitesse d’animation se règle séparément. |
+| Moins de vibrations | Chez MBolo, **Vibreur**. La saisie et les résultats sont actifs par défaut. Le seuil est désactivé. Le ressenti dépend de l’appareil et du navigateur. |
+| Le bruit des pages | [Sons](https://ugadavid.github.io/tquelgenre/swipe/labo/#sons) → active **Papier**. Vérifie le volume général et celui du papier. **Autres sons** regroupe notamment le déclencheur, la soucoupe et le chiffon. |
+
+La couleur des deux côtés se choisit dans **Couleurs**. Pour changer seulement la couleur du mot, ouvre **Police** chez MBolo. Tu peux revenir à l’encre **Auto** sans modifier la palette du jeu.
+
+### Les deux complices
+
+[Ouvre les neuf scènes de MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices) ou passe par **Duo → Complicité** dans l’essai. Laisse **En automatique** actif pour les déclencher en jouant. Tu peux aussi le couper et lancer les scènes à la main chez MBolo.
+
+- **La vitre** · Avec les scènes automatiques actives, tapote rapidement deux fois le nez de la même mascotte. Un seul appui valide le côté après un court délai. Essaie d’abord avec MBolo !
+- **Bouderie** · Envoie cinq cartes de suite du même côté. Surveille celle qui attend de l’autre côté.
+- **Bascule** · Avec la rotation automatique du téléphone activée, passe en paysage puis reviens en portrait. Elles dérapent dans l’autre sens. Le bouton alterne les deux directions si l’écran reste fixe.
+
+Si **Complicité** est indisponible, regarde **Décor → Animées**, puis **Duo → Expression totale**. Le jeu respecte aussi la réduction des animations de l’appareil.
+
+### Garder une photo
+
+Ouvre **Mon album** pour retrouver **Mes parties**. L’[album d’essai](https://ugadavid.github.io/tquelgenre/swipe/labo/#album) de MBolo a ses propres cases. Tu peux feuilleter les pages au doigt ou avec les flèches.
+
+Les 13 tenues donnent chacune deux souvenirs classiques sur une série complète, un pour **16/16** et un pour **0/16**. Chaque case conserve la première prise. Pour essayer sans attendre, [ouvre les fêtes de MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#sans-faute), lance **Fiesta** ou **Surprise**, puis choisis **Photo souvenir → Enregistrer la photo**.
+
+Des photos rares, secrètes et légendaires se cachent aussi dans l’album. Certaines pages se révèlent au fil du jeu.
+
+Le navigateur gère le téléchargement. Vérifie la présence du PNG dans tes téléchargements. Si le jeu signale un stockage limité, fais-le avant de fermer la page. Changer de navigateur, d’appareil ou effacer les données du site peut te laisser devant un album vide.
+
+## Raccourcis
+
+| Action | Au doigt ou à la souris | Au clavier |
+| --- | --- | --- |
+| Répondre féminin ou masculin | Glisser puis lâcher, ou toucher le panneau gauche ou droit | ← ou → |
+| Passer du mot à l’image et inversement | Toucher la carte ou son bouton de retournement | Espace ou Entrée hors d’un bouton |
+| Lire la fiche du mot en jeu | Toucher le bouton d’information | I |
+| Annuler un glissé | Ramener doucement la carte au centre avant de lâcher | Échap pendant le glissé |
+| Changer de page dans l’album | Feuilleter ou utiliser les flèches | ← ou → dans l’album |
+
+## Version
+
+Ce guide décrit le [Labo alpha-0.1.1.38](https://github.com/ugadavid/tquelgenre/commit/23940f341b1a8c37b4203760a4db9ee703e7b82e). Si tu ne vois pas la roue dentée, vérifie que l’adresse se termine par **/swipe/labo/**. [La première maquette](https://ugadavid.github.io/tquelgenre/swipe/) conserve le jeu simple.
+
+## Outils
+
+Le jeu utilise les gestes, le son et le dessin intégrés au navigateur. Les cartes, les illustrations et les polices sont incluses dans la page. Les réglages et les souvenirs restent locaux. Ils ne se synchronisent pas entre appareils.
+
+[Consulter les détails techniques et les crédits des polices](developper.md) · [Retrouver le site d’origine](reperes.md)

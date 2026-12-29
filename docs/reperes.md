@@ -1,0 +1,39 @@
+[Accueil du dépôt](../README.md) · [Guide de jeu](jouer.md) · [Code du Labo](developper.md)
+
+# Du site universitaire au Labo
+
+## Le site d’origine
+
+La [page d’accueil historique](https://ugadavid.github.io/tquelgenre/) reste à la racine du site. Le [plan du site](../plan_du_site.html) recense les pages de ce premier projet. Les deux versions tactiles sont arrivées ensuite, dans leur propre répertoire.
+
+| Parcours | Fichiers à consulter |
+| --- | --- |
+| Accueil, profil et session | [Accueil](../index.html), [dialogues](../modal.js), [profil](../user.js) |
+| Choix du contenu | [Catégories](../categorie.html), [liste personnelle](../choixdemots.html), [choix du jeu](../jeux.html) |
+| Jeux | [Glisser-déposer](../jeux/dd/index.html), [jeu spatial](../jeux/si/index.html), [texte à trous](../jeux/tt/index.html) |
+| Révision et suivi | [Règles](../regles.html), [retour sur les réponses](../feedback.html), [tableau de bord](../tableau_de_bord.html) |
+| Provenance | [Crédits pédagogiques et artistiques](../credits_et_sources.html), [mentions légales](../mentions_legales.html), [notes du premier README](https://github.com/ugadavid/tquelgenre/blob/1e50053e5e838c01b4c96b31916e8783056a7fad/README.md) |
+
+**Pour relancer ce site**, servir la racine du dépôt comme racine HTTP. Certains dialogues utilisent des chemins absolus, dont `/modal.html`. Sous le préfixe `/tquelgenre/` de GitHub Pages, ces chemins peuvent donc pointer hors du projet.
+
+Les pages historiques utilisent une session (`sessionStorage`, clé `user`). La connexion, certaines listes de mots et le retour pédagogique appellent des services sur `tqgapi.skys.fr`. Le code de ces services ne figure pas dans ce dépôt. Leur disponibilité n’est pas vérifiée ici. Pour examiner ces appels, voir [modal.js](../modal.js), [WordManager.js](../jeux/common/WordManager.js) et [feedback.js](../feedback.js).
+
+## Le geste d’abord
+
+La [première maquette tactile](https://github.com/ugadavid/tquelgenre/commit/78f4e53bf6fbc0a9f7158f46439a396d9826f8db) a isolé le choix du genre dans une série de seize cartes illustrées. L’explication s’ouvre à la demande. Le [premier Labo](https://github.com/ugadavid/tquelgenre/commit/92cb3d28c8cfb5c54fbdb0abedebb406331b4806) a ensuite introduit des réglages locaux dans une page distincte. Cette séparation permet encore de [comparer la maquette](https://ugadavid.github.io/tquelgenre/swipe/) au [Labo actuel](https://ugadavid.github.io/tquelgenre/swipe/labo/).
+
+## Repères du Labo
+
+Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. Les liens pointent vers des changements précis, pour retrouver une décision ou comparer deux rendus.
+
+| Révisions | Évolutions |
+| --- | --- |
+| 1 à 5 | [Palettes et sons](https://github.com/ugadavid/tquelgenre/commit/a49afe1abc4a40547522dc32506cce8eb6babceb), [carte MBolo](https://github.com/ugadavid/tquelgenre/commit/c42f40d617da37750127b841f408fa4c71aba619), [vibration au seuil désactivée par défaut](https://github.com/ugadavid/tquelgenre/commit/9221e83e81e46b9b62262dbbd19a11cf1b8f3182), [réactions au geste](https://github.com/ugadavid/tquelgenre/commit/92d13fe857775d96bc683524b7ccc790b9df6ad3) et [célébrations](https://github.com/ugadavid/tquelgenre/commit/fa4d4a509ef599da3f90bd05c1273f0017811369). |
+| 6 à 12 | [Premières tenues](https://github.com/ugadavid/tquelgenre/commit/c6c22f7f78e2ddd74d8014d5f7867ae5074c72f5), [décor par moments](https://github.com/ugadavid/tquelgenre/commit/92c9d106bd1e3d14251b24ba7f9914268dfb93b8), [lumières et pannes simulées](https://github.com/ugadavid/tquelgenre/commit/7797fd380ee9d7ba04b99d9eb511a852ebdcfa04), [tenues du jour](https://github.com/ugadavid/tquelgenre/commit/f4c0106fd743223fd3980d92e2c9eed0d31374fd) et [tournis](https://github.com/ugadavid/tquelgenre/commit/0cfbab8a9dbae816a10d267ce8c2968cbf4d0414). |
+| 13 à 19 | [Coin à soulever](https://github.com/ugadavid/tquelgenre/commit/9c7580b52660c3f0a33376591f6f8fe9077afad3), [matières](https://github.com/ugadavid/tquelgenre/commit/fdfd6576bfb1fdb35590d4e24f97d05955f3699b), [verso de MBolo sans symbole](https://github.com/ugadavid/tquelgenre/commit/5e24a0d4bc9ca87eff06632da6c68269efc40f46), [polices](https://github.com/ugadavid/tquelgenre/commit/a4669e6c7a78bf18d8c0e7d945fb04cc45a28fd3), [taille](https://github.com/ugadavid/tquelgenre/commit/0b6ba912b2b72ea93cfd49f5d558c88ae386a87f) et [encres](https://github.com/ugadavid/tquelgenre/commit/85205db49bc5f7f065122727a965039ec6cb105f). |
+| 20 à 25 | [Scènes de complicité](https://github.com/ugadavid/tquelgenre/commit/ca75bdaa2c2c821566614cdc218afda6e23262c9), [correction des bras croisés](https://github.com/ugadavid/tquelgenre/commit/c2aeb2fd0b49f2b669866902729b94c707b30eb1), [finale du 0/16](https://github.com/ugadavid/tquelgenre/commit/8bc63111ee17732c126ed61d0bb308e82b9fc004), [Fiesta](https://github.com/ugadavid/tquelgenre/commit/dd8336c640a693f0b3f04a21683cfcef420ba004) et photos à enregistrer [pour les deux finales](https://github.com/ugadavid/tquelgenre/commit/8bfed6c0f5ee3a4588e87381f7c66c1bb3897d8c). |
+| 26 à 31 | [Deux albums distincts](https://github.com/ugadavid/tquelgenre/commit/b720320124a0b114cbdfcb3879869bdb5a556c11), [rares](https://github.com/ugadavid/tquelgenre/commit/389b2953a0918297ce25fe75c3c2e8b92d843004), [secrètes](https://github.com/ugadavid/tquelgenre/commit/72acbe460521ebd2a49b17c427008ebd37b29fd3), [légendaires](https://github.com/ugadavid/tquelgenre/commit/0c08d4dbef882a475ffb78391f887bc42c93304d), [n° 42](https://github.com/ugadavid/tquelgenre/commit/bb53b07d6ce16fddfdeaeb845da4348c2ce48595) et [feuilletage au doigt](https://github.com/ugadavid/tquelgenre/commit/154d866f1293bff6bab0e30a755e4b1dd1d0d3d3). |
+| 32 à 36 | [Bruit du papier et volumes](https://github.com/ugadavid/tquelgenre/commit/285d2152e28831edab0eec569313f08aff76cd15), [déclencheur](https://github.com/ugadavid/tquelgenre/commit/1365c52a3d4cc7cf037ca70631c4e714d2949db2), [soucoupe](https://github.com/ugadavid/tquelgenre/commit/632dac16b23465b71e728ecc81d1723b99dd81c8), [vitre](https://github.com/ugadavid/tquelgenre/commit/a999adc7f5a200174d23abff94302ba0c5911198) et [chiffon sonore](https://github.com/ugadavid/tquelgenre/commit/4d7f8798dac8267d6cb2ee7b00a814f7f2240a3e). |
+| 37 et 38 | [Déséquilibre au passage en paysage](https://github.com/ugadavid/tquelgenre/commit/32a540b050ac6cc1270dd233b9d2b19d75d96b38) puis [mouvement inverse au retour en portrait](https://github.com/ugadavid/tquelgenre/commit/23940f341b1a8c37b4203760a4db9ee703e7b82e). |
+
+[Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
