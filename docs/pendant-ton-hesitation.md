@@ -1,6 +1,6 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.96#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.97#accueil)
 
 La fourmi s’appelle **Miette**. Depuis la [version 0.1.1.90](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue), elle se présente dans « Bienvenue chez nous ! ».
 
@@ -32,7 +32,7 @@ Cinq secondes de calme séparent les scènes. « Alors ? » est jouable depuis l
 3. **Un petit coup de pousse** (jouable vers 3 min 23 s depuis la 0.1.1.94) · Plume et Bulle poussent le bouton vers toi. Au troisième effort, le bouton leur échappe. Les deux atterrissent sur la tête, les pieds dans les étoiles.
 4. **Ça va briller !** (jouable vers 3 min 37 s depuis la 0.1.1.95) · Bulle astique le bouton au chiffon jaune. Plume enfile ses lunettes de soleil. Une empreinte bleue apparaît sur le bouton impeccable. Plume baisse ses lunettes, regarde Bulle et les retire lentement.
 5. **Suivez la flèche !** (jouable vers 3 min 54 s depuis la 0.1.1.96) · Plume pose une flèche lumineuse qui pivote vers Bulle. Bulle salue le public, remercie et fait une révérence. Plume se cache les yeux.
-6. Bulle remplace « Jouer » par « Manger ». Plume rectifie aussitôt.
+6. **Une petite faute de frappe** (jouable vers 4 min 08 s depuis la 0.1.1.97) · Bulle remplace le libellé par « Manger ». Plume le rétablit et surveille Bulle. Miette en profite pour coller son propre « Manger 🍓 ».
 
 ## Scène rare · La demande de mutation
 
