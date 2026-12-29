@@ -76,7 +76,7 @@ En partie réelle, déplacer la carte d’un côté à l’autre avant de répon
 
 ## Album et son
 
-Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.88#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
+Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.89#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
 
 
 1. Dans [Fêtes](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprise), essayer **Fiesta** puis **Surprise**. Vérifier les deux photos dans **Essais MBolo**. Le nombre de cases remplies dans **Mes parties** doit rester identique.
@@ -93,7 +93,7 @@ Les écrans **M. et Mme Erreur** dans [Personnaliser → Labo](https://ugadavid.
 
 ## Première rencontre
 
-Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.88#bienvenue). Vérifier la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
+Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.89#bienvenue). Vérifier la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
 
 
 Depuis la deuxième carte, toucher le logo, ouvrir MBolo, revenir à l’accueil puis reprendre. Vérifier la carte et le score.
@@ -141,3 +141,7 @@ Cinq secondes après le pique-nique, vérifier la transition vers le ciel étoil
 ## Pendant ton hésitation… · La civilisation
 
 Cinq secondes après le retour du jour, vérifier la cabane, la boîte aux lettres, le potager et les trois fraises. La fourmi entre par la gauche avec une brouette vide. Les fruits y tombent un par un et repartent avec elle vers la droite. Vérifier la réaction des mascottes, le retour au repos, Jouer et la réduction des animations.
+
+## Pendant ton hésitation… · L’installation définitive
+
+Cinq secondes après le départ de la brouette, vérifier la pancarte de Bulle et le 2 initial. La fourmi doit recouvrir le 2 avec sa plaque 3. Vérifier les deux coups de marteau, la révérence, le cœur et le retour au repos. Tester Jouer pendant la scène et la réduction des animations.
