@@ -79,5 +79,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 80 | [La carte mystère](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.80#accueil) · Bulle tente de voir derrière la carte. |
 | 81 | [Le bâillement contagieux](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.81#accueil) · Cinq secondes de calme entre les scènes. |
 | 82 | [La courte échelle](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.82#accueil) · Bulle et Plume décrochent une étoile. |
+| 83 | [La pêche aux nuages](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.83#accueil) · Une drôle de prise pour Bulle. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
