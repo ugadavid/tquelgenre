@@ -1,6 +1,6 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.91#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.92#accueil)
 
 La fourmi s’appelle **Miette**. Depuis la [version 0.1.1.90](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue), elle se présente dans « Bienvenue chez nous ! ».
 
@@ -8,7 +8,7 @@ Sur l’île, le joueur est encore là. Plume et Bulle attendent le premier gest
 
 ## Le carnet de l’île
 
-Cinq secondes de calme séparent les scènes. « Alors ? » est jouable depuis la 0.1.1.78, « Coucou ! » depuis la 0.1.1.79, « La carte mystère » depuis la 0.1.1.80, le bâillement depuis la 0.1.1.81, la courte échelle depuis la 0.1.1.82, la pêche aux nuages depuis la 0.1.1.83, le déménagement depuis la 0.1.1.84, le panneau depuis la 0.1.1.85, le pique-nique depuis la 0.1.1.86, la nuit depuis la 0.1.1.87, la civilisation depuis la 0.1.1.88 et l’installation définitive depuis la 0.1.1.89. Les douze scènes du tableau sont jouables. La première bêtise autour de Jouer leur fait suite depuis la 0.1.1.91.
+Cinq secondes de calme séparent les scènes. « Alors ? » est jouable depuis la 0.1.1.78, « Coucou ! » depuis la 0.1.1.79, « La carte mystère » depuis la 0.1.1.80, le bâillement depuis la 0.1.1.81, la courte échelle depuis la 0.1.1.82, la pêche aux nuages depuis la 0.1.1.83, le déménagement depuis la 0.1.1.84, le panneau depuis la 0.1.1.85, le pique-nique depuis la 0.1.1.86, la nuit depuis la 0.1.1.87, la civilisation depuis la 0.1.1.88 et l’installation définitive depuis la 0.1.1.89. Les douze scènes du tableau sont jouables. La première bêtise autour de Jouer leur fait suite depuis la 0.1.1.91. Le trampoline arrive en 0.1.1.92.
 
 | Attente | Scène | Action |
 |---|---|---|
@@ -28,7 +28,7 @@ Cinq secondes de calme séparent les scènes. « Alors ? » est jouable depuis l
 ## Six bêtises autour de Jouer
 
 1. **Par ici !** (jouable vers 2 min 54 s) · Plume désigne le bouton trois fois. À chaque « Là ! », son bras s’allonge.
-2. Bulle descend de l’île et se sert du bouton comme trampoline.
+2. **Le trampoline** (jouable vers 3 min 07 s) · Bulle rebondit trois fois sur le bouton. Plume attrape Bulle par le pied en plein salto et la ramène sur l’île.
 3. Le duo essaie de pousser le bouton vers le joueur.
 4. Bulle le fait briller avec un chiffon.
 5. Plume colle une flèche lumineuse au-dessus.
