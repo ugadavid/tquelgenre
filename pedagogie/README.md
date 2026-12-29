@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-011 · [Les Coulisses sur MySQL](php011/README.md)** · Mise à jour additive de 010 en lecture seule. Sept espaces et essais temporaires.
+
 **TQG-PED-010 · [Socle PHP et diagnostic du siphon](php010/README.md)** · [Configurateur à télécharger et ouvrir localement](php010/Configurer.html). API en lecture seule et contrôle de l’installation 009.
 
 **TQG-PED-009 · [Installation MySQL 8.4](mysql84/README.md)** · [Contrôle préalable](mysql84/00_avant.sql) · [Schéma](mysql84/01_schema.sql) · [Vues](mysql84/02_vues.sql) · [Corpus initial](mysql84/03_corpus.sql) · [Recette](mysql84/04_controle.sql). Version générique, choisir la base dans le client.
