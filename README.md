@@ -10,7 +10,7 @@
 
 Une série compte **16 mots**. À la fin, tu peux rejouer uniquement tes erreurs. Les explications restent à portée de main et tu choisis quand les lire.
 
-**Besoin d’un coup de main ?** Touche le **?** en bas à droite du jeu ou en haut chez MBolo. Au clavier, utilise **F1** ou **?**. L’[aide intégrée](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide) s’adapte aux deux modes. Dans **Présentation**, glisse la petite carte « lune » autant de fois que tu veux, sans toucher à ton score. Chez MBolo, la miniature simule un KO ou un OK.
+**Besoin d’un coup de main ?** Touche le **?** en bas à droite du jeu ou en haut chez MBolo. Au clavier, utilise **F1** ou **?**. L’[aide intégrée](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide) s’adapte aux deux modes. Dans **Présentation**, entraîne-toi à glisser des deux côtés avec « lune » et « soleil », sans toucher à ton score. Chez MBolo, la miniature simule un KO ou un OK.
 
 ## Trois portes d’entrée
 

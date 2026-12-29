@@ -24,7 +24,7 @@ La [première maquette tactile](https://github.com/ugadavid/tquelgenre/commit/78
 
 ## Repères du Labo
 
-Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. Les liens vers les commits permettent de comparer deux rendus. Le lien vers l’entraînement ouvre la version en ligne.
+Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. Les liens vers les commits permettent de comparer deux rendus. Le dernier lien vers l’entraînement ouvre la version en ligne.
 
 | Révisions | Évolutions |
 | --- | --- |
@@ -36,6 +36,7 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 32 à 36 | [Bruit du papier et volumes](https://github.com/ugadavid/tquelgenre/commit/285d2152e28831edab0eec569313f08aff76cd15), [déclencheur](https://github.com/ugadavid/tquelgenre/commit/1365c52a3d4cc7cf037ca70631c4e714d2949db2), [soucoupe](https://github.com/ugadavid/tquelgenre/commit/632dac16b23465b71e728ecc81d1723b99dd81c8), [vitre](https://github.com/ugadavid/tquelgenre/commit/a999adc7f5a200174d23abff94302ba0c5911198) et [chiffon sonore](https://github.com/ugadavid/tquelgenre/commit/4d7f8798dac8267d6cb2ee7b00a814f7f2240a3e). |
 | 37 et 38 | [Déséquilibre au passage en paysage](https://github.com/ugadavid/tquelgenre/commit/32a540b050ac6cc1270dd233b9d2b19d75d96b38) puis [mouvement inverse au retour en portrait](https://github.com/ugadavid/tquelgenre/commit/23940f341b1a8c37b4203760a4db9ee703e7b82e). |
 | 39 | [Aide intégrée](https://github.com/ugadavid/tquelgenre/commit/5dabe62abfea6a64d3ebe2a160471de40073406f) en partie et chez MBolo. Présentation, Raccourcis, Version et Outils sont accessibles au toucher et au clavier. |
-| 40 | [Entraînement dans Présentation](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide) avec la carte « lune », les deux côtés tactiles et les flèches du clavier. MBolo conserve ses résultats simulés. |
+| 40 | [Entraînement dans Présentation](https://github.com/ugadavid/tquelgenre/commit/b9b71599343cdac97334692c7ba5d8f1d7524ae6) avec la carte « lune », les deux côtés tactiles et les flèches du clavier. MBolo conserve ses résultats simulés. |
+| 41 | Dans [l’entraînement](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide), « lune » et « soleil » alternent après chaque réponse. Annuler le geste garde le même mot. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
