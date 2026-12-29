@@ -40,8 +40,9 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Maintenir puis relâcher un coin inférieur | Le verso conserve la matière. Les deux curieuses détournent les yeux. Aucun OK ni KO. |
 | Tapoter deux fois le même nez, puis attendre la fin du nettoyage | Une seule scène du chiffon, avec le son si activé. Tester ensuite un appui simple sur le panneau, qui doit bien compter comme choix simulé. |
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
-| Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis quinze surprises puis neuf duos. Le changement arrête la scène. |
+| Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis seize surprises puis neuf duos. Le changement arrête la scène. |
 | Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
+| Rejouer Espions deux fois | Le coin change de côté. Le pli affiche trois points d’interrogation. La carte se referme avant les sifflements. Interrompre pendant le pli doit libérer la carte. |
 | Rejouer Dessin deux fois | Les lunettes disparaissent et une moitié de moustache repousse après le second gommage. Le côté change. Vérifier le son Gomme et la restitution de la carte. |
 | Rejouer Sabotage | La bleue commence à pousser, la rose aide puis rétablit la frontière. Les libellés restent lisibles. Vérifier la symétrie finale, le son Frontière et le nettoyage en cas d’interruption. |
 | Rejouer Places deux fois | La bleue commence à gauche, la rose à droite. Les panneaux restent fixes. Après le choc central, chacune retrouve son côté. Celle qui saute change. Interrompre restaure les fonds. |
@@ -56,8 +57,8 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Rejouer Cinéma | La fusée traverse le ciel. Sur deux lectures successives, vérifier que le seau change de patte et que les grains partent du bord du seau. L’écran et le seau disparaissent. Les mascottes regardent ailleurs tandis que le popcorn retombe et rebondit. Interrompre pendant la pluie retire tous les grains. |
 | Rejouer Selfie | Les deux tirent la langue. Un seul flash et un déclic pendant la pose, puis elles cachent le téléphone. Couper le son ou mettre Déclencheur à zéro conserve le flash seul. Interrompre avant la pose annule les deux. |
 | Rejouer Sieste | Les mascottes sont côte à côte. La première tentative échoue, la seconde réveille la dormeuse. Les deux reprennent leur place. |
-| Quitter l’onglet 2 s puis 6 s sur « éclair » | Seul le second retour déclenche une scène. Dessin interdit, sabotage, échange de places, bulles, concert, yoga, lecture, maquillage, goûter, partie de cartes, cinéma, selfie, sieste, danse ou chifoumi. Refaire une absence de 6 s pour voir une scène différente. Carte, score et album restent identiques. |
-| Chez MBolo, couper **En automatique** et revenir après 6 s | Aucune surprise spontanée. Les quinze boutons de **Surprises** fonctionnent à la demande. Toucher la carte interrompt la scène. |
+| Quitter l’onglet 2 s puis 6 s sur « éclair » | Seul le second retour déclenche une scène. Espionnage, dessin interdit, sabotage, échange de places, bulles, concert, yoga, lecture, maquillage, goûter, partie de cartes, cinéma, selfie, sieste, danse ou chifoumi. Refaire une absence de 6 s pour voir une scène différente. Carte, score et album restent identiques. |
+| Chez MBolo, couper **En automatique** et revenir après 6 s | Aucune surprise spontanée. Les seize boutons de **Surprises** fonctionnent à la demande. Toucher la carte interrompt la scène. |
 | Couper **En automatique** | Tourner le téléphone ne lance plus la scène. Le bouton **Bascule** reste disponible si les animations sont permises. |
 
 En partie réelle, déplacer la carte d’un côté à l’autre avant de répondre. Les regards doivent suivre le geste sans indiquer le genre attendu. Vérifier également que le jeu reste utilisable avec les mascottes masquées et avec la réduction des animations du système.
