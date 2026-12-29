@@ -1,0 +1,150 @@
+<?php
+declare(strict_types=1);
+// TQG-PED-013 — masters de David, sans autorisation de diffusion.
+final class ErreurVoix extends RuntimeException {}
+function tester13(bool $ok,string $msg,int $status=422):void {
+    if(!$ok)throw new ErreurVoix($msg,$status);
+}
+function requete13(PDO $db,string $sql,array $args=[]):PDOStatement {
+    $q=$db->prepare($sql);
+    $q->execute($args);
+    return $q;
+}
+function wav13(string $raw):array {
+    $size=strlen($raw);
+    $err='WAV mono PCM 16 bits attendu, entre 0,15 et 45 secondes.';
+    tester13($size>=44 && $size<=4320044 && $size%2===0,$err);
+    $h=unpack('a4magic/Vlength/a8fmt/Vchunk/vcodec/vmono/Vhz/Vrate/valign/vbits/a4data/Vbytes',$raw);
+    $hz=$h['hz'];
+    tester13($h['magic']==='RIFF' && $h['length']===$size-8 && $h['fmt']==='WAVEfmt ' &&
+        $h['chunk']===16 && $h['codec']===1 && $h['mono']===1 && in_array($hz,[44100,48000],true) &&
+        $h['rate']===2*$hz && $h['align']===2 && $h['bits']===16 && $h['data']==='data' &&
+        $h['bytes']===$size-44 && $h['bytes']>=0.3*$hz && $h['bytes']<=90*$hz,$err);
+    tester13(strspn($raw,"\0",44)<$size-44,'Silence numérique. Vérifie le micro.');
+    return [$hz,(int)round(500*$h['bytes']/$hz)];
+}
+function dossier13(string $dir):string {
+    $d=$dir.'/voix';
+    if(!is_dir($d))@mkdir($d,0700);
+    tester13(is_dir($d)&&!is_link($d)&&is_writable($d),'Crée le dossier privé voix et vérifie ses droits.',503);
+    return $d;
+}
+function catalogue13(PDO $db):array {
+    $rows=requete13($db,"SELECT o.id objet,e.id enonce,e.texte,p.id prise,p.debit,p.numero,p.statut,p.date_utc,a.hz,a.duree_ms
+      FROM irl_rev_objet o JOIN irl_med_enonce e ON e.id=o.enonce
+      LEFT JOIN irl_med_prise p ON p.enonce=e.id AND p.voix='david' AND p.statut IN ('brut','retenu')
+      LEFT JOIN irl_med_audio a ON a.fichier=p.master_ref
+      ORDER BY o.id,p.numero DESC");
+    $items=[];
+    foreach($rows as $r){
+        $id=$r['objet'];
+        $items[$id]??=['texte'=>$r['texte'],'enonce'=>$r['enonce'],'prises'=>[]];
+        if($r['prise']!==null)$items[$id]['prises'][]=[
+           'id'=>$r['prise'],'debit'=>$r['debit'],'numero'=>(int)$r['numero'],'retenue'=>$r['statut']==='retenu',
+           'date'=>str_replace(' ','T',$r['date_utc']).'Z','hz'=>(int)$r['hz'],'ms'=>(int)$r['duree_ms']];
+    }
+    return $items;
+}
+function lire13(PDO $db,string $folder,string $id):string {
+    $hash=requete13($db,"SELECT master_ref FROM irl_med_prise WHERE id=? AND voix='david' AND statut IN ('brut','retenu')",[$id])->fetchColumn();
+    tester13(is_string($hash)&&preg_match('/^[a-f0-9]{64}$/D',$hash)===1,'Prise introuvable.',404);
+    $path=$folder.'/'.$hash.'.wav';
+    tester13(!is_link($path)&&is_file($path)&&filesize($path)<=4320044,'Fichier absent ou illisible.',404);
+    $raw=file_get_contents($path);
+    tester13(is_string($raw)&&hash_equals($hash,hash('sha256',$raw)),'Le fichier a changé. Vérifie la sauvegarde.',409);
+    return $raw;
+}
+function deposer13(PDO $db,string $folder,array $target,string $debit,string $raw):array {
+    [$hz,$ms]=wav13($raw);
+    $hash=hash('sha256',$raw);
+    $exists=requete13($db,'SELECT id,enonce,voix,debit FROM irl_med_prise WHERE master_ref=?',[$hash])->fetch();
+    if($exists){
+        tester13($exists['enonce']===$target['enonce']&&$exists['voix']==='david'&&$exists['debit']===$debit,
+          'Ce son est déjà associé à un autre texte ou débit.',409);
+        lire13($db,$folder,$exists['id']);
+        return ['id'=>$exists['id'],'doublon'=>true];
+    }
+    $path=$folder.'/'.$hash.'.wav';
+    tester13(!is_link($path),'Chemin audio invalide.',503);
+    if(!file_exists($path)){
+        $tmp=$folder.'/'.bin2hex(random_bytes(16)).'.part';
+        try{
+            tester13(file_put_contents($tmp,$raw,LOCK_EX)===strlen($raw)&&hash_file('sha256',$tmp)===$hash&&rename($tmp,$path),
+              'Écriture du WAV impossible. Vérifie les droits et le quota.',503);
+        }finally{if(is_file($tmp))@unlink($tmp);}
+    }
+    tester13(hash_file('sha256',$path)===$hash,'Fichier incompatible. Vérifie le dossier privé.',409);
+    if(!requete13($db,"SELECT 1 FROM irl_med_locuteur WHERE id='david'")->fetchColumn())
+        requete13($db,"INSERT INTO irl_med_locuteur(id,nom_public,langue,variete) VALUES('david','David','fr','non renseignée')");
+    if(!requete13($db,"SELECT 1 FROM irl_med_credit WHERE id='studio-david-013'")->fetchColumn())
+        requete13($db,"INSERT INTO irl_med_credit(id,auteur,provenance,licence,attribution) VALUES('studio-david-013','David','Studio privé TQuel Genre','privé','David')");
+    requete13($db,"INSERT INTO irl_med_fichier(sha256,chemin,mime,octets) VALUES(?,?,'audio/wav',?)",[$hash,'voix/'.$hash.'.wav',strlen($raw)]);
+    requete13($db,"INSERT INTO irl_med_audio(fichier,hz,canaux,duree_ms,codec) VALUES(?,?,1,?,'pcm_s16le')",[$hash,$hz,$ms]);
+    $num=1+(int)requete13($db,"SELECT MAX(numero) FROM irl_med_prise WHERE enonce=? AND voix='david' AND debit=?",[$target['enonce'],$debit])->fetchColumn();
+    $id=bin2hex(random_bytes(16));
+    requete13($db,"INSERT INTO irl_med_prise(id,enonce,voix,debit,numero,prononce,date_utc,master_ref,credit,statut)
+      VALUES(?,?,'david',?,?,?,UTC_TIMESTAMP(6),?,'studio-david-013','brut')",[$id,$target['enonce'],$debit,$num,$target['texte'],$hash]);
+    requete13($db,"INSERT INTO irl_rev_evenement(espace,acteur,objet,revision,jour_local,action_code,duree_ms)
+      VALUES(1,1,?,?,?,'prise',?)",[$target['id'],$target['revision'],date('Y-m-d'),$ms]);
+    return ['id'=>$id,'doublon'=>false];
+}
+function choisir13(PDO $db,string $folder,string $enonce,string $debit,array $body):array {
+    $current=requete13($db,"SELECT id FROM irl_med_prise WHERE enonce=? AND voix='david' AND debit=? AND statut='retenu'",[$enonce,$debit])->fetchColumn()?:'';
+    $id=$body['id']??null;
+    tester13(is_string($id)&&isset($body['avant'])&&is_string($body['avant']),'Choix incomplet.');
+    if($id===$current)return ['id'=>$id];
+    tester13($current===$body['avant'],'Sélection modifiée ailleurs. Actualise les prises.',409);
+    if($id!==''){
+        tester13((bool)requete13($db,"SELECT 1 FROM irl_med_prise WHERE id=? AND enonce=? AND debit=? AND voix='david' AND statut='brut'",[$id,$enonce,$debit])->fetchColumn(),'Prise incompatible.',409);
+        lire13($db,$folder,$id);
+    }
+    foreach([[$current,'brut'],[$id,'retenu']] as [$p,$state]){
+        if($p==='')continue;
+        requete13($db,'UPDATE irl_med_prise SET statut=? WHERE id=?',[$state,$p]);
+        requete13($db,"INSERT INTO irl_med_validation(prise,date_utc,auteur,decision) VALUES(?,UTC_TIMESTAMP(6),'David',?)",[$p,$state]);
+    }
+    return ['id'=>$id];
+}
+function studio13(array $c,string $dir,bool $post,string &$stage):array {
+    date_default_timezone_set('Europe/Paris');
+    $stage='stockage';$folder=dossier13($dir);
+    $op=$_GET['op']??'liste';
+    tester13(in_array($op,$post?['deposer','choisir']:['liste','ecouter'],true),'Opération refusée.',405);
+    $stage='connexion';
+    $db=new PDO("mysql:host={$c['host']};port=3306;dbname={$c['base']};charset=utf8mb4",
+       $c['user'],$c['password'],[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_TIMEOUT=>6,
+       PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC,PDO::ATTR_EMULATE_PREPARES=>false]);
+    $stage=$op;
+    if($op==='liste')return ['items'=>catalogue13($db)];
+    if($op==='ecouter'){
+        $id=$_GET['id']??null;
+        tester13(is_string($id),'Identifiant manquant.');
+        $wav=lire13($db,$folder,$id);
+        header('Content-Type: audio/wav');
+        header('Content-Length: '.strlen($wav));
+        header('Content-Disposition: inline; filename="prise.wav"');
+        echo $wav;exit;
+    }
+    $objet=$_GET['objet']??null;$debit=$_GET['debit']??null;
+    tester13(is_string($objet)&&preg_match('/^a[0-9]{1,6}$/D',$objet)===1&&in_array($debit,['naturel','lent'],true),'Texte ou débit invalide.');
+    $limit=$op==='deposer'?4320044:1024;
+    $raw=file_get_contents('php://input',false,null,0,$limit+1);
+    tester13(is_string($raw)&&strlen($raw)<=$limit,'Envoi trop volumineux.',413);
+    $db->beginTransaction();
+    try{
+        tester13((bool)$db->query("SELECT id FROM irl_sys_espace WHERE id=1 AND demonstration=0 FOR UPDATE")->fetchColumn(),'Espace indisponible.',409);
+        $target=requete13($db,"SELECT o.id,o.enonce,e.texte,v.revision FROM irl_rev_objet o JOIN irl_med_enonce e ON e.id=o.enonce
+            JOIN irl_rev_courante v ON v.objet=o.id AND v.espace=1 WHERE o.id=?",[$objet])->fetch();
+        tester13($target&&$target['enonce']===($_GET['enonce']??null),'Le catalogue a changé. Recharge les Coulisses.',409);
+        if($op==='deposer')$result=deposer13($db,$folder,$target,$debit,$raw);
+        else {
+            $body=json_decode($raw,true,4);
+            tester13(is_array($body),'Choix invalide.');
+            $result=choisir13($db,$folder,$target['enonce'],$debit,$body);
+        }
+        $result['items']=catalogue13($db);
+        json_encode($result,JSON_THROW_ON_ERROR);
+        $db->commit();
+        return $result;
+    }finally{if($db->inTransaction())$db->rollBack();}
+}
