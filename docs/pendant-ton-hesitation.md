@@ -1,8 +1,8 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.100#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.101#accueil)
 
-[Pendant ton hésitation…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.100#hesitation) · Depuis la 0.1.1.99, choisis directement une des 19 scènes chez MBolo. Les numéros du catalogue restent fixes.
+[Pendant ton hésitation…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.101#hesitation) · Depuis la 0.1.1.99, choisis directement une des 19 scènes chez MBolo. Les numéros du catalogue restent fixes.
 
 La fourmi s’appelle **Miette**. Depuis la [version 0.1.1.90](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue), elle se présente dans « Bienvenue chez nous ! ».
 
@@ -47,3 +47,5 @@ Le final, introduit en 0.1.1.98, commence désormais vers 6 min 57 s sans interr
 - Compter l’attente sur l’accueil visible. Conserver les liens directs et la partie en cours.
 - **Décision pour la version publique** — retirer de l’accueil les raccourcis MBolo et Surprises, réservés au développement. Les conserver dans le Labo actuel.
 - **Piste à discuter** — faire de Mon album une collection dont les scènes se débloquent naturellement en jouant.
+
+[Pris sur le fait !](pris-sur-le-fait.md) rassemble les réactions au clic sur Jouer. Le trampoline inaugure la série.

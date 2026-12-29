@@ -1,0 +1,47 @@
+# Pris sur le fait !
+
+[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.101#hesitation)
+
+« Oups ! Il nous a vus ! » Le clic du joueur fait partie de la scène. Garder la position et les accessoires de l’instant où il intervient. Plusieurs réactions peuvent correspondre à la même bêtise.
+
+## Règles de jeu
+
+- Un seul appui sur Jouer ou Reprendre suffit. La réaction dure entre 0,5 et 1,2 seconde. Hors bêtise, la partie démarre immédiatement.
+- Respecter le silence, les volumes et les mouvements réduits. Interrompre les effets et les sons de la scène surprise.
+- Chez MBolo, proposer « Pris sur le fait ! » pendant la scène pour choisir le moment du clic. Rejouer doit permettre d’essayer un autre moment, sans score ni effet sur la série.
+- Les lignes suivantes constituent le carnet de création. La première réalisation concerne le trampoline, numéro 14.
+
+## Les 19 réactions
+
+| N° | Scène | Au clic |
+|---|---|---|
+| 01 | Alors ? | Plume sursaute et affiche un sourire exagérément innocent. |
+| 02 | Coucou ! | Bulle continue de saluer pendant que Plume la tire hors de l’écran. |
+| 03 | La carte mystère | Bulle lâche la carte qui lui retombe sur le nez. |
+| 04 | Le bâillement contagieux | Les deux bouches se referment d’un coup. Les joues de Bulle restent gonflées. |
+| 05 | La courte échelle | Plume se dérobe. Bulle tombe avec un petit POC. |
+| 06 | La pêche aux nuages | Plume rembobine frénétiquement et reçoit la chaussette en pleine figure. |
+| 07 | Le déménagement | La chaise longue se replie avec Plume dedans. |
+| 08 | On est là ! | Bulle retourne le panneau. « Prêts ! » apparaît, toujours à l’envers. |
+| 09 | Le pique-nique | Plume et Bulle avalent tout. Miette s’enfuit avec la nappe entière. |
+| 10 | La nuit tombe ! | Le soleil se rallume brutalement. Bulle porte encore son bonnet de nuit. |
+| 11 | La civilisation | Le duo cache la maison derrière son dos. La cheminée continue de fumer. |
+| 12 | L’installation définitive | Miette retourne la pancarte. « Population : 4 ». Elle vient de compter le joueur ! |
+| 13 | Par ici ! | Plume ne peut plus rétracter son bras. Bulle l’aide à l’enrouler. |
+| 14 | Le trampoline | Le bouton disparaît. Bulle regarde ses pieds dans le vide, puis le joueur, et tombe. |
+| 15 | Un petit coup de pousse | Le bouton leur échappe. Plume et Bulle basculent en arrière. |
+| 16 | Ça va briller ! | Bulle cache le chiffon. Plume garde ses lunettes de soleil. |
+| 17 | Suivez la flèche ! | La flèche pivote vers le joueur. Plume applaudit enfin. |
+| 18 | Une petite faute de frappe | Miette arrache l’autocollant et s’enfuit. Il reste collé à ses fesses. |
+| 19 | La demande de mutation | Bulle abandonne la valise et revient faire un câlin à Plume. Miette tamponne « DEMANDE ANNULÉE ». |
+
+## Le trampoline en quatre temps
+
+1. Avant le saut, Bulle se ravise et fait semblant de s’étirer.
+2. En vol, le bouton disparaît. Un temps suspendu, un regard vers les pieds, un autre vers le joueur, puis la chute.
+3. Quand Plume tient Bulle par le pied, elle lâche tout pour accueillir le joueur. POC !
+4. À la tentative de récidive, Plume se tourne vers le joueur avec un immense soulagement.
+
+## Les souvenirs qui pourraient suivre en partie
+
+Pendant les premières secondes seulement, garder parfois la chaussette sur la tête de Plume, le bonnet de nuit de Bulle, les lunettes de Plume ou l’étoile sur le front de Bulle. Miette pourrait aussi traverser discrètement le bas de l’écran avec son autocollant « Manger 🍓 ». Ces prolongements restent à réaliser.
