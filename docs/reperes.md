@@ -43,5 +43,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 44 | La [catégorie Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) accueille la sieste clandestine. Trois scènes au hasard sans répétition immédiate. |
 | 45 | [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.45#surprises) · Boule à facettes et spots, oreiller et doudou, coupe du chifoumi. |
 | 46 | [Selfie clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.46#surprises) · Quatrième surprise, avec flash à retardement et grille sur deux colonnes. |
+| 47 | [Selfie](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.47#surprises) · Flash et déclic pendant la pose. Légende consignée dans le carnet. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

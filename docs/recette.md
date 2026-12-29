@@ -42,7 +42,7 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
 | Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis quatre puis neuf. Le changement arrête la scène. |
 | Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
-| Rejouer Selfie | Les deux tirent la langue. Le téléphone disparaît, elles prennent un air innocent puis un seul flash local les fait sursauter. Interrompre avant le flash et vérifier qu’il ne revient pas. |
+| Rejouer Selfie | Les deux tirent la langue. Un seul flash et un déclic pendant la pose, puis elles cachent le téléphone. Couper le son ou mettre Déclencheur à zéro conserve le flash seul. Interrompre avant la pose annule les deux. |
 | Rejouer Sieste | Les mascottes sont côte à côte. La première tentative échoue, la seconde réveille la dormeuse. Les deux reprennent leur place. |
 | Quitter l’onglet 2 s puis 6 s sur « éclair » | Seul le second retour déclenche une scène. Selfie, sieste, danse ou chifoumi. Refaire une absence de 6 s pour voir une scène différente. Carte, score et album restent identiques. |
 | Chez MBolo, couper **En automatique** et revenir après 6 s | Aucune surprise spontanée. Les quatre boutons de **Surprises** fonctionnent à la demande. Toucher la carte interrompt la scène. |
