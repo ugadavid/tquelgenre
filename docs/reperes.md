@@ -102,5 +102,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 103 | [La pêche aux nuages](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.103#hesitation) · Scène 6, la chaussette suit Plume en partie. |
 | 104 | [La courte échelle](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.104#hesitation) · Scène 5, l’étoile suit Bulle en partie. |
 | 105 | [La nuit tombe !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.105#hesitation) · Scène 10, le pompon tombe devant l’œil de Bulle en partie. |
+| 106 | [Ça va briller !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.106#hesitation) · Scène 16, Plume baisse ses lunettes pour lire le mot. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

@@ -1,6 +1,6 @@
 # Pris sur le fait !
 
-[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.105#hesitation)
+[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.106#hesitation)
 
 « Oups ! Il nous a vus ! » Le clic du joueur fait partie de la scène. Garder la position et les accessoires de l’instant où il intervient. Plusieurs réactions peuvent correspondre à la même bêtise.
 
@@ -9,7 +9,7 @@
 - Un seul appui sur Jouer ou Reprendre suffit. La réaction dure entre 0,5 et 1,2 seconde. Hors bêtise, la partie démarre immédiatement.
 - Respecter le silence, les volumes et les mouvements réduits. Interrompre les effets et les sons de la scène surprise.
 - Chez MBolo, proposer « Pris sur le fait ! » pendant la scène pour choisir le moment du clic. Rejouer doit permettre d’essayer un autre moment, sans score ni effet sur la série.
-- Les lignes suivantes constituent le carnet de création. Les scènes 5, 6, 10, 14 et 18 sont jouables.
+- Les lignes suivantes constituent le carnet de création. Les scènes 5, 6, 10, 14, 16 et 18 sont jouables.
 
 ## Les 19 réactions
 
@@ -44,7 +44,7 @@
 
 ## Les souvenirs qui pourraient suivre en partie
 
-La chaussette reste cinq secondes sur Plume après la pêche interrompue. L’étoile scintille cinq secondes sur le front de Bulle après la courte échelle interrompue. Après le camping, Bulle garde son bonnet cinq secondes. Le pompon bascule devant son œil et se balance. On pourrait aussi garder brièvement les lunettes de Plume. Miette pourrait aussi traverser discrètement le bas de l’écran avec son autocollant « Manger 🍓 ». Ces deux autres souvenirs restent à réaliser.
+La chaussette reste cinq secondes sur Plume après la pêche interrompue. L’étoile scintille cinq secondes sur le front de Bulle après la courte échelle interrompue. Après le camping, Bulle garde son bonnet cinq secondes. Le pompon bascule devant son œil et se balance. Après le polissage, Plume baisse lentement ses lunettes sur le bout du nez pour lire la carte. Miette pourrait aussi traverser discrètement le bas de l’écran avec son autocollant « Manger 🍓 ». Ce dernier souvenir reste à réaliser.
 
 ## Une petite faute de frappe
 
