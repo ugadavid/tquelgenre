@@ -32,6 +32,8 @@ Le Labo et le prototype se jouent sans compte, sur téléphone ou ordinateur. Le
 
 ## Faire un tour en coulisses
 
+[Pendant ton hésitation…](docs/pendant-ton-hesitation.md) · Le carnet des occupations de Plume et Bulle sur l’île.
+
 [Pour découvrir les 26 scènes imaginées et le projet d’album, ouvrir le carnet « Pendant ton absence… »](docs/pendant-ton-absence.md)
 
 - [Jouer et personnaliser](docs/jouer.md) · Gestes, clavier, MBolo, mascottes et photos, sans dévoiler les secrets.

@@ -1,0 +1,45 @@
+# Pendant ton hésitation…
+
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#accueil)
+
+Sur l’île, le joueur est encore là. Plume et Bulle attendent le premier geste. Leurs occupations se distinguent des retrouvailles de [Pendant ton absence…](pendant-ton-absence.md).
+
+## Le carnet de l’île
+
+Les délais sont des repères de mise en scène. Seul le premier gag est en chantier.
+
+| Attente | Scène | Action |
+|---|---|---|
+| 5 s | Alors ? | Plume regarde Jouer, le joueur, puis de nouveau Jouer. |
+| 10 s | Coucou ! | Bulle fait un grand signe. Plume lui baisse doucement le bras. |
+| 15 s | La carte mystère | Bulle essaie de regarder derrière la carte. Plume la lui remet devant le nez. |
+| 20 s | Le bâillement contagieux | Plume bâille. Bulle résiste… puis bâille deux fois plus fort. |
+| 30 s | La courte échelle | Bulle grimpe sur Plume pour attraper une étoile. Effondrement général. |
+| 45 s | La pêche aux nuages | Bulle lance sa ligne et remonte une chaussette. |
+| 1 min | Le déménagement | Plume déballe chaise longue, lunettes de soleil et parasol. |
+| 2 min | Le panneau | Bulle brandit « On est là ! » à l’envers. |
+| 3 min | Le pique-nique | Une nappe, un déjeuner à deux et tout le temps du monde. |
+| 5 min | La nuit tombe | Une tente et un feu de camp pour la nuit. |
+| 10 min | La civilisation | Une cabane, une boîte aux lettres et un petit potager apparaissent. |
+| 30 min | L’installation définitive | Bulle plante une pancarte « Île de Plume et Bulle — Population : 2 ». |
+
+## Six bêtises autour de Jouer
+
+1. Plume désigne le bouton avec insistance.
+2. Bulle descend de l’île et se sert du bouton comme trampoline.
+3. Le duo essaie de pousser le bouton vers le joueur.
+4. Bulle le fait briller avec un chiffon.
+5. Plume colle une flèche lumineuse au-dessus.
+6. Bulle remplace « Jouer » par « Manger ». Plume rectifie aussitôt.
+
+## Scène rare · La demande de mutation
+
+Après une longue attente, Bulle prend une valise, fait ses adieux à Plume et sort. Plume regarde le joueur, puis baisse tristement les yeux. Bulle revient en courant chercher le doudou oublié, hésite… et se blottit contre Plume. Mutation suspendue. ❤️
+
+## Direction et suite
+
+- Commencer discrètement, varier les scènes au hasard sans répétitions immédiates, réserver des surprises rares aux longues attentes.
+- Garder Jouer et Reprendre utilisables à tout instant. Prévoir des réactions si on surprend le duo en appuyant en pleine bêtise. Respecter le son désactivé et les animations réduites.
+- Compter l’attente sur l’accueil visible. Conserver les liens directs et la partie en cours.
+- **Décision pour la version publique** — retirer de l’accueil les raccourcis MBolo et Surprises, réservés au développement. Les conserver dans le Labo actuel.
+- **Piste à discuter** — faire de Mon album une collection dont les scènes se débloquent naturellement en jouant.
