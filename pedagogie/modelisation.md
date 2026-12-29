@@ -49,3 +49,7 @@ L’étape rattache une action à sa situation, son scénario et ses conditions 
 ## Bibliothèque partagée · TQG-PED-006
 
 [Modèle des textes, voix, transcriptions, illustrations et autorisations](patrimoine/README.md). Le catalogue se reconstruit séparément, sans migration du fichier du plombier. La table lex_prononciation du prototype linguistique reste inchangée. Les propositions API de cette expérience sont dans transcription du catalogue autonome. Éviter la double saisie. Les clients utilisent des identifiants de texte stables, leurs propres repères et des liens explicites aux emplois.
+
+## TQG-PED-021 · Plusieurs chemins vers un même contenu
+
+[Les dimensions du Jardin](jardin/README.md) précisent où rattacher chaque propriété, du concept à la tentative personnelle. Les [cas de vérification](jardin/cas.md) confrontent les usages de la plomberie et du garage.
