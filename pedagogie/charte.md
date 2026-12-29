@@ -2,6 +2,24 @@
 
 [Retour à la méthode](README.md) · TQG-PED-001
 
+## Principe directeur · Le genre par l’usage
+
+**TQuel Genre aide à se rappeler le genre grammatical d’un nom français au moment de l’employer.** On rencontre le nom dans des phrases naturelles, à plusieurs reprises, dans des situations qui comptent pour la personne. Le sens sert à savoir de quoi on parle. Le reste de la situation donne une raison de s’en souvenir.
+
+On peut d’abord entendre « Je tourne le robinet pour faire couler l’eau », puis lire « Ce robinet fuit » et retrouver « Je le ferme ». Articles, autres déterminants, reprises pronominales et accords sont des appuis. Leur présence avant le geste est bienvenue. L’apprenant peut consulter une phrase, la réécouter ou s’en servir pour choisir, sans pénalité. Il peut aussi tenter de répondre seul.
+
+- Garder le lien entre le nom et son genre dans le sens visé. Quand une marque est peu visible, proposer une autre formulation naturelle si elle aide, par exemple *mon adresse* puis *la même adresse*.
+- Préférer un énoncé qu’on pourrait réellement dire à une définition exhaustive. Une seule phrase peut suffire. Les explications de règles restent facultatives.
+- Faire varier les rencontres lorsque cela aide à mémoriser. Un changement de contexte, d’interlocuteur ou de déterminant suffit souvent. Aucun quota de variantes par nom.
+- Vérifier la justesse du sens et l’équité de la réponse. L’indice qui aide à choisir *le robinet* est utile. Une carte *livre* isolée qui refuse une réponse légitime reste injuste.
+- Réserver l’absence d’indices aux essais de rappel autonome librement choisis. Si on observe ces essais, décrire les conditions de réponse sans dévaloriser les autres parcours. Un glissé réussi avec l’article visible ne permet pas à lui seul de conclure à un rappel autonome.
+
+Les dialogues, documents, comparaisons entre langues et régularités servent ce seul objectif. L’apprenant n’a pas à maîtriser la plomberie, une démarche d’assurance ou le vocabulaire grammatical pour réussir.
+
+[Voir les 72 propositions pour la fuite d’eau](situations/13-06/relecture.md)
+
+## Choix de construction du corpus
+
 - Construire le corpus de zéro. Les anciennes catégories peuvent inspirer des choix, sans reprise automatique de la base universitaire.
 - Aucun niveau CECRL intrinsèque au nom. L’accès reste libre, y compris au vocabulaire abstrait, spécialisé, intime ou familier. Indiquer les contextes d’emploi et les registres utiles.
 - Distinguer fréquence orale et écrite, utilité dans une action, intérêt pour l’apprentissage du genre et familiarité individuelle. Un terme spécialisé peut être le premier besoin professionnel d’un débutant.

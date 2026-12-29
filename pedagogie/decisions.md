@@ -35,3 +35,9 @@ Pour toute révision, dater le changement, expliquer le problème observé et la
 ## 29 décembre 2026 · TQG-PED-005
 
 [Premier peuplement de 13.06](relationnel/plombier.md). Les textes et les recommandations sont conservés séparément. Six cartes hors glissé, 37 révisions proposées sans blocage. L’ordre de lecture est trop prévisible pour une mesure autonome. Ces orientations restent à confronter à l’usage. La base SQLite est un instantané indépendant de la démonstration PED-003 et du Labo.
+
+## 29 décembre 2026 · Le genre par l’usage
+
+Décision de David. [La charte](charte.md) recentre TQuel Genre sur la mémorisation du genre grammatical en contexte. Les marques visibles ou entendues avant une réponse sont des appuis légitimes. Aucune pénalité liée à la consultation d’un exemple. Les observations de rappel autonome et de transfert restent facultatives. Un ordre mécanique de réponses peut fausser une mesure, tandis qu’un article dans une phrase contribue directement à l’apprentissage.
+
+[Relecture en discussion](situations/13-06/relecture.md). Les textes et les destinations des 72 cartes ne sont pas encore arbitrés. Les premiers résultats et la base PED-005 sont conservés pour comparaison.

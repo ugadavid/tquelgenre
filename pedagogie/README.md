@@ -1,6 +1,8 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
-**TQG-PED-005** · [Relecture des 72 cartes](relationnel/plombier.md) · [Base SQLite 13.06](relationnel/plombier.sqlite). Les six cartes hors score restent consultables. Aucun changement dans le Labo.
+**[Le genre par l’usage](charte.md)** · [Reprendre ensemble les 72 cartes de 13.06](situations/13-06/relecture.md). Les indices visibles ou entendus font partie de l’apprentissage.
+
+**TQG-PED-005** · [Relecture des 72 cartes](relationnel/plombier.md) · [Base SQLite 13.06](relationnel/plombier.sqlite). Les six exclusions de ce premier audit sont réexaminées dans la relecture. Aucun changement dans le Labo.
 
 Document de travail · 29 décembre 2026 · Première proposition de David et GPTouille
 
@@ -23,7 +25,7 @@ Premier spécimen de la méthode. Douze scènes, 72 cartes, des pièces à compa
 
 **[Ouvrir les 300 situations de l’Atlas](atlas.md)** · [Rédiger une situation](situations/README.md) · [Retrouver les décisions](decisions.md)
 
-Deux questions guident le travail. La personne retrouve-t-elle le genre d’un nom déjà rencontré ? Peut-elle aussi estimer celui d’un nom nouveau ?
+Notre objectif est de retrouver le genre en situation. Les essais de rappel et de transfert restent facultatifs.
 
 | Pour… | Lire |
 | --- | --- |

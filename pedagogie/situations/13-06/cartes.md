@@ -2,7 +2,7 @@
 
 [Parcours](README.md) · [Scènes](scenes.md) · [Atelier et corrigés](atelier.md)
 
-**Support pour la personne qui anime.** Cacher les deux dernières colonnes ou copier uniquement le mot et le contexte. Dire le groupe complet après le choix. Les deux premières cartes de chaque scène forment un duo de départ. Les quatre suivantes servent à préciser une demande ou à comprendre une réponse. Le classement peut changer selon le métier et le besoin.
+**Support pour la personne qui anime.** On peut montrer le groupe complet et lire la phrase dès le départ. Masquer les deux dernières colonnes reste une option pour un essai de rappel. [Relecture en cours](relecture.md). Les deux premières cartes de chaque scène forment un duo de départ. Les quatre suivantes servent à préciser une demande ou à comprendre une réponse. Le classement peut changer selon le métier et le besoin.
 
 <a name="c01"></a>
 

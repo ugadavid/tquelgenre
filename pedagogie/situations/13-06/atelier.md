@@ -2,11 +2,13 @@
 
 [Parcours](README.md) · [Cartes](cartes.md) · [Scènes](scenes.md) · [Dossier](dossier.md)
 
+**[Le genre par l’usage](../../charte.md).** Dans chaque activité, garder les exemples visibles et accessibles aussi longtemps que souhaité. Les consignes de mémoire sont des variantes facultatives. [Relecture des cartes](relecture.md).
+
 ## Choisir une séance
 
 | Temps indicatif | Sélection | Consigne |
 | --- | --- | --- |
-| 2 min avant l’appel | 01B, 01C, 02A, 05C, 06C, 06A | Lire les six groupes puis demander une visite et un prix sans regarder. |
+| 2 min avant l’appel | 01B, 01C, 02A, 05C, 06C, 06A | Lire les six groupes puis demander une visite et un prix avec ou sans les phrases sous les yeux. |
 | 5 min avant la visite | Les six précédents et 07A à 07F | Jouer le diagnostic. Le client reformule ce qui sera remplacé. Inverser les rôles. |
 | 15 min après la visite | 09A à 09F, 10C, 10F, 11D, 12A à 12C | Distribuer les pièces B à E. Faire corriger la facture, envoyer le bon justificatif, puis vérifier un versement. |
 | Libre | Toute scène, dans l’ordre choisi | Faire varier l’interlocuteur, le canal ou le dénouement. Reprendre les noms qui ont posé problème. |
@@ -40,7 +42,7 @@ Relever les accords effectivement produits. Dans « du raccord », *du* révèle
 
 ## Aides au choix
 
-- **Par le sens** — Pointer l’objet ou donner le contexte sans l’article. Ne pas dévoiler le groupe cible avant un essai autonome.
+- **Par le sens** — Pointer l’objet et dire le groupe complet. Si la personne demande un essai autonome, attendre sa réponse avant de le redonner.
 - **Par un groupe connu** — « une petite fuite », « un nouveau joint », « une facture corrigée ». Rejouer sans l’aide plus tard.
 - **Par une autre langue** — En espagnol, *una fuga de agua* et *une fuite d’eau* partagent le féminin. *Una junta* et *un joint* divergent dans cet emploi. *El agua* est féminin malgré *el* au singulier. Observer *agua fría* et *eau froide*. Demander si le rapprochement aide réellement.
 - **Par la forme** — Comparer *déplacement*, *remplacement* et *versement*, puis *déclaration*, *réparation* et *intervention*. Faire proposer une tendance avant de fournir l’explication.

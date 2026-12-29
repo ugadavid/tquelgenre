@@ -1,4 +1,6 @@
-# Deux objectifs à évaluer séparément
+# Observer le rappel et le transfert, si on le souhaite
+
+Ces observations sont facultatives. En apprentissage, le genre peut être visible dès le début. Consulter une phrase ne coûte aucun point. Distinguer une aide proposée, son utilisation et ce qu’on peut réellement observer. [Principe directeur](charte.md).
 
 [Retour à la méthode](README.md) · TQG-PED-001
 

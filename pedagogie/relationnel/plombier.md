@@ -1,5 +1,7 @@
 # TQG-PED-005 · Les 72 cartes à l’épreuve
 
+> **[Relecture des 72 cartes selon le principe du genre par l’usage](../situations/13-06/relecture.md)**. Les six exclusions de PED-005 décrivent l’état historique du prototype. Le pronom de *robinet* et l’accord de *pièce jointe* sont des appuis légitimes. Les propositions restent à discuter.
+
 [Base SQLite à télécharger](plombier.sqlite) · [Cartes originales](../situations/13-06/cartes.md) · [Relecture structurée](revue.tsv) · [Import et tests](plombier.py) · [Modèle](README.md)
 
 **72 cartes conservées, 66 proposées au glissé, 6 orientées ailleurs.** La comparaison des genres avec la grille rédigée pour cette recette ne révèle aucune inversion. Une réponse correcte dans la base peut néanmoins être donnée par l’indice, ou accompagnée d’une phrase qui contredit la scène.

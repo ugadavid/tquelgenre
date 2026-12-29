@@ -1,5 +1,7 @@
 # Modèle relationnel · PED-003 et PED-004
 
+> **[Relecture des 72 cartes selon le principe du genre par l’usage](../situations/13-06/relecture.md)**. Les six exclusions de PED-005 décrivent l’état historique du prototype. Le pronom de *robinet* et l’accord de *pièce jointe* sont des appuis légitimes. Les propositions restent à discuter.
+
 **TQG-PED-005** · [Relecture des 72 cartes](plombier.md) · [Base SQLite 13.06](plombier.sqlite). Les six cartes hors score restent consultables. Aucun changement dans le Labo.
 
 [Douze cas limites et diagnostic des cartes](limites.md) · Lancer aussi `python3 pedagogie/relationnel/limites.py` depuis la racine pour les 38 contrôles complémentaires.
