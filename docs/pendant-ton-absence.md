@@ -25,7 +25,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 ## Bêtises
 
 - [x] 13 · Échange de places. Rose à droite, bleue à gauche. Elles te regardent, se regardent, vérifient leur place, foncent, se percutent au milieu puis jouent à saute-mouton pour rentrer chez elles.
-- [ ] 14 · Sabotage. La bleue pousse la frontière pour agrandir son territoire. La rose l’aide avant de comprendre.
+- [x] 14 · Sabotage. La bleue pousse la frontière pour agrandir son territoire. La rose l’aide avant de comprendre et de renvoyer la frontière dans l’autre sens.
 - [ ] 15 · Dessin interdit. Elles effacent lunettes et moustache sur l’illustration. Un bout de moustache résiste.
 - [ ] 16 · Espionnage. Elles soulèvent ensemble le coin de la carte pour lire la réponse, le lâchent et sifflotent en regardant le plafond.
 - [ ] 17 · Dispute. Nez contre nez, grands gestes silencieux. À ton arrivée, accolade et sourires hypocrites.
@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.59, après au moins cinq secondes, le jeu tire au sort une des treize premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.60, après au moins cinq secondes, le jeu tire au sort une des quatorze premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 
