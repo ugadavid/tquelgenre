@@ -42,5 +42,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 43 | Discothèque et chifoumi alternent au retour. Deux boutons chez MBolo. [Carnet des 26 scènes et projet d’album](pendant-ton-absence.md). |
 | 44 | La [catégorie Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) accueille la sieste clandestine. Trois scènes au hasard sans répétition immédiate. |
 | 45 | [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.45#surprises) · Boule à facettes et spots, oreiller et doudou, coupe du chifoumi. |
+| 46 | [Selfie clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.46#surprises) · Quatrième surprise, avec flash à retardement et grille sur deux colonnes. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

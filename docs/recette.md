@@ -40,11 +40,12 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Maintenir puis relâcher un coin inférieur | Le verso conserve la matière. Les deux curieuses détournent les yeux. Aucun OK ni KO. |
 | Tapoter deux fois le même nez, puis attendre la fin du nettoyage | Une seule scène du chiffon, avec le son si activé. Tester ensuite un appui simple sur le panneau, qui doit bien compter comme choix simulé. |
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
-| Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis trois puis neuf. Le changement arrête la scène. |
+| Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis quatre puis neuf. Le changement arrête la scène. |
 | Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
+| Rejouer Selfie | Les deux tirent la langue. Le téléphone disparaît, elles prennent un air innocent puis un seul flash local les fait sursauter. Interrompre avant le flash et vérifier qu’il ne revient pas. |
 | Rejouer Sieste | Les mascottes sont côte à côte. La première tentative échoue, la seconde réveille la dormeuse. Les deux reprennent leur place. |
-| Quitter l’onglet 2 s puis 6 s sur « éclair » | Seul le second retour déclenche une scène. Sieste, danse ou chifoumi. Refaire une absence de 6 s pour voir une scène différente. Carte, score et album restent identiques. |
-| Chez MBolo, couper **En automatique** et revenir après 6 s | Aucune surprise spontanée. Les trois boutons de **Surprises** fonctionnent à la demande. Toucher la carte interrompt la scène. |
+| Quitter l’onglet 2 s puis 6 s sur « éclair » | Seul le second retour déclenche une scène. Selfie, sieste, danse ou chifoumi. Refaire une absence de 6 s pour voir une scène différente. Carte, score et album restent identiques. |
+| Chez MBolo, couper **En automatique** et revenir après 6 s | Aucune surprise spontanée. Les quatre boutons de **Surprises** fonctionnent à la demande. Toucher la carte interrompt la scène. |
 | Couper **En automatique** | Tourner le téléphone ne lance plus la scène. Le bouton **Bascule** reste disponible si les animations sont permises. |
 
 En partie réelle, déplacer la carte d’un côté à l’autre avant de répondre. Les regards doivent suivre le geste sans indiquer le genre attendu. Vérifier également que le jeu reste utilisable avec les mascottes masquées et avec la réduction des animations du système.
