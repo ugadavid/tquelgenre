@@ -6,17 +6,19 @@
 
 **Un mot, un geste.** Glisse la carte à gauche pour le féminin, à droite pour le masculin. Tu hésites sur « éclair » ? Touche la carte pour voir son image ou ouvre sa fiche pour retrouver l’article et un exemple.
 
-**[Jouer au Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/)** · [Essayer avec MBolo, sans score](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#complices) · [Lire le mode d’emploi](docs/jouer.md)
+**[Jouer au Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/)** · [Essayer avec MBolo, sans score](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#complices) · [Lire le mode d’emploi](docs/jouer.md)
 
-[Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#bienvenue) · Plume et Bulle te présentent les deux côtés du jeu. Retrouve la scène chez MBolo dans **Duo**.
+[Accueil](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#accueil) · Jouer, explorer MBolo ou revenir à sa série en touchant le logo puis **Reprendre**.
+
+[Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#bienvenue) · Plume et Bulle te présentent les deux côtés du jeu. Retrouve la scène chez MBolo dans **Duo**.
 
 Une série compte **16 mots**. À la fin, tu peux rejouer uniquement tes erreurs. Les explications restent à portée de main et tu choisis quand les lire.
 
 **Besoin d’un coup de main ?** Touche le **?** en bas à droite du jeu ou en haut chez MBolo. Au clavier, utilise **F1** ou **?**. L’[aide intégrée](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide) s’adapte aux deux modes. Dans **Présentation**, entraîne-toi à glisser des deux côtés avec « lune » et « soleil », sans toucher à ton score. Chez MBolo, la miniature simule un KO ou un OK.
 
-[Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#absence) · Feuilleter les 26 photos et rejouer leur scène. Les rencontres en partie sont datées sur cet appareil.
+[Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#absence) · Feuilleter les 26 photos et rejouer leur scène. Les rencontres en partie sont datées sur cet appareil.
 
-[Surprises chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#surprises) · Rejoue les retrouvailles, l’attente, la consolation, le cadeau, le câlin, la confidence, le remplacement, la tentative d’évasion, le portrait du joueur, la dispute, l’espionnage, le dessin interdit, le sabotage, l’échange de places, les bulles de savon, le concert sonorisé, le yoga, la lecture, la séance de maquillage, le goûter, la partie de cartes, le cinéma, le selfie, la sieste, la discothèque ou le chifoumi sans quitter l’onglet.
+[Surprises chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#surprises) · Rejoue les retrouvailles, l’attente, la consolation, le cadeau, le câlin, la confidence, le remplacement, la tentative d’évasion, le portrait du joueur, la dispute, l’espionnage, le dessin interdit, le sabotage, l’échange de places, les bulles de savon, le concert sonorisé, le yoga, la lecture, la séance de maquillage, le goûter, la partie de cartes, le cinéma, le selfie, la sieste, la discothèque ou le chifoumi sans quitter l’onglet.
 
 ## Trois portes d’entrée
 

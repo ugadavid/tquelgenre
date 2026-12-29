@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.76, après au moins cinq secondes, le jeu tire au sort une des vingt-cinq premières scènes en excluant la dernière jouée automatiquement. Après au moins deux heures, « Tu nous as manqué » remplace ce tirage sauf si elle était la dernière surprise automatique. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.77, après au moins cinq secondes, le jeu tire au sort une des vingt-cinq premières scènes en excluant la dernière jouée automatiquement. Après au moins deux heures, « Tu nous as manqué » remplace ce tirage sauf si elle était la dernière surprise automatique. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 
@@ -66,7 +66,7 @@ Chaque scène doit pouvoir se rejouer individuellement, immédiatement, même si
 
 ## Collection secrète « Pendant ton absence… »
 
-Ouvre **Mon album → Pendant ton absence…** ou suis le lien [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#absence). Les 26 photos sont visibles dès le départ. Balaye une photo, utilise les flèches ou touche **Les 26 photos**. Pour le goûter et l’évasion, **Autre excuse** révèle une deuxième légende.
+Ouvre **Mon album → Pendant ton absence…** ou suis le lien [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#absence). Les 26 photos sont visibles dès le départ. Balaye une photo, utilise les flèches ou touche **Les 26 photos**. Pour le goûter et l’évasion, **Autre excuse** révèle une deuxième légende.
 
 Le compteur et les cœurs de la mosaïque indiquent les scènes déjà rencontrées au retour en partie depuis cette version. La première date reste sur ce navigateur. Un doublon ne change ni la date ni le total. Si le stockage est indisponible, la progression est temporaire.
 
