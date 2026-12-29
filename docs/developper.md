@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.51#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.52#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -103,3 +103,5 @@ Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il
 Dans `cast`, la surprise `cards` place chaque éventail sous la patte avant. Le groupe `stuckAce` appartient uniquement à la bleue, indépendamment de la mascotte qui mène la scène. Il suit sa tête de 1 440 ms à la fin de la scène à 3 650 ms. `sceneKit` retire les cartes en cas d’interruption.
 
 Dans `cast`, `snack` utilise le repère de la bouche de chaque tenue pour le gâteau et la crème. Les bouchées sont décalées de 190 ms. Les deux gâteaux ont disparu à 1 310 ms, la crème reste visible sur les deux visages jusqu’au fondu à 3 370 ms. `sceneKit` retire les accessoires à la fin ou au premier geste.
+
+`makeupScene` utilise le premier œil de la bleue dans `eyeData` pour placer le fard et guider la pointe du pinceau depuis la patte de la rose. Les cils suivent le clignement. Le pinceau disparaît à 1 280 ms et le fard reste jusqu’au fondu final. `sceneKit` retire les deux calques à la sortie.
