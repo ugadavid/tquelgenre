@@ -1,6 +1,6 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.92#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.93#accueil)
 
 La fourmi s’appelle **Miette**. Depuis la [version 0.1.1.90](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue), elle se présente dans « Bienvenue chez nous ! ».
 
@@ -28,7 +28,7 @@ Cinq secondes de calme séparent les scènes. « Alors ? » est jouable depuis l
 ## Six bêtises autour de Jouer
 
 1. **Par ici !** (jouable vers 2 min 54 s) · Plume désigne le bouton trois fois. À chaque « Là ! », son bras s’allonge.
-2. **Le trampoline** (jouable vers 3 min 07 s) · Bulle rebondit trois fois sur le bouton. Plume attrape Bulle par le pied en plein salto et la ramène sur l’île.
+2. **Le trampoline** (jouable vers 3 min 07 s) · Bulle rebondit trois fois sur le bouton. Plume attrape Bulle par le pied en plein salto et la ramène sur l’île. Depuis la 0.1.1.93, le bouton se déforme et résonne. Quand Bulle veut repartir, Plume lui pose la main sur la tête.
 3. Le duo essaie de pousser le bouton vers le joueur.
 4. Bulle le fait briller avec un chiffon.
 5. Plume colle une flèche lumineuse au-dessus.
