@@ -1,12 +1,12 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.81#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.82#accueil)
 
 Sur l’île, le joueur est encore là. Plume et Bulle attendent le premier geste. Leurs occupations se distinguent des retrouvailles de [Pendant ton absence…](pendant-ton-absence.md).
 
 ## Le carnet de l’île
 
-Cinq secondes de calme séparent les scènes. À partir de la courte échelle, les délais sont les pistes initiales à ajuster. « Alors ? » est jouable depuis la 0.1.1.78, « Coucou ! » depuis la 0.1.1.79, « La carte mystère » depuis la 0.1.1.80 et le bâillement depuis la 0.1.1.81. Les autres restent à réaliser.
+Cinq secondes de calme séparent les scènes. À partir de la pêche aux nuages, les délais sont les pistes initiales à ajuster. « Alors ? » est jouable depuis la 0.1.1.78, « Coucou ! » depuis la 0.1.1.79, « La carte mystère » depuis la 0.1.1.80, le bâillement depuis la 0.1.1.81 et la courte échelle depuis la 0.1.1.82. Les autres restent à réaliser.
 
 | Attente | Scène | Action |
 |---|---|---|
@@ -14,8 +14,8 @@ Cinq secondes de calme séparent les scènes. À partir de la courte échelle, l
 | 14 s | Coucou ! | Bulle fait un grand signe. Plume lui baisse doucement le bras. |
 | 24 s | La carte mystère | Bulle essaie de regarder derrière la carte. Plume la lui remet devant le nez. |
 | 33 s | Le bâillement contagieux | Plume bâille. Bulle résiste… puis bâille deux fois plus fort. |
-| À recaler (30 s initialement) | La courte échelle | Bulle grimpe sur Plume pour attraper une étoile. Effondrement général. |
-| 45 s | La pêche aux nuages | Bulle lance sa ligne et remonte une chaussette. |
+| 44 s | La courte échelle | Bulle grimpe sur Plume pour attraper une étoile. Effondrement général. |
+| À recaler (45 s initialement) | La pêche aux nuages | Bulle lance sa ligne et remonte une chaussette. |
 | 1 min | Le déménagement | Plume déballe chaise longue, lunettes de soleil et parasol. |
 | 2 min | Le panneau | Bulle brandit « On est là ! » à l’envers. |
 | 3 min | Le pique-nique | Une nappe, un déjeuner à deux et tout le temps du monde. |
