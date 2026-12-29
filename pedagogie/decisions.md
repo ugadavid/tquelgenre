@@ -41,3 +41,7 @@ Pour toute révision, dater le changement, expliquer le problème observé et la
 Décision de David. [La charte](charte.md) recentre TQuel Genre sur la mémorisation du genre grammatical en contexte. Les marques visibles ou entendues avant une réponse sont des appuis légitimes. Aucune pénalité liée à la consultation d’un exemple. Les observations de rappel autonome et de transfert restent facultatives. Un ordre mécanique de réponses peut fausser une mesure, tandis qu’un article dans une phrase contribue directement à l’apprentissage.
 
 [Relecture en discussion](situations/13-06/relecture.md). Les textes et les destinations des 72 cartes ne sont pas encore arbitrés. Les premiers résultats et la base PED-005 sont conservés pour comparaison.
+
+## 29 décembre 2026 · Arbitrage des six cartes de 13.06
+
+David confirme la priorité aux exemples et la définition à la demande. Les six cartes reviennent au glissé, y compris *pièce jointe*. Garder « C’est encore ce foutu siphon qui fuit ! » en registre familier, rectifier la définition de *pression* et distinguer les trois issues de l’intervention pour *écoulement*. [Détail des décisions et des phrases](situations/13-06/usages.md) · [Recette de la base](relationnel/usages.md).

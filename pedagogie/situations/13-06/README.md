@@ -1,8 +1,6 @@
 # 13.06 · Appeler un plombier pour une fuite
 
-> **[Relecture des 72 cartes selon le principe du genre par l’usage](relecture.md)**. Les six exclusions de PED-005 décrivent l’état historique du prototype. Le pronom de *robinet* et l’accord de *pièce jointe* sont des appuis légitimes. Les propositions restent à discuter.
-
-**TQG-PED-005** · [Relecture des 72 cartes](../../relationnel/plombier.md) · [Base SQLite 13.06](../../relationnel/plombier.sqlite). Les six cartes hors score restent consultables. Aucun changement dans le Labo.
+**13.06 · [185 exemples d’usage](usages.md)** · [Base SQLite](../../relationnel/plombier.sqlite) · [Requêtes et recette](../../relationnel/usages.md). Les 72 cartes sont admissibles au glissé. Aucun changement dans le Labo.
 
 [Atlas](../../atlas.md#u13) · [Méthode](../../README.md) · TQG-PED-002 · Spécimen à essayer
 

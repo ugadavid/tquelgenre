@@ -1,8 +1,8 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
-**[Le genre par l’usage](charte.md)** · [Reprendre ensemble les 72 cartes de 13.06](situations/13-06/relecture.md). Les indices visibles ou entendus font partie de l’apprentissage.
+**[Le genre par l’usage](charte.md)** · [Historique de la relecture de 13.06](situations/13-06/relecture.md). Les indices visibles ou entendus font partie de l’apprentissage.
 
-**TQG-PED-005** · [Relecture des 72 cartes](relationnel/plombier.md) · [Base SQLite 13.06](relationnel/plombier.sqlite). Les six exclusions de ce premier audit sont réexaminées dans la relecture. Aucun changement dans le Labo.
+**13.06 · [185 exemples d’usage](situations/13-06/usages.md)** · [Base SQLite](relationnel/plombier.sqlite) · [Requêtes et recette](relationnel/usages.md). Les 72 cartes sont admissibles au glissé. Aucun changement dans le Labo.
 
 Document de travail · 29 décembre 2026 · Première proposition de David et GPTouille
 

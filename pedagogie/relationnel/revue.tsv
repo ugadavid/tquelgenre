@@ -5,7 +5,7 @@ id	mot	genre	definition	avis	observation	proposition
 01D	flaque	F	Petite étendue de liquide accumulé au sol.	OK	Aucune réserve locale relevée à cette lecture.	—
 01E	placard	M	Rangement fermé par des portes.	R	Le rangement des produits dépend du logement.	Rangement fermé par des portes sous l’évier.
 01F	sol	M	Surface sur laquelle on se tient.	R	L’indice conviendrait aussi à un tapis ou un trottoir.	Surface de la cuisine où l’eau s’accumule sous mes pieds.
-02A	robinet	M	Dispositif qui permet de régler un débit.	X	Le pronom objet « le » révèle le masculin avant la réponse.	On tourne la poignée pour faire couler l’eau.
+02A	robinet	M	Dispositif qui permet de régler un débit.	OK	La reprise par le pronom le soutient la mémorisation.	—
 02B	arrivée d’eau	F	Point d’alimentation en eau.	OK	Aucune réserve locale relevée à cette lecture.	—
 02C	tuyau	M	Conduit dans lequel circule un fluide.	R	« dedans » sans référent et chevauchement avec canalisation.	Conduit visible juste derrière le meuble.
 02D	vanne	F	Organe de réglage ou de coupure du débit.	R	La fonction recouvre celle du robinet. Contraster les usages sans en faire une distinction universelle.	Ici, on coupe l’alimentation de tout le logement à cet endroit.
@@ -19,7 +19,7 @@ id	mot	genre	definition	avis	observation	proposition
 03F	étage	M	Niveau d’un bâtiment.	OK	Aucune réserve locale relevée à cette lecture.	—
 04A	dégât des eaux	M	Sinistre lié à l’action de l’eau.	R	Le mot sinistre peut être plus difficile que la cible. Offrir un indice concret en complément.	L’eau a abîmé le meuble et le plafond du dessous.
 04B	assurance	F	Protection contre certains risques convenus.	OK	Aucune réserve locale relevée à cette lecture.	—
-04C	sinistre	M	Événement dommageable susceptible de mettre en jeu une garantie.	X	La déclaration est présentée comme une condition pour qu’un sinistre existe.	Événement qui a causé les dommages que je signale.
+04C	sinistre	M	Événement dommageable susceptible de mettre en jeu une garantie.	OK	La déclaration est une action possible après le sinistre.	—
 04D	déclaration	F	Signalement des faits à l’assureur.	R	« compagnie » peut être opaque dans une carte détachée.	Démarche pour signaler les faits à l’assurance.
 04E	contrat	M	Accord qui fixe les engagements des parties.	OK	Aucune réserve locale relevée à cette lecture.	—
 04F	référence	F	Identifiant utilisé pour retrouver une demande.	R	Le code pourrait être confondu avec le digicode de la scène suivante.	Identifiant communiqué par l’assurance pour retrouver le dossier.
@@ -35,7 +35,7 @@ id	mot	genre	definition	avis	observation	proposition
 06D	main-d’œuvre	F	Travail humain entrant dans le coût de la prestation.	R	La facturation séparée dépend du devis.	Temps de travail du plombier, par opposition aux fournitures.
 06E	tarif	M	Prix fixé pour une prestation.	OK	Aucune réserve locale relevée à cette lecture.	—
 06F	pièce	F	Élément d’un équipement.	OK	Aucune réserve locale relevée à cette lecture.	—
-07A	siphon	M	Dispositif qui retient de l’eau pour bloquer les odeurs.	X	« sec » peut signifier vide à l’intérieur alors que l’indice décrit une garde d’eau.	Sous l’évier, de l’eau y reste pour bloquer les odeurs. → L’extérieur du siphon est sec.
+07A	siphon	M	Dispositif qui retient de l’eau pour bloquer les odeurs.	OK	Le contexte permet de préciser si le siphon est sec à l’extérieur.	—
 07B	évacuation	F	Conduite par laquelle repartent les eaux usées.	R	« Une évacuation » sans localisation est peu informatif.	L’évacuation de l’évier est bouchée.
 07C	joint	M	Élément assurant l’étanchéité d’un assemblage.	OK	Aucune réserve locale relevée à cette lecture.	—
 07D	raccord	M	Élément reliant deux conduites.	OK	Aucune réserve locale relevée à cette lecture.	—
@@ -45,8 +45,8 @@ id	mot	genre	definition	avis	observation	proposition
 08B	remplacement	M	Substitution d’un élément à un autre.	R	Le remplacement reste « prévu » dans la scène de vérification terminée.	Le remplacement du joint a suffi.
 08C	remise en eau	F	Rétablissement de l’alimentation en eau.	OK	Aucune réserve locale relevée à cette lecture.	—
 08D	essai	M	Opération effectuée pour vérifier le fonctionnement.	OK	Aucune réserve locale relevée à cette lecture.	—
-08E	pression	F	Force exercée par unité de surface.	X	Force et pression sont confondues dans l’indice.	Ce que mesure un manomètre, par exemple en bars. → La pression est revenue à la normale.
-08F	écoulement	M	Mouvement d’un liquide qui s’écoule.	X	L’indice évoque l’évacuation normale et l’exemple une fuite persistante. Le dialogue annonce une évacuation régulière.	L’eau repart par le siphon. → L’écoulement est régulier.
+08E	pression	F	Force exercée par unité de surface.	OK	Définition courte corrigée, disponible à la demande.	—
+08F	écoulement	M	Mouvement d’un liquide qui s’écoule.	OK	Réussite, persistance et rechute sont trois dénouements distincts.	—
 09A	facture	F	Document indiquant les biens ou prestations facturés et leur prix.	R	La formulation peut aussi désigner un avis de paiement. La comparaison avec le devis mérite un exemple réel.	Document qui détaille les prestations facturées et leur prix. → La facture mentionne deux déplacements.
 09B	montant	M	Valeur d’une somme.	R	La devise ne définit pas la notion.	Somme indiquée en bas de la facture.
 09C	ligne	F	Entrée horizontale correspondant à un poste du document.	R	« Sur le document, on y » alourdit la phrase et laisse le référent de « y » incertain.	Chaque poste occupe une rangée sur la facture.
@@ -58,7 +58,7 @@ id	mot	genre	definition	avis	observation	proposition
 10C	justificatif	M	Document produit à l’appui d’une affirmation ou d’une dépense.	OK	Aucune réserve locale relevée à cette lecture.	—
 10D	attestation	F	Écrit certifiant un fait.	R	La définition est correcte mais l’attestation ne figure pas dans l’échange principal.	Variante explicite → Je joins une attestation du plombier.
 10E	dossier	M	Ensemble de pièces concernant une affaire.	OK	Aucune réserve locale relevée à cette lecture.	—
-10F	pièce jointe	F	Fichier transmis avec un message.	X	« jointe » affiche déjà le féminin. Risque de mesurer le décodage de l’accord.	Masquer l’adjectif au glissé, puis faire compléter « une pièce joint… » en activité d’accord.
+10F	pièce jointe	F	Fichier transmis avec un message.	OK	L’accord visible et audible de jointe est un appui.	—
 11A	expertise	F	Évaluation effectuée par une personne qualifiée.	OK	Aucune réserve locale relevée à cette lecture.	—
 11B	dommage	M	Atteinte subie par un bien dans ce contexte.	R	Le réemploi n’identifie aucun dégât.	Le dommage est visible sur le meuble.
 11C	garantie	F	Engagement de couverture défini au contrat.	OK	Aucune réserve locale relevée à cette lecture.	—

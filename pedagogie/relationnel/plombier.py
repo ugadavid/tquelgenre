@@ -61,8 +61,6 @@ def construire(db):
         q("INSERT INTO ped_carte VALUES(?,?,1,?,?,?,?)",(i,'13.06-'+code,i,i,i,indice))
         q("INSERT INTO ped_reponse VALUES(?,?,?)",(i,i,i))
         dest={'OK':'binaire','R':'binaire','X':'exploration'}[r['avis']]
-        if code=='10F':
-            dest='accord'
         q("INSERT INTO ped_relecture VALUES(?,?,?)",(i,dest,r['observation']))
         q("INSERT INTO audit_source VALUES(?,?,?,?,?,?,?,?,?)",(code,i,mot,indice,rep,ex,r['avis'],r['observation'],r['proposition']))
         for k,(type_,texte) in enumerate([('reponse',rep),('exemple',ex)]):
@@ -79,10 +77,71 @@ def construire(db):
     JOIN media_portee e ON e.usage=c.usage JOIN media_texte b ON b.version=e.version
     ORDER BY c.repere""").fetchall()
     verifier(copie==lignes,'écart de restitution')
+    enrichir(db,lignes)
     verifier(not q('PRAGMA foreign_key_check').fetchall(),'clé étrangère')
     verifier(q('PRAGMA integrity_check').fetchone()==('ok',),'intégrité')
     db.commit()
     return lignes
+
+def enrichir(db,lignes):
+    q=db.execute
+    q("""CREATE TABLE contexte_exemple(
+        version INTEGER PRIMARY KEY REFERENCES editorial_version,
+        carte INTEGER NOT NULL REFERENCES ped_carte,
+        contexte TEXT NOT NULL, portee TEXT NOT NULL,
+        ordre INTEGER NOT NULL, UNIQUE(carte,ordre))""")
+    # Les emplois figurés et le verre commandé ont leur propre sens lexical.
+    for i,definition in [(801,'Influence ou contrainte exercée ou ressentie.'),
+                         (802,'Bière servie à la pression, par ellipse.')]:
+        q("INSERT INTO lex_sens VALUES(?,85,?)",(i,definition))
+        q("INSERT INTO lex_genre VALUES(?,?,'F','retenu','hors dépannage')",(i,i))
+        q("INSERT INTO lex_emploi VALUES(?,85,?)",(i,i))
+    cibles={code:(i,ex) for code,i,ex in q('SELECT repere,carte,exemple FROM audit_source')}
+    ordres={}
+    phrases=set()
+    for line in lire(src/'usages.md').splitlines():
+        if not re.match(r'^\| \d',line):
+            continue
+        code,tag,t=[x.strip() for x in line.strip('|').split('|')]
+        i,original=cibles[code]
+        n=ordres[code]=ordres.get(code,0)+1
+        verifier(t not in phrases and (n!=1 or t==original),code+' doublon ou origine')
+        phrases.add(t)
+        sens=i
+        portee='scène'
+        if tag in ('travail','émotions','sport'):
+            sens=801
+        if tag=='restaurant':
+            sens=802
+        if tag in ('travail','émotions','sport','restaurant','automobile','météo','santé','autre contexte'):
+            portee='ailleurs'
+        if tag=='contraste':
+            portee='contraste'
+        if tag=='familier':
+            portee='familier'
+        if n==1:
+            v=2*i+1
+        else:
+            v=10000+i*100+n
+            q("INSERT INTO media_ressource VALUES(?,?)",(v,'variante' if portee=='scène' else portee))
+            q("INSERT INTO editorial_version VALUES(?,?,1,?,'TQG','valide')",(v,v,'usages.md / '+code))
+            q("INSERT INTO media_texte VALUES(?,?)",(v,t))
+            if portee!='contraste':
+                q("INSERT INTO media_portee VALUES(?,?,?,NULL)",(v,sens,None if portee=='ailleurs' else i))
+        q('INSERT INTO contexte_exemple VALUES(?,?,?,?,?)',(v,i,tag,portee,n))
+    verifier(len(ordres)==72 and min(ordres.values())>=2 and len(phrases)==185,'couverture')
+    q("""CREATE VIEW usages AS
+         SELECT a.repere,a.mot,x.ordre,x.contexte,x.portee,t.contenu AS phrase,p.sens
+         FROM contexte_exemple x JOIN audit_source a USING(carte)
+         JOIN editorial_version v ON v.id=x.version JOIN media_texte t ON t.version=x.version
+         LEFT JOIN media_portee p ON p.version=x.version WHERE v.statut='valide'""")
+    q("""CREATE VIEW cartes_apprentissage AS
+         SELECT a.repere,a.mot,a.reponse,u.phrase,u.contexte,u.ordre
+         FROM audit_source a JOIN usages u USING(repere) JOIN ped_binaire b ON b.carte=a.carte
+         WHERE u.portee='scène'""")
+    q("""CREATE VIEW definitions AS
+         SELECT a.repere,s.definition FROM audit_source a JOIN ped_carte c ON c.id=a.carte
+         JOIN lex_sens s ON s.id=c.sens""")
 
 def ids_scenes():
     return [f'{i:02}' for i in range(1,13)]
@@ -97,7 +156,14 @@ def recette(db,lignes):
     print('Scènes alternées',[n for n in ids_scenes() if mesure([x for x in codes if x.startswith(n)])==5])
     print(q("SELECT avis,etat,count(*) FROM audit_source a JOIN ped_diagnostic d USING(carte) GROUP BY avis,etat").fetchall())
     exclues={r[0] for r in q("SELECT repere FROM audit_source WHERE avis='X'")}
-    verifier(exclues==set('02A 04C 07A 08E 08F 10F'.split()),'exclusions inattendues')
+    verifier(not exclues,'exclusions inattendues')
+    verifier(q("SELECT count(DISTINCT repere) FROM cartes_apprentissage").fetchone()==(72,),'cartes')
+    verifier(q("SELECT count(*) FROM usages").fetchone()==(185,),'textes')
+    verifier(q("SELECT phrase FROM usages WHERE repere='07A' AND portee='familier'").fetchone()==('C’est encore ce foutu siphon qui fuit !',),'siphon')
+    verifier(q("SELECT definition FROM definitions WHERE repere='08E'").fetchone()==('Force exercée par unité de surface.',),'pression')
+    verifier(q("SELECT count(DISTINCT sens) FROM usages WHERE repere='08E'").fetchone()==(3,),'polysémie')
+    verifier(not q("SELECT 1 FROM cartes_apprentissage WHERE contexte IN ('restaurant','familier','contraste')").fetchone(),'filtrage')
+    verifier(q("SELECT count(DISTINCT contexte) FROM usages WHERE repere='08F' AND contexte IN ('réussite','persistance','rechute')").fetchone()==(3,),'dénouements')
     q('SAVEPOINT simulation')
     q('INSERT INTO learn_personne VALUES(1)')
     for i,mode in enumerate(('integral','decouverte','mixte'),1):
@@ -118,14 +184,14 @@ def recette(db,lignes):
         q("INSERT INTO learn_tentative VALUES(?,1,?,1,1,'2026-01-01T10:00:00Z','F','correct',0,800,'integral')",(i,carte))
     mix=serie(3)
     verifier(serie(1)==total and set(serie(2))==set(total)-{'09A','01B'},'modes après essais')
-    verifier(mix['01B']=='consolidation' and mix['09A']=='transfert' and list(mix.values()).count('nouveaute')==64,'mixte')
+    verifier(mix['01B']=='consolidation' and mix['09A']=='transfert' and list(mix.values()).count('nouveaute')==70,'mixte')
     verifier(set(serie(3,0))==set(total)-{'09A'},'quota zéro')
     print('Après historique',len(total),len(serie(2)),len(mix),len(serie(3,0)))
     q('ROLLBACK TO simulation')
     q('RELEASE simulation')
     verifier(q('SELECT count(*) FROM learn_personne').fetchone()==(0,),'simulation persistante')
     verifier(q('SELECT count(*) FROM ped_carte').fetchone()==(72,),'volume final')
-    print('72 cartes restituées, 360 champs identiques')
+    print('72 cartes restituées, 360 champs identiques aux sources courantes, 185 exemples')
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser()

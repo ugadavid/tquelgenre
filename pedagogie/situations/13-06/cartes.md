@@ -2,7 +2,7 @@
 
 [Parcours](README.md) · [Scènes](scenes.md) · [Atelier et corrigés](atelier.md)
 
-**Support pour la personne qui anime.** On peut montrer le groupe complet et lire la phrase dès le départ. Masquer les deux dernières colonnes reste une option pour un essai de rappel. [Relecture en cours](relecture.md). Les deux premières cartes de chaque scène forment un duo de départ. Les quatre suivantes servent à préciser une demande ou à comprendre une réponse. Le classement peut changer selon le métier et le besoin.
+**Support pour la personne qui anime.** Les phrases passent en premier. La définition est facultative et se consulte sur demande. On peut montrer le groupe complet et lire la phrase dès le départ. Masquer les deux dernières colonnes reste une option pour un essai de rappel. [Exemples d’usage et décisions](usages.md). Les deux premières cartes de chaque scène forment un duo de départ. Les quatre suivantes servent à préciser une demande ou à comprendre une réponse. Le classement peut changer selon le métier et le besoin.
 
 <a name="c01"></a>
 
@@ -51,7 +51,7 @@
 | --- | --- | --- | --- | --- |
 | 04A | dégât des eaux | Sinistre provoqué par l’eau. | un dégât des eaux | Je signale un dégât des eaux. |
 | 04B | assurance | Peut couvrir certains risques du logement. | une assurance | J’ai une assurance habitation. |
-| 04C | sinistre | Événement dommageable déclaré au titre du contrat. | un sinistre | Je déclare un sinistre. |
+| 04C | sinistre | Événement dommageable qui peut être couvert par l’assurance. | un sinistre | Je déclare un sinistre. |
 | 04D | déclaration | Démarche qui signale les faits à la compagnie. | une déclaration | Ma déclaration est enregistrée. |
 | 04E | contrat | Précise les conditions de couverture. | un contrat | Je relis mon contrat. |
 | 04F | référence | Code qui permet de retrouver ma demande. | une référence | Notez cette référence. |
@@ -105,7 +105,7 @@
 | 08B | remplacement | On retire un élément pour en mettre un neuf. | un remplacement | Le remplacement est prévu. |
 | 08C | remise en eau | On rétablit l’alimentation après les travaux. | une remise en eau | La remise en eau est faite. |
 | 08D | essai | On fait couler l’eau pour vérifier. | un essai | Faisons un essai. |
-| 08E | pression | Force exercée par l’eau dans la conduite. | une pression | La pression est normale. |
+| 08E | pression | Force exercée par unité de surface. | une pression | La pression est normale. |
 | 08F | écoulement | Mouvement de l’eau qui s’en va. | un écoulement | Un écoulement persiste. |
 
 <a name="c09"></a>

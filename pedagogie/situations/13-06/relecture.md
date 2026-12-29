@@ -1,5 +1,7 @@
 # 13.06 · Se rappeler le genre en situation
 
+> **Étape historique.** Les quatre points de discussion ci-dessous sont tranchés. [Décisions et exemples en vigueur](usages.md). Les six cartes sont réintégrées.
+
 [Charte](../../charte.md) · [Cartes originales](cartes.md) · [Premier audit](../../relationnel/plombier.md)
 
 **Décision adoptée, phrases en discussion.** On peut voir ou entendre le genre avant de jouer. On peut aussi le retrouver grâce au contexte. Aucun besoin de supprimer un article ni d’exiger l’explication de la règle.
