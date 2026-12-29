@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-009 · [Installation MySQL 8.4](mysql84/README.md)** · [Contrôle préalable](mysql84/00_avant.sql) · [Schéma](mysql84/01_schema.sql) · [Vues](mysql84/02_vues.sql) · [Corpus initial](mysql84/03_corpus.sql) · [Recette](mysql84/04_controle.sql). Version générique, choisir la base dans le client.
+
 **TQG-PED-008 · [Suivi éditorial, modèle SQLite et recette](coulisses/suivi/guide.md)** · [Les Coulisses avec six mois de démonstration](coulisses/suivi/TQuelGenre-Coulisses-008.html). Journal, états de relecture, demandes à GPTouille et courbes.
 
 **TQG-PED-007 · [Les Coulisses, guide et recette](coulisses/README.md)** · [Maquette HTML autonome avec Retour](coulisses/TQuelGenre-Coulisses.html). Sept espaces pour explorer et modifier localement les cartes de la fuite d’eau.
