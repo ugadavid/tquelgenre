@@ -1,12 +1,12 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.78#accueil)
 
 Sur l’île, le joueur est encore là. Plume et Bulle attendent le premier geste. Leurs occupations se distinguent des retrouvailles de [Pendant ton absence…](pendant-ton-absence.md).
 
 ## Le carnet de l’île
 
-Les délais sont des repères de mise en scène. Seul le premier gag est en chantier.
+Les délais sont des repères de mise en scène. Le premier gag est jouable depuis la version 0.1.1.78. Les autres restent à réaliser.
 
 | Attente | Scène | Action |
 |---|---|---|

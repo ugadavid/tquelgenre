@@ -74,5 +74,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 75 | [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.75#absence) · 26 photos, 28 légendes et replay chez MBolo. |
 | 76 | [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#bienvenue) · Première rencontre avec Plume et Bulle. |
 | 77 | [Accueil](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#accueil) · L’île de Plume et Bulle, accès aux activités et reprise en cours de série. |
+| 78 | [Pendant ton hésitation…](pendant-ton-hesitation.md) · Alors ? Plume regarde le bouton après cinq secondes. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
