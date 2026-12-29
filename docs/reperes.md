@@ -75,5 +75,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 76 | [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.76#bienvenue) · Première rencontre avec Plume et Bulle. |
 | 77 | [Accueil](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.77#accueil) · L’île de Plume et Bulle, accès aux activités et reprise en cours de série. |
 | 78 | [Pendant ton hésitation…](pendant-ton-hesitation.md) · Alors ? Plume regarde le bouton après cinq secondes. |
+| 79 | [Coucou !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.79#accueil) · Bulle salue le joueur et Plume lui baisse le bras. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
