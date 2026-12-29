@@ -47,10 +47,11 @@ La couleur des deux côtés se choisit dans **Couleurs**. Pour changer seulement
 
 ### Les deux complices
 
-[Ouvre les neuf scènes de MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices) ou passe par **Duo → Complicité** dans l’essai. Laisse **En automatique** actif pour les déclencher en jouant. Tu peux aussi le couper et lancer les scènes à la main chez MBolo.
+[Ouvre les dix scènes de MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices) ou passe par **Duo → Complicité** dans l’essai. Laisse **En automatique** actif pour les déclencher en jouant. Tu peux aussi le couper et lancer les scènes à la main chez MBolo.
 
 - **La vitre** · Avec les scènes automatiques actives, tapote rapidement deux fois le nez de la même mascotte. Un seul appui valide le côté après un court délai. Essaie d’abord avec MBolo !
 - **Bouderie** · Envoie cinq cartes de suite du même côté. Surveille celle qui attend de l’autre côté.
+- **Le retour du joueur** · Change d’onglet pendant au moins cinq secondes, puis reviens sans toucher la carte. Regarde bien laquelle te repère en premier ! Chez MBolo, le bouton rejoue la scène sans attendre.
 - **Bascule** · Avec la rotation automatique du téléphone activée, passe en paysage puis reviens en portrait. Elles dérapent dans l’autre sens. Le bouton alterne les deux directions si l’écran reste fixe.
 
 Si **Complicité** est indisponible, regarde **Décor → Animées**, puis **Duo → Expression totale**. Le jeu respecte aussi la réduction des animations de l’appareil.
@@ -81,7 +82,7 @@ Le navigateur gère le téléchargement. Vérifie la présence du PNG dans tes t
 
 ## Version
 
-Ce guide décrit le **Labo alpha-0.1.1.41**. Pour vérifier ta version, ouvre **? → Version**. Si tu ne vois ni le **?** ni les deux curseurs, vérifie que tu es bien [dans le Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/). [La première maquette](https://ugadavid.github.io/tquelgenre/swipe/) conserve le jeu simple.
+Ce guide décrit le **Labo alpha-0.1.1.42**. Pour vérifier ta version, ouvre **? → Version**. Si tu ne vois ni le **?** ni les deux curseurs, vérifie que tu es bien [dans le Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/). [La première maquette](https://ugadavid.github.io/tquelgenre/swipe/) conserve le jeu simple.
 
 ## Outils
 

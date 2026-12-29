@@ -88,3 +88,8 @@ Les six polices sont Nunito, Caveat, Fraunces, Barlow Condensed, Lora Italic et 
 ## Avant de livrer
 
 Relire le diff, vérifier la balise `application-version` du Labo et suivre les [contrôles adaptés au changement](recette.md). À chaque évolution, vérifier les quatre rubriques de l’aide, le [guide](jouer.md), les contrôles et les autres documents concernés. Les actualiser avec le code dans la même livraison. Une modification documentaire seule ne change pas la version du jeu.
+
+
+## Retour du joueur
+
+Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La scène dure 2,05 s et se termine au premier geste.
