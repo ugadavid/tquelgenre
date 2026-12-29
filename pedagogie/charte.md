@@ -18,6 +18,19 @@ Les dialogues, documents, comparaisons entre langues et régularités servent ce
 
 [Voir les exemples et les décisions pour la fuite d’eau](situations/13-06/usages.md)
 
+## Quand faut-il reprendre une carte ?
+
+**Un exemple perfectible peut rester en jeu.** Si le mot affiché, son emploi et le genre proposé sont justes, une préférence de formulation ne bloque ni la carte ni la suite du corpus. « Je marche dessus » peut convenir au sol et au tapis. Avec *sol* affiché, la personne sait déjà de quoi on parle.
+
+- Conserver les indices grammaticaux, les détails plausibles d’une situation et la diversité des registres. Signaler les expressions familières ou injurieuses et les séparer du parcours courant.
+- Si une phrase gêne, la corriger, la compléter ou la retirer indépendamment des autres exemples. Une erreur de sens ou de fait se corrige à l’endroit concerné.
+- Suspendre une question notée si elle pénalise une réponse légitime, attribue un genre erroné ou laisse le sens indécidable entre deux genres. Une réponse donnée par le contexte est un appui légitime.
+- Revoir les cas comparables ensemble. Une suggestion stylistique peut être classée sans obliger à arbitrer chaque phrase avant d’avancer.
+
+### Administration prévue
+
+David doit pouvoir retrouver une carte par mot, sens ou situation, consulter ses exemples et leur registre, en corriger un, ajouter une variante, retirer une phrase et choisir celle affichée en premier. La définition reste modifiable séparément. Pour une ressource partagée, montrer les emplois concernés et permettre une correction locale. Préserver l’historique des versions. Cette interface reste à construire.
+
 ## Choix de construction du corpus
 
 - Construire le corpus de zéro. Les anciennes catégories peuvent inspirer des choix, sans reprise automatique de la base universitaire.

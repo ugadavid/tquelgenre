@@ -1,6 +1,6 @@
 # Modèle relationnel · PED-003 et PED-004
 
-**13.06 · [185 exemples d’usage](../situations/13-06/usages.md)** · [Base SQLite](plombier.sqlite) · [Requêtes et recette](usages.md). Les 72 cartes sont admissibles au glissé. Aucun changement dans le Labo.
+**13.06 · [239 exemples d’usage](../situations/13-06/usages.md)** · [Base SQLite](plombier.sqlite) · [Requêtes et recette](usages.md). Les 72 cartes sont admissibles au glissé. Aucun changement dans le Labo.
 
 [Douze cas limites et diagnostic des cartes](limites.md) · Lancer aussi `python3 pedagogie/relationnel/limites.py` depuis la racine pour les 38 contrôles complémentaires.
 

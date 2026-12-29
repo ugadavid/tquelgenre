@@ -2,7 +2,7 @@
 
 [Ouvrir les exemples](../situations/13-06/usages.md) · [Télécharger la base](plombier.sqlite) · [Import](plombier.py) · [Premier audit historique](plombier.md)
 
-Les six exclusions sont levées. **72 cartes au glissé, 36 féminins et 36 masculins.** Le diagnostic SQL porte sur l’admissibilité. Les 37 suggestions R du premier audit restent disponibles pour comparaison. La grille de relecture intermédiaire et ses neuf pistes d’enrichissement sont conservées dans [l’historique](../situations/13-06/relecture.md).
+Les six exclusions sont levées. **72 cartes au glissé, 36 féminins et 36 masculins.** Le diagnostic SQL porte sur l’admissibilité. Les 37 suggestions orange sont closes. Les colonnes observation et proposition de `audit_source` conservent leurs formulations historiques. La carte 01C présente désormais « L’évier est complètement bouché. » La grille de relecture intermédiaire et ses neuf pistes d’enrichissement sont conservées dans [l’historique](../situations/13-06/relecture.md).
 
 ## Explorer la base
 
@@ -20,12 +20,13 @@ SELECT definition FROM definitions WHERE repere = '08E';
 
 | Portée | Répliques | Présentation |
 | --- | ---: | --- |
-| scène | 173 | Usage en contexte, réponse consultable |
-| familier | 3 | Répliques avec *foutu* ou *foutue* |
-| ailleurs | 8 | Réemploi hors dépannage, dont l’inondation et les pneus |
-| contraste | 1 | *Une bière pression* ne donne pas le genre du nom isolé |
+| scène | 210 | Usage en contexte, réponse consultable |
+| familier | 4 | Répliques avec *foutu* ou *foutue* |
+| ailleurs | 19 | Réemploi hors dépannage, dont l’inondation et les pneus |
+| contraste | 3 | *Bière pression* et comparaison *tache / tâche* |
+| expression | 3 | Goutte d’eau, compteurs à zéro et araignée au plafond |
 
-Les 185 textes distincts comprennent les 72 phrases initiales. Les formulations de la relecture identiques à un original ont été dédoublonnées et complétées par neuf nouvelles variantes. Les 72 groupes réponses restent séparés. Les deux sens supplémentaires de *pression* (contrainte et boisson) partagent le lexème. La phrase de contraste est reliée à la carte, sans être admise comme exemple du genre par la table des portées.
+Les 239 textes distincts comprennent les 72 phrases principales. Les 54 ajouts des deux audiences sont dédoublonnés. Le bon tuyau, les vannes humoristiques, le compteur de vitesse, la tache injurieuse et les emplois figurés de plafond ont leurs propres sens. Les expressions et contrastes restent liés à la carte sans attribution automatique au sens de plomberie. Les formulations de la relecture identiques à un original ont été dédoublonnées et complétées par neuf nouvelles variantes. Les 72 groupes réponses restent séparés. Les deux sens supplémentaires de *pression* (contrainte et boisson) partagent le lexème. La phrase de contraste est reliée à la carte, sans être admise comme exemple du genre par la table des portées.
 
 ## Reproduire sur base neuve
 

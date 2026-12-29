@@ -45,3 +45,9 @@ Décision de David. [La charte](charte.md) recentre TQuel Genre sur la mémorisa
 ## 29 décembre 2026 · Arbitrage des six cartes de 13.06
 
 David confirme la priorité aux exemples et la définition à la demande. Les six cartes reviennent au glissé, y compris *pièce jointe*. Garder « C’est encore ce foutu siphon qui fuit ! » en registre familier, rectifier la définition de *pression* et distinguer les trois issues de l’intervention pour *écoulement*. [Détail des décisions et des phrases](situations/13-06/usages.md) · [Recette de la base](relationnel/usages.md).
+
+## 29 décembre 2026 · Clôture des 37 réserves de formulation
+
+[Principe éditorial](charte.md). Dix cartes discutées ensemble, dont neuf conservées et 01C reformulée. Les 27 autres réserves sont closes par application de la règle commune, sans examen individuel supplémentaire. L’avis initial reste consultable dans audit_source. Le statut clos ne certifie pas la perfection de chaque exemple. La correction ponctuelle relève de la future administration.
+
+[Exemples](situations/13-06/usages.md) · [Base et recette](relationnel/usages.md). Les répliques familières, les autres sens et les expressions sont conservés hors de la sélection courante.

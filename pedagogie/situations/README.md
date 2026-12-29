@@ -10,6 +10,8 @@
 6. Varier les rencontres si cela sert la mémorisation. Proposer le rappel sans appui seulement à qui souhaite l’essayer.
 7. Relire, essayer avec des apprenants, consigner les ambiguïtés et réviser la fiche. Identifier explicitement ce qui reste à tester.
 
+Une préférence de style se note sans bloquer la carte. Pour les critères de suspension et les corrections locales, voir la [charte](../charte.md).
+
 ### Contrôles avant de retenir une carte
 
 - [ ] Le sens est identifiable. Pour *tour*, « bâtiment qui domine la ville » et « trajet autour du parc » appellent des réponses différentes. Une carte nue à réponse unique serait injuste.

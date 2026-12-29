@@ -12,7 +12,7 @@
 | --- | --- | --- | --- | --- |
 | 01A | goutte | Ça tombe une fois par seconde. | une goutte | Une goutte vient de tomber. |
 | 01B | fuite | De l’eau s’échappe là où elle ne devrait pas. | une fuite | J’ai repéré une fuite. |
-| 01C | évier | Je fais la vaisselle ici. | un évier | Un évier est installé ici. |
+| 01C | évier | Je fais la vaisselle ici. | un évier | L’évier est complètement bouché. |
 | 01D | flaque | L’eau s’est accumulée par terre. | une flaque | Une petite flaque s’est formée. |
 | 01E | placard | J’y range mes produits ménagers. | un placard | Le placard est trempé. |
 | 01F | sol | Je marche dessus. | un sol | Le sol est humide. |

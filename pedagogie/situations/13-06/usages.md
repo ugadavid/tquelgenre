@@ -13,6 +13,10 @@
 - **08F · Un écoulement.** Choisir la fin du récit. L’eau s’évacue normalement, la fuite continue ou elle revient. Avec *l’écoulement*, le genre se voit dans *normal* et s’entend dans *lent* par comparaison avec *lente*. Le familier correspond ici à une fuite persistante.
 - **10F · La pièce jointe.** L’accord de *jointe* se voit et s’entend. La cible complète reste disponible au glissé.
 
+## Après les deux premières audiences
+
+Pour l’évier, « L’évier est complètement bouché » remplace la phrase d’installation. « Cet évier » et « un vieil évier » rendent le masculin explicite. Les autres cartes sont conservées. Les exemples de changement de sens restent accessibles hors de la scène, notamment le bon tuyau et les vannes. « Une tache » employé pour désigner une personne est une injure. La comparaison avec « une tâche » sert à distinguer les deux graphies. [Règle de relecture](../../charte.md).
+
 ## Répertoire
 
 Chaque ligne est un exemple ou une courte réplique. « Origine » reprend la carte de départ. « Variante » reprend une proposition de la relecture. Les phrases familières sont signalées. Les exemples hors plomberie servent à changer de contexte et restent séparés de la scène du dépannage.
@@ -23,16 +27,28 @@ Chaque ligne est un exemple ou une courte réplique. « Origine » reprend la ca
 | --- | --- | --- |
 | 01A | origine | Une goutte vient de tomber. |
 | 01A | variante | Une goutte tombe du tuyau. |
+| 01A | usage | Il y a une grosse goutte au bout du robinet. |
+| 01A | usage | Chaque goutte fait un bruit infernal. |
+| 01A | expression | C’est la goutte d’eau qui fait déborder le vase ! |
 | 01B | origine | J’ai repéré une fuite. |
 | 01B | variante | J’ai repéré une fuite sous l’évier. |
-| 01C | origine | Un évier est installé ici. |
+| 01C | origine | L’évier est complètement bouché. |
 | 01C | variante | L’eau coule sous l’évier. C’est un vieil évier en inox. |
+| 01C | usage | Il y a de l’eau sous l’évier. |
+| 01C | usage | Je vais acheter un nouvel évier. |
+| 01C | usage | Cet évier est beaucoup trop petit. |
 | 01D | origine | Une petite flaque s’est formée. |
 | 01D | variante | Une petite flaque s’est formée devant le meuble. |
 | 01E | origine | Le placard est trempé. |
 | 01E | variante | J’ai vidé le placard sous l’évier. |
+| 01E | usage | Ce placard sent mauvais. |
+| 01E | usage | Mon placard est plein d’eau. |
+| 01E | usage | Il va falloir remplacer le placard. |
 | 01F | origine | Le sol est humide. |
 | 01F | variante | Attention, le sol est mouillé ! |
+| 01F | usage | Il y a de l’eau sur le sol. |
+| 01F | usage | Ce sol est particulièrement glissant. |
+| 01F | usage | Le sol de la cuisine est complètement trempé. |
 
 ### [Scène 02](cartes.md#c02)
 
@@ -51,12 +67,37 @@ Chaque ligne est un exemple ou une courte réplique. « Origine » reprend la ca
 | 02B | variante | Vous savez où est l’arrivée d’eau ? Il y en a une juste ici. |
 | 02C | origine | Un tuyau passe derrière le meuble. |
 | 02C | usage | Ce tuyau est percé. |
+| 02C | usage | Le tuyau est percé. |
+| 02C | usage | Ce tuyau est beaucoup trop court. |
+| 02C | usage | Il faut remplacer un tuyau. |
+| 02C | usage | Le plombier a réparé le tuyau. |
+| 02C | conseil familier | J’ai un bon tuyau pour trouver un plombier pas cher ! |
 | 02D | origine | La vanne est accessible. |
 | 02D | variante | La vanne est dans le placard. |
+| 02D | usage | Il faut fermer la vanne. |
+| 02D | usage | Où se trouve la vanne principale ? |
+| 02D | usage | Cette vanne est complètement bloquée. |
+| 02D | usage | Une vieille vanne rouillée. |
+| 02D | usage | Le plombier vient de remplacer la vanne. |
+| 02D | plaisanterie | Elle est excellente, ta vanne ! |
+| 02D | plaisanterie | Arrête avec tes vannes pourries ! |
 | 02E | origine | Une canalisation passe dans le mur. |
 | 02E | usage | La canalisation a été remplacée hier. |
+| 02E | usage | La canalisation est bouchée. |
+| 02E | usage | Une canalisation a éclaté pendant la nuit. |
+| 02E | usage | Cette canalisation est trop ancienne. |
+| 02E | usage | Il faut déboucher la canalisation. |
+| 02E | usage | Le gel a endommagé les canalisations. |
+| 02E | familier | C’est encore cette foutue canalisation ! |
 | 02F | origine | Le compteur tourne encore. |
 | 02F | variante | Regardez, le compteur tourne encore. |
+| 02F | usage | Le compteur d’eau tourne encore. |
+| 02F | usage | Je dois relever le compteur. |
+| 02F | usage | Ce compteur est défectueux. |
+| 02F | usage | On m’a installé un nouveau compteur. |
+| 02F | autre contexte | Le compteur électrique se trouve dans l’entrée. |
+| 02F | vitesse | Le compteur de vitesse indique 90 km/h. |
+| 02F | expression | On remet les compteurs à zéro ! |
 
 ### [Scène 03](cartes.md#c03)
 
@@ -64,8 +105,25 @@ Chaque ligne est un exemple ou une courte réplique. « Origine » reprend la ca
 | --- | --- | --- |
 | 03A | origine | Une tache s’étend. |
 | 03A | variante | Il y a une tache au plafond. |
+| 03A | usage | Une tache s’étend au plafond. |
+| 03A | usage | La tache devient de plus en plus grande. |
+| 03A | usage | Cette tache n’était pas là hier ! |
+| 03A | usage | Il y a une énorme tache sur le mur. |
+| 03A | autre contexte | J’ai une tache de café sur ma chemise. |
+| 03A | injure | Lui, c’est vraiment une tache ! |
+| 03A | contraste | J’ai une tache sur mon pantalon. |
+| 03A | contraste | J’ai une tâche à terminer. |
 | 03B | origine | Le plafond a jauni. |
 | 03B | variante | Le plafond de la cuisine a jauni. |
+| 03B | usage | Le plafond est humide. |
+| 03B | usage | Une partie du plafond s’est effondrée. |
+| 03B | usage | Ce plafond est beaucoup trop bas. |
+| 03B | usage | Il va falloir repeindre le plafond. |
+| 03B | autre contexte | J’ai passé la nuit à regarder le plafond. |
+| 03B | limite | J’ai dépassé le plafond de ma carte bancaire. |
+| 03B | limite | Il existe un plafond de remboursement. |
+| 03B | barrière | Elle se heurte au plafond de verre. |
+| 03B | expression | Il a une araignée au plafond ! |
 | 03C | origine | Une auréole apparaît. |
 | 03C | variante | On voit une auréole au-dessus de la table. |
 | 03D | origine | Le mur est humide. |

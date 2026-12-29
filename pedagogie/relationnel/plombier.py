@@ -50,7 +50,7 @@ def construire(db):
         i=int(code[:2])*10+ord(code[-1])-64
         art,nom=rep.split(' ',1)
         genre={'un':'M','une':'F','la':'F','le':'M'}[art]
-        verifier(nom==mot==r['mot'] and genre==r['genre'] and r['avis'] in ('OK','R','X'),code+' désaccord source/relecture')
+        verifier(nom==mot==r['mot'] and genre==r['genre'] and r['avis'] in ('OK','clos','X'),code+' désaccord source/relecture')
         q("INSERT INTO lex_lexeme VALUES(?,'fr',?,'nom',1)",(i,mot))
         q("INSERT INTO lex_forme VALUES(?,?,?,'sg')",(i,i,mot))
         q("INSERT INTO lex_sens VALUES(?,?,?)",(i,i,r['definition']))
@@ -60,8 +60,8 @@ def construire(db):
         q("INSERT INTO ped_usage VALUES(?,?,?,?,?)",(i,i//10,i,1 if debut else 2,'Duo de départ' if debut else 'Complément de scène'))
         q("INSERT INTO ped_carte VALUES(?,?,1,?,?,?,?)",(i,'13.06-'+code,i,i,i,indice))
         q("INSERT INTO ped_reponse VALUES(?,?,?)",(i,i,i))
-        dest={'OK':'binaire','R':'binaire','X':'exploration'}[r['avis']]
-        q("INSERT INTO ped_relecture VALUES(?,?,?)",(i,dest,r['observation']))
+        dest={'OK':'binaire','clos':'binaire','X':'exploration'}[r['avis']]
+        q("INSERT INTO ped_relecture VALUES(?,?,?)",(i,dest,'Réserve close, voir audit_source pour l’avis initial.' if r['avis']=='clos' else r['observation']))
         q("INSERT INTO audit_source VALUES(?,?,?,?,?,?,?,?,?)",(code,i,mot,indice,rep,ex,r['avis'],r['observation'],r['proposition']))
         for k,(type_,texte) in enumerate([('reponse',rep),('exemple',ex)]):
             v=2*i+k
@@ -96,6 +96,17 @@ def enrichir(db,lignes):
         q("INSERT INTO lex_sens VALUES(?,85,?)",(i,definition))
         q("INSERT INTO lex_genre VALUES(?,?,'F','retenu','hors dépannage')",(i,i))
         q("INSERT INTO lex_emploi VALUES(?,85,?)",(i,i))
+    autres = {
+        'conseil familier': (803,23,'M','Information utile communiquée à quelqu’un.'),
+        'plaisanterie': (804,24,'F','Plaisanterie, parfois moqueuse.'),
+        'vitesse': (805,26,'M','Indicateur de vitesse.'),
+        'injure': (806,31,'F','Désignation insultante d’une personne.'),
+        'limite': (807,32,'M','Limite supérieure autorisée.'),
+        'barrière': (808,32,'M','Obstacle invisible à la progression.')}
+    for sid,lex,g,definition in autres.values():
+        q("INSERT INTO lex_sens VALUES(?,?,?)",(sid,lex,definition))
+        q("INSERT INTO lex_genre VALUES(?,?,?,'retenu','hors dépannage')",(sid,sid,g))
+        q("INSERT INTO lex_emploi VALUES(?,?,?)",(sid,lex,sid))
     cibles={code:(i,ex) for code,i,ex in q('SELECT repere,carte,exemple FROM audit_source')}
     ordres={}
     phrases=set()
@@ -115,6 +126,12 @@ def enrichir(db,lignes):
             sens=802
         if tag in ('travail','émotions','sport','restaurant','automobile','météo','santé','autre contexte'):
             portee='ailleurs'
+        if tag in autres:
+            sens,lex,_,_=autres[tag]
+            verifier(lex==i,'emploi incompatible')
+            portee='ailleurs'
+        if tag=='expression':
+            portee='expression'
         if tag=='contraste':
             portee='contraste'
         if tag=='familier':
@@ -126,10 +143,10 @@ def enrichir(db,lignes):
             q("INSERT INTO media_ressource VALUES(?,?)",(v,'variante' if portee=='scène' else portee))
             q("INSERT INTO editorial_version VALUES(?,?,1,?,'TQG','valide')",(v,v,'usages.md / '+code))
             q("INSERT INTO media_texte VALUES(?,?)",(v,t))
-            if portee!='contraste':
+            if portee not in ('contraste','expression'):
                 q("INSERT INTO media_portee VALUES(?,?,?,NULL)",(v,sens,None if portee=='ailleurs' else i))
         q('INSERT INTO contexte_exemple VALUES(?,?,?,?,?)',(v,i,tag,portee,n))
-    verifier(len(ordres)==72 and min(ordres.values())>=2 and len(phrases)==185,'couverture')
+    verifier(len(ordres)==72 and min(ordres.values())>=2 and len(phrases)==239,'couverture')
     q("""CREATE VIEW usages AS
          SELECT a.repere,a.mot,x.ordre,x.contexte,x.portee,t.contenu AS phrase,p.sens
          FROM contexte_exemple x JOIN audit_source a USING(carte)
@@ -158,12 +175,15 @@ def recette(db,lignes):
     exclues={r[0] for r in q("SELECT repere FROM audit_source WHERE avis='X'")}
     verifier(not exclues,'exclusions inattendues')
     verifier(q("SELECT count(DISTINCT repere) FROM cartes_apprentissage").fetchone()==(72,),'cartes')
-    verifier(q("SELECT count(*) FROM usages").fetchone()==(185,),'textes')
+    verifier(q("SELECT count(*) FROM usages").fetchone()==(239,),'textes')
     verifier(q("SELECT phrase FROM usages WHERE repere='07A' AND portee='familier'").fetchone()==('C’est encore ce foutu siphon qui fuit !',),'siphon')
     verifier(q("SELECT definition FROM definitions WHERE repere='08E'").fetchone()==('Force exercée par unité de surface.',),'pression')
     verifier(q("SELECT count(DISTINCT sens) FROM usages WHERE repere='08E'").fetchone()==(3,),'polysémie')
     verifier(not q("SELECT 1 FROM cartes_apprentissage WHERE contexte IN ('restaurant','familier','contraste')").fetchone(),'filtrage')
     verifier(q("SELECT count(DISTINCT contexte) FROM usages WHERE repere='08F' AND contexte IN ('réussite','persistance','rechute')").fetchone()==(3,),'dénouements')
+    verifier(q("SELECT count(*) FROM audit_source WHERE avis='clos'").fetchone()==(37,),'clôture')
+    verifier(q("SELECT sens FROM usages WHERE phrase LIKE '%bon tuyau%'").fetchone()==(803,),'sens figuré')
+    verifier(q("SELECT exemple FROM audit_source WHERE repere='01C'").fetchone()==('L’évier est complètement bouché.',),'évier')
     q('SAVEPOINT simulation')
     q('INSERT INTO learn_personne VALUES(1)')
     for i,mode in enumerate(('integral','decouverte','mixte'),1):
@@ -191,7 +211,7 @@ def recette(db,lignes):
     q('RELEASE simulation')
     verifier(q('SELECT count(*) FROM learn_personne').fetchone()==(0,),'simulation persistante')
     verifier(q('SELECT count(*) FROM ped_carte').fetchone()==(72,),'volume final')
-    print('72 cartes restituées, 360 champs identiques aux sources courantes, 185 exemples')
+    print('72 cartes restituées, 360 champs identiques aux sources courantes, 239 exemples')
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser()

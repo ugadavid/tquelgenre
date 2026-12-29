@@ -1,73 +1,73 @@
 id	mot	genre	definition	avis	observation	proposition
-01A	goutte	F	Très petite quantité de liquide qui se détache.	R	La cadence d’une seconde paraît définitoire et la goutte déjà tombée renseigne peu sur la fuite.	De petites perles d’eau tombent du tuyau. → Une goutte se forme au raccord.
+01A	goutte	F	Très petite quantité de liquide qui se détache.	clos	La cadence d’une seconde paraît définitoire et la goutte déjà tombée renseigne peu sur la fuite.	De petites perles d’eau tombent du tuyau. → Une goutte se forme au raccord.
 01B	fuite	F	Perte de liquide par une ouverture involontaire.	OK	Aucune réserve locale relevée à cette lecture.	—
-01C	évier	M	Cuve de cuisine alimentée en eau.	R	Le réemploi répète « ici » et décrit une installation sans localiser la fuite.	Je fais la vaisselle à cet endroit. → La fuite est sous l’évier.
+01C	évier	M	Cuve de cuisine alimentée en eau.	clos	Le réemploi répète « ici » et décrit une installation sans localiser la fuite.	Je fais la vaisselle à cet endroit. → La fuite est sous l’évier.
 01D	flaque	F	Petite étendue de liquide accumulé au sol.	OK	Aucune réserve locale relevée à cette lecture.	—
-01E	placard	M	Rangement fermé par des portes.	R	Le rangement des produits dépend du logement.	Rangement fermé par des portes sous l’évier.
-01F	sol	M	Surface sur laquelle on se tient.	R	L’indice conviendrait aussi à un tapis ou un trottoir.	Surface de la cuisine où l’eau s’accumule sous mes pieds.
+01E	placard	M	Rangement fermé par des portes.	clos	Le rangement des produits dépend du logement.	Rangement fermé par des portes sous l’évier.
+01F	sol	M	Surface sur laquelle on se tient.	clos	L’indice conviendrait aussi à un tapis ou un trottoir.	Surface de la cuisine où l’eau s’accumule sous mes pieds.
 02A	robinet	M	Dispositif qui permet de régler un débit.	OK	La reprise par le pronom le soutient la mémorisation.	—
 02B	arrivée d’eau	F	Point d’alimentation en eau.	OK	Aucune réserve locale relevée à cette lecture.	—
-02C	tuyau	M	Conduit dans lequel circule un fluide.	R	« dedans » sans référent et chevauchement avec canalisation.	Conduit visible juste derrière le meuble.
-02D	vanne	F	Organe de réglage ou de coupure du débit.	R	La fonction recouvre celle du robinet. Contraster les usages sans en faire une distinction universelle.	Ici, on coupe l’alimentation de tout le logement à cet endroit.
-02E	canalisation	F	Conduite qui distribue ou évacue un fluide.	R	La définition ne distingue guère le tuyau de la conduite du bâtiment.	Le plombier cherche le tracé de la conduite dans le mur.
-02F	compteur	M	Dispositif mesurant ici le volume consommé.	R	Le domaine est implicite. Plusieurs compteurs sont possibles.	Permet de lire le volume d’eau consommé.
-03A	tache	F	Marque de couleur différente du fond.	R	Marque trop générale pour contraster avec auréole.	Zone de peinture plus sombre, sans contour régulier.
-03B	plafond	M	Surface supérieure intérieure d’une pièce.	R	Sans la scène, le ciel pourrait convenir.	Surface intérieure au-dessus de nos têtes dans la cuisine.
-03C	auréole	F	Trace circulaire laissée par l’humidité.	R	La cause de la marque disparaît hors contexte.	Trace en anneau laissée par l’humidité.
-03D	mur	M	Paroi verticale délimitant un espace.	R	La formulation limite le mur à une séparation intérieure.	Paroi verticale humide derrière l’évier.
+02C	tuyau	M	Conduit dans lequel circule un fluide.	clos	« dedans » sans référent et chevauchement avec canalisation.	Conduit visible juste derrière le meuble.
+02D	vanne	F	Organe de réglage ou de coupure du débit.	clos	La fonction recouvre celle du robinet. Contraster les usages sans en faire une distinction universelle.	Ici, on coupe l’alimentation de tout le logement à cet endroit.
+02E	canalisation	F	Conduite qui distribue ou évacue un fluide.	clos	La définition ne distingue guère le tuyau de la conduite du bâtiment.	Le plombier cherche le tracé de la conduite dans le mur.
+02F	compteur	M	Dispositif mesurant ici le volume consommé.	clos	Le domaine est implicite. Plusieurs compteurs sont possibles.	Permet de lire le volume d’eau consommé.
+03A	tache	F	Marque de couleur différente du fond.	clos	Marque trop générale pour contraster avec auréole.	Zone de peinture plus sombre, sans contour régulier.
+03B	plafond	M	Surface supérieure intérieure d’une pièce.	clos	Sans la scène, le ciel pourrait convenir.	Surface intérieure au-dessus de nos têtes dans la cuisine.
+03C	auréole	F	Trace circulaire laissée par l’humidité.	clos	La cause de la marque disparaît hors contexte.	Trace en anneau laissée par l’humidité.
+03D	mur	M	Paroi verticale délimitant un espace.	clos	La formulation limite le mur à une séparation intérieure.	Paroi verticale humide derrière l’évier.
 03E	infiltration	F	Pénétration progressive d’eau dans un matériau.	OK	Aucune réserve locale relevée à cette lecture.	—
 03F	étage	M	Niveau d’un bâtiment.	OK	Aucune réserve locale relevée à cette lecture.	—
-04A	dégât des eaux	M	Sinistre lié à l’action de l’eau.	R	Le mot sinistre peut être plus difficile que la cible. Offrir un indice concret en complément.	L’eau a abîmé le meuble et le plafond du dessous.
+04A	dégât des eaux	M	Sinistre lié à l’action de l’eau.	clos	Le mot sinistre peut être plus difficile que la cible. Offrir un indice concret en complément.	L’eau a abîmé le meuble et le plafond du dessous.
 04B	assurance	F	Protection contre certains risques convenus.	OK	Aucune réserve locale relevée à cette lecture.	—
 04C	sinistre	M	Événement dommageable susceptible de mettre en jeu une garantie.	OK	La déclaration est une action possible après le sinistre.	—
-04D	déclaration	F	Signalement des faits à l’assureur.	R	« compagnie » peut être opaque dans une carte détachée.	Démarche pour signaler les faits à l’assurance.
+04D	déclaration	F	Signalement des faits à l’assureur.	clos	« compagnie » peut être opaque dans une carte détachée.	Démarche pour signaler les faits à l’assurance.
 04E	contrat	M	Accord qui fixe les engagements des parties.	OK	Aucune réserve locale relevée à cette lecture.	—
-04F	référence	F	Identifiant utilisé pour retrouver une demande.	R	Le code pourrait être confondu avec le digicode de la scène suivante.	Identifiant communiqué par l’assurance pour retrouver le dossier.
+04F	référence	F	Identifiant utilisé pour retrouver une demande.	clos	Le code pourrait être confondu avec le digicode de la scène suivante.	Identifiant communiqué par l’assurance pour retrouver le dossier.
 05A	rendez-vous	M	Rencontre prévue à un moment convenu.	OK	Aucune réserve locale relevée à cette lecture.	—
-05B	adresse	F	Indications pour localiser un lieu.	R	L’injonction convient mieux au professionnel qu’à la personne qui appelle.	Je vous donne mon adresse complète.
+05B	adresse	F	Indications pour localiser un lieu.	clos	L’injonction convient mieux au professionnel qu’à la personne qui appelle.	Je vous donne mon adresse complète.
 05C	créneau	M	Intervalle de temps disponible.	OK	Aucune réserve locale relevée à cette lecture.	—
-05D	intervention	F	Action d’un professionnel sollicité pour résoudre un problème.	R	« vient agir » sonne peu naturel et ne précise pas le service.	Le plombier vient sur place pour effectuer le dépannage.
-05E	digicode	M	Système d’accès à code.	R	Un clavier est seulement la partie visible du dispositif.	Système qui ouvre la porte de l’immeuble quand on tape un code.
+05D	intervention	F	Action d’un professionnel sollicité pour résoudre un problème.	clos	« vient agir » sonne peu naturel et ne précise pas le service.	Le plombier vient sur place pour effectuer le dépannage.
+05E	digicode	M	Système d’accès à code.	clos	Un clavier est seulement la partie visible du dispositif.	Système qui ouvre la porte de l’immeuble quand on tape un code.
 05F	urgence	F	Situation qui exige une action rapide.	OK	Aucune réserve locale relevée à cette lecture.	—
 06A	devis	M	Estimation détaillée d’une prestation et de son prix.	OK	Aucune réserve locale relevée à cette lecture.	—
 06B	majoration	F	Augmentation appliquée au prix habituel.	OK	Aucune réserve locale relevée à cette lecture.	—
-06C	déplacement	M	Trajet du professionnel jusqu’au lieu d’intervention.	R	Le trajet et les frais sont confondus dans le réemploi elliptique.	Le déplacement est compris dans le prix.
-06D	main-d’œuvre	F	Travail humain entrant dans le coût de la prestation.	R	La facturation séparée dépend du devis.	Temps de travail du plombier, par opposition aux fournitures.
+06C	déplacement	M	Trajet du professionnel jusqu’au lieu d’intervention.	clos	Le trajet et les frais sont confondus dans le réemploi elliptique.	Le déplacement est compris dans le prix.
+06D	main-d’œuvre	F	Travail humain entrant dans le coût de la prestation.	clos	La facturation séparée dépend du devis.	Temps de travail du plombier, par opposition aux fournitures.
 06E	tarif	M	Prix fixé pour une prestation.	OK	Aucune réserve locale relevée à cette lecture.	—
 06F	pièce	F	Élément d’un équipement.	OK	Aucune réserve locale relevée à cette lecture.	—
 07A	siphon	M	Dispositif qui retient de l’eau pour bloquer les odeurs.	OK	Le contexte permet de préciser si le siphon est sec à l’extérieur.	—
-07B	évacuation	F	Conduite par laquelle repartent les eaux usées.	R	« Une évacuation » sans localisation est peu informatif.	L’évacuation de l’évier est bouchée.
+07B	évacuation	F	Conduite par laquelle repartent les eaux usées.	clos	« Une évacuation » sans localisation est peu informatif.	L’évacuation de l’évier est bouchée.
 07C	joint	M	Élément assurant l’étanchéité d’un assemblage.	OK	Aucune réserve locale relevée à cette lecture.	—
 07D	raccord	M	Élément reliant deux conduites.	OK	Aucune réserve locale relevée à cette lecture.	—
 07E	fissure	F	Fente étroite dans un matériau.	OK	Aucune réserve locale relevée à cette lecture.	—
-07F	flexible	M	Tuyau souple.	R	La formulation fait du robinet la seule destination possible.	Ici, le tuyau souple relie le robinet à son alimentation.
+07F	flexible	M	Tuyau souple.	clos	La formulation fait du robinet la seule destination possible.	Ici, le tuyau souple relie le robinet à son alimentation.
 08A	réparation	F	Action de rétablir le fonctionnement d’un équipement.	OK	Aucune réserve locale relevée à cette lecture.	—
-08B	remplacement	M	Substitution d’un élément à un autre.	R	Le remplacement reste « prévu » dans la scène de vérification terminée.	Le remplacement du joint a suffi.
+08B	remplacement	M	Substitution d’un élément à un autre.	clos	Le remplacement reste « prévu » dans la scène de vérification terminée.	Le remplacement du joint a suffi.
 08C	remise en eau	F	Rétablissement de l’alimentation en eau.	OK	Aucune réserve locale relevée à cette lecture.	—
 08D	essai	M	Opération effectuée pour vérifier le fonctionnement.	OK	Aucune réserve locale relevée à cette lecture.	—
 08E	pression	F	Force exercée par unité de surface.	OK	Définition courte corrigée, disponible à la demande.	—
 08F	écoulement	M	Mouvement d’un liquide qui s’écoule.	OK	Réussite, persistance et rechute sont trois dénouements distincts.	—
-09A	facture	F	Document indiquant les biens ou prestations facturés et leur prix.	R	La formulation peut aussi désigner un avis de paiement. La comparaison avec le devis mérite un exemple réel.	Document qui détaille les prestations facturées et leur prix. → La facture mentionne deux déplacements.
-09B	montant	M	Valeur d’une somme.	R	La devise ne définit pas la notion.	Somme indiquée en bas de la facture.
-09C	ligne	F	Entrée horizontale correspondant à un poste du document.	R	« Sur le document, on y » alourdit la phrase et laisse le référent de « y » incertain.	Chaque poste occupe une rangée sur la facture.
+09A	facture	F	Document indiquant les biens ou prestations facturés et leur prix.	clos	La formulation peut aussi désigner un avis de paiement. La comparaison avec le devis mérite un exemple réel.	Document qui détaille les prestations facturées et leur prix. → La facture mentionne deux déplacements.
+09B	montant	M	Valeur d’une somme.	clos	La devise ne définit pas la notion.	Somme indiquée en bas de la facture.
+09C	ligne	F	Entrée horizontale correspondant à un poste du document.	clos	« Sur le document, on y » alourdit la phrase et laisse le référent de « y » incertain.	Chaque poste occupe une rangée sur la facture.
 09D	écart	M	Différence entre deux valeurs.	OK	Aucune réserve locale relevée à cette lecture.	—
-09E	correction	F	Modification destinée à rectifier une erreur.	R	L’erreur peut porter sur un poste entier et non un chiffre.	Modification demandée pour supprimer le doublon.
+09E	correction	F	Modification destinée à rectifier une erreur.	clos	L’erreur peut porter sur un poste entier et non un chiffre.	Modification demandée pour supprimer le doublon.
 09F	reçu	M	Document attestant un paiement.	OK	Aucune réserve locale relevée à cette lecture.	—
-10A	constat amiable	M	Document renseigné par les personnes concernées pour relater un sinistre.	R	Définition abstraite. L’adjectif amiable ne distingue pas les genres à l’écrit.	On y décrit avec la voisine les traces laissées par l’eau.
-10B	photo	F	Image obtenue par photographie.	R	Une photo ne suppose pas de téléphone. Préciser le dommage montré.	Image de l’auréole prise ce matin. → Une photo montre le plafond abîmé.
+10A	constat amiable	M	Document renseigné par les personnes concernées pour relater un sinistre.	clos	Définition abstraite. L’adjectif amiable ne distingue pas les genres à l’écrit.	On y décrit avec la voisine les traces laissées par l’eau.
+10B	photo	F	Image obtenue par photographie.	clos	Une photo ne suppose pas de téléphone. Préciser le dommage montré.	Image de l’auréole prise ce matin. → Une photo montre le plafond abîmé.
 10C	justificatif	M	Document produit à l’appui d’une affirmation ou d’une dépense.	OK	Aucune réserve locale relevée à cette lecture.	—
-10D	attestation	F	Écrit certifiant un fait.	R	La définition est correcte mais l’attestation ne figure pas dans l’échange principal.	Variante explicite → Je joins une attestation du plombier.
+10D	attestation	F	Écrit certifiant un fait.	clos	La définition est correcte mais l’attestation ne figure pas dans l’échange principal.	Variante explicite → Je joins une attestation du plombier.
 10E	dossier	M	Ensemble de pièces concernant une affaire.	OK	Aucune réserve locale relevée à cette lecture.	—
 10F	pièce jointe	F	Fichier transmis avec un message.	OK	L’accord visible et audible de jointe est un appui.	—
 11A	expertise	F	Évaluation effectuée par une personne qualifiée.	OK	Aucune réserve locale relevée à cette lecture.	—
-11B	dommage	M	Atteinte subie par un bien dans ce contexte.	R	Le réemploi n’identifie aucun dégât.	Le dommage est visible sur le meuble.
+11B	dommage	M	Atteinte subie par un bien dans ce contexte.	clos	Le réemploi n’identifie aucun dégât.	Le dommage est visible sur le meuble.
 11C	garantie	F	Engagement de couverture défini au contrat.	OK	Aucune réserve locale relevée à cette lecture.	—
-11D	meuble	M	Équipement mobilier de rangement dans ce contexte.	R	L’indice réduit meuble au rangement. Signaler l’emploi local.	Sous l’évier, on y range les produits ménagers.
-11E	vétusté	F	État d’usure lié au temps et à l’usage.	R	Le récit ne chiffre pas la vétusté. L’exemple affirme sa prise en compte sans preuve.	La vétusté a-t-elle été prise en compte ?
+11D	meuble	M	Équipement mobilier de rangement dans ce contexte.	clos	L’indice réduit meuble au rangement. Signaler l’emploi local.	Sous l’évier, on y range les produits ménagers.
+11E	vétusté	F	État d’usure lié au temps et à l’usage.	clos	Le récit ne chiffre pas la vétusté. L’exemple affirme sa prise en compte sans preuve.	La vétusté a-t-elle été prise en compte ?
 11F	remise en état	F	Restauration de ce qui a été endommagé.	OK	Aucune réserve locale relevée à cette lecture.	—
-12A	indemnité	F	Somme destinée à compenser un dommage.	R	Associer la notion à une question concrète de règlement.	Quel est le montant de l’indemnité ?
+12A	indemnité	F	Somme destinée à compenser un dommage.	clos	Associer la notion à une question concrète de règlement.	Quel est le montant de l’indemnité ?
 12B	franchise	F	Part de la perte restant à la charge de la personne assurée dans ce scénario.	OK	Aucune réserve locale relevée à cette lecture.	—
 12C	virement	M	Transfert de fonds entre comptes.	OK	Aucune réserve locale relevée à cette lecture.	—
-12D	remboursement	M	Restitution de tout ou partie d’une somme avancée.	R	Le récit exclut la réparation. La demande peut faire croire qu’elle sera acceptée.	Puis-je demander le remboursement du dépannage ?
-12E	contestation	F	Expression argumentée d’un désaccord.	R	« Ma contestation est motivée » paraît bureaucratique à l’oral.	Je vous envoie ma contestation par écrit.
-12F	relevé	M	Document récapitulant les opérations d’un compte.	R	Le réemploi perd la précision bancaire.	Je vérifie le virement sur mon relevé bancaire.
+12D	remboursement	M	Restitution de tout ou partie d’une somme avancée.	clos	Le récit exclut la réparation. La demande peut faire croire qu’elle sera acceptée.	Puis-je demander le remboursement du dépannage ?
+12E	contestation	F	Expression argumentée d’un désaccord.	clos	« Ma contestation est motivée » paraît bureaucratique à l’oral.	Je vous envoie ma contestation par écrit.
+12F	relevé	M	Document récapitulant les opérations d’un compte.	clos	Le réemploi perd la précision bancaire.	Je vérifie le virement sur mon relevé bancaire.
