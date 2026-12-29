@@ -98,5 +98,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 99 | [Pendant ton hésitation…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.99#hesitation) · Accès direct aux 19 scènes chez MBolo. |
 | 100 | [Accueil aléatoire](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.100#accueil) · 18 scènes mélangées, pauses croissantes et mutation finale. |
 | 101 | [Pris sur le fait !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.101#hesitation) · Quatre réactions du trampoline, scène 14. |
+| 102 | [Miette prise sur le fait](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.102#hesitation) · Scène 18, autocollant en fuite. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

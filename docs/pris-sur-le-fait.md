@@ -1,6 +1,6 @@
 # Pris sur le fait !
 
-[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.101#hesitation)
+[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.102#hesitation)
 
 « Oups ! Il nous a vus ! » Le clic du joueur fait partie de la scène. Garder la position et les accessoires de l’instant où il intervient. Plusieurs réactions peuvent correspondre à la même bêtise.
 
@@ -9,7 +9,7 @@
 - Un seul appui sur Jouer ou Reprendre suffit. La réaction dure entre 0,5 et 1,2 seconde. Hors bêtise, la partie démarre immédiatement.
 - Respecter le silence, les volumes et les mouvements réduits. Interrompre les effets et les sons de la scène surprise.
 - Chez MBolo, proposer « Pris sur le fait ! » pendant la scène pour choisir le moment du clic. Rejouer doit permettre d’essayer un autre moment, sans score ni effet sur la série.
-- Les lignes suivantes constituent le carnet de création. La première réalisation concerne le trampoline, numéro 14.
+- Les lignes suivantes constituent le carnet de création. Les scènes 14 et 18 sont jouables.
 
 ## Les 19 réactions
 
@@ -45,3 +45,7 @@
 ## Les souvenirs qui pourraient suivre en partie
 
 Pendant les premières secondes seulement, garder parfois la chaussette sur la tête de Plume, le bonnet de nuit de Bulle, les lunettes de Plume ou l’étoile sur le front de Bulle. Miette pourrait aussi traverser discrètement le bas de l’écran avec son autocollant « Manger 🍓 ». Ces prolongements restent à réaliser.
+
+## Une petite faute de frappe
+
+Miette essaie de retirer « Manger 🍓 ». Le papier se soulève et se recolle sur son derrière. Un temps d’arrêt, un pas en arrière, puis la fuite par petits bonds avec la preuve. Un clic précoce précipite son entrée.
