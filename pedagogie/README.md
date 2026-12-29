@@ -1,0 +1,42 @@
+# TQuel Genre ? · Méthode de construction du corpus
+
+Document de travail · 29 décembre 2026 · Première proposition de David et GPTouille
+
+**De quels mots ai-je besoin pour vivre ma vie en français ?** Une personne attend un plombier. Elle connaît déjà le mot *fuite*, hésite entre *un* et *une* et veut pouvoir expliquer d’où vient l’eau. Elle doit pouvoir entrer par cette situation, retrouver les mots utiles et s’entraîner au genre sans suivre au préalable un parcours imposé.
+
+Ce document décrit la conception pédagogique. Le [guide du Labo](../docs/jouer.md) décrit les fonctions disponibles dans le jeu.
+## TQG-PED-001 · Fondations pédagogiques
+
+**[Ouvrir les 300 situations de l’Atlas](atlas.md)** · [Rédiger une situation](situations/README.md) · [Retrouver les décisions](decisions.md)
+
+Deux questions guident le travail. La personne retrouve-t-elle le genre d’un nom déjà rencontré ? Peut-elle aussi estimer celui d’un nom nouveau ?
+
+| Pour… | Lire |
+| --- | --- |
+| Comprendre les principes de sélection | [Charte](charte.md) |
+| Passer des phrases aux noms et aux aides | [Lexique](lexique.md) |
+| Exploiter les langues déjà connues | [Plurilinguisme](plurilinguisme.md) |
+| Relier les situations, les sens et les parcours | [Modélisation](modelisation.md) |
+| Distinguer mémorisation, transfert et réemploi | [Évaluation](evaluation.md) |
+
+## Un corpus, huit entrées possibles
+
+| Je veux… | Sélection proposée |
+| --- | --- |
+| Explorer un univers | Maison, sciences, émotions, vie professionnelle |
+| Préparer une action | Appeler un plombier, contester une facture |
+| Découvrir une régularité | Terminaisons écrites ou entendues, suffixes et contre-exemples |
+| Déjouer un piège | Élision, pluriel, possessif, homonymie |
+| Mobiliser mes langues | Comparaisons par sens, ressemblances et différences de genre |
+| Enrichir mon vocabulaire | Familles et relations de sens, nuances et expressions |
+| Choisir mes centres d’intérêt | Collections personnelles, loisirs et métiers |
+| Consolider mes acquis | Révision différée, erreurs et aides utilisées |
+
+Ces entrées sont combinables. Une personne peut chercher des mots pour une consultation médicale puis sélectionner ceux dont le genre lui échappe derrière l’article élidé.
+## État du chantier et coordination
+
+L’ébauche de l’Atlas compte 30 univers et 300 situations proposées. Ce sont des repères de travail, sans quota par univers. Les accidents de la vie peuvent aussi être retrouvés par les circonstances. La référence provisoire **13.06** désigne la fuite d’eau. Le scénario complet reste à rédiger après discussion de la méthode.
+
+Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le Labo et sa documentation existante. Pour cette étape, aucune modification du jeu, de ses données embarquées ou de la publication Pages. Lors d’une future intégration, convenir ensemble des fichiers partagés, vérifier les changements depuis la séparation des branches et mettre à jour les guides concernés dans la même livraison.
+
+**À arbitrer** — Les noms et les limites des univers, les critères de priorité et les modalités d’évaluation restent ouverts. Cette méthode ne fixe ni schéma SQL ni format d’échange.

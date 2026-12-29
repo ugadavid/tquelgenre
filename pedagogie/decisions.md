@@ -1,0 +1,21 @@
+# Journal des décisions
+
+[Retour à la méthode](README.md) · 29 décembre 2026 · TQG-PED-001
+
+## Choix fondateurs
+
+- Repartir d’un corpus original pour choisir librement les contenus et leurs justifications. L’organisation universitaire reste un témoignage historique.
+- Écarter le niveau CECRL attaché au mot. L’expérience linguistique et le besoin du moment changent la difficulté et la priorité.
+- Travailler à la fois la mémoire du genre et le transfert à des noms nouveaux. Les observer séparément.
+- Organiser l’entrée par l’action en complément des thèmes. Un même besoin traverse plusieurs domaines.
+- Isoler la rédaction sur `pedagogie/methode` dans le dossier `pedagogie/`. Réserver toute fusion à une décision ultérieure.
+
+## Propositions à éprouver
+
+Les huit entrées et les 300 situations constituent une première carte de travail. Examiner les recouvrements, les absences et les différences de granularité à partir de 13.06. Tester des sélections adaptées au temps disponible (2, 5 ou 15 minutes, ou exploration libre). Évaluer leur utilité avant de fixer un format.
+
+## Pistes pour plus tard
+
+Une demande libre pourrait faire retrouver des sens déjà relus dans le corpus, éventuellement avec l’aide d’Aiguillage. Le même scénario pourrait soutenir les prépositions, les temps verbaux, la politesse, la prononciation, la compréhension orale ou la rédaction d’un courrier. Aucun développement de ces pistes n’est engagé.
+
+Pour toute révision, dater le changement, expliquer le problème observé et la décision, puis relier les documents concernés. Conserver la raison d’un choix abandonné.
