@@ -1,6 +1,6 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.97#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.98#accueil)
 
 La fourmi s’appelle **Miette**. Depuis la [version 0.1.1.90](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue), elle se présente dans « Bienvenue chez nous ! ».
 
@@ -36,7 +36,7 @@ Cinq secondes de calme séparent les scènes. « Alors ? » est jouable depuis l
 
 ## Scène rare · La demande de mutation
 
-Après une longue attente, Bulle prend une valise, fait ses adieux à Plume et sort. Plume regarde le joueur, puis baisse tristement les yeux. Bulle revient en courant chercher le doudou oublié, hésite… et se blottit contre Plume. Mutation suspendue. ❤️
+Depuis la 0.1.1.98, vers 4 min 25 s, Bulle prend une valise, fait ses adieux à Plume et sort. Plume regarde le joueur, puis baisse tristement les yeux. Miette soulève le doudou et le transporte jusqu’au centre de l’île. Bulle revient en courant chercher le doudou oublié, hésite… et se blottit contre Plume. Miette tamponne la décision « Mutation suspendue ». ❤️
 
 ## Direction et suite
 

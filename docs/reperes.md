@@ -94,5 +94,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 95 | [Ça va briller !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.95#accueil) · Un chiffon, des lunettes de soleil et une empreinte de trop. |
 | 96 | [Suivez la flèche !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.96#accueil) · Bulle salue son public sous le regard embarrassé de Plume. |
 | 97 | [Une petite faute de frappe](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.97#accueil) · Miette et Bulle préfèrent manger. |
+| 98 | [La demande de mutation](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.98#accueil) · Bulle fait sa valise. Miette retrouve le doudou. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
