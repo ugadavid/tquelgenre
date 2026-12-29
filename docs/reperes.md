@@ -82,5 +82,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 83 | [La pêche aux nuages](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.83#accueil) · Une drôle de prise pour Bulle. |
 | 84 | [Le déménagement](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.84#accueil) · Plume et Bulle prennent leurs quartiers d’été. |
 | 85 | [On est là !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.85#accueil) · Plume aide Bulle à remettre le panneau à l’endroit. |
+| 86 | [Le pique-nique](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.86#accueil) · Un troisième convive pour la dernière fraise. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
