@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-015 · [Où garder ma voix ?](php015/README.md)** · Choix de stockage et archivage local vérifié.
+
 **TQG-PED-014a · [Effacer une prise](php014a/README.md)** · Studio 014.
 
 **TQG-PED-014 · [Calibration et profils](php014/README.md)** · Studio, gain, originaux et rendus privés.
