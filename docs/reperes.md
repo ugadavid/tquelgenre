@@ -49,5 +49,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 50 | [Partie de cartes clandestine](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.50#surprises) · L’as de cœur reste sur le front de la bleue. Six surprises disponibles chez MBolo. |
 | 51 | [Goûter clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.51#surprises) · Les gâteaux disparaissent, les moustaches de crème restent. |
 | 52 | [Maquillage clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.52#surprises) · Un seul œil maquillé et huit surprises chez MBolo. |
+| 53 | [Lecture clandestine](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.53#surprises) · Un livre à l’envers et neuf surprises chez MBolo. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

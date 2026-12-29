@@ -17,7 +17,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 - [x] 06 · Partie de cartes. Elles cachent leur jeu. L’as de cœur fait un tour en l’air et reste collé au front de la bleue. La rose le repère, la bleue lève les yeux.
 - [x] 07 · Goûter. Elles engloutissent leurs gâteaux. Chacune repère la crème autour de la bouche de sa complice et oublie sa propre moustache.
 - [x] 08 · Maquillage. La rose retire son pinceau en catastrophe. La bleue ouvre les yeux. Une seule paupière porte du fard violet, de grands cils et une paillette dorée.
-- [ ] 09 · Lecture. Dans la précipitation, l’une reprend son livre à l’envers.
+- [x] 09 · Lecture. Dans la précipitation, l’une retourne son livre et continue de suivre les lignes des yeux. L’autre regarde la maison à l’envers.
 - [ ] 10 · Yoga. Fin de la méditation. L’une reste coincée dans une posture improbable.
 - [ ] 11 · Concert. Guitare électrique et batterie improvisée disparaissent. Une baguette tourne encore en l’air.
 - [ ] 12 · Bulles de savon. Le flacon disparaît, les bulles poursuivent leur ascension.
@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.52, après au moins cinq secondes, le jeu tire au sort une des huit premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.53, après au moins cinq secondes, le jeu tire au sort une des neuf premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 
