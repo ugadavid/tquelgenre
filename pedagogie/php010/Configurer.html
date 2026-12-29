@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>TQuel Genre ? · Configuration locale</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(95%,690px);color:#322760;font:16px/1.5 system-ui;background:#f6f5ff;padding:22px 0}
+main{border-radius:26px;background:white;padding:5%;box-shadow:0 6px #e6e2fc}h1{font-size:28px;line-height:1.15;margin:12px 0}strong{color:#aa2266}label{display:block;font-weight:650;margin-top:12px}
+input,button,a{font:inherit;border:1px solid #dcd7f0;padding:10px 12px;border-radius:12px;width:100%;margin-top:5px;color:#31245b}button,a{background:#6940db;color:#fff;font-weight:bold;cursor:pointer;margin-top:18px;text-decoration:none;text-align:center;display:block}input[type=checkbox]{width:auto}#result{background:#dffbf5;border-radius:18px;padding:16px;margin-top:15px}#key{font-family:monospace;overflow-wrap:anywhere;user-select:all;display:block;background:white;padding:12px;border-radius:14px}
+</style>
+<main><strong>TQuel Genre ? · TQG-PED-010</strong><h1>Préparer les Coulisses</h1>
+<p>À ouvrir sur ton ordinateur. Aucun envoi réseau. Le fichier produit contient ton mot de passe MySQL. Garde-le hors de toute racine web et hors de Git.</p>
+<form id="config" autocomplete="off">
+<label>Domaine sans https:// ni chemin<input id="domain" required pattern="[a-zA-Z0-9.\-]+" placeholder="exemple.fr" value=""></label>
+<label>Serveur MySQL indiqué par OVH<input id="host" required pattern="[a-zA-Z0-9.\-]+" placeholder="Nom d’hôte exact, sans port" value=""></label>
+<label>Base<input id="base" required pattern="[a-zA-Z0-9_]+" value=""></label>
+<label>Utilisateur MySQL<input id="user" required value=""></label>
+<label>Mot de passe MySQL<input id="pwd" type="password" autocomplete="new-password" required></label>
+<button id="go" disabled>Générer la configuration et une nouvelle clé</button>
+</form>
+<p id="info" role="status">Ouvre ce fichier localement dans Chrome ou Edge avec JavaScript activé.</p>
+<div id="result" hidden><b>Clé d’administration à conserver dans ton gestionnaire de mots de passe</b><code id="key"></code>
+<p>Seule son empreinte est enregistrée dans config.php. Générer et installer un nouveau fichier remplace cette clé.</p>
+<label><input id="saved" type="checkbox"> J’ai conservé la clé.</label>
+<div id="download" hidden><a id="link" download="config.php">Télécharger config.php</a></div></div></main>
+<script>
+const $=id=>document.getElementById(id);
+let url='';
+function reset(){if(url)URL.revokeObjectURL(url);url='';$('result').hidden=true;$('key').textContent='';$('saved').checked=false;$('download').hidden=true;$('link').removeAttribute('href')}
+function hex(bytes){return Array.from(bytes,v=>v.toString(16).padStart(2,'0')).join('')}
+if(location.protocol==='file:'&&crypto.subtle){$('go').disabled=false;$('info').textContent='Prêt · génération hors ligne'}
+$('config').oninput=reset;
+$('config').onsubmit=async e=>{
+ e.preventDefault();if(location.protocol!=='file:'||!crypto.subtle)return;reset();
+ const data={domain:$('domain').value.toLowerCase(),host:$('host').value,base:$('base').value,user:$('user').value,password:$('pwd').value};
+ const key=hex(crypto.getRandomValues(new Uint8Array(32)));const enc=new TextEncoder();
+ data.digest=hex(new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(key))));
+ const payload=btoa(Array.from(enc.encode(JSON.stringify(data)),c=>String.fromCharCode(c)).join(''));
+ const txt="<?php\n// TQG-PED-010 · CONFIDENTIEL · Base64 ne chiffre pas le mot de passe.\nreturn json_decode(base64_decode('"+payload+"',true),true,512,JSON_THROW_ON_ERROR);\n";
+ url=URL.createObjectURL(new Blob([txt],{type:'application/octet-stream'}));
+ $('link').href=url;$('pwd').value='';$('key').textContent=key;$('result').hidden=false;$('info').textContent='Dépose config.php uniquement dans tqg-prive, à côté de diagnostic.php.';$('result').scrollIntoView()
+};
+$('saved').onchange=()=>$('download').hidden=!$('saved').checked;
+addEventListener('pagehide',reset)
+</script></html>

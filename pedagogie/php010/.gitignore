@@ -1,0 +1,5 @@
+config.php
+tqg-prive/var/*
+!tqg-prive/var/.htaccess
+*.log
+*.zip
