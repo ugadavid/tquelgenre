@@ -84,5 +84,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 85 | [On est là !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.85#accueil) · Plume aide Bulle à remettre le panneau à l’endroit. |
 | 86 | [Le pique-nique](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.86#accueil) · Un troisième convive pour la dernière fraise. |
 | 87 | [La nuit tombe !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.87#accueil) · La fourmi retrouve Plume et Bulle au coin du feu. |
+| 88 | [La civilisation](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.88#accueil) · Première récolte au potager de l’île. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

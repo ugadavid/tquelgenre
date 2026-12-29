@@ -1,12 +1,12 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.87#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.88#accueil)
 
 Sur l’île, le joueur est encore là. Plume et Bulle attendent le premier geste. Leurs occupations se distinguent des retrouvailles de [Pendant ton absence…](pendant-ton-absence.md).
 
 ## Le carnet de l’île
 
-Cinq secondes de calme séparent les scènes. À partir de la civilisation, les délais sont les pistes initiales à ajuster. « Alors ? » est jouable depuis la 0.1.1.78, « Coucou ! » depuis la 0.1.1.79, « La carte mystère » depuis la 0.1.1.80, le bâillement depuis la 0.1.1.81, la courte échelle depuis la 0.1.1.82, la pêche aux nuages depuis la 0.1.1.83, le déménagement depuis la 0.1.1.84, le panneau depuis la 0.1.1.85, le pique-nique depuis la 0.1.1.86 et la nuit depuis la 0.1.1.87. Les autres restent à réaliser.
+Cinq secondes de calme séparent les scènes. Le délai de la dernière scène reste à ajuster. « Alors ? » est jouable depuis la 0.1.1.78, « Coucou ! » depuis la 0.1.1.79, « La carte mystère » depuis la 0.1.1.80, le bâillement depuis la 0.1.1.81, la courte échelle depuis la 0.1.1.82, la pêche aux nuages depuis la 0.1.1.83, le déménagement depuis la 0.1.1.84, le panneau depuis la 0.1.1.85, le pique-nique depuis la 0.1.1.86, la nuit depuis la 0.1.1.87 et la civilisation depuis la 0.1.1.88. La dernière scène reste à réaliser.
 
 | Attente | Scène | Action |
 |---|---|---|
@@ -20,7 +20,7 @@ Cinq secondes de calme séparent les scènes. À partir de la civilisation, les 
 | 1 min 27 s | Le panneau | Bulle brandit « On est là ! » à l’envers. Plume se retourne pour lire. Bulle comprend et redresse le panneau. |
 | 1 min 41 s | Le pique-nique | Plume et Bulle convoitent la dernière fraise. Une fourmi la soulève, salue et s’en va avec le dessert. |
 | 1 min 57 s | La nuit tombe ! | Sous les étoiles, la fourmi revient faire griller la fraise au feu de camp et s’installe dans la tente. Ses yeux clignent dans le noir. |
-| 10 min | La civilisation | Une cabane, une boîte aux lettres et un petit potager apparaissent. |
+| 2 min 16 s | La civilisation | Une cabane, une boîte aux lettres et un potager apparaissent. La fourmi emporte les trois fraises en brouette. |
 | 30 min | L’installation définitive | Bulle plante une pancarte « Île de Plume et Bulle — Population : 2 ». |
 
 ## Six bêtises autour de Jouer
