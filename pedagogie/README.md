@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-019 · [Import intelligent et garage](php019/README.md)** · Création des fiches et jeu privé 17.09.
+
 **TQG-PED-017 · [Importer une collection ZIP](php017/README.md)** · Aperçu, textes alternatifs, crédits et reprise.
 
 **TQG-PED-016 · [Galerie privée](php016/README.md)** · Propositions, crédits, sélection et stockage des illustrations.
