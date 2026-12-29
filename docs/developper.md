@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.109#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.110#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -209,3 +209,5 @@ Pour la scène 18, crossWithBerry() place Miette et son étiquette dans un même
 Pour le déménagement (scène 7), caught() relève les positions avant le retrait des animations. Le dossier reste derrière Plume tandis que le panneau rayé fold108 se rabat au premier plan. Le POC coïncide avec la fermeture à 34 % des 1,2 seconde de réaction.
 
 Pour la pancarte (scène 8), le recto se rétracte sur son axe vertical et le verso apparaît à 19 % de la réaction. Il reste tourné de 180 degrés. La réaction de Plume commence après la lecture. Les deux faces restent sur l’île.
+
+Pour le pique-nique (scène 9), haul110 déplace la nappe et Miette ensemble après la prise du coin droit. Une copie de l’assiette reste indépendante pendant la réaction. Les accessoires disparaissent à la fin de la scène.
