@@ -10,6 +10,8 @@
 
 Une série compte **16 mots**. À la fin, tu peux rejouer uniquement tes erreurs. Les explications restent à portée de main et tu choisis quand les lire.
 
+**Besoin d’un coup de main ?** Touche le **?** en bas à droite du jeu ou en haut chez MBolo. Au clavier, utilise **F1** ou **?**. L’[aide intégrée](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide) s’adapte aux deux modes. Ferme-la pour retrouver ta carte et ton score.
+
 ## Trois portes d’entrée
 
 | Je veux… | Ouvrir | Code |

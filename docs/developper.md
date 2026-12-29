@@ -15,6 +15,7 @@ Sous macOS ou Linux, utilise `python3 -m http.server 8000 --bind 127.0.0.1`. Ouv
 | Adresse locale | Premier écran attendu |
 | --- | --- |
 | `http://127.0.0.1:8000/swipe/labo/` | « éclair », carte 01 / 16, avec l’album et les réglages |
+| `http://127.0.0.1:8000/swipe/labo/#aide` | Aide ouverte sur Présentation, en mode partie |
 | `http://127.0.0.1:8000/swipe/labo/#bascule` | MBolo et les scènes de Complicité avec les réglages d’origine |
 | `http://127.0.0.1:8000/swipe/` | Première maquette, sans les réglages du Labo |
 
@@ -32,6 +33,7 @@ Le fichier du Labo dépasse 10 Mo. Ouvre-le dans un éditeur local et recherche 
 | Le geste et le pli du papier | `holdPaper`, `paintCurl`, `changeDrag`, `release`, `launch` |
 | Une réponse, le bilan ou la reprise | `ui`, `round`, `play`, `showLog`, `showFinish` |
 | Les options et la lisibilité | `defaults`, `readOptions`, `setOptions`, `themes`, `stocks`, `typefaces`, `inks`, `fitLetters` |
+| Les quatre rubriques de l’aide | `guide`, `openGuide`, `fillGuide`, `guidePage`, `guideCredits` |
 | Une scène du duo | `friendship`, `pairSceneList`, `cast`, `watchRotation`, `balance` |
 | Les tenues et le décor | `automaticSuit`, `daylightAt`, `outfitFor`, `dress`, `scenery` |
 | Les effets sonores et les vibrations | `arm`, `volumeDefaults`, `answerSound`, `pulses`, `pulse` |
@@ -45,6 +47,12 @@ Le fichier du Labo dépasse 10 Mo. Ouvre-le dans un éditeur local et recherche 
 3. `play(g)` reçoit le côté choisi. **0 = gauche = féminin**, **1 = droite = masculin**. Seule la fin du vol actif autorise la comptabilisation. Pendant cet intervalle, une deuxième réponse doit rester sans effet.
 4. Si `ui.trial` est vrai, MBolo simule le résultat selon le côté. En partie, `play` compare le côté à `t.gender`, ajoute une entrée à `ui.log`, avance `ui.idx` et met à jour `ui.yes` ou `ui.no`.
 5. Le bilan permet de relancer `round` sur les seuls mots manqués. Vérifie que le nombre de réponses et la somme des deux compteurs correspondent à l’index dans la série courante.
+
+### Garder l’aide indépendante de la partie
+
+Les deux boutons **?**, les raccourcis et le lien direct ouvrent le même dialogue natif. `fillGuide` lit `ui.trial`, les options et la balise `application-version` à chaque ouverture. L’exemple « lune » est indépendant du paquet. Le panneau Outils réutilise les mentions des polices intégrées en fin de page.
+
+Pendant la lecture, `usable` bloque les réponses, `present` suspend les scènes automatiques et le clavier du jeu laisse les flèches aux onglets. Préserver la face, le score, le panneau d’essai et le retour du focus lors d’une modification. L’aide n’ajoute aucune donnée au stockage.
 
 ### Corriger une carte
 
@@ -76,4 +84,4 @@ Les six polices sont Nunito, Caveat, Fraunces, Barlow Condensed, Lora Italic et 
 
 ## Avant de livrer
 
-Relire le diff, vérifier la balise `application-version` du Labo et suivre les [contrôles adaptés au changement](recette.md). Si une commande ou une règle de jeu évolue, mettre à jour le [guide](jouer.md) et les contrôles correspondants. Une modification documentaire seule ne change pas la version du jeu.
+Relire le diff, vérifier la balise `application-version` du Labo et suivre les [contrôles adaptés au changement](recette.md). À chaque évolution, vérifier les quatre rubriques de l’aide, le [guide](jouer.md), les contrôles et les autres documents concernés. Les actualiser avec le code dans la même livraison. Une modification documentaire seule ne change pas la version du jeu.
