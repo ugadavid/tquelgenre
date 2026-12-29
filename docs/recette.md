@@ -42,6 +42,7 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
 | Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis onze surprises puis neuf duos. Le changement arrête la scène. |
 | Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
+| Écouter Concert | Guitare et batterie ensemble puis silence. POC au rebond. Couper chaque piste dans Autres sons et vérifier après rechargement. Interrompre avant le rebond annule le POC. |
 | Rejouer Concert deux fois | Guitare et batterie alternent. À 2 s les instruments sont cachés. La baguette tourne encore, rebondit sur la tête de la batteuse et tombe. Une interruption retire tous les accessoires. |
 | Rejouer Yoga deux fois | Deux poiriers au départ, un seul à 2 s et à 3,25 s malgré deux tentatives. Les deux mascottes sont debout à 4,21 s. Les rôles alternent. Interrompre retire les tapis. |
 | Rejouer Lecture deux fois | Un seul livre à l’envers dès le départ. À 2,9 s il est encore inversé. À 3,45 s les deux livres sont à l’endroit. La lectrice change à la deuxième séance. Interrompre la scène retire les livres. |

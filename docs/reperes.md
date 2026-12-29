@@ -53,5 +53,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 54 | [Lecture clandestine](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.54#surprises) · La lectrice redresse son livre au dernier moment. |
 | 55 | [Yoga clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.55#surprises) · Deux tapis, un poirier récalcitrant et dix surprises chez MBolo. |
 | 56 | [Concert clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.56#surprises) · Une baguette pour le rappel et onze surprises chez MBolo. |
+| 57 | [Concert en son](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.57#surprises) · Guitare, batterie et POC avec trois volumes indépendants. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
