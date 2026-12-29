@@ -41,5 +41,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 42 | Le retour du joueur surprend les mascottes après cinq secondes d’absence. [Rejouer chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices). |
 | 43 | Discothèque et chifoumi alternent au retour. Deux boutons chez MBolo. [Carnet des 26 scènes et projet d’album](pendant-ton-absence.md). |
 | 44 | La [catégorie Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) accueille la sieste clandestine. Trois scènes au hasard sans répétition immédiate. |
+| 45 | [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.45#surprises) · Boule à facettes et spots, oreiller et doudou, coupe du chifoumi. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

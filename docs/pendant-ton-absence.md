@@ -6,9 +6,9 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Prises sur le fait
 
-- [x] 01 · Chifoumi. Deux signes levés. L’une te voit avant l’autre, les signes disparaissent et les regards se croisent.
-- [x] 02 · Discothèque. Elles dansent les yeux fermés. L’une sursaute, l’autre continue à remuer les fesses malgré elle. Sa complice la regarde de travers.
-- [x] 03 · Sieste. L’une dort profondément. Au premier coup de coude, elle bouge à peine. Au second, elle sursaute. Sa complice regarde ailleurs.
+- [x] 01 · Chifoumi. Deux signes levés sous une coupe dorée. L’une te voit avant l’autre, les signes disparaissent et les regards se croisent.
+- [x] 02 · Discothèque. Elles dansent les yeux fermés sous une boule à facettes et quatre spots mobiles. L’une sursaute, l’autre continue à remuer les fesses malgré elle. Sa complice la regarde de travers.
+- [x] 03 · Sieste. L’une dort profondément avec son oreiller et son ourson. Au premier coup de coude, elle bouge à peine. Au second, elle sursaute. Sa complice regarde ailleurs.
 - [ ] 04 · Selfie. Joue contre joue, langues tirées. Le téléphone passe derrière le dos.
 - [ ] 05 · Cinéma. Elles cachent le petit écran. Du popcorn retombe encore.
 - [ ] 06 · Partie de cartes. Elles planquent leur jeu. Une carte reste collée au front de la bleue.

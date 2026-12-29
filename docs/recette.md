@@ -41,6 +41,7 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Tapoter deux fois le même nez, puis attendre la fin du nettoyage | Une seule scène du chiffon, avec le son si activé. Tester ensuite un appui simple sur le panneau, qui doit bien compter comme choix simulé. |
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
 | Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis trois puis neuf. Le changement arrête la scène. |
+| Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
 | Rejouer Sieste | Les mascottes sont côte à côte. La première tentative échoue, la seconde réveille la dormeuse. Les deux reprennent leur place. |
 | Quitter l’onglet 2 s puis 6 s sur « éclair » | Seul le second retour déclenche une scène. Sieste, danse ou chifoumi. Refaire une absence de 6 s pour voir une scène différente. Carte, score et album restent identiques. |
 | Chez MBolo, couper **En automatique** et revenir après 6 s | Aucune surprise spontanée. Les trois boutons de **Surprises** fonctionnent à la demande. Toucher la carte interrompt la scène. |
