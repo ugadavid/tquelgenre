@@ -64,5 +64,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 65 | [Portrait du joueur](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.65#surprises) · Une caricature au recto et un cœur signé au verso. |
 | 66 | [Tentative d’évasion](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.66#surprises) · Courte échelle et chute sur la complice. |
 | 67 | [Évasion](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.67#surprises) · Un seau retourné sert de marchepied. |
+| 68 | [Cartons](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.68#surprises) · Deux doublures et deux regards indiscrets. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
