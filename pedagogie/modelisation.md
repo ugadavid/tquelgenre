@@ -45,3 +45,7 @@ Les hypothèses de 8 scénarios par situation, 5 actions par scénario et 8 asso
 ## 29 décembre 2026 · TQG-PED-003
 
 L’étape rattache une action à sa situation, son scénario et ses conditions de communication. La priorité appartient au couple étape et sens. Une édition de carte relie les tentatives au contenu présenté. [Modèle relationnel et recette](relationnel/README.md).
+
+## Bibliothèque partagée · TQG-PED-006
+
+[Modèle des textes, voix, transcriptions, illustrations et autorisations](patrimoine/README.md). Le catalogue se reconstruit séparément, sans migration du fichier du plombier. La table lex_prononciation du prototype linguistique reste inchangée. Les propositions API de cette expérience sont dans transcription du catalogue autonome. Éviter la double saisie. Les clients utilisent des identifiants de texte stables, leurs propres repères et des liens explicites aux emplois.

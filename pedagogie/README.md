@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-006 · [Bibliothèque sonore et visuelle](patrimoine/README.md)** · [Catalogue SQLite de préparation](patrimoine/catalogue.sqlite). 471 textes distincts à enregistrer, dont les 214 premières lectures de 13.06. Aucun média privé.
+
 **[Le genre par l’usage](charte.md)** · [Historique de la relecture de 13.06](situations/13-06/relecture.md). Les indices visibles ou entendus font partie de l’apprentissage.
 
 **13.06 · [239 exemples d’usage](situations/13-06/usages.md)** · [Base SQLite](relationnel/plombier.sqlite) · [Requêtes et recette](relationnel/usages.md). Les 72 cartes sont admissibles au glissé. Aucun changement dans le Labo.

@@ -51,3 +51,7 @@ David confirme la priorité aux exemples et la définition à la demande. Les si
 [Principe éditorial](charte.md). Dix cartes discutées ensemble, dont neuf conservées et 01C reformulée. Les 27 autres réserves sont closes par application de la règle commune, sans examen individuel supplémentaire. L’avis initial reste consultable dans audit_source. Le statut clos ne certifie pas la perfection de chaque exemple. La correction ponctuelle relève de la future administration.
 
 [Exemples](situations/13-06/usages.md) · [Base et recette](relationnel/usages.md). Les répliques familières, les autres sens et les expressions sont conservés hors de la sélection courante.
+
+## 29 décembre 2026 · TQG-PED-006
+
+David souhaite constituer sa propre bibliothèque sonore du français pour l’ensemble de ses applications. [Le catalogue autonome](patrimoine/README.md) distingue les énoncés, les sens, les voix, les prises et leurs droits. Conserver les maîtres en privé. Prévoir des lectures naturelles complètes et plusieurs locuteurs. La sélection des prises relève d’une écoute humaine. L’administration et le studio graphique restent à concevoir.
