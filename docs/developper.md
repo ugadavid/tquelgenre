@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.103#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.104#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -196,4 +196,6 @@ Dans le trampoline, caught() lit le temps de l’animation de Bulle (11 400 ms).
 
 En scène 18, caught() conserve les transformations de Miette et du papier avant resetIdle(). Les deux suivent ensuite les mêmes bonds, calculés selon la taille de Jouer. Leurs éléments restent décoratifs et le clic atteint le bouton.
 
-Pour la pêche (scène 6), caught() récupère les transformations en cours. finishCatch() transmet le souvenir uniquement lors du lancement réel. wearSock() réutilise le SVG de la scène dans la mascotte de gauche après la bienvenue éventuelle. Retrait après cinq secondes ou au retour à l’accueil, sans stockage.
+Pour la pêche (scène 6), caught() récupère les transformations en cours. finishCatch() transmet le souvenir uniquement lors du lancement réel. wear() réutilise le SVG de la scène dans la mascotte de gauche après la bienvenue éventuelle. Retrait après cinq secondes ou au retour à l’accueil, sans stockage.
+
+Pour la courte échelle (scène 5), le POC accompagne la chute à 45 % de la réaction. wear() place une copie de l’étoile et de son dégradé dans la mascotte de droite pour conserver sa couleur quand le dialogue d’accueil est masqué.

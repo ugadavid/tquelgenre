@@ -1,6 +1,6 @@
 # Pris sur le fait !
 
-[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.103#hesitation)
+[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.104#hesitation)
 
 « Oups ! Il nous a vus ! » Le clic du joueur fait partie de la scène. Garder la position et les accessoires de l’instant où il intervient. Plusieurs réactions peuvent correspondre à la même bêtise.
 
@@ -9,7 +9,7 @@
 - Un seul appui sur Jouer ou Reprendre suffit. La réaction dure entre 0,5 et 1,2 seconde. Hors bêtise, la partie démarre immédiatement.
 - Respecter le silence, les volumes et les mouvements réduits. Interrompre les effets et les sons de la scène surprise.
 - Chez MBolo, proposer « Pris sur le fait ! » pendant la scène pour choisir le moment du clic. Rejouer doit permettre d’essayer un autre moment, sans score ni effet sur la série.
-- Les lignes suivantes constituent le carnet de création. Les scènes 6, 14 et 18 sont jouables.
+- Les lignes suivantes constituent le carnet de création. Les scènes 5, 6, 14 et 18 sont jouables.
 
 ## Les 19 réactions
 
@@ -19,7 +19,7 @@
 | 02 | Coucou ! | Bulle continue de saluer pendant que Plume la tire hors de l’écran. |
 | 03 | La carte mystère | Bulle lâche la carte qui lui retombe sur le nez. |
 | 04 | Le bâillement contagieux | Les deux bouches se referment d’un coup. Les joues de Bulle restent gonflées. |
-| 05 | La courte échelle | Plume se dérobe. Bulle tombe avec un petit POC. |
+| 05 | La courte échelle | Plume se dérobe. Bulle tombe avec un petit POC et reçoit l’étoile sur le front. |
 | 06 | La pêche aux nuages | Plume rembobine frénétiquement et reçoit la chaussette en pleine figure. |
 | 07 | Le déménagement | La chaise longue se replie avec Plume dedans. |
 | 08 | On est là ! | Bulle retourne le panneau. « Prêts ! » apparaît, toujours à l’envers. |
@@ -44,7 +44,7 @@
 
 ## Les souvenirs qui pourraient suivre en partie
 
-La chaussette reste cinq secondes sur Plume après la pêche interrompue. On pourrait aussi garder brièvement le bonnet de nuit de Bulle, les lunettes de Plume ou l’étoile sur le front de Bulle. Miette pourrait aussi traverser discrètement le bas de l’écran avec son autocollant « Manger 🍓 ». Ces quatre autres souvenirs restent à réaliser.
+La chaussette reste cinq secondes sur Plume après la pêche interrompue. L’étoile scintille cinq secondes sur le front de Bulle après la courte échelle interrompue. On pourrait aussi garder brièvement le bonnet de nuit de Bulle ou les lunettes de Plume. Miette pourrait aussi traverser discrètement le bas de l’écran avec son autocollant « Manger 🍓 ». Ces trois autres souvenirs restent à réaliser.
 
 ## Une petite faute de frappe
 
