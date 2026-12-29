@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-014a · [Effacer une prise](php014a/README.md)** · Studio 014.
+
 **TQG-PED-014 · [Calibration et profils](php014/README.md)** · Studio, gain, originaux et rendus privés.
 
 **TQG-PED-013a · [Récupération et dépôt WAV](php013a/README.md)** · Transfert multipart, réimport fidèle et diagnostic des refus HTTP.
