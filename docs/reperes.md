@@ -87,5 +87,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 88 | [La civilisation](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.88#accueil) · Première récolte au potager de l’île. |
 | 89 | [L’installation définitive](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.89#accueil) · La fourmi conteste le recensement. |
 | 90 | [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue) · Miette rejoint officiellement Plume et Bulle. |
+| 91 | [Par ici !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.91#accueil) · Plume désigne Jouer. Gustave compte les chargements du Labo. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
