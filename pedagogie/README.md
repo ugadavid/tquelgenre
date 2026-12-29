@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-020 · [Coulisses par situation](php020/README.md)** · Les sept espaces et le jeu utilisent la situation active.
+
 **TQG-PED-019 · [Import intelligent et garage](php019/README.md)** · Création des fiches et jeu privé 17.09.
 
 **TQG-PED-017 · [Importer une collection ZIP](php017/README.md)** · Aperçu, textes alternatifs, crédits et reprise.
