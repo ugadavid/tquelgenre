@@ -47,5 +47,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 48 | [Cinéma clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.48#surprises) · Le popcorn retombe encore après la séance. |
 | 49 | [Cinéma](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.49#surprises) · Les mascottes tiennent le seau à tour de rôle. Les grains jaillissent du seau en mouvement. |
 | 50 | [Partie de cartes clandestine](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.50#surprises) · L’as de cœur reste sur le front de la bleue. Six surprises disponibles chez MBolo. |
+| 51 | [Goûter clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.51#surprises) · Les gâteaux disparaissent, les moustaches de crème restent. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

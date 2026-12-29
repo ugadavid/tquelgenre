@@ -15,7 +15,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 - [x] 05 · Cinéma. Elles suivent une fusée au clair de lune. L’une tient le seau dans sa patte et le renverse de surprise. L’écran et le seau disparaissent. Elles font les innocentes pendant que seize grains retombent et rebondissent.
 - [x] 06 · Partie de cartes. Elles cachent leur jeu. L’as de cœur fait un tour en l’air et reste collé au front de la bleue. La rose le repère, la bleue lève les yeux.
-- [ ] 07 · Goûter. Elles engloutissent le gâteau et oublient la crème autour de la bouche.
+- [x] 07 · Goûter. Elles engloutissent leurs gâteaux. Chacune repère la crème autour de la bouche de sa complice et oublie sa propre moustache.
 - [ ] 08 · Maquillage. La rose range ses pinceaux. La bleue n’a qu’un œil maquillé.
 - [ ] 09 · Lecture. Dans la précipitation, l’une reprend son livre à l’envers.
 - [ ] 10 · Yoga. Fin de la méditation. L’une reste coincée dans une posture improbable.
@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.50, après au moins cinq secondes, le jeu tire au sort une des six premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.51, après au moins cinq secondes, le jeu tire au sort une des sept premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 
