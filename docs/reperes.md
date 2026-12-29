@@ -51,5 +51,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 52 | [Maquillage clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.52#surprises) · Un seul œil maquillé et huit surprises chez MBolo. |
 | 53 | [Lecture clandestine](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.53#surprises) · Un livre à l’envers et neuf surprises chez MBolo. |
 | 54 | [Lecture clandestine](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.54#surprises) · La lectrice redresse son livre au dernier moment. |
+| 55 | [Yoga clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.55#surprises) · Deux tapis, un poirier récalcitrant et dix surprises chez MBolo. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
