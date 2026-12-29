@@ -42,7 +42,7 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
 | Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis dix-sept surprises puis neuf duos. Le changement arrête la scène. |
 | Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
-| Rejouer Dispute deux fois | Dispute silencieuse, accolade et deux sourires avec un tintement. Un seul regard noir sous le cœur. La mascotte qui le lance change au second essai. Interrompre restaure les fonds et les pattes. |
+| Rejouer Dispute deux fois | Dispute silencieuse, accolade sans pattes en double et deux sourires avec un tintement. Un seul regard noir sous le cœur. La mascotte qui le lance change au second essai. Interrompre restaure les fonds et les pattes. |
 | Rejouer Espions deux fois | Le coin change de côté. Le pli affiche trois points d’interrogation. La carte se referme avant les sifflements. Interrompre pendant le pli doit libérer la carte. |
 | Rejouer Dessin deux fois | Les lunettes disparaissent et une moitié de moustache repousse après le second gommage. Le côté change. Vérifier le son Gomme et la restitution de la carte. |
 | Rejouer Sabotage | La bleue commence à pousser, la rose aide puis rétablit la frontière. Les libellés restent lisibles. Vérifier la symétrie finale, le son Frontière et le nettoyage en cas d’interruption. |
