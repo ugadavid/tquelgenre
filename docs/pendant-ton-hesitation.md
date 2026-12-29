@@ -1,12 +1,12 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.84#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.85#accueil)
 
 Sur l’île, le joueur est encore là. Plume et Bulle attendent le premier geste. Leurs occupations se distinguent des retrouvailles de [Pendant ton absence…](pendant-ton-absence.md).
 
 ## Le carnet de l’île
 
-Cinq secondes de calme séparent les scènes. À partir du panneau, les délais sont les pistes initiales à ajuster. « Alors ? » est jouable depuis la 0.1.1.78, « Coucou ! » depuis la 0.1.1.79, « La carte mystère » depuis la 0.1.1.80, le bâillement depuis la 0.1.1.81, la courte échelle depuis la 0.1.1.82, la pêche aux nuages depuis la 0.1.1.83 et le déménagement depuis la 0.1.1.84. Les autres restent à réaliser.
+Cinq secondes de calme séparent les scènes. À partir du pique-nique, les délais sont les pistes initiales à ajuster. « Alors ? » est jouable depuis la 0.1.1.78, « Coucou ! » depuis la 0.1.1.79, « La carte mystère » depuis la 0.1.1.80, le bâillement depuis la 0.1.1.81, la courte échelle depuis la 0.1.1.82, la pêche aux nuages depuis la 0.1.1.83, le déménagement depuis la 0.1.1.84 et le panneau depuis la 0.1.1.85. Les autres restent à réaliser.
 
 | Attente | Scène | Action |
 |---|---|---|
@@ -17,7 +17,7 @@ Cinq secondes de calme séparent les scènes. À partir du panneau, les délais 
 | 44 s | La courte échelle | Bulle grimpe sur Plume pour attraper une étoile. Effondrement général. |
 | 58 s | La pêche aux nuages | Bulle lance sa ligne et remonte une chaussette étoilée. Plume porte déjà sa jumelle et repart avec la paire. |
 | 1 min 12 s | Le déménagement | Plume déballe chaise longue, lunettes de soleil et parasol. Bulle attend son tour et découvre une chaise minuscule et un parasol de cocktail. |
-| 2 min | Le panneau | Bulle brandit « On est là ! » à l’envers. |
+| 1 min 27 s | Le panneau | Bulle brandit « On est là ! » à l’envers. Plume se retourne pour lire. Bulle comprend et redresse le panneau. |
 | 3 min | Le pique-nique | Une nappe, un déjeuner à deux et tout le temps du monde. |
 | 5 min | La nuit tombe | Une tente et un feu de camp pour la nuit. |
 | 10 min | La civilisation | Une cabane, une boîte aux lettres et un petit potager apparaissent. |
