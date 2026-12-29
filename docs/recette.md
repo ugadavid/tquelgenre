@@ -76,7 +76,7 @@ En partie réelle, déplacer la carte d’un côté à l’autre avant de répon
 
 ## Album et son
 
-Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.80#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
+Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.81#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
 
 
 1. Dans [Fêtes](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprise), essayer **Fiesta** puis **Surprise**. Vérifier les deux photos dans **Essais MBolo**. Le nombre de cases remplies dans **Mes parties** doit rester identique.
@@ -93,7 +93,7 @@ Les écrans **M. et Mme Erreur** dans [Personnaliser → Labo](https://ugadavid.
 
 ## Première rencontre
 
-Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.80#bienvenue). Vérifier la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
+Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.81#bienvenue). Vérifier la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
 
 
 Depuis la deuxième carte, toucher le logo, ouvrir MBolo, revenir à l’accueil puis reprendre. Vérifier la carte et le score.
@@ -104,8 +104,12 @@ Attendre cinq secondes sur l’île. Plume regarde le bouton, le joueur puis le 
 
 ## Pendant ton hésitation… · Coucou !
 
-À dix secondes, vérifier en portrait et paysage que la carte s’écarte, que Bulle salue sans bras en double et que Plume rejoint la main puis la baisse. Vérifier le retour au repos, le clic sur Jouer en plein geste et la désactivation avec les animations réduites.
+Vers 14 secondes, vérifier en portrait et paysage que la carte s’écarte, que Bulle salue sans bras en double et que Plume rejoint la main puis la baisse. Vérifier le retour au repos, le clic sur Jouer en plein geste et la désactivation avec les animations réduites.
 
 ## Pendant ton hésitation… · La carte mystère
 
-Après quinze secondes, Bulle regarde sur le côté puis par-dessus la carte. Vérifier que Plume masque l’œil les deux fois. Tester le retour au repos, Jouer et l’ouverture de l’aide en touchant la carte déplacée.
+Vers 24 secondes, Bulle regarde sur le côté puis par-dessus la carte. Vérifier que Plume masque l’œil les deux fois. Tester le retour au repos, Jouer et l’ouverture de l’aide en touchant la carte déplacée.
+
+## Pendant ton hésitation… · Le bâillement contagieux
+
+Laisser tourner la séquence complète. Mesurer cinq secondes de repos entre la fin de chaque scène et le début de la suivante. Vers 33 secondes, Plume bâille. Bulle serre les lèvres, tremble, transpire puis bâille plus grand. Vérifier le retour au repos, Jouer pendant la scène et l’arrêt en cas de réduction des animations.
