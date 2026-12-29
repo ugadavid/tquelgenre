@@ -42,7 +42,7 @@ Avec les mascottes animées, **Expression totale** et **En automatique**, ouvrir
 | Envoyer cinq fois du même côté | L’autre mascotte boude. Inspecter les bras croisés avec une tenue du jour et une tenue de fête. |
 | Passer de Complicité à [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) puis revenir | Neuf choix puis neuf surprises puis neuf duos. Le changement arrête la scène. |
 | Rejouer puis interrompre chaque surprise | Les spots et la boule accompagnent la danse, la coupe apparaît au chifoumi et l’ourson sur son oreiller suit la dormeuse. Rien ne reste sur le plateau ni sur les commandes. |
-| Rejouer Lecture deux fois | Au départ, deux livres à l’endroit. Après la panique, un seul livre à l’envers, les yeux continuent à lire. La lectrice change à la deuxième séance. Interrompre la scène retire les livres. |
+| Rejouer Lecture deux fois | Un seul livre à l’envers dès le départ. À 2,9 s il est encore inversé. À 3,45 s les deux livres sont à l’endroit. La lectrice change à la deuxième séance. Interrompre la scène retire les livres. |
 | Rejouer Maquillage deux fois | La rose passe son pinceau sur une seule paupière de la bleue. Au retour, le fard, les cils et la paillette restent sur ce seul œil pendant le clignement. Interrompre la scène efface le maquillage. |
 | Rejouer Goûter deux fois | Les deux gâteaux disparaissent en décalé. La crème entoure les deux bouches pendant leur échange de regards. Interrompre la scène retire aussi les gouttes. |
 | Rejouer Cartes deux fois | Chaque mascotte tient trois cartes. L’as de cœur quitte le jeu de la bleue et reste sur son front après la disparition des autres cartes, même à la deuxième lecture. Une interruption retire aussi l’as. |
