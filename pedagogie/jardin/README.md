@@ -101,3 +101,5 @@ La [022](022/README.md) détaille M02 et ses frontières avec les autres dimensi
 
 
 [022a · Vue générale des branches, tags et actions par lot](022a/README.md)
+
+[022b · Correction de l’ajout multiple](022b/README.md)
