@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-017 · [Importer une collection ZIP](php017/README.md)** · Aperçu, textes alternatifs, crédits et reprise.
+
 **TQG-PED-016 · [Galerie privée](php016/README.md)** · Propositions, crédits, sélection et stockage des illustrations.
 
 **TQG-PED-015 · [Où garder ma voix ?](php015/README.md)** · Choix de stockage et archivage local vérifié.
