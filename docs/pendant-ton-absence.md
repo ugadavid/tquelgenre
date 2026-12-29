@@ -13,7 +13,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
   **Légende retenue pour le futur album** · « Nous vérifiions le bon fonctionnement de l’appareil photo. »
 
-- [x] 05 · Cinéma. Elles suivent une fusée au clair de lune. L’écran et le seau disparaissent. Elles font les innocentes pendant que seize grains retombent et rebondissent.
+- [x] 05 · Cinéma. Elles suivent une fusée au clair de lune. L’une tient le seau dans sa patte et le renverse de surprise. L’écran et le seau disparaissent. Elles font les innocentes pendant que seize grains retombent et rebondissent.
 - [ ] 06 · Partie de cartes. Elles planquent leur jeu. Une carte reste collée au front de la bleue.
 - [ ] 07 · Goûter. Elles engloutissent le gâteau et oublient la crème autour de la bouche.
 - [ ] 08 · Maquillage. La rose range ses pinceaux. La bleue n’a qu’un œil maquillé.
@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.48, après au moins cinq secondes, le jeu tire au sort une des cinq premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.49, après au moins cinq secondes, le jeu tire au sort une des cinq premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 

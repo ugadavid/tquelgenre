@@ -45,5 +45,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 46 | [Selfie clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.46#surprises) · Quatrième surprise, avec flash à retardement et grille sur deux colonnes. |
 | 47 | [Selfie](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.47#surprises) · Flash et déclic pendant la pose. Légende consignée dans le carnet. |
 | 48 | [Cinéma clandestin](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.48#surprises) · Le popcorn retombe encore après la séance. |
+| 49 | [Cinéma](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.49#surprises) · Les mascottes tiennent le seau à tour de rôle. Les grains jaillissent du seau en mouvement. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

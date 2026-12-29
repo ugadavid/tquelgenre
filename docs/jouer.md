@@ -6,7 +6,7 @@
 
 La première carte affiche **éclair**. Glisse-la à droite. Tu viens de répondre « un éclair ». Le compteur vert monte à 1 et le mot suivant apparaît. Touche le résultat en bas de l’écran pour relire l’exemple avec son article.
 
-Si tu veux juste découvrir les gestes, [ouvre la carte d’essai MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.48#complices). Glisse-la à gauche pour simuler un **KO**, à droite pour un **OK**. Pour essayer depuis une partie en cours, utilise **Personnaliser le jeu → Tester le glissé avec MBolo**. **Retour au jeu** te rend ta carte et ton score. Les réglages que tu as choisis restent actifs.
+Si tu veux juste découvrir les gestes, [ouvre la carte d’essai MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.49#complices). Glisse-la à gauche pour simuler un **KO**, à droite pour un **OK**. Pour essayer depuis une partie en cours, utilise **Personnaliser le jeu → Tester le glissé avec MBolo**. **Retour au jeu** te rend ta carte et ton score. Les réglages que tu as choisis restent actifs.
 
 Les liens de ce guide ouvrent le Labo à un endroit précis. Si tu as déjà commencé une série, préfère les commandes du jeu pour la conserver.
 
@@ -47,11 +47,11 @@ La couleur des deux côtés se choisit dans **Couleurs**. Pour changer seulement
 
 ### Les deux complices
 
-[Ouvre les scènes de MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.48#complices) ou passe par **Duo → Complicité et surprises** dans l’essai. Laisse **En automatique** actif pour les déclencher en jouant. Tu peux aussi le couper et lancer les scènes à la main chez MBolo.
+[Ouvre les scènes de MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.49#complices) ou passe par **Duo → Complicité et surprises** dans l’essai. Laisse **En automatique** actif pour les déclencher en jouant. Tu peux aussi le couper et lancer les scènes à la main chez MBolo.
 
 - **La vitre** · Avec les scènes automatiques actives, tapote rapidement deux fois le nez de la même mascotte. Un seul appui valide le côté après un court délai. Essaie d’abord avec MBolo !
 - **Bouderie** · Envoie cinq cartes de suite du même côté. Surveille celle qui attend de l’autre côté.
-- **Le retour du joueur** · Change d’onglet au moins cinq secondes. Au retour, une scène est tirée au sort sans répéter la précédente. Pour choisir toi-même, ouvre [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.48#surprises) et touche **Cinéma**, **Selfie**, **Sieste**, **Discothèque** ou **Chifoumi**. Au cinéma, guette les derniers grains de popcorn après la disparition du seau. Pour le selfie, le flash et le déclic accompagnent la pose. Pour régler le déclic, ouvre **Sons → Autres sons → Déclencheur**. Repère l’ourson sur son oreiller, les spots autour de la boule à facettes et la coupe du chifoumi. **Complicité** rassemble les neuf autres scènes, dont le réveil habituel.
+- **Le retour du joueur** · Change d’onglet au moins cinq secondes. Au retour, une scène est tirée au sort sans répéter la précédente. Pour choisir toi-même, ouvre [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.49#surprises) et touche **Cinéma**, **Selfie**, **Sieste**, **Discothèque** ou **Chifoumi**. Au cinéma, la rose ou la bleue tient le seau. Rejoue la scène pour changer de côté et guette les derniers grains de popcorn après la disparition du seau. Pour le selfie, le flash et le déclic accompagnent la pose. Pour régler le déclic, ouvre **Sons → Autres sons → Déclencheur**. Repère l’ourson sur son oreiller, les spots autour de la boule à facettes et la coupe du chifoumi. **Complicité** rassemble les neuf autres scènes, dont le réveil habituel.
 - **Bascule** · Avec la rotation automatique du téléphone activée, passe en paysage puis reviens en portrait. Elles dérapent dans l’autre sens. Le bouton alterne les deux directions si l’écran reste fixe.
 
 Si **Complicité et surprises** est indisponible, regarde **Décor → Animées**, puis **Duo → Expression totale**. Le jeu respecte aussi la réduction des animations de l’appareil.
@@ -82,7 +82,7 @@ Le navigateur gère le téléchargement. Vérifie la présence du PNG dans tes t
 
 ## Version
 
-Ce guide décrit le **Labo alpha-0.1.1.48**. Pour vérifier ta version, ouvre **? → Version**. Si tu ne vois ni le **?** ni les deux curseurs, vérifie que tu es bien [dans le Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/). [La première maquette](https://ugadavid.github.io/tquelgenre/swipe/) conserve le jeu simple.
+Ce guide décrit le **Labo alpha-0.1.1.49**. Pour vérifier ta version, ouvre **? → Version**. Si tu ne vois ni le **?** ni les deux curseurs, vérifie que tu es bien [dans le Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/). [La première maquette](https://ugadavid.github.io/tquelgenre/swipe/) conserve le jeu simple.
 
 ## Outils
 
