@@ -98,3 +98,6 @@ Par défaut, accepter au moins une des valeurs choisies dans une dimension et sa
 ## Suite
 
 La [022](022/README.md) détaille M02 et ses frontières avec les autres dimensions. Les travaux suivants pourront préciser les comparaisons linguistiques, les collections, le modèle relationnel et l’interface du Jardin. Les libellés, les catégories fines et la présentation restent ouverts à l’expérimentation.
+
+
+[022a · Vue générale des branches, tags et actions par lot](022a/README.md)
