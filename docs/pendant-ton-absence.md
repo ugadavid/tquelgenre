@@ -20,7 +20,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 - [x] 09 · Lecture. L’une lit à l’envers sous le regard de sa complice et redresse son livre au dernier moment.
 - [x] 10 · Yoga. L’une reste coincée en poirier, tente deux fois de se redresser puis se libère juste avant la fin.
 - [x] 11 · Concert. Guitare électrique et batterie improvisée disparaissent. Une baguette tourne encore en l’air et rebondit sur la tête de la batteuse avec un petit POC.
-- [ ] 12 · Bulles de savon. Le flacon disparaît, les bulles poursuivent leur ascension.
+- [x] 12 · Bulles de savon. Le flacon disparaît, les bulles poursuivent leur ascension. La dernière éclate sur le nez de la complice.
 
 ## Bêtises
 
@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.57, après au moins cinq secondes, le jeu tire au sort une des onze premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.58, après au moins cinq secondes, le jeu tire au sort une des douze premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 
