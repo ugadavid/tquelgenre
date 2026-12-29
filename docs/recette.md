@@ -76,7 +76,7 @@ En partie réelle, déplacer la carte d’un côté à l’autre avant de répon
 
 ## Album et son
 
-Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.99#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
+Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.100#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
 
 
 1. Dans [Fêtes](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprise), essayer **Fiesta** puis **Surprise**. Vérifier les deux photos dans **Essais MBolo**. Le nombre de cases remplies dans **Mes parties** doit rester identique.
@@ -93,78 +93,82 @@ Les écrans **M. et Mme Erreur** dans [Personnaliser → Labo](https://ugadavid.
 
 ## Première rencontre
 
-Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.99#bienvenue). Vérifier la pancarte « ET MOI ?! », le prénom Miette, la réplique « Vous habitez chez moi. », la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
+Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.100#bienvenue). Vérifier la pancarte « ET MOI ?! », le prénom Miette, la réplique « Vous habitez chez moi. », la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
 
 
 Depuis la deuxième carte, toucher le logo, ouvrir MBolo, revenir à l’accueil puis reprendre. Vérifier la carte et le score.
 
+## Accueil aléatoire
+
+Exécuter `python tests/labo-accueil.py` avec Chromium et Playwright. Vérifier les 18 scènes sans doublons, les pauses croissantes et la mutation en dernier. Pour les contrôles visuels ci-dessous, sélectionner les scènes chez MBolo. Réserver les essais de lancement de partie et d’aide à l’accueil normal.
+
 ## Pendant ton hésitation… · Alors ?
 
-Attendre cinq secondes sur l’île. Plume regarde le bouton, le joueur puis le bouton, en portrait et en paysage. Tester un clic en pleine scène, une reprise, la fin naturelle et la réduction des animations. Quitter l’onglet doit interrompre le gag et le retour doit relancer le délai.
+Plume regarde le bouton, le joueur puis le bouton, en portrait et en paysage. Tester un clic en pleine scène, une reprise, la fin naturelle et la réduction des animations. Quitter l’onglet doit interrompre le gag et le retour doit relancer le délai.
 
 ## Pendant ton hésitation… · Coucou !
 
-Vers 14 secondes, vérifier en portrait et paysage que la carte s’écarte, que Bulle salue sans bras en double et que Plume rejoint la main puis la baisse. Vérifier le retour au repos, le clic sur Jouer en plein geste et la désactivation avec les animations réduites.
+Vérifier en portrait et paysage que la carte s’écarte, que Bulle salue sans bras en double et que Plume rejoint la main puis la baisse. Vérifier le retour au repos, le clic sur Jouer en plein geste et la désactivation avec les animations réduites.
 
 ## Pendant ton hésitation… · La carte mystère
 
-Vers 24 secondes, Bulle regarde sur le côté puis par-dessus la carte. Vérifier que Plume masque l’œil les deux fois. Tester le retour au repos, Jouer et l’ouverture de l’aide en touchant la carte déplacée.
+Bulle regarde sur le côté puis par-dessus la carte. Vérifier que Plume masque l’œil les deux fois. Tester le retour au repos, Jouer et l’ouverture de l’aide en touchant la carte déplacée.
 
 ## Pendant ton hésitation… · Le bâillement contagieux
 
-Laisser tourner la séquence complète. Mesurer cinq secondes de repos entre la fin de chaque scène et le début de la suivante. Vers 33 secondes, Plume bâille. Bulle serre les lèvres, tremble, transpire puis bâille plus grand. Vérifier le retour au repos, Jouer pendant la scène et l’arrêt en cas de réduction des animations.
+Plume bâille. Bulle serre les lèvres, tremble, transpire puis bâille plus grand. Vérifier le retour au repos, Jouer pendant la scène et l’arrêt en cas de réduction des animations.
 
 ## Pendant ton hésitation… · La courte échelle
 
-Après cinq secondes de repos suivant le bâillement, Bulle saute sur Plume et attrape l’étoile. Vérifier la perte d’équilibre, la chute des deux côtés, les yeux en spirale et l’étoile sur le front de Bulle. Tester Jouer, le retour au repos et la réduction des animations.
+Bulle saute sur Plume et attrape l’étoile. Vérifier la perte d’équilibre, la chute des deux côtés, les yeux en spirale et l’étoile sur le front de Bulle. Tester Jouer, le retour au repos et la réduction des animations.
 
 ## Pendant ton hésitation… · La pêche aux nuages
 
-Après cinq secondes de repos suivant la chute, Bulle lance sa ligne dans un nuage. Vérifier le mouvement du bouchon, la chaussette assortie à celle de Plume, le passage sur son visage et le saut final avec la paire. Tester Jouer, la réduction des animations et le retour au repos.
+Bulle lance sa ligne dans un nuage. Vérifier le mouvement du bouchon, la chaussette assortie à celle de Plume, le passage sur son visage et le saut final avec la paire. Tester Jouer, la réduction des animations et le retour au repos.
 
 ## Pendant ton hésitation… · Le déménagement
 
-Cinq secondes après la pêche, vérifier le déploiement de la chaise longue, du parasol et des lunettes de Plume. Bulle attend, saute et atterrit sur la chaise miniature. Vérifier le changement d’expression, le petit parasol sur la tête, le retour au repos, Jouer pendant la scène et la réduction des animations.
+Vérifier le déploiement de la chaise longue, du parasol et des lunettes de Plume. Bulle attend, saute et atterrit sur la chaise miniature. Vérifier le changement d’expression, le petit parasol sur la tête, le retour au repos, Jouer pendant la scène et la réduction des animations.
 
 ## Pendant ton hésitation… · On est là !
 
-Après cinq secondes de repos suivant le déménagement, vérifier que le panneau de Bulle est à l’envers. Plume finit les pieds en l’air. Bulle incline la tête, comprend et retourne le panneau avant que Plume se redresse. Vérifier la lisibilité finale, le retour au repos, Jouer et la réduction des animations.
+Vérifier que le panneau de Bulle est à l’envers. Plume finit les pieds en l’air. Bulle incline la tête, comprend et retourne le panneau avant que Plume se redresse. Vérifier la lisibilité finale, le retour au repos, Jouer et la réduction des animations.
 
 ## Pendant ton hésitation… · Le pique-nique
 
-Cinq secondes après le panneau, vérifier la nappe, le panier et la fraise. La fourmi se glisse sous le fruit, le soulève et salue avant de partir. Les deux mascottes ouvrent la bouche de surprise. Vérifier le retour au repos, Jouer et la réduction des animations.
+Vérifier la nappe, le panier et la fraise. La fourmi se glisse sous le fruit, le soulève et salue avant de partir. Les deux mascottes ouvrent la bouche de surprise. Vérifier le retour au repos, Jouer et la réduction des animations.
 
 ## Pendant ton hésitation… · La nuit tombe !
 
-Cinq secondes après le pique-nique, vérifier la transition vers le ciel étoilé, la lune, la tente et le feu. La fourmi revient avec la même fraise rouge, la fait griller et entre sous la tente. Vérifier le clignement des yeux, le retour au thème initial, Jouer et la réduction des animations.
+Vérifier la transition vers le ciel étoilé, la lune, la tente et le feu. La fourmi revient avec la même fraise rouge, la fait griller et entre sous la tente. Vérifier le clignement des yeux, le retour au thème initial, Jouer et la réduction des animations.
 
 ## Pendant ton hésitation… · La civilisation
 
-Cinq secondes après le retour du jour, vérifier la cabane, la boîte aux lettres, le potager et les trois fraises. La fourmi entre par la gauche avec une brouette vide. Les fruits y tombent un par un et repartent avec elle vers la droite. Vérifier la réaction des mascottes, le retour au repos, Jouer et la réduction des animations.
+Vérifier la cabane, la boîte aux lettres, le potager et les trois fraises. La fourmi entre par la gauche avec une brouette vide. Les fruits y tombent un par un et repartent avec elle vers la droite. Vérifier la réaction des mascottes, le retour au repos, Jouer et la réduction des animations.
 
 ## Pendant ton hésitation… · L’installation définitive
 
-Cinq secondes après le départ de la brouette, vérifier la pancarte de Bulle et le 2 initial. La fourmi doit recouvrir le 2 avec sa plaque 3. Vérifier les deux coups de marteau, la révérence, le cœur et le retour au repos. Tester Jouer pendant la scène et la réduction des animations.
+Vérifier la pancarte de Bulle et le 2 initial. La fourmi doit recouvrir le 2 avec sa plaque 3. Vérifier les deux coups de marteau, la révérence, le cœur et le retour au repos. Tester Jouer pendant la scène et la réduction des animations.
 
 ## Comptage des ouvertures et accueil
 
 Avec Playwright pour Python et Chromium installés, lancer `python tests/labo-passage.py` à la racine. Le navigateur intercepte toutes les requêtes. Le test compare l’accueil avec et sans intégration, contrôle les en-têtes, bloque une réponse et parcourt les écrans sans alimenter le compteur réel.
 
-Avec les animations actives, laisser le recensement se terminer. Après cinq secondes, vérifier les trois gestes de Plume, puis essayer Jouer pendant le dernier geste en portrait et en paysage.
+Vérifier les trois gestes de Plume, puis essayer Jouer pendant le dernier geste en portrait et en paysage.
 
-Cinq secondes après le dernier « LÀÀÀ ! », vérifier que Bulle touche trois fois le haut du bouton, que Plume la rattrape par le pied et que les deux retrouvent leur place. Refaire un essai en cliquant pendant le rebond. Le bouton doit répondre immédiatement.
+Vérifier que Bulle touche trois fois le haut du bouton, que Plume la rattrape par le pied et que les deux retrouvent leur place. Refaire un essai en cliquant pendant le rebond. Le bouton doit répondre immédiatement.
 
 Vérifier les compressions croissantes et la pause au troisième contact. Après le sauvetage, le bouton oscille encore quand Plume retient Bulle par la tête. Vérifier les trois sons après interaction, puis le silence en mode muet ou mouvements réduits. Interrompre la scène avant le premier impact et vérifier qu’aucun son ne suit.
 
-Cinq secondes après le trampoline, vérifier les trois poussées et la double culbute. En paysage, le bouton agrandi doit rester dans la fenêtre. Essayer Jouer pendant la chute et Reprendre pendant la poussée. En mouvements réduits, le duo reste au repos.
+Vérifier les trois poussées et la double culbute. En paysage, le bouton agrandi doit rester dans la fenêtre. Essayer Jouer pendant la chute et Reprendre pendant la poussée. En mouvements réduits, le duo reste au repos.
 
-Cinq secondes après la double culbute, vérifier les passages du chiffon jaune, le reflet, les lunettes et la trace bleue. Plume doit regarder Bulle par-dessus les verres avant de les retirer. Cliquer pendant la scène avec Jouer puis Reprendre. Vérifier la lisibilité des deux libellés et la disparition des accessoires.
+Vérifier les passages du chiffon jaune, le reflet, les lunettes et la trace bleue. Plume doit regarder Bulle par-dessus les verres avant de les retirer. Cliquer pendant la scène avec Jouer puis Reprendre. Vérifier la lisibilité des deux libellés et la disparition des accessoires.
 
-Cinq secondes après le nettoyage, vérifier que la flèche vise le bouton puis Bulle. Contrôler le salut, le « Merci ! », la révérence et le bras de Plume devant les yeux. En portrait et paysage, cliquer pendant le salut et vérifier que les accessoires disparaissent.
+Vérifier que la flèche vise le bouton puis Bulle. Contrôler le salut, le « Merci ! », la révérence et le bras de Plume devant les yeux. En portrait et paysage, cliquer pendant le salut et vérifier que les accessoires disparaissent.
 
-Cinq secondes après le salut, vérifier les deux apparitions de « Manger ». Entre les deux, Plume rétablit le texte de départ. Miette arrive avec la fraise. Vérifier le nom accessible Jouer ou Reprendre, cliquer pendant chaque sabotage et contrôler la disparition des accessoires.
+Vérifier les deux apparitions de « Manger ». Entre les deux, Plume rétablit le texte de départ. Miette arrive avec la fraise. Vérifier le nom accessible Jouer ou Reprendre, cliquer pendant chaque sabotage et contrôler la disparition des accessoires.
 
-Cinq secondes après le sabotage, vérifier les adieux, le départ de Bulle, le regard de Plume, le transport du doudou par Miette, le retour de Bulle et le câlin. Le tampon « Mutation suspendue » doit laisser le bouton libre. Tester Jouer pendant le câlin et Reprendre pendant le transport du doudou.
+Vérifier les adieux, le départ de Bulle, le regard de Plume, le transport du doudou par Miette, le retour de Bulle et le câlin. Le tampon « Mutation suspendue » doit laisser le bouton libre. Tester Jouer pendant le câlin et Reprendre pendant le transport du doudou.
 
 ## Pendant ton hésitation… chez MBolo
 

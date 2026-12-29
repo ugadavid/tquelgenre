@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.99#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.100#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -164,24 +164,28 @@ Dans le Labo, `trampoline()` mesure les positions de Plume, de Bulle et du bouto
 
 ## Un petit coup de pousse
 
-Après le trampoline, `pushTogether()` utilise la même face mobile de Jouer ou Reprendre. Le grossissement dépend de la marge la plus étroite autour du bouton. Les déplacements partent des positions mesurées à l’écran. La classe `pushing` et les animations enregistrées dans `poses` sont nettoyées par `resetIdle()`.
+`pushTogether()` utilise la même face mobile de Jouer ou Reprendre. Le grossissement dépend de la marge la plus étroite autour du bouton. Les déplacements partent des positions mesurées à l’écran. La classe `pushing` et les animations enregistrées dans `poses` sont nettoyées par `resetIdle()`.
 
 ## Ça va briller !
 
-Après la poussée, `polish()` mesure le bouton et anime le bras de Bulle et le chiffon ensemble. Les accessoires SVG sont décoratifs et ignorent les clics. L’empreinte est réduite pour Reprendre. La classe `shining` et les animations de `poses` sont retirées lors de l’interruption de la scène.
+`polish()` mesure le bouton et anime le bras de Bulle et le chiffon ensemble. Les accessoires SVG sont décoratifs et ignorent les clics. L’empreinte est réduite pour Reprendre. La classe `shining` et les animations de `poses` sont retirées lors de l’interruption de la scène.
 
 ## Suivez la flèche !
 
-Après le nettoyage, `spotlight()` calcule les deux cibles depuis les positions du bouton et de Bulle. Le point de transformation du SVG est sa pointe. Sur les écrans en paysage où le bouton est à droite, la flèche change d’orientation. Les deux bras réutilisent ceux de « Coucou ! ». Les accessoires décoratifs ignorent les clics. La classe `spotlight` et les animations de `poses` sont retirées par `resetIdle()`.
+`spotlight()` calcule les deux cibles depuis les positions du bouton et de Bulle. Le point de transformation du SVG est sa pointe. Sur les écrans en paysage où le bouton est à droite, la flèche change d’orientation. Les deux bras réutilisent ceux de « Coucou ! ». Les accessoires décoratifs ignorent les clics. La classe `spotlight` et les animations de `poses` sont retirées par `resetIdle()`.
 
 ## Une petite faute de frappe
 
-Après le salut, `typo()` masque visuellement le libellé par une animation d’opacité. Le texte accessible et le gestionnaire du bouton demeurent inchangés. Les éléments décoratifs ignorent les clics. L’autocollant et Miette réutilisent les dessins du pique-nique. La classe `typo` et les animations de `poses` sont retirées par `resetIdle()`.
+`typo()` masque visuellement le libellé par une animation d’opacité. Le texte accessible et le gestionnaire du bouton demeurent inchangés. Les éléments décoratifs ignorent les clics. L’autocollant et Miette réutilisent les dessins du pique-nique. La classe `typo` et les animations de `poses` sont retirées par `resetIdle()`.
 
 ## La demande de mutation
 
-Après les six bêtises, `transfer()` lance le final de seize secondes. Sa rareté vient de la durée d’attente sur l’accueil. Les positions du doudou et de Miette suivent les mêmes dix pas. Les accessoires sont décoratifs. `resetIdle()` annule les animations et retire la classe `transfer` lors d’une interruption.
+`transfer()` lance le final de seize secondes. Sa rareté vient de la durée d’attente sur l’accueil. Les positions du doudou et de Miette suivent les mêmes dix pas. Les accessoires sont décoratifs. `resetIdle()` annule les animations et retire la classe `transfer` lors d’une interruption.
 
 ## Relecture des scènes de l’île
 
 Le fragment `#hesitation` ouvre le catalogue dans l’essai Duo de MBolo. Dans `homeScreen`, le tableau `scenes` associe les titres aux fonctions de l’accueil. L’indice `replay` vaut −1 hors aperçu. En aperçu, `finishScene` ne programme aucune suite. `watch` annule les animations et sons précédents via `resetIdle`, puis joue la scène sélectionnée. L’essai reste ouvert sous les dialogues. Fermer l’aperçu restaure les commandes de l’accueil et replace le focus dans la liste. Le catalogue est soumis aux mêmes conditions d’animation que les autres scènes de Duo.
+
+## Ordre et pauses sur l’accueil
+
+Depuis la 0.1.1.100, `shuffleHome()` copie les fonctions du catalogue, écarte `transfer`, mélange les autres par Fisher-Yates puis ajoute le final. `scheduleHome()` attend 5 s au départ puis 5 à 22 s entre les scènes, à partir de leur fin. Le curseur avance au démarrage de chaque scène. Une interruption annule le geste et la minuterie. Au retour dans l’onglet, le délai reprend depuis le début pour la prochaine scène. Rouvrir l’accueil crée un nouveau tirage. Aucun enchaînement en relecture chez MBolo.
