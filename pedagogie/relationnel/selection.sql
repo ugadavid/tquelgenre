@@ -5,7 +5,8 @@ WITH candidats AS (
  JOIN ped_usage u ON u.id=c.usage JOIN ped_etape e ON e.id=u.etape
  JOIN learn_session s ON s.id=:session
  WHERE e.situation=:situation AND NOT EXISTS (
-   SELECT 1 FROM ped_carte n WHERE n.repere=c.repere AND n.revision>c.revision)
+   SELECT 1 FROM ped_diagnostic n WHERE n.repere=c.repere AND n.revision>c.revision
+     AND n.etat IN ('eligible','accord','exploration','retrait'))
 ), choix AS (
  SELECT c.*, CASE
  WHEN mode='integral' THEN 'integral'

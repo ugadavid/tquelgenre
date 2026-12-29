@@ -37,4 +37,6 @@ INSERT INTO learn_tentative VALUES
  (3,1,1,1,1,'2026-01-03T10:00:00Z','F','correct',0,1200,'integral'),
  (4,1,1,2,2,'2026-01-03T10:02:00Z','ça coûte cher','inobservable',0,NULL,'integral');
 INSERT INTO learn_exposition VALUES (1,2,'apres'),(2,4,'avant');
+INSERT INTO lex_emploi VALUES (1,1,1),(2,1,2),(3,3,3);
+INSERT INTO ped_relecture SELECT id,'binaire','Sens précisé dans la consigne de démonstration' FROM ped_carte;
 COMMIT;

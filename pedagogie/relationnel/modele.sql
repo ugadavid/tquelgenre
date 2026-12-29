@@ -1,4 +1,4 @@
--- TQG-PED-003 | Prototype SQLite, base vide, clés étrangères actives par connexion.
+-- TQG-PED-004 | Prototype SQLite, base vide, clés étrangères actives par connexion.
 PRAGMA foreign_keys = ON;
 BEGIN;
 
@@ -98,9 +98,47 @@ CREATE TABLE ped_reponse(
  FOREIGN KEY(carte,sens) REFERENCES ped_carte(id,sens),
  FOREIGN KEY(genre_id,sens) REFERENCES lex_genre(id,sens)
 ) WITHOUT ROWID;
+-- La forme porte le nombre. Seuls les emplois documentés sont candidats.
+CREATE TABLE lex_emploi(
+ sens INTEGER NOT NULL, forme INTEGER NOT NULL REFERENCES lex_forme,
+ genre_id INTEGER NOT NULL, PRIMARY KEY(sens,forme,genre_id),
+ FOREIGN KEY(genre_id,sens) REFERENCES lex_genre(id,sens)
+) WITHOUT ROWID;
+CREATE TRIGGER emploi_coherent BEFORE INSERT ON lex_emploi
+WHEN (SELECT lexeme FROM lex_forme WHERE id=NEW.forme) <>
+     (SELECT lexeme FROM lex_sens WHERE id=NEW.sens)
+BEGIN SELECT RAISE(ABORT,'emploi incompatible'); END;
+CREATE TRIGGER emploi_edition BEFORE UPDATE ON lex_emploi
+BEGIN SELECT RAISE(ABORT,'supprimer puis recréer cet emploi'); END;
+CREATE TABLE ped_relecture(
+ carte INTEGER PRIMARY KEY REFERENCES ped_carte,
+ destination TEXT NOT NULL CHECK(destination IN ('binaire','accord','exploration','retrait')),
+ motif TEXT NOT NULL CHECK(length(trim(motif))>0)
+);
+-- Diagnostic accessible pour chaque édition, même sans réponse saisie.
+CREATE VIEW ped_diagnostic AS
+SELECT c.id AS carte, c.repere,c.revision,
+ CASE
+ WHEN v.carte IS NULL THEN 'brouillon'
+ WHEN v.destination<>'binaire' THEN v.destination
+ WHEN NOT EXISTS (SELECT 1 FROM lex_emploi e WHERE e.sens=c.sens AND e.forme=c.forme)
+ THEN 'emploi_absent'
+ WHEN EXISTS (SELECT 1 FROM ped_reponse r WHERE r.carte=c.id AND NOT EXISTS
+   (SELECT 1 FROM lex_emploi e WHERE e.sens=c.sens AND e.forme=c.forme AND e.genre_id=r.genre_id))
+ THEN 'reponse_incompatible'
+ WHEN EXISTS (SELECT 1 FROM lex_emploi e WHERE e.sens=c.sens AND e.forme=c.forme AND NOT EXISTS
+   (SELECT 1 FROM ped_reponse r WHERE r.carte=c.id AND r.genre_id=e.genre_id))
+ THEN 'corrige_incomplet'
+ WHEN (SELECT count(DISTINCT g.genre) FROM lex_emploi e JOIN lex_genre g ON g.id=e.genre_id
+       WHERE e.sens=c.sens AND e.forme=c.forme AND g.genre IN ('F','M'))<>1
+ OR EXISTS (SELECT 1 FROM lex_emploi e JOIN lex_genre g ON g.id=e.genre_id
+       WHERE e.sens=c.sens AND e.forme=c.forme AND g.genre NOT IN ('F','M'))
+ THEN 'non_binaire'
+ ELSE 'eligible' END AS etat
+FROM ped_carte c LEFT JOIN ped_relecture v ON v.carte=c.id;
 CREATE VIEW ped_binaire AS
  SELECT r.carte, min(g.genre) AS attendu FROM ped_reponse r JOIN lex_genre g ON g.id=r.genre_id
- GROUP BY r.carte HAVING count(DISTINCT g.genre)=1 AND min(g.genre) IN ('F','M');
+ JOIN ped_diagnostic d ON d.carte=r.carte WHERE d.etat='eligible' GROUP BY r.carte;
 
 CREATE TABLE learn_personne(id INTEGER PRIMARY KEY);
 CREATE TABLE learn_langue(

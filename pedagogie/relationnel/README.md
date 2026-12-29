@@ -1,4 +1,6 @@
-# TQG-PED-003 · Une facture, plusieurs situations
+# Modèle relationnel · PED-003 et PED-004
+
+[Douze cas limites et diagnostic des cartes](limites.md) · Lancer aussi `python3 pedagogie/relationnel/limites.py` depuis la racine pour les 38 contrôles complémentaires.
 
 [Accueil pédagogique](../README.md) · [Modèle conceptuel](../modelisation.md) · [Carte 09A du plombier](../situations/13-06/cartes.md#c09)
 
@@ -10,7 +12,7 @@ Depuis la racine du dépôt avec Python 3.10+ et SQLite 3.25+ disposant des fonc
 
 | Fichier | Rôle |
 | --- | --- |
-| [modele.sql](modele.sql) | 30 tables, intégrité, index, vues et déclencheurs |
+| [modele.sql](modele.sql) | 32 tables, intégrité, index, vues et déclencheurs |
 | [facture.sql](facture.sql) | Données fictives, dont la carte 13.06-09A et deux autres usages commerciaux |
 | [selection.sql](selection.sql) | Cartes binaires selon la session, la situation, la compétence et le quota |
 | [ressource.sql](ressource.sql) | Choix d’un texte compatible et validé |
@@ -60,7 +62,7 @@ erDiagram
 
 La paire action + sens ne suffit pas. Dans le jeu d’essai, « demander un document » avec le même sens de *facture* reçoit la priorité 1 chez le dentiste et 3 à la réservation de l’hôtel. L’étape enregistre seulement les combinaisons effectivement rédigées. Un univers supplémentaire ne duplique ni étape ni usage. Convention d’essai : 1 indispensable, 2 utile, 3 complémentaire, 4 facultatif. La spécialisation relève d’un autre axe.
 
-Les clés étrangères composites empêchent de rattacher le sens artistique à l’usage commercial ou de lui attribuer le genre d’un autre sens. Le déclencheur contrôle la forme. Une carte sans usage est possible pour une révision lexicale libre. La vue binaire ne retient que les cartes avec exactement un genre distinct accepté parmi F et M. La rédaction doit vérifier les conditions d’emploi et l’exhaustivité des réponses. Le SQL ne peut pas deviner une variante oubliée.
+Les clés étrangères composites empêchent de rattacher le sens artistique à l’usage commercial ou de lui attribuer le genre d’un autre sens. Le déclencheur contrôle la forme. Une carte sans usage est possible pour une révision lexicale libre. Les tables lex_emploi et ped_relecture relient les formes aux genres admis et orientent chaque édition vers sa tâche. Après comparaison du corrigé aux emplois déclarés, la vue binaire ne retient que les cartes avec exactement un genre distinct accepté parmi F et M. La rédaction doit vérifier les conditions d’emploi et l’exhaustivité des réponses. Le SQL ne peut pas deviner une variante oubliée.
 
 ## Réutiliser les ressources sans fabriquer toutes les combinaisons
 
@@ -116,7 +118,7 @@ ORDER BY instant_utc, id;
 ## Frontières de cette première version
 
 - Les scripts d’essai utilisent seulement des données synthétiques. Les historiques réels resteraient hors du dépôt. Rien n’est collecté par le jeu.
-- Le numéro d’édition protège la consigne contre une mise à jour directe. Les liens de réponses, formes, genres, usages et contenus ne sont pas tous immuables. Avant exploitation, prévoir une publication atomique, figer les dépendances historiques et garantir un seul contenu par version. Une édition incomplète plus récente peut masquer la précédente.
+- Le numéro d’édition protège la consigne contre une mise à jour directe. Les liens de réponses, formes, genres, usages et contenus ne sont pas tous immuables. Avant exploitation, prévoir une publication atomique, figer les dépendances historiques et garantir un seul contenu par version. La sélection ignore désormais les brouillons plus récents et respecte les retraits explicites.
 - La sélection démontre le glissé binaire. Les observations de production sont conservées séparément. La réussite est fournie par l’activité. Aucun moteur de notation automatique de la parole.
 - La durée, les intervalles, l’effet des expositions antérieures, les seuils de maîtrise et les préférences persistantes restent à étudier. Une vérification sur un autre contexte du même sens diffère du transfert d’une régularité vers un nom inédit.
-- Ce jeu d’essai ne migre pas les 72 cartes. Avant de généraliser, comparer *pièce* (composant, lieu, document), *livre* et les variantes de genre en usage réel.
+- Ce jeu d’essai ne migre pas les 72 cartes. Les cas linguistiques sont éprouvés avec des données de test isolées.

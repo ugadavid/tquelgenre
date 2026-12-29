@@ -27,3 +27,7 @@ Pour toute révision, dater le changement, expliquer le problème observé et la
 ## 29 décembre 2026 · TQG-PED-003
 
 **C + D retenus.** La personne choisit entre découverte stricte, situation intégrale et parcours mixte avec des vérifications ponctuelles dans un autre contexte. Le quota et la règle de déclenchement sont expérimentaux. SQLite sert uniquement au banc d’essai. [Modèle relationnel et recette](relationnel/README.md).
+
+## 29 décembre 2026 · TQG-PED-004
+
+[Épreuve des douze cas](relationnel/limites.md). Pour la recette, comparer le corrigé à tous les emplois documentés du sens sous la forme affichée et exiger une destination relue. Séparer la connaissance du genre des indices visibles en production. Une révision incomplète conserve la précédente en sélection, un retrait explicite la bloque. L’import de 13.06 reste hors de cette étape.

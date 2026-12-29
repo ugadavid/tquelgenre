@@ -5,6 +5,10 @@ Document de travail · 29 décembre 2026 · Première proposition de David et GP
 **De quels mots ai-je besoin pour vivre ma vie en français ?** Une personne attend un plombier. Elle connaît déjà le mot *fuite*, hésite entre *un* et *une* et veut pouvoir expliquer d’où vient l’eau. Elle doit pouvoir entrer par cette situation, retrouver les mots utiles et s’entraîner au genre sans suivre au préalable un parcours imposé.
 
 Ce document décrit la conception pédagogique. Le [guide du Labo](../docs/jouer.md) décrit les fonctions disponibles dans le jeu.
+## TQG-PED-004 · [Douze cas limites avant import](relationnel/limites.md)
+
+Quand un glissé serait injuste, garder la carte pour l’exploration ou les accords. Le diagnostic distingue aussi les brouillons et les corrigés incomplets.
+
 ## TQG-PED-003 · [Une facture, plusieurs situations](relationnel/README.md)
 
 Premier modèle relationnel exécutable. Choix du parcours, transfert entre contextes et ressources partagées. Prototype indépendant du Labo.
