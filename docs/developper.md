@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.95#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.96#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -169,3 +169,7 @@ Après le trampoline, `pushTogether()` utilise la même face mobile de Jouer ou 
 ## Ça va briller !
 
 Après la poussée, `polish()` mesure le bouton et anime le bras de Bulle et le chiffon ensemble. Les accessoires SVG sont décoratifs et ignorent les clics. L’empreinte est réduite pour Reprendre. La classe `shining` et les animations de `poses` sont retirées lors de l’interruption de la scène.
+
+## Suivez la flèche !
+
+Après le nettoyage, `spotlight()` calcule les deux cibles depuis les positions du bouton et de Bulle. Le point de transformation du SVG est sa pointe. Sur les écrans en paysage où le bouton est à droite, la flèche change d’orientation. Les deux bras réutilisent ceux de « Coucou ! ». Les accessoires décoratifs ignorent les clics. La classe `spotlight` et les animations de `poses` sont retirées par `resetIdle()`.

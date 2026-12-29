@@ -92,5 +92,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 93 | [Le trampoline à ressorts](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.93#accueil) · Trois ressorts et une quatrième tentative vite interrompue. |
 | 94 | [Un petit coup de pousse](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.94#accueil) · Plume et Bulle poussent ensemble et basculent sur l’île. |
 | 95 | [Ça va briller !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.95#accueil) · Un chiffon, des lunettes de soleil et une empreinte de trop. |
+| 96 | [Suivez la flèche !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.96#accueil) · Bulle salue son public sous le regard embarrassé de Plume. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
