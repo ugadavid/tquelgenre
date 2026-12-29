@@ -92,4 +92,4 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 ## Retour du joueur
 
-Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La scène dure 2,05 s et se termine au premier geste.
+Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. Le premier retour tire au sort `caught` ou `disco`, puis `lastReturn` les alterne indépendamment des aperçus. La danse dure 2,58 s, le chifoumi 2,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.

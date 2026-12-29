@@ -39,5 +39,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 40 | [Entraînement dans Présentation](https://github.com/ugadavid/tquelgenre/commit/b9b71599343cdac97334692c7ba5d8f1d7524ae6) avec la carte « lune », les deux côtés tactiles et les flèches du clavier. MBolo conserve ses résultats simulés. |
 | 41 | Dans [l’entraînement](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide), « lune » et « soleil » alternent après chaque réponse. Annuler le geste garde le même mot. |
 | 42 | Le retour du joueur surprend les mascottes après cinq secondes d’absence. [Rejouer chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices). |
+| 43 | Discothèque et chifoumi alternent au retour. Deux boutons chez MBolo. [Carnet des 26 scènes et projet d’album](pendant-ton-absence.md). |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

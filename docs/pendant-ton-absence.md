@@ -1,0 +1,74 @@
+[Accueil](../README.md) · [Jouer](jouer.md) · [Essayer chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices)
+
+# Pendant ton absence…
+
+Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour et sur demande chez MBolo. L’album reste à réaliser.
+
+## Prises sur le fait
+
+- [x] 01 · Chifoumi. Deux signes levés. L’une te voit avant l’autre, les signes disparaissent et les regards se croisent.
+- [x] 02 · Discothèque. Elles dansent les yeux fermés. L’une sursaute, l’autre continue à remuer les fesses malgré elle. Sa complice la regarde de travers.
+- [ ] 03 · Sieste. L’une dort profondément. Un petit coup de coude de sa voisine la réveille.
+- [ ] 04 · Selfie. Joue contre joue, langues tirées. Le téléphone passe derrière le dos.
+- [ ] 05 · Cinéma. Elles cachent le petit écran. Du popcorn retombe encore.
+- [ ] 06 · Partie de cartes. Elles planquent leur jeu. Une carte reste collée au front de la bleue.
+- [ ] 07 · Goûter. Elles engloutissent le gâteau et oublient la crème autour de la bouche.
+- [ ] 08 · Maquillage. La rose range ses pinceaux. La bleue n’a qu’un œil maquillé.
+- [ ] 09 · Lecture. Dans la précipitation, l’une reprend son livre à l’envers.
+- [ ] 10 · Yoga. Fin de la méditation. L’une reste coincée dans une posture improbable.
+- [ ] 11 · Concert. Guitare électrique et batterie improvisée disparaissent. Une baguette tourne encore en l’air.
+- [ ] 12 · Bulles de savon. Le flacon disparaît, les bulles poursuivent leur ascension.
+
+## Bêtises
+
+- [ ] 13 · Échange de places. Rose à droite, bleue à gauche. Elles te regardent, se regardent, vérifient leur place, foncent, se percutent au milieu puis rentrent chez elles.
+- [ ] 14 · Sabotage. La bleue pousse la frontière pour agrandir son territoire. La rose l’aide avant de comprendre.
+- [ ] 15 · Dessin interdit. Elles effacent lunettes et moustache sur l’illustration. Un bout de moustache résiste.
+- [ ] 16 · Espionnage. Elles soulèvent ensemble le coin de la carte pour lire la réponse, le lâchent et sifflotent en regardant le plafond.
+- [ ] 17 · Dispute. Nez contre nez, grands gestes silencieux. À ton arrivée, accolade et sourires hypocrites.
+- [ ] 18 · Portrait du joueur. Sur un chevalet, une caricature ridicule. Elles retournent la toile et révèlent un cœur.
+- [ ] 19 · Tentative d’évasion. La bleue fait la courte échelle. La rose, déjà à moitié sortie par le haut, lui retombe dessus. Elles se redressent comme si de rien n’était.
+- [ ] 20 · Remplacement. Deux doublures en carton immobiles. Un œil dépasse, puis deux. Les vraies surgissent, éjectent les cartons et reprennent le travail.
+
+## Tendresse
+
+- [ ] 21 · Confidence. Un secret chuchoté à l’oreille. Fou rire en te voyant.
+- [ ] 22 · Câlin. Appuyées l’une contre l’autre, elles se séparent timidement.
+- [ ] 23 · Cadeau. Une fleur offerte, un rougissement, puis la fleur cachée derrière le dos.
+- [ ] 24 · Consolation. L’une est triste, sa complice la réconforte doucement. Laisser le geste aller à son terme.
+- [ ] 25 · Attente. Assises, joues dans les mains, elles guettent le joueur et bondissent de joie.
+- [ ] 26 · Tu nous as manqué. Après une très longue absence, elles courent à la vitre, visage et petites mains plaqués contre elle.
+
+## Choisir une scène
+
+En 0.1.1.43, le premier retour après au moins cinq secondes tire au sort 01 ou 02. Les suivants alternent dans la page. Les essais manuels ne changent pas cet ordre.
+
+À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
+
+| Absence | Activités privilégiées |
+| --- | --- |
+| 5 à 15 secondes | Grimaces, chifoumi, confidence, espionnage |
+| 15 secondes à 1 minute | Danse, selfie, dispute, échange de places |
+| 1 à 5 minutes | Goûter, lecture, maquillage, yoga |
+| 5 à 30 minutes | Cinéma, concert, sieste, sabotage |
+| 30 minutes à 2 heures | Évasion, remplacement, activités exceptionnelles |
+| Plusieurs heures | Sommeil profond, attente, retrouvailles |
+| Plusieurs jours | Retrouvailles particulièrement émouvantes |
+
+Prévoir la réouverture après fermeture pour les longues absences. Aujourd’hui il faut conserver la page ouverte.
+
+## Chez MBolo
+
+Chaque scène doit pouvoir se rejouer individuellement, immédiatement, même si les scènes automatiques sont coupées. Prévoir un sélecteur dédié quand la grille deviendra trop grande. Préserver la carte, le score, les secrets et la reprise au premier geste. Respecter les réglages de mouvement.
+
+## Collection secrète « Pendant ton absence… »
+
+À réaliser. Capturer le tableau juste avant que les mascottes ne remarquent le joueur. Donner à chaque souvenir une légende qui trahit leur mauvaise foi. Pistes à conserver intégralement.
+
+- « Nous étions en réunion. »
+- « Ce gâteau était déjà là. »
+- « Nous vérifiions les issues de secours. »
+- « C’est elle qui a commencé. »
+- « Toute ressemblance avec le joueur serait purement fortuite. »
+
+À décider avant la première photo, les conditions de déblocage, le traitement des doublons et la place des essais de MBolo dans la collection.

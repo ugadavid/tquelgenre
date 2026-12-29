@@ -24,6 +24,8 @@ Le Labo et le prototype se jouent sans compte, sur téléphone ou ordinateur. Le
 
 ## Faire un tour en coulisses
 
+[Pour découvrir les 26 scènes imaginées et le projet d’album, ouvrir le carnet « Pendant ton absence… »](docs/pendant-ton-absence.md)
+
 - [Jouer et personnaliser](docs/jouer.md) · Gestes, clavier, MBolo, mascottes et photos, sans dévoiler les secrets.
 - [Se repérer dans le code](docs/developper.md) · Démarrage local, chemin d’une réponse, données et ressources.
 - [Vérifier une modification](docs/recette.md) · Parcours courts sur téléphone et ordinateur, avec les résultats attendus.
