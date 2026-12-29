@@ -1,6 +1,6 @@
 # Pris sur le fait !
 
-[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.113#hesitation)
+[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.114#hesitation)
 
 « Oups ! Il nous a vus ! » Le clic du joueur fait partie de la scène. Garder la position et les accessoires de l’instant où il intervient. Plusieurs réactions peuvent correspondre à la même bêtise.
 
@@ -9,7 +9,7 @@
 - Un seul appui sur Jouer ou Reprendre suffit. La réaction dure entre 0,5 et 1,2 seconde. Hors bêtise, la partie démarre immédiatement.
 - Respecter le silence, les volumes et les mouvements réduits. Interrompre les effets et les sons de la scène surprise.
 - Chez MBolo, proposer « Pris sur le fait ! » pendant la scène pour choisir le moment du clic. Rejouer doit permettre d’essayer un autre moment, sans score ni effet sur la série.
-- Les lignes suivantes constituent le carnet de création. Les scènes 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16 et 18 sont jouables.
+- Les lignes suivantes constituent le carnet de création. Les scènes 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 et 18 sont jouables.
 
 ## Les 19 réactions
 
@@ -29,7 +29,7 @@
 | 12 | L’installation définitive | Miette désigne le joueur et retourne la pancarte. « Et toi ! » puis « Population : 4 ». Petite révérence sous un cœur. |
 | 13 | Par ici ! | Plume ne peut plus rétracter son bras. Bulle fait deux tours de moulinet pour l’enrouler. Le bras se rétracte d’un coup et les deux complices reculent. |
 | 14 | Le trampoline | Le bouton disparaît. Bulle regarde ses pieds dans le vide, puis le joueur, et tombe. |
-| 15 | Un petit coup de pousse | Le bouton leur échappe. Plume et Bulle basculent en arrière. |
+| 15 | Un petit coup de pousse | Le bouton leur échappe. Plume et Bulle basculent en arrière. Des étoiles dansent au-dessus des pieds. Bulle rebondit une dernière fois. |
 | 16 | Ça va briller ! | Bulle cache le chiffon. Plume garde ses lunettes de soleil. |
 | 17 | Suivez la flèche ! | La flèche pivote vers le joueur. Plume applaudit enfin. |
 | 18 | Une petite faute de frappe | Miette arrache l’autocollant et s’enfuit. Il reste collé à ses fesses. |
