@@ -6,6 +6,8 @@
 
 **TQG-PED-023 · [Le Jardin dans les Coulisses](php023/README.md)** · Classement transversal, migration et API MySQL.
 
+**TQG-PED-024 · [Jardin multidimensionnel](php024/README.md)** · [Nature des choses](php024/ONTOLOGIE.md) et croisements avec Domaine.
+
 **TQG-PED-020 · [Coulisses par situation](php020/README.md)** · Les sept espaces et le jeu utilisent la situation active.
 
 **TQG-PED-019 · [Import intelligent et garage](php019/README.md)** · Création des fiches et jeu privé 17.09.
