@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-012a · [Aide des Coulisses](php012a/README.md)** · Guide en quatre rubriques, raccourci F1 et exercice de relecture sans écriture.
+
 **TQG-PED-012 · [Écritures des Coulisses](php012/README.md)** · Installation sur 011, relecture, révisions et journal personnel sous MySQL.
 
 **TQG-PED-011 · [Les Coulisses sur MySQL](php011/README.md)** · Mise à jour additive de 010 en lecture seule. Sept espaces et essais temporaires.
