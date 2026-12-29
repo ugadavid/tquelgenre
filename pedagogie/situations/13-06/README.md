@@ -1,5 +1,7 @@
 # 13.06 · Appeler un plombier pour une fuite
 
+**TQG-PED-005** · [Relecture des 72 cartes](../../relationnel/plombier.md) · [Base SQLite 13.06](../../relationnel/plombier.sqlite). Les six cartes hors score restent consultables. Aucun changement dans le Labo.
+
 [Atlas](../../atlas.md#u13) · [Méthode](../../README.md) · TQG-PED-002 · Spécimen à essayer
 
 > « J’attends le plombier. Je sais dire que ça coule. Comment lui expliquer où, comprendre ce qu’il propose et vérifier ce que je vais payer ? »

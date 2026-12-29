@@ -1,5 +1,7 @@
 # Modèle relationnel · PED-003 et PED-004
 
+**TQG-PED-005** · [Relecture des 72 cartes](plombier.md) · [Base SQLite 13.06](plombier.sqlite). Les six cartes hors score restent consultables. Aucun changement dans le Labo.
+
 [Douze cas limites et diagnostic des cartes](limites.md) · Lancer aussi `python3 pedagogie/relationnel/limites.py` depuis la racine pour les 38 contrôles complémentaires.
 
 [Accueil pédagogique](../README.md) · [Modèle conceptuel](../modelisation.md) · [Carte 09A du plombier](../situations/13-06/cartes.md#c09)
@@ -121,4 +123,4 @@ ORDER BY instant_utc, id;
 - Le numéro d’édition protège la consigne contre une mise à jour directe. Les liens de réponses, formes, genres, usages et contenus ne sont pas tous immuables. Avant exploitation, prévoir une publication atomique, figer les dépendances historiques et garantir un seul contenu par version. La sélection ignore désormais les brouillons plus récents et respecte les retraits explicites.
 - La sélection démontre le glissé binaire. Les observations de production sont conservées séparément. La réussite est fournie par l’activité. Aucun moteur de notation automatique de la parole.
 - La durée, les intervalles, l’effet des expositions antérieures, les seuils de maîtrise et les préférences persistantes restent à étudier. Une vérification sur un autre contexte du même sens diffère du transfert d’une régularité vers un nom inédit.
-- Ce jeu d’essai ne migre pas les 72 cartes. Les cas linguistiques sont éprouvés avec des données de test isolées.
+- La démonstration facture.sql reste séparée du peuplement des 72 cartes. Les cas linguistiques sont éprouvés avec des données de test isolées.

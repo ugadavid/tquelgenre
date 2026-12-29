@@ -31,3 +31,7 @@ Pour toute révision, dater le changement, expliquer le problème observé et la
 ## 29 décembre 2026 · TQG-PED-004
 
 [Épreuve des douze cas](relationnel/limites.md). Pour la recette, comparer le corrigé à tous les emplois documentés du sens sous la forme affichée et exiger une destination relue. Séparer la connaissance du genre des indices visibles en production. Une révision incomplète conserve la précédente en sélection, un retrait explicite la bloque. L’import de 13.06 reste hors de cette étape.
+
+## 29 décembre 2026 · TQG-PED-005
+
+[Premier peuplement de 13.06](relationnel/plombier.md). Les textes et les recommandations sont conservés séparément. Six cartes hors glissé, 37 révisions proposées sans blocage. L’ordre de lecture est trop prévisible pour une mesure autonome. Ces orientations restent à confronter à l’usage. La base SQLite est un instantané indépendant de la démonstration PED-003 et du Labo.

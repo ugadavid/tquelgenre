@@ -1,5 +1,7 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+**TQG-PED-005** · [Relecture des 72 cartes](relationnel/plombier.md) · [Base SQLite 13.06](relationnel/plombier.sqlite). Les six cartes hors score restent consultables. Aucun changement dans le Labo.
+
 Document de travail · 29 décembre 2026 · Première proposition de David et GPTouille
 
 **De quels mots ai-je besoin pour vivre ma vie en français ?** Une personne attend un plombier. Elle connaît déjà le mot *fuite*, hésite entre *un* et *une* et veut pouvoir expliquer d’où vient l’eau. Elle doit pouvoir entrer par cette situation, retrouver les mots utiles et s’entraîner au genre sans suivre au préalable un parcours imposé.
