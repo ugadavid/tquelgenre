@@ -35,7 +35,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Tendresse
 
-- [ ] 21 · Confidence. Un secret chuchoté à l’oreille. Fou rire en te voyant.
+- [x] 21 · Confidence. Un secret chuchoté à l’oreille. Fou rire en te voyant.
 - [ ] 22 · Câlin. Appuyées l’une contre l’autre, elles se séparent timidement.
 - [ ] 23 · Cadeau. Une fleur offerte, un rougissement, puis la fleur cachée derrière le dos.
 - [ ] 24 · Consolation. L’une est triste, sa complice la réconforte doucement. Laisser le geste aller à son terme.
@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.68, après au moins cinq secondes, le jeu tire au sort une des vingt premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.69, après au moins cinq secondes, le jeu tire au sort une des vingt et une premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 
