@@ -32,6 +32,7 @@ with sync_playwright() as pw:
         assert abs(ant["y"]-tag["y"])<ant["height"]
         p.wait_for_selector('#home[data-caught]',state='detached')
         assert p.is_visible('#again99')
+        assert not p.locator('#trail107').count()
     p.click('#back99')
     # Forcer uniquement le choix et la pause initiale dans la copie en mémoire.
     html = Path(__file__).resolve().parents[1].joinpath('swipe/labo/index.html').read_text()
@@ -42,16 +43,32 @@ with sync_playwright() as pw:
     seek(8950)
     p.dblclick('#hPlay')
     assert p.is_visible('#label97'),errors
+    assert not p.locator('#trail107').count()
     p.click('#wSkip')
+    p.wait_for_selector('#trail107')
     p.wait_for_timeout(500)
-    p.keyboard.press('ArrowRight')
+    def crossing(t):
+        p.evaluate("""t=>document.querySelector('#trail107').getAnimations({subtree:true})
+            .forEach(a=>{a.pause();a.currentTime=t})""",t)
+        rear=p.locator('#trail107 ellipse').bounding_box()
+        tag=p.locator('#trail107 rect').bounding_box()
+        assert rear['x'] < tag['x']+tag['width'] < rear['x']+rear['width']
+        assert tag['y'] < rear['y']+rear['height']/2 < tag['y']+tag['height']
+        return rear['x']
+    assert p.locator('#trail107 text').text_content()=='Manger'
+    assert p.locator('#trail107').evaluate("e=>getComputedStyle(e).pointerEvents")=='none'
+    assert crossing(1400)<crossing(2400)>crossing(2700)<crossing(3200)<crossing(4000)
+    p.keyboard.press("ArrowRight")
     p.wait_for_timeout(1400)
     p.click('#homeLogo')
+    assert not p.locator('#trail107').count()
     assert '2 sur 16' in p.inner_text('#hSub')
     p.wait_for_selector('#home.typo')
     seek(7100)
     p.press('#hPlay','Enter')
     p.wait_for_selector('#label97',timeout=880)
+    p.wait_for_selector('#trail107')
+    p.wait_for_selector('#trail107',state='detached',timeout=6500)
     p.click('#homeLogo')
     assert '2 sur 16' in p.inner_text('#hSub')
     assert not errors and len(hits)==2,(errors,hits)

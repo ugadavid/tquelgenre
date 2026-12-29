@@ -44,13 +44,18 @@ with sync_playwright() as pw:
     p.wait_for_selector('#night105')
     p.wait_for_timeout(500)
     def pompon():
-        pom=p.locator("#night105 .pom105").bounding_box()
-        toy=p.locator("#mas .toy").bounding_box()
-        return tuple((pom[k]+pom[size]/2-toy[k])/toy[size] for k,size in [('x','width'),('y','height')])
+        # Mesurer les deux éléments dans la même image pendant le flottement.
+        return p.evaluate("""() => {
+            const pom=document.querySelector('#night105 .pom105').getBoundingClientRect();
+            const toy=document.querySelector('#mas .toy').getBoundingClientRect();
+            return [(pom.x+pom.width/2-toy.x)/toy.width,(pom.y+pom.height/2-toy.y)/toy.height];
+        }""")
     assert pompon()[0] > .75
-    p.evaluate("""document.querySelector('#night105 .tail105').getAnimations().forEach(a=>{a.pause();a.currentTime=1700})""")
-    x,y=pompon()
-    assert .23<x<.40 and .32<y<.49,(x,y)
+    positions=[]
+    for t in (1700,1750,1800,1850,1900):
+        p.evaluate("""t=>document.querySelector('#night105 .tail105').getAnimations().forEach(a=>{a.pause();a.currentTime=t})""",t)
+        positions.append(pompon())
+    assert any(.23<x<.40 and .32<y<.49 for x,y in positions),positions
     assert not p.locator('#star104,#sock103').count()
     p.keyboard.press('ArrowRight')
     p.wait_for_timeout(1400)

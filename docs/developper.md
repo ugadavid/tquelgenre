@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.106#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.107#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -203,3 +203,5 @@ Pour la courte échelle (scène 5), le POC accompagne la chute à 45 % de la ré
 Pour la nuit (scène 10), le réveil dure 1,15 seconde. wear() copie le bonnet sur Bulle après la bienvenue éventuelle. La rotation de la pointe du bonnet entraîne le pompon autour de sa couture. Le souvenir est décoratif et temporaire. Aucun stockage.
 
 Pour le polissage (scène 16), Bulle rétracte le bras et cache le chiffon. wear() reprend les lunettes et les yeux de Plume. La direction du regard dépend des positions de la mascotte et de la carte au début du souvenir. Le balayage se fait de gauche à droite.
+
+Pour la scène 18, crossWithBerry() place Miette et son étiquette dans un même groupe SVG au bas du terrain. Le papier pivote près de son abdomen. La traversée ignore les interactions et disparaît après cinq secondes ou au retour à l’accueil. Les relectures restent sur l’île.

@@ -1,6 +1,6 @@
 # Pris sur le fait !
 
-[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.106#hesitation)
+[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.107#hesitation)
 
 « Oups ! Il nous a vus ! » Le clic du joueur fait partie de la scène. Garder la position et les accessoires de l’instant où il intervient. Plusieurs réactions peuvent correspondre à la même bêtise.
 
@@ -42,9 +42,9 @@
 3. Quand Plume tient Bulle par le pied, elle lâche tout pour accueillir le joueur. POC !
 4. À la tentative de récidive, Plume se tourne vers le joueur avec un immense soulagement.
 
-## Les souvenirs qui pourraient suivre en partie
+## Les cinq souvenirs en partie
 
-La chaussette reste cinq secondes sur Plume après la pêche interrompue. L’étoile scintille cinq secondes sur le front de Bulle après la courte échelle interrompue. Après le camping, Bulle garde son bonnet cinq secondes. Le pompon bascule devant son œil et se balance. Après le polissage, Plume baisse lentement ses lunettes sur le bout du nez pour lire la carte. Miette pourrait aussi traverser discrètement le bas de l’écran avec son autocollant « Manger 🍓 ». Ce dernier souvenir reste à réaliser.
+La chaussette reste cinq secondes sur Plume après la pêche interrompue. L’étoile scintille cinq secondes sur le front de Bulle après la courte échelle interrompue. Après le camping, Bulle garde son bonnet cinq secondes. Le pompon bascule devant son œil et se balance. Après le polissage, Plume baisse lentement ses lunettes sur le bout du nez pour lire la carte. Enfin, Miette traverse le bas de l’écran avec « Manger 🍓 » collé au derrière. À mi-chemin, elle recule pour se dégager. Le papier la suit jusque dans sa fuite.
 
 ## Une petite faute de frappe
 
