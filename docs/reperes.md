@@ -95,5 +95,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 96 | [Suivez la flèche !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.96#accueil) · Bulle salue son public sous le regard embarrassé de Plume. |
 | 97 | [Une petite faute de frappe](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.97#accueil) · Miette et Bulle préfèrent manger. |
 | 98 | [La demande de mutation](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.98#accueil) · Bulle fait sa valise. Miette retrouve le doudou. |
+| 99 | [Pendant ton hésitation…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.99#hesitation) · Accès direct aux 19 scènes chez MBolo. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

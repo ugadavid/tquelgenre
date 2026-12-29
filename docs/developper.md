@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.98#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.99#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -181,3 +181,7 @@ Après le salut, `typo()` masque visuellement le libellé par une animation d’
 ## La demande de mutation
 
 Après les six bêtises, `transfer()` lance le final de seize secondes. Sa rareté vient de la durée d’attente sur l’accueil. Les positions du doudou et de Miette suivent les mêmes dix pas. Les accessoires sont décoratifs. `resetIdle()` annule les animations et retire la classe `transfer` lors d’une interruption.
+
+## Relecture des scènes de l’île
+
+Le fragment `#hesitation` ouvre le catalogue dans l’essai Duo de MBolo. Dans `homeScreen`, le tableau `scenes` associe les titres aux fonctions de l’accueil. L’indice `replay` vaut −1 hors aperçu. En aperçu, `finishScene` ne programme aucune suite. `watch` annule les animations et sons précédents via `resetIdle`, puis joue la scène sélectionnée. L’essai reste ouvert sous les dialogues. Fermer l’aperçu restaure les commandes de l’accueil et replace le focus dans la liste. Le catalogue est soumis aux mêmes conditions d’animation que les autres scènes de Duo.

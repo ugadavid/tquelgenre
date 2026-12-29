@@ -1,6 +1,8 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.98#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.99#accueil)
+
+[Pendant ton hésitation…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.99#hesitation) · Depuis la 0.1.1.99, choisis directement une des 19 scènes chez MBolo. Les horaires ci-dessous concernent uniquement l’accueil normal.
 
 La fourmi s’appelle **Miette**. Depuis la [version 0.1.1.90](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue), elle se présente dans « Bienvenue chez nous ! ».
 
