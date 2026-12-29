@@ -14,12 +14,12 @@ Les liens de ce guide ouvrent le Labo à un endroit précis. Si tu as déjà com
 
 Touche le **?** en bas à droite de la partie ou dans le bandeau de MBolo. Tu peux aussi appuyer sur **F1** ou **?** quand la carte est disponible. L’[aide du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide) propose quatre rubriques.
 
-- **Présentation** montre le geste sur une carte d’exemple. Chez MBolo, elle explique les deux résultats simulés.
+- **Présentation** te laisse essayer le geste sur la petite carte « lune ». Glisse-la ou touche un côté. Elle revient au centre après chaque réponse. Chez MBolo, la petite carte simule un KO à gauche et un OK à droite.
 - **Raccourcis** réunit les gestes, les touches et tes réglages actuels. Fais défiler la rubrique pour voir ces réglages.
 - **Version** donne le numéro de la page ouverte et distingue la partie de l’essai sans score.
 - **Outils** présente les technologies du jeu et les crédits des six polices. Déplie la licence pour la lire.
 
-Touche un onglet ou utilise les flèches gauche et droite quand un onglet est sélectionné. La croix et **Échap** te ramènent à la même face de la carte. Tu gardes ton score et, chez MBolo, le panneau que tu avais ouvert.
+Touche un onglet ou utilise les flèches gauche et droite quand un onglet est sélectionné. Pour jouer dans **Présentation**, utilise **Tab** pour sélectionner la petite carte, puis **←** ou **→**. Un glissé ramené au centre annule l’essai. Ferme l’aide avec la croix ou **Échap** pour retrouver la même face de la grande carte. Tu gardes ton score et, chez MBolo, le panneau que tu avais ouvert.
 
 ### Retrouver un mot
 
@@ -71,6 +71,7 @@ Le navigateur gère le téléchargement. Vérifie la présence du PNG dans tes t
 | --- | --- | --- |
 | Ouvrir l’aide depuis le jeu ou MBolo | Toucher **?** | F1 ou ? |
 | Changer de rubrique dans l’aide | Toucher un onglet | ← ou → sur les onglets, Début ou Fin |
+| Essayer la petite carte dans Présentation | Glisser, ou toucher un côté | ← ou → sur la miniature |
 | Fermer l’aide | Toucher la croix | Échap |
 | Répondre féminin ou masculin | Glisser puis lâcher, ou toucher le panneau gauche ou droit | ← ou → |
 | Passer du mot à l’image et inversement | Toucher la carte ou son bouton de retournement | Espace ou Entrée hors d’un bouton |
@@ -80,7 +81,7 @@ Le navigateur gère le téléchargement. Vérifie la présence du PNG dans tes t
 
 ## Version
 
-Ce guide décrit le **Labo alpha-0.1.1.39**. Pour vérifier ta version, ouvre **? → Version**. Si tu ne vois ni le **?** ni les deux curseurs, vérifie que tu es bien [dans le Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/). [La première maquette](https://ugadavid.github.io/tquelgenre/swipe/) conserve le jeu simple.
+Ce guide décrit le **Labo alpha-0.1.1.40**. Pour vérifier ta version, ouvre **? → Version**. Si tu ne vois ni le **?** ni les deux curseurs, vérifie que tu es bien [dans le Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/). [La première maquette](https://ugadavid.github.io/tquelgenre/swipe/) conserve le jeu simple.
 
 ## Outils
 

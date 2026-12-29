@@ -22,12 +22,12 @@ Ouvre [le jeu](https://ugadavid.github.io/tquelgenre/swipe/labo/) sans fragment 
 
 ## Aide intégrée
 
-1. Dans une partie, répondre une fois et retourner la carte suivante. Noter le mot, la face et le score. Toucher **?** en bas à droite. **Présentation** illustre « lune », sans révéler la réponse de la carte en cours.
-2. Sur un écran étroit puis en paysage, ouvrir les quatre rubriques dans l’ordre. Le contenu défile verticalement. Les onglets et la croix restent accessibles. Essayer aussi le thème Minuit.
+1. Dans une partie, répondre une fois et retourner la carte suivante. Noter le mot, la face et le score. Toucher **?** en bas à droite. **Présentation** propose « lune ». Glisser à droite pour lire « Une lune, à gauche ! », puis à gauche pour obtenir « Bravo, une lune ! ». La miniature revient au centre à chaque fois.
+2. Sur un écran étroit puis en paysage, ouvrir les quatre rubriques dans l’ordre. Le contenu défile verticalement. Les onglets et la croix restent accessibles. Essayer aussi le thème Minuit. Dans **Présentation**, ramener le glissé au centre avant de relâcher. Vérifier qu’aucun résultat ne s’affiche. Toucher ensuite chaque côté puis essayer les flèches sur la miniature.
 3. Dans **Raccourcis**, vérifier les réglages affichés après une modification de police, de taille ou de son. Dans **Version**, comparer le numéro à la balise `application-version` de la page livrée. Dans **Outils**, déplier les crédits et vérifier les six polices et la licence.
 4. Fermer par la croix. Rouvrir avec **F1** puis utiliser les flèches, Début et Fin sur les onglets. **I** ne doit pas ouvrir une fiche pendant la lecture. **Échap** referme seulement l’aide. Vérifier la face, le score et le focus, puis essayer un geste indiqué dans **Raccourcis**.
-5. Ouvrir MBolo depuis la même partie. Retourner la carte d’essai, puis toucher **?** en haut. Vérifier les explications KO et OK et le mode **MBolo · sans score**. Fermer l’aide et vérifier le verso et le panneau d’essai. Revenir au jeu et contrôler le score.
-6. Dans un nouvel onglet, ouvrir le [lien direct](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide). **Échap** doit rendre le clavier à la première carte. Appuyer sur **→** pour obtenir 1 OK sur « éclair ».
+5. Ouvrir MBolo depuis la même partie. Retourner la carte d’essai, puis toucher **?** en haut. Vérifier le KO simulé à gauche et le OK simulé à droite avec la miniature, puis le mode **MBolo · sans score**. Fermer l’aide et vérifier le verso et le panneau d’essai. Revenir au jeu et contrôler le score.
+6. Dans un nouvel onglet, ouvrir le [lien direct](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide). Vérifier que l’entraînement reste jouable quand les mascottes sont masquées ou les animations réduites. **Échap** doit rendre le clavier à la première carte. Appuyer sur **→** pour obtenir 1 OK sur « éclair ».
 
 ## Au doigt, sur téléphone
 

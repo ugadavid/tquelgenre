@@ -34,6 +34,7 @@ Le fichier du Labo dépasse 10 Mo. Ouvre-le dans un éditeur local et recherche 
 | Une réponse, le bilan ou la reprise | `ui`, `round`, `play`, `showLog`, `showFinish` |
 | Les options et la lisibilité | `defaults`, `readOptions`, `setOptions`, `themes`, `stocks`, `typefaces`, `inks`, `fitLetters` |
 | Les quatre rubriques de l’aide | `guide`, `openGuide`, `fillGuide`, `guidePage`, `guideCredits` |
+| Le glissé de la miniature dans Présentation | `guidePractice`, `guideScene`, `guideCue`, `dragThreshold` |
 | Une scène du duo | `friendship`, `pairSceneList`, `cast`, `watchRotation`, `balance` |
 | Les tenues et le décor | `automaticSuit`, `daylightAt`, `outfitFor`, `dress`, `scenery` |
 | Les effets sonores et les vibrations | `arm`, `volumeDefaults`, `answerSound`, `pulses`, `pulse` |
@@ -52,7 +53,9 @@ Le fichier du Labo dépasse 10 Mo. Ouvre-le dans un éditeur local et recherche 
 
 Les deux boutons **?**, les raccourcis et le lien direct ouvrent le même dialogue natif. `fillGuide` lit `ui.trial`, les options et la balise `application-version` à chaque ouverture. L’exemple « lune » est indépendant du paquet. Le panneau Outils réutilise les mentions des polices intégrées en fin de page.
 
-Pendant la lecture, `usable` bloque les réponses, `present` suspend les scènes automatiques et le clavier du jeu laisse les flèches aux onglets. Préserver la face, le score, le panneau d’essai et le retour du focus lors d’une modification. L’aide n’ajoute aucune donnée au stockage.
+Pendant la lecture, `usable` bloque les réponses, `present` suspend les scènes automatiques et les flèches changent de rubrique sur les onglets et répondent dans la zone d’entraînement. Préserver la face, le score, le panneau d’essai et le retour du focus lors d’une modification. L’aide n’ajoute aucune donnée au stockage.
+
+`guidePractice` gère son propre pointeur et son retour visuel. Le seuil tient compte de `dragFactor` et de la largeur disponible. Seule la miniature capture le glissé. Chaque essai se termine dans `respond` ou `cancel` sans appeler `play`. Un changement de rubrique remet la miniature au centre. Les deux modes conservent leurs règles propres, « une lune » à gauche en partie et OK à droite chez MBolo.
 
 ### Corriger une carte
 
