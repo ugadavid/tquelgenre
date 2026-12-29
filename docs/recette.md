@@ -76,6 +76,9 @@ En partie réelle, déplacer la carte d’un côté à l’autre avant de répon
 
 ## Album et son
 
+Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.75#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
+
+
 1. Dans [Fêtes](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprise), essayer **Fiesta** puis **Surprise**. Vérifier les deux photos dans **Essais MBolo**. Le nombre de cases remplies dans **Mes parties** doit rester identique.
 2. Enregistrer une photo. Ouvrir le fichier téléchargé et vérifier le format PNG, les dimensions **1 710 × 1 200** et la scène choisie. Le message de demande de téléchargement seul ne confirme pas la présence du fichier.
 3. Feuilleter lentement puis ramener la page au départ. La sélection doit rester en place. Terminer le geste suivant et vérifier qu’une seule page tourne.

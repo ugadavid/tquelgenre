@@ -2,7 +2,7 @@
 
 # Pendant ton absence…
 
-Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour et sur demande chez MBolo. L’album reste à réaliser.
+Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour et sur demande chez MBolo. Les 26 souvenirs sont disponibles dans l’album.
 
 ## Prises sur le fait
 
@@ -11,7 +11,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 - [x] 03 · Sieste. L’une dort profondément avec son oreiller et son ourson. Au premier coup de coude, elle bouge à peine. Au second, elle sursaute. Sa complice regarde ailleurs.
 - [x] 04 · Selfie. Joue contre joue, langues tirées. Le flash et le déclic partent pendant la pose. Elles repèrent le joueur puis cachent le téléphone.
 
-  **Légende retenue pour le futur album** · « Nous vérifiions le bon fonctionnement de l’appareil photo. »
+  **Légende retenue pour l’album** · « Nous vérifiions le bon fonctionnement de l’appareil photo. »
 
 - [x] 05 · Cinéma. Elles suivent une fusée au clair de lune. L’une tient le seau dans sa patte et le renverse de surprise. L’écran et le seau disparaissent. Elles font les innocentes pendant que seize grains retombent et rebondissent.
 - [x] 06 · Partie de cartes. Elles cachent leur jeu. L’as de cœur fait un tour en l’air et reste collé au front de la bleue. La rose le repère, la bleue lève les yeux.
@@ -44,7 +44,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.74, après au moins cinq secondes, le jeu tire au sort une des vingt-cinq premières scènes en excluant la dernière jouée automatiquement. Après au moins deux heures, « Tu nous as manqué » remplace ce tirage sauf si elle était la dernière surprise automatique. Les essais manuels ne modifient pas le tirage.
+En 0.1.1.75, après au moins cinq secondes, le jeu tire au sort une des vingt-cinq premières scènes en excluant la dernière jouée automatiquement. Après au moins deux heures, « Tu nous as manqué » remplace ce tirage sauf si elle était la dernière surprise automatique. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 
@@ -66,12 +66,37 @@ Chaque scène doit pouvoir se rejouer individuellement, immédiatement, même si
 
 ## Collection secrète « Pendant ton absence… »
 
-À réaliser. Capturer le tableau juste avant que les mascottes ne remarquent le joueur. Donner à chaque souvenir une légende qui trahit leur mauvaise foi. Pistes à conserver intégralement.
+Ouvre **Mon album → Pendant ton absence…** ou suis le lien [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.75#absence). Les 26 photos sont visibles dès le départ. Balaye une photo, utilise les flèches ou touche **Les 26 photos**. Pour le goûter et l’évasion, **Autre excuse** révèle une deuxième légende.
 
-- « Nous étions en réunion. »
-- « Ce gâteau était déjà là. »
-- « Nous vérifiions les issues de secours. »
-- « C’est elle qui a commencé. »
-- « Toute ressemblance avec le joueur serait purement fortuite. »
+Le compteur et les cœurs de la mosaïque indiquent les scènes déjà rencontrées au retour en partie depuis cette version. La première date reste sur ce navigateur. Un doublon ne change ni la date ni le total. Si le stockage est indisponible, la progression est temporaire.
 
-À décider avant la première photo, les conditions de déblocage, le traitement des doublons et la place des essais de MBolo dans la collection.
+**Rejouer chez MBolo** lance la scène sans score et revient à la photo à la fin. Si tu interromps la scène, tu restes chez MBolo. Les essais ne comptent pas. Les photos restent accessibles avec les animations réduites.
+
+### Les 28 légendes
+
+1. « Nous étions en réunion. »
+2. « On cherchait l’interrupteur. En rythme. »
+3. « On surveillait l’intérieur de nos paupières. »
+4. « Nous vérifiions le bon fonctionnement de l’appareil photo. »
+5. « Quel film ? Il neigeait du maïs, c’est tout. »
+6. « Des cartes ? Je ne vois vraiment pas de quoi vous parlez. »
+7. « Ce gâteau était déjà là. » ou « De la crème ? Ah non, ça, c’est notre dentifrice. »
+8. « C’est la nouvelle tendance. Le maquillage asymétrique. »
+9. « Je lis très bien à l’envers. C’est la maison qui est mal construite. »
+10. « Inspire… expire… et maintenant, quelqu’un pourrait me remettre à l’endroit ? »
+11. « Le concert était terminé. La baguette avait demandé un rappel. »
+12. « On les avait toutes rangées. Celle-là s’est échappée. »
+13. « On voulait voir si tu nous reconnaîtrais de l’autre côté. »
+14. « Je t’assure, ta moitié a rétréci au lavage. »
+15. « On l’a effacée deux fois. Elle repousse toute seule. »
+16. « Nous ? Quelle carte ? »
+17. « C’est elle qui a commencé. »
+18. « Toute ressemblance avec le joueur serait purement fortuite. »
+19. « Nous vérifiions les issues de secours. » ou « On avait un plan d’évasion. Le plan d’atterrissage, on devait le faire demain. »
+20. « Nous avions organisé un système de télétravail. »
+21. « On ne parlait absolument pas de toi. Enfin, plus maintenant. »
+22. « On avait un peu froid. Toutes les deux. Au même endroit. »
+23. « Quelle fleur ? Ah, celle-là ? Elle a dû pousser pendant ton absence. »
+24. « Tu étais absent. Heureusement, elle était là. »
+25. « On ne s’ennuyait pas. On attendait juste que le meilleur moment de la journée commence. »
+26. « Cette fois, on n’avait rien à cacher. Tu nous avais vraiment manqué. »
