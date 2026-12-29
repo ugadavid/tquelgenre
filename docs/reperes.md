@@ -61,5 +61,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 62 | [Espionnage](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.62#surprises) · Un coin soulevé et deux sifflements innocents. |
 | 63 | [Dispute](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.63#surprises) · Une accolade, deux sourires et un regard noir. |
 | 64 | [Dispute](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.64#surprises) · Les bras d’origine se retirent pendant l’accolade. |
+| 65 | [Portrait du joueur](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.65#surprises) · Une caricature au recto et un cœur signé au verso. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
