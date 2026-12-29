@@ -1,4 +1,4 @@
-[Accueil](../README.md) · [Jouer](jouer.md) · [Essayer chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#complices)
+[Accueil](../README.md) · [Jouer](jouer.md) · [Essayer chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises)
 
 # Pendant ton absence…
 
@@ -8,7 +8,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 - [x] 01 · Chifoumi. Deux signes levés. L’une te voit avant l’autre, les signes disparaissent et les regards se croisent.
 - [x] 02 · Discothèque. Elles dansent les yeux fermés. L’une sursaute, l’autre continue à remuer les fesses malgré elle. Sa complice la regarde de travers.
-- [ ] 03 · Sieste. L’une dort profondément. Un petit coup de coude de sa voisine la réveille.
+- [x] 03 · Sieste. L’une dort profondément. Au premier coup de coude, elle bouge à peine. Au second, elle sursaute. Sa complice regarde ailleurs.
 - [ ] 04 · Selfie. Joue contre joue, langues tirées. Le téléphone passe derrière le dos.
 - [ ] 05 · Cinéma. Elles cachent le petit écran. Du popcorn retombe encore.
 - [ ] 06 · Partie de cartes. Elles planquent leur jeu. Une carte reste collée au front de la bleue.
@@ -41,7 +41,7 @@ Carnet de mise en scène du 29 décembre 2026. Coché signifie jouable au retour
 
 ## Choisir une scène
 
-En 0.1.1.43, le premier retour après au moins cinq secondes tire au sort 01 ou 02. Les suivants alternent dans la page. Les essais manuels ne changent pas cet ordre.
+En 0.1.1.44, après au moins cinq secondes, le jeu tire au sort une des trois premières scènes en excluant la dernière jouée automatiquement. Les essais manuels ne modifient pas le tirage.
 
 À terme, tirer au hasard avec une préférence selon la durée et mémoriser les scènes récentes pour espacer les répétitions. Ces repères restent souples.
 
@@ -59,7 +59,7 @@ Prévoir la réouverture après fermeture pour les longues absences. Aujourd’h
 
 ## Chez MBolo
 
-Chaque scène doit pouvoir se rejouer individuellement, immédiatement, même si les scènes automatiques sont coupées. Prévoir un sélecteur dédié quand la grille deviendra trop grande. Préserver la carte, le score, les secrets et la reprise au premier geste. Respecter les réglages de mouvement.
+Chaque scène doit pouvoir se rejouer individuellement, immédiatement, même si les scènes automatiques sont coupées. Depuis la 0.1.1.44, la catégorie Surprises est distincte de Complicité. Préserver la carte, le score, les secrets et la reprise au premier geste. Respecter les réglages de mouvement.
 
 ## Collection secrète « Pendant ton absence… »
 

@@ -12,6 +12,8 @@ Une série compte **16 mots**. À la fin, tu peux rejouer uniquement tes erreurs
 
 **Besoin d’un coup de main ?** Touche le **?** en bas à droite du jeu ou en haut chez MBolo. Au clavier, utilise **F1** ou **?**. L’[aide intégrée](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide) s’adapte aux deux modes. Dans **Présentation**, entraîne-toi à glisser des deux côtés avec « lune » et « soleil », sans toucher à ton score. Chez MBolo, la miniature simule un KO ou un OK.
 
+[Surprises chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprises) · Rejoue la sieste, la discothèque ou le chifoumi sans quitter l’onglet.
+
 ## Trois portes d’entrée
 
 | Je veux… | Ouvrir | Code |
