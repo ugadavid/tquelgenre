@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.112#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.113#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -215,3 +215,5 @@ Pour le pique-nique (scène 9), haul110 déplace la nappe et Miette ensemble apr
 Pour la civilisation (scène 11), la maison passe derrière les mascottes. La cheminée se déploie après leur rapprochement. Les trois bouffées démarrent à 150 ms d’intervalle. La réaction utilise la minuterie commune de 1,2 seconde et ne laisse aucun accessoire en partie.
 
 Pour le recensement (scène 12), le recto et la plaque du 3 pivotent ensemble. Le verso affiche un 4 fixe et Miette salue. Ce nombre appartient au décor. Aucun enregistrement de joueur ni appel réseau supplémentaire.
+
+Pour Par ici ! (scène 13), la spirale de deux tours, le déplacement de la main et la longueur du bras de Bulle sont calculés à partir des mêmes 97 points. La longueur déjà enroulée détermine la portion visible du tracé rose.

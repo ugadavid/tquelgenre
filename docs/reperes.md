@@ -109,5 +109,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 110 | [Le pique-nique](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.110#hesitation) · Scène 9, Miette emporte la nappe entière. |
 | 111 | [La civilisation](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.111#hesitation) · Scène 11, la cheminée trahit Plume et Bulle. |
 | 112 | [L’installation définitive](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.112#hesitation) · Scène 12, Miette compte le joueur parmi les habitants. |
+| 113 | [Par ici !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.113#hesitation) · Scène 13, Bulle enroule le bras de Plume. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
