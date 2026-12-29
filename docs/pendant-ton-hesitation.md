@@ -1,6 +1,8 @@
 # Pendant ton hésitation…
 
-[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.89#accueil)
+[Retour à l’accueil du dépôt](../README.md) · [L’île du Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#accueil)
+
+La fourmi s’appelle **Miette**. Depuis la [version 0.1.1.90](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue), elle se présente dans « Bienvenue chez nous ! ».
 
 Sur l’île, le joueur est encore là. Plume et Bulle attendent le premier geste. Leurs occupations se distinguent des retrouvailles de [Pendant ton absence…](pendant-ton-absence.md).
 

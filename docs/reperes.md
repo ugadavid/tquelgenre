@@ -86,5 +86,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 87 | [La nuit tombe !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.87#accueil) · La fourmi retrouve Plume et Bulle au coin du feu. |
 | 88 | [La civilisation](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.88#accueil) · Première récolte au potager de l’île. |
 | 89 | [L’installation définitive](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.89#accueil) · La fourmi conteste le recensement. |
+| 90 | [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.90#bienvenue) · Miette rejoint officiellement Plume et Bulle. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
