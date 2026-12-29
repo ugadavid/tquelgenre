@@ -41,3 +41,7 @@ Le parcours **univers → situation → scénario → action communicative → s
 Une découverte, un événement heureux ou un désagrément peuvent évoluer vers une incertitude, un conflit ou une résolution. L’entrée « J’ai un problème » pourrait permettre de choisir entre anticiper, appeler, expliquer, comprendre une demande et défendre ses intérêts. Le canal, la relation entre les interlocuteurs, le registre et le contexte géographique modifient ensuite les formulations.
 
 Les hypothèses de 8 scénarios par situation, 5 actions par scénario et 8 associations lexicales par action donneraient 96 000 liens pour 300 situations. Ce calcul illustre la réutilisation des fiches. Il ne fixe aucun objectif de volumétrie.
+
+## 29 décembre 2026 · TQG-PED-003
+
+L’étape rattache une action à sa situation, son scénario et ses conditions de communication. La priorité appartient au couple étape et sens. Une édition de carte relie les tentatives au contenu présenté. [Modèle relationnel et recette](relationnel/README.md).

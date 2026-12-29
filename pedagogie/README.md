@@ -5,6 +5,10 @@ Document de travail · 29 décembre 2026 · Première proposition de David et GP
 **De quels mots ai-je besoin pour vivre ma vie en français ?** Une personne attend un plombier. Elle connaît déjà le mot *fuite*, hésite entre *un* et *une* et veut pouvoir expliquer d’où vient l’eau. Elle doit pouvoir entrer par cette situation, retrouver les mots utiles et s’entraîner au genre sans suivre au préalable un parcours imposé.
 
 Ce document décrit la conception pédagogique. Le [guide du Labo](../docs/jouer.md) décrit les fonctions disponibles dans le jeu.
+## TQG-PED-003 · [Une facture, plusieurs situations](relationnel/README.md)
+
+Premier modèle relationnel exécutable. Choix du parcours, transfert entre contextes et ressources partagées. Prototype indépendant du Labo.
+
 ## TQG-PED-002 · [De la première goutte au virement](situations/13-06/README.md)
 
 Premier spécimen de la méthode. Douze scènes, 72 cartes, des pièces à comparer et des activités corrigées, à essayer avant intégration au jeu.
@@ -43,4 +47,4 @@ L’ébauche de l’Atlas compte 30 univers et 300 situations proposées. Ce son
 
 Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le Labo et sa documentation existante. Pour cette étape, aucune modification du jeu, de ses données embarquées ou de la publication Pages. Lors d’une future intégration, convenir ensemble des fichiers partagés, vérifier les changements depuis la séparation des branches et mettre à jour les guides concernés dans la même livraison.
 
-**À arbitrer** — Les noms et les limites des univers, les critères de priorité et les modalités d’évaluation restent ouverts. Cette méthode ne fixe ni schéma SQL ni format d’échange.
+**À arbitrer** — Les noms et les limites des univers, les critères de priorité et les modalités d’évaluation restent ouverts. Le moteur de production et le format d’échange restent ouverts.
