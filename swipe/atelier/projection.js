@@ -61,7 +61,8 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
    if(!friendship.canMove())return signalStudio('réduit');
    try{
      if(family==='arch'){
-       cameraStudio(home,e.data.studio.flat);
+       if(key==='depart')departStudio(home);
+       else cameraStudio(home,e.data.studio.flat);
      }else if(family==='ile'){
        const index=scenes.findIndex(([,fn])=>fn.name===key);
        if(index<0)throw Error('Scène inconnue');
@@ -143,6 +144,7 @@ async function ressourcesStudio(html,base){
  const scripts=await Promise.all(modules.map(async ([,path],i)=>{
    if(!i)return `${horlogeStudio.toString()}
 ${cameraStudio.toString()}
+${departStudio.toString()}
 ${commandeStudio.toString()}
 const laboHost=Object.freeze({
  configure(options){options.sound=false},

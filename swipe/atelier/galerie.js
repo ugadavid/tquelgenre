@@ -16,7 +16,7 @@ const variants=[['stretch','Élan',300],['flight','Pieds dans le vide',3400],['f
 const secs=n=>(n/1000).toLocaleString('fr-FR')+' s';
 function resetFilters(){actor=type=lengthFilter=''}
 function thumb(c){
- if(c.id==='arch.camera')return '<img class="thumb" src="ile.webp" alt="">';
+ if(c.group==='Archipel')return '<img class="thumb" src="ile.webp" alt="">';
  const i=planches.indexOf(c.id);
  if(i<0)return '<span class="thumb duo"></span>';
  return '<span class="thumb" style="background-position:'+i%5*25+'% '+Math.floor(i/5)*12.5+'%"></span>';
@@ -93,7 +93,7 @@ function openScene(c,requested='scene',at=c.cue){
  $('#redo').onclick=()=>openScene(c,mode,current.t);
  $('#share').onclick=async()=>{
    const url=new URL(location.href);
-   url.search='?v=011';url.hash='catalogue';
+   url.search='?v=012';url.hash='catalogue';
    url.searchParams.set('scene',c.id);url.searchParams.set('mode',mode);
    url.searchParams.set('speed',player.speed);
    if(player.compare)url.searchParams.set('compare',player.compare);
@@ -103,7 +103,7 @@ function openScene(c,requested='scene',at=c.cue){
    try{await navigator.clipboard.writeText(url.href);setStatus('Lien copié !')}
    catch{prompt('Copier ce lien',url.href)}
  };
- configure();$('#redo').focus({preventScroll:true});project();
+ configure();$('#redo').focus({preventScroll:true});project(0,c.id!=='arch.depart'||player.queue);
 }
 document.addEventListener('click',e=>{
  const button=e.target.closest('[data-play],[data-fav]');
@@ -136,5 +136,5 @@ if(linked){
  if(variants.some(v=>v[2]===+params.get('b')))player.phase=+params.get('b');
  openScene(linked,params.get('mode'),Number(params.get('t')));
  if(params.has('pause'))project(Math.max(0,Number(params.get('pause'))||0),false);
- history.replaceState(null,'',location.pathname+'?v=011'+location.hash)
+ history.replaceState(null,'',location.pathname+'?v=012'+location.hash)
 }

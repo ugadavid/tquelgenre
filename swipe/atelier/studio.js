@@ -69,6 +69,7 @@ function home(){
  <div class="eyebrow">Studio de production</div><h1>Le bureau de Miette</h1>
  <p>Directrice générale de la production, des grandes idées et de l’approvisionnement en fraises.</p>
  <button class="portrait">Portrait officiel ${icon(13)}</button></div></section>
+ <button class="benchLink" style="width:100%;color:#512590;background:#fff0d4;border-color:#ffc97c" data-play="arch.depart" data-mode="scene"><span>✦</span> Tous à bord ! <small>Archipel · Appuie sur Jouer dans le décor</small> ▶</button>
  <button class="benchLink" style="width:100%;color:#214864;background:#def6fc;border-color:#a6e2ef" data-play="arch.camera" data-mode="scene"><span>☁</span> Au-delà des nuages <small>Archipel · Essai caméra · 4,8 s</small> ▶</button>
  <a class="benchLink" href="#simulations"><span>✦</span> Simulations <small>Calendrier, absences, fêtes et souvenirs</small> →</a>
  <div class="heading"><h2>Accès rapides</h2><a href="#catalogue">Tout le catalogue ${icon(13)}</a></div>

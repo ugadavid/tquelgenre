@@ -88,7 +88,7 @@ function configure(){
  $('#speed').onchange=e=>{player.speed=+e.target.value;quiet();if(player.run)resume()};
  $('#compare').value=player.compare;
  if(!$('#compare').value)player.compare='';
- $('#compare').onchange=e=>{player.compare=e.target.value;project(0,true)};
+ $('#compare').onchange=e=>{player.compare=e.target.value;project(0,c.id!=='arch.depart'||player.queue)};
  if(phase){
    $('#otherPhase').value=player.phase;
    $('#otherPhase').hidden=player.compare!=='phase';
@@ -145,7 +145,8 @@ async function project(pos=0,run=true){
    for(let i=0;i<(player.compare?2:1);i++){
      const el=document.createElement('iframe');
      el.setAttribute('sandbox','allow-scripts');el.allow='autoplay';
-     el.title=(i?'B · ':'A · ')+view.c.title;el.tabIndex=-1;
+     if(view.c.id==='arch.depart')el.style.pointerEvents='auto';
+   el.title=(i?'B · ':'A · ')+view.c.title;el.tabIndex=-1;
      const at=i&&player.compare==='phase'?player.phase:view.t;
      player.items.push({el,at,max:limits(view,at),i});
      el.src=src;screenBox.append(el);
@@ -171,6 +172,9 @@ window.addEventListener('message',e=>{
    return
  }
  switch(e.data?.studio){
+ case 'embarquer':
+   if(c.id==='arch.depart'&&!player.run&&player.pos===0&&v.ready)resume();
+   break;
  case 'prêt':{
    v.loaded=true;
    if(!player.items.every(x=>x.loaded))return;
