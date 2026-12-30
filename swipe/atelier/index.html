@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L’Atelier de Miette · TQuel Genre ?</title>
+<link rel="stylesheet" href="studio.css">
+<link rel="icon" href="ile.webp">
+<script defer src="donnees.js"></script>
+<script defer src="studio.js"></script>
+</head>
+<body>
+<a href="#contenu" class="skip">Aller au contenu</a>
+<div id="shade" hidden></div>
+<aside id="side"><button id="dismiss" aria-label="Fermer le menu">×</button>
+<a class="brand" href="#bureau"><span id="logo"></span><span>L’Atelier<small>TQuel Genre ?</small></span></a>
+<nav aria-label="Rubriques"></nav>
+<button id="profile"><img src="miette.webp" alt=""><span>Miette<small>Direction de production</small></span></button>
+</aside>
+<div id="stage">
+<header>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="side"></button>
+<label class="find"><span id="lens"></span><input type="search" aria-label="Rechercher dans l’Atelier" placeholder="Rechercher…" autocomplete="off"><kbd>/</kbd></label>
+<a id="game" target="_blank" rel="noopener noreferrer">Ouvrir le jeu</a>
+</header>
+<main id="contenu" tabindex="-1"></main>
+</div>
+<dialog aria-labelledby="titre"><button id="close" aria-label="Fermer le portrait" autofocus>×</button><img src="miette.webp" alt="Miette en blazer violet, lunettes rondes et broche fraise, à son bureau de production."><div><h2 id="titre">Miette</h2>Directrice générale de la production<p>Direction artistique, ressources humaines et approvisionnement en fraises.</p><a download="Miette-directrice.webp" href="miette.webp">Télécharger le portrait</a></div></dialog>
+</body></html>

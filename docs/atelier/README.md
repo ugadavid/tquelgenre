@@ -1,6 +1,6 @@
 # TQG-FRONT-001 · Inventaire de l’Atelier
 
-**État au 30 décembre 2026** · Inventaire réalisé sur [le Labo 0.1.1.120](https://github.com/ugadavid/tquelgenre/blob/389aa1620f3f938a8941d88e36f27409cdefcd22/swipe/labo/index.html). L’Atelier reste à construire. Le site universitaire, le prototype tactile et les Coulisses pédagogiques ne font pas partie de cette mesure.
+**État au 30 décembre 2026** · Inventaire réalisé sur [le Labo 0.1.1.120](https://github.com/ugadavid/tquelgenre/blob/389aa1620f3f938a8941d88e36f27409cdefcd22/swipe/labo/index.html). La [première interface de l’Atelier](bureau.md) est livrée séparément en FRONT-002. Le site universitaire, le prototype tactile et les Coulisses pédagogiques ne font pas partie de cette mesure.
 
 [Catalogue des scènes et ressources](catalogue.md) · [Inventaire JSON](inventaire.json) · [Conception de l’Atelier](conception.md) · [11 missions](missions.md) · [Recette](recette.md)
 

@@ -2,7 +2,7 @@
 
 [Inventaire de référence](README.md) · [Conception fonctionnelle](conception.md) · [Contrôles](recette.md)
 
-Seule **TQG-FRONT-001** est réalisée. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
+Les missions **TQG-FRONT-001 et 002** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
 
 ## Chantier A · Accéder à notre travail
 
@@ -10,7 +10,9 @@ Seule **TQG-FRONT-001** est réalisée. Les autres missions décrivent le travai
 
 Figer les repères de la 0.1.1.120, inventorier le patrimoine visuel, sonore et fonctionnel, cartographier les accès et les dépendances, distinguer les trois publics. Livrables vérifiables par régénération du catalogue et essai des 24 entrées. Aucun changement dans le jeu.
 
-### TQG-FRONT-002 · Première interface de l’Atelier
+### TQG-FRONT-002 · Première interface de l’Atelier — réalisée
+
+[Ouvrir le bureau](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=002#bureau) · [Guide et recette](bureau.md)
 
 Dessiner le studio de Miette, le tableau de bord, les douze destinations et les états de recherche. Tester une première navigation sur ordinateur et téléphone, au clavier et au toucher. Un clic ouvre le jeu, sans forcer une situation. Valider le mode d’accès avant toute exposition publique. Un aperçu ne doit pas compter comme une visite du jeu.
 
