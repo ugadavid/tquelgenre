@@ -4,6 +4,8 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 from serve_labo import folder, serve_labo
 
+# Avec la référence 120, les commandes ont changé. Comparer les personnages seuls.
+stage = sys.argv[2:] == ['--scenes']
 def pose(html,scene,w,h,ms):
     p=browser.new_page(viewport=dict(width=w,height=h),reduced_motion='reduce' if scene=='accueil' else 'no-preference')
     errors=[]
@@ -14,7 +16,7 @@ def pose(html,scene,w,h,ms):
     p.clock.install(time=1704283200)
     p.clock.pause_at(1704283201)
     p.goto('https://labo.test/#'+section)
-    rules=p.evaluate('Array.from(document.styleSheets).flatMap(s=>Array.from(s.cssRules,r=>r.cssText))')
+    rules=[] if stage else p.evaluate('Array.from(document.styleSheets).flatMap(s=>Array.from(s.cssRules,r=>r.cssText))')
     p.evaluate('document.fonts.ready')
     arms=p.evaluate("""([scene,ms])=>{
       const queue=[];
@@ -48,7 +50,12 @@ def pose(html,scene,w,h,ms):
     if scene=='card':assert p.is_visible('#home[data-caught=card] #hDemo')
     p.evaluate('document.fonts.ready')
     p.wait_for_timeout(250)
-    shot=p.screenshot()
+    if stage:
+        box=p.locator('#field').bounding_box() if scene in ('row','sulk') else dict(x=0,y=h*.2,width=w,height=h*.5)
+        assert box
+        shot=p.screenshot(clip=box)
+    else:
+        shot=p.screenshot()
     assert not errors,errors
     p.close()
     return rules,shot
@@ -56,11 +63,12 @@ def pose(html,scene,w,h,ms):
 with sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
     for scene,ms in [('sulk',1000),('row',2500),('card',800),('hug',1080),('accueil',0)]:
+        if stage and scene=="accueil": continue
         for w,h in [(390,844),(844,390)]:
             new=pose((folder/'index.html').read_text(),scene,w,h,ms)
             if len(sys.argv)>1:
                 old=pose(Path(sys.argv[1]).read_text(),scene,w,h,ms)
-                assert old[0]==new[0],(scene,'cascade')
+                if not stage: assert old[0]==new[0],(scene,'cascade')
                 assert old[1]==new[1],(scene,w,'pixels')
             print(scene,w,ms,len(new[0]),flush=True)
     browser.close()

@@ -2,6 +2,8 @@
 
 # Vérifier le Labo
 
+[FRONT-011 · Qualification du Jeu et de l’Atelier](atelier/qualification.md)
+
 Ces parcours décrivent les **résultats attendus**. Choisis les essais qui correspondent à la modification. Pour les tests de collection, utilise un profil de navigateur réservé aux essais, afin de garder ton album personnel intact.
 
 Pour les sons, consulter la [recette audio](atelier/sons.md). Pour les fichiers graphiques, suivre la [recette HTTP et PNG](atelier/ressources.md).

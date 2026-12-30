@@ -2,7 +2,7 @@
 
 [Inventaire de référence](README.md) · [Conception fonctionnelle](conception.md) · [Contrôles](recette.md)
 
-Les missions **TQG-FRONT-001, 002, 003, 004, 005, 006, 007, 008, 009 et 010** sont réalisées. La dernière mission décrit le travail à venir. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
+Les onze missions sont réalisées. Voir la [qualification sous Chromium et ses limites](qualification.md). Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
 
 ## Chantier A · Accéder à notre travail
 
@@ -66,11 +66,11 @@ Dégager état, stockage, horloge, son et cycle de vie avant les contrôleurs d�
 
 Assembler le Jeu et l’Atelier autour des composants communs. Retirer les outils de production des menus du Jeu. Test d’entrée sans compte, reprise, mode démo isolé, anciennes URL et contrôle des accès. Vérifier une mesure par chargement du Jeu et aucune pour l’Atelier. Le contenu privé ne doit jamais être livré par un fichier public.
 
-### TQG-FRONT-011 · Qualification et transmission
+### TQG-FRONT-011 · Qualification et transmission — réalisée sous Chromium
 
 Comparer les deux interfaces à la référence. Vérifier les 19 scènes, réactions et variantes, les 5 souvenirs, les 35 scènes du duo, les fêtes, albums, apparences, gestes, sons, erreurs simulées, données existantes et accessibilité. Mesurer poids et requêtes sur chargement froid puis chaud. Documenter les écarts acceptés, la procédure de retour arrière et les guides propres à chaque public.
 
-## Organisation proposée, à valider avant déplacement
+## Proposition initiale pour mémoire · [implantation retenue](interfaces.md)
 
 - `swipe/labo/` reste la référence jouable pendant la transition. `swipe/jeu/` et `swipe/atelier/` sont des destinations proposées.
 - `src/` regroupe `core`, `game`, `characters`, `animations`, `cards`, `audio`, `screens`, `settings` et `atelier`. Les services communs ignorent les boutons de l’Atelier.

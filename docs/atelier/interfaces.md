@@ -43,6 +43,6 @@ python tests/atelier-lecteur.py
 - Parcours sans compte, six onglets sur quatre formats de 320 × 640 à 1 280 × 800, retour à la deuxième carte après changement de matière et relectures interrompue puis complète. La rencontre témoin est injectée dans le profil temporaire du test.
 - Les 24 anciennes entrées ouvrent les surfaces attendues. Les 26 photos de test restent accessibles sans changer le stockage personnel.
 - Deux chargements du Jeu produisent deux requêtes interceptées. Aucune depuis le bureau, ses cadres ou les démos explicites. Comme auparavant, une ancienne adresse du Labo ouverte directement sans `demo=1` compte une ouverture du document. La navigation interne ne déclenche aucun rappel. Test distinct de refus du pixel et de l’absence de cookie et de provenance.
-- Vérification locale sous Chromium. La qualification multi-navigateur, les mesures de chargement et la transmission relèvent de FRONT-011.
+- Vérification locale sous Chromium. Consulter les [mesures, les guides et les limites de la qualification FRONT-011](qualification.md). Firefox et WebKit restent à vérifier.
 
 Pour diagnostiquer un écart, relever la version, le fragment, la présence de `demo=1`, la taille d’écran et la première erreur de console. Aucun rapport n’est envoyé automatiquement. Pour revenir en arrière, restaurer ensemble le Jeu, l’Atelier, les outils, les tests et la documentation de la [référence 124](https://github.com/ugadavid/tquelgenre/commit/a62d25465c7d04ea801e8ae8ccefe0fa577e6848).

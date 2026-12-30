@@ -2,6 +2,8 @@
 
 # Du site universitaire au Labo
 
+[FRONT-011 · Qualification du Jeu et de l’Atelier](atelier/qualification.md)
+
 ## Le site d’origine
 
 La [page d’accueil historique](https://ugadavid.github.io/tquelgenre/) reste à la racine du site. Le [plan du site](../plan_du_site.html) recense les pages de ce premier projet. Les deux versions tactiles sont arrivées ensuite, dans leur propre répertoire.

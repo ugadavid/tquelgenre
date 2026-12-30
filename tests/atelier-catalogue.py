@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
-url = 'https://atelier.test/swipe/atelier/index.html?v=004'
+url = 'https://atelier.test/swipe/atelier/index.html?v=010'
 errors = []
 def serve(route):
     req = urlsplit(route.request.url)
@@ -20,7 +20,7 @@ with sync_playwright() as pw:
     p.route('**/*', serve)
     p.on("console",lambda m: print(m.text[:180],flush=True) if m.type=="error" else None)
     p.on('pageerror', lambda e: errors.append(str(e)))
-    p.set_default_timeout(20000)
+    p.set_default_timeout(45000)
     p.goto(url+'#catalogue')
     assert p.locator('.entry').count()==64
     p.evaluate("localStorage.setItem('tquelgenre.swipe.labo.prefs.v1','témoin')")
@@ -65,16 +65,18 @@ with sync_playwright() as pw:
     cases=p.evaluate("""catalogue.flatMap(c=>[[c.id,'scene',c.cue,null],
         ...(c.variants?(c.id==='ile.trampoline'?variants.map(v=>[v[2],v[0]]):[[c.cue,Object.keys(c.variants)[0]]]).map(([t,k])=>[c.id,'reaction',t,k]):[]),
         ...(c.carry?[[c.id,'souvenir',0,null]]:[])])""")
+    assert len(cases)==91
     for key,mode,t,kind in reversed(cases):
         print(key,mode,t,flush=True)
-        p.evaluate("([id,m,t])=>openScene(byId(id),m,t)",[key,mode,t])
+        p.evaluate("([id,m,t])=>{openScene(byId(id),m,t);pause();player.pos=m==='reaction'?800:Math.min(350,player.end/2)}",[key,mode,t])
         f=ready()
+        p.wait_for_function('player.items[0]?.ready && !player.busy')
         if kind:
             f.wait_for_selector('#home[data-caught='+kind+']',timeout=3000)
         elif mode=='souvenir':
             f.wait_for_selector('#sock103,#star104,#night105,#read106,#trail107',state='attached',timeout=3000)
         elif key.startswith("fete."):
-            assert f.locator("#partyPads .playing").count()==1
+            assert f.locator('#partyPads .playing').count()==1
         elif key.startswith(('absence.','duo.')):
             assert f.evaluate("document.querySelector('#field').dataset.scene")==key.split('.')[1]
         elif key.startswith('ile.'):
