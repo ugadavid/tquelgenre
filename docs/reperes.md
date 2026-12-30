@@ -111,5 +111,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 112 | [L’installation définitive](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.112#hesitation) · Scène 12, Miette compte le joueur parmi les habitants. |
 | 113 | [Par ici !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.113#hesitation) · Scène 13, Bulle enroule le bras de Plume. |
 | 114 | [Un petit coup de pousse](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.114#hesitation) · Scène 15, les quatre pieds en l’air et un rebond de plus pour Bulle. |
+| 115 | [Suivez la flèche !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.115#hesitation) · Scène 17, Plume applaudit le joueur sous les yeux de Bulle. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
