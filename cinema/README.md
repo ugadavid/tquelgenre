@@ -96,6 +96,24 @@ Le genre d’un nom provoque une conséquence complètement disproportionnée. L
 
 Signature commune « TQuel Genre ? Vous allez finir par les aimer. » Adapter les scènes existantes en spots autonomes.
 
+### TQG-CINE-005 · Le concert clandestin
+
+[Voir le film](https://ugadavid.github.io/tquelgenre/cinema/concert.html) · 29,6 s · 1280 × 720 · 30 images/s
+
+Plume joue de la batterie, Bulle de la guitare. Miette donne l’alerte et le groupe se tait à 13,2 s. Les instruments disparaissent. La baguette continue seule sa trajectoire. À 17,5 s (image 525, numérotation depuis zéro), elle touche la tête de Plume. Après le logo, Miette s’offre un rappel.
+
+Le POC original du Labo est lu en mono signé 16 bits petit-boutiste à 24 kHz. Le mixage le rééchantillonne à 48 kHz sans superposer aucun autre son à l’impact. Le rappel reprend la batterie du jeu. Les assets du Labo restent inchangés.
+
+```sh
+SPOT=concert python cinema/test.py
+SPOT=concert python cinema/render.py
+ffmpeg -i concert.mp4 -i cinema/concert.m4a -c copy -movflags +faststart TQG-CINE-005-Le-concert-clandestin.mp4
+```
+
+Le lecteur utilise la piste AAC fournie. Pour refaire le mix depuis les prises Sound privées, lancer `python cinema/mix5.py musique22.wav effets7.wav` puis encoder mix5.wav en AAC à 128 kbit/s. Contrôler la coupure du groupe, la trajectoire, le POC isolé et le rappel.
+
+### Programme de la campagne
+
 1. **Le concert**. Au retour du joueur, dissimulation des instruments et dernier POC sur la tête.
 2. **La lecture**. Bulle retourne son livre au tout dernier moment.
 3. **Le cinéma**. L’écran est caché, le popcorn continue de retomber.
