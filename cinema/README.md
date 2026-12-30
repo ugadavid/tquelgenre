@@ -154,6 +154,20 @@ ffmpeg -i triche.mp4 -i cinema/triche.m4a -c copy -movflags +faststart TQG-CINE-
 
 Contrôler la trajectoire, les deux yeux sous la carte, le décompte des six manches et le retournement après le logo. Pour reconstruire le mixage AAC fourni depuis les prises Sound privées, lancer `python cinema/mix8.py musique22.wav papier9.wav effets7.wav` puis encoder mix8.wav à 128 kbit/s.
 
+### TQG-CINE-009 · La sieste
+
+[Voir le film](sieste.html) · 29,6 s · 1280 × 720 · 30 images/s
+
+Tapotements, plume, réveil et cymbales échouent. Le biscuit craque à 18,60 s. Après le logo, à 24,50 s, Plume dort et les deux complices préparent leurs cymbales.
+
+```sh
+SPOT=sieste python cinema/test.py
+SPOT=sieste python cinema/render.py
+ffmpeg -i sieste.mp4 -i cinema/sieste.m4a -c copy -movflags +faststart TQG-CINE-009-La-sieste.mp4
+```
+
+Le mixage est fourni. Pour le reconstruire avec la prise originale privée, lancer `python cinema/mix9.py musique22.wav` puis encoder mix9.wav en AAC à 128 kbit/s.
+
 ### Programme de la campagne
 
 1. **Le concert**. Au retour du joueur, dissimulation des instruments et dernier POC sur la tête.
