@@ -1,0 +1,11 @@
+CREATE TABLE controles038a(n INT NOT NULL CHECK(n=1));
+INSERT INTO irl37_fiche VALUES(37,'{"pin":true}',X'010203',NULL,1);
+INSERT INTO irl38_media VALUES(REPEAT('a',24),37,'image',SHA2(X'010203',256),'image/png',X'010203','Essai','','',1,UTC_TIMESTAMP());
+START TRANSACTION;
+INSERT INTO irl38a_media SELECT id,sens_id,cible,empreinte,mime,LENGTH(contenu),titre,alternative,credit,retenu,cree FROM irl38_media;
+UPDATE irl37_fiche SET meta=JSON_SET(meta,'$.pictureHash',SHA2(photo,256)),photo=NULL WHERE sens_id=37;
+DELETE FROM irl38_media WHERE id=REPEAT('a',24);
+COMMIT;
+INSERT INTO controles038a SELECT COUNT(*)=1 FROM irl37_fiche f JOIN irl38a_media m ON f.sens_id=m.sens_id WHERE JSON_EXTRACT(meta,'$.pin')=true AND photo IS NULL AND JSON_UNQUOTE(JSON_EXTRACT(meta,'$.pictureHash'))=empreinte AND retenu=1;
+INSERT INTO controles038a SELECT COUNT(*)=0 FROM information_schema.columns WHERE table_schema=DATABASE() AND table_name='irl38a_media' AND data_type LIKE '%blob%';
+CREATE TABLE preuve038a(id INT);

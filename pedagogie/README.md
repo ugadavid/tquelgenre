@@ -142,3 +142,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-038 · [Studio et Galerie des Coulisses](php038/README.md)**
+
+
+**TQG-PED-038a · [Stockage privé sur disque, reprise vérifiée et aide F1](php038a/README.md)** · Remplace les écritures média 037 et 038.
