@@ -1,0 +1,68 @@
+# Les films de TQuel Genre ?
+
+[Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le grand voyage](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
+
+## TQG-CINE-001 · La fraise
+
+Premier spot sans dialogue. Le format retenu pour cet essai est le 16:9, 1280 × 720, 30 images/s. Le film dure 29,6 secondes avec le gag après le logo. Dans le lecteur, cliquer ou utiliser Espace pour suspendre et reprendre. Le son démarre sur demande. Le navigateur synchronise le dessin sur la piste sonore.
+
+| Repère | Mise en scène |
+|---|---|
+| 0 s | Sur la musique, la fraise occupe tout le cadre. |
+| 1,6 s | Recul de caméra. Miette s’approche, sous le charme. |
+| 5 s | Découverte du plateau, Plume à gauche et Bulle à droite. |
+| 7,2 s | La carte FRAISE surgit entre les deux genres. |
+| 9,4 s | Bulle prend son élan et envoie la carte du côté masculin. |
+| 11,9 s | LE FRAISE. La musique s’arrête. Après le bruit de la carte, presque quatre secondes de silence. |
+| 12,4 s | Gros plan sur la paupière de Miette et son antenne qui tremble. |
+| 16 s | Une goutte de sueur trahit Bulle. La carte repart vers le féminin. |
+| 18,4 s | LA FRAISE. La musique revient. Miette embrasse le fruit. |
+| 21,9 s | Logo et signature « Il y a des erreurs qu’il vaut mieux éviter. » |
+| 25,5 s | Miette revient en courant chercher la fraise oubliée et repart avec elle sur la tête. |
+
+### Fabrication
+
+Le film emploie la planche originale du duo et la police du Labo. Miette reprend la silhouette de la fourmi du pique-nique avec un œil, une paupière, des pattes et des antennes articulés pour le gros plan. La fraise reprend le tracé du jeu. Les déplacements de caméra et les expressions sont dessinés sur une chronologie Canvas. La musique instrumentale et les bruitages originaux ont été générés avec Sound. Les deux prises de travail sont conservées séparément. Le mixage final est fourni dans ce dossier.
+
+Depuis la racine du dépôt, avec Playwright, Chromium et FFmpeg installés, exécuter les commandes suivantes. Définir CHROMIUM si le navigateur n’est pas à l’emplacement par défaut.
+
+```sh
+python cinema/test.py
+python cinema/render.py
+ffmpeg -i film.mp4 -i cinema/fraise.m4a -c copy -movflags +faststart TQG-CINE-001-La-fraise.mp4
+```
+
+Le rendu produit 888 images. Vérifier le sens de lecture féminin à gauche et masculin à droite, la correction avant le logo et les pattes de Miette après le logo. Pour remonter le son avec les deux prises WAV privées, utiliser `python cinema/mix.py musique.wav bruitages.wav` avec NumPy et SciPy puis encoder mix.wav en AAC à 128 kbit/s. Aucune connexion au Jeu, au compteur ou au corpus. Le retour arrière consiste à retirer le dossier et son lien dans le README principal.
+
+## Campagne 1 · C’est pourtant simple !
+
+Le genre d’un nom provoque une conséquence complètement disproportionnée. Le premier épisode est **La fraise**. Les trois suivants restent des scénarios.
+
+- **Le canapé**. Plume et Bulle essaient de faire entrer un énorme canapé dans une maison. Mauvaise réponse, le canapé disparaît. Chute sur les fesses. Bonne réponse, il réapparaît… sur elles. « Le français, ça se travaille. Le mobilier aussi. »
+- **La fourmi**. Miette hésite devant FOURMI. Elle ouvre un dictionnaire, puis un deuxième, puis sort ses lunettes. Plume pousse la carte vers le féminin. Miette est profondément vexée. « Même les spécialistes ont parfois besoin de s’entraîner. »
+- **Après-midi**. Bulle propose le masculin et Plume le féminin. Les deux réponses sont acceptées. Elles recommencent encore et encore. Miette brandit « OUI, LES DEUX ! ». « Le français réserve de belles surprises. »
+
+## Campagne 2 · Pendant que vous apprenez…
+
+Signature commune « TQuel Genre ? Vous allez finir par les aimer. » Adapter les scènes existantes en spots autonomes.
+
+1. **Le concert**. Au retour du joueur, dissimulation des instruments et dernier POC sur la tête.
+2. **La lecture**. Bulle retourne son livre au tout dernier moment.
+3. **Le cinéma**. L’écran est caché, le popcorn continue de retomber.
+4. **La triche**. Une carte reste collée sur le front de Bulle.
+5. **La sieste**. Plume tente désespérément de réveiller sa complice.
+6. **La mutation**. Miette tamponne la demande de Bulle.
+
+## Campagne 3 · Le film institutionnel
+
+Adapter le grand voyage en film de 45 à 60 secondes. Montrer la pancarte APRÈS-MIDI puis l’île qui décolle, la traversée et la découverte de l’archipel. Proposition de voix off à retravailler pour rappeler que les deux genres sont admis pour « après-midi ».
+
+> Une langue, c’est un monde. Un monde peuplé de milliers de mots. Certains sont masculins. D’autres sont féminins. Et parfois… personne ne semble vraiment d’accord.
+>
+> Heureusement, vous ne voyagerez pas seul.
+>
+> TQuel Genre ? Le français, toute une aventure.
+
+## Déclinaisons envisagées
+
+Conserver le trio et ses expressions, les cartes, les décors illustrés et vectoriels, avec zooms, travellings, panoramiques et profondeur de champ. Prévoir musique originale, bruitages synchronisés, générique et gags après le logo. Recomposer les plans selon la diffusion. Le 16:9 sert à la vitrine, à YouTube et aux présentations. Le 9:16 servira aux Shorts, Reels et TikTok, le carré aux publications sociales. Aucune diffusion sur les réseaux n’est programmée.

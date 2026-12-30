@@ -1,5 +1,7 @@
 # TQuel Genre ?
 
+[🎬 La fraise · Premier spot de TQuel Genre ?](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Carnet des trois campagnes](cinema/README.md)
+
 <p align="center">
   <a href="https://ugadavid.github.io/tquelgenre/swipe/labo/"><img src="docs/mascottes.webp" width="216" alt="Jouer avec les deux mascottes, la rose à gauche et la bleue à droite"></a>
 </p>
