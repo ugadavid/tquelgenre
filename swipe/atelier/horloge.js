@@ -3,13 +3,14 @@ function horlogeStudio(command){
  const origin=performance.now();
  let seed=417;
  Math.random=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+ // Les minuteries natives déjà armées par le Labo ont des identifiants positifs.
  let time=0,id=0,muted=true;
  const timers=new Map(),frames=new Map(),tracks=new WeakMap();
  Object.defineProperty(performance,'now',{value:()=>origin+time});
- window.requestAnimationFrame=fn=>{frames.set(++id,fn);return id};
+ window.requestAnimationFrame=fn=>{frames.set(--id,fn);return id};
  window.cancelAnimationFrame=n=>frames.delete(n);
  window.setTimeout=(fn,delay,...args)=>{
-   timers.set(++id,{at:time+Math.max(0,Number(delay)||0),run:()=>fn(...args)});
+   timers.set(--id,{at:time+Math.max(0,Number(delay)||0),run:()=>fn(...args)});
    return id
  };
  window.clearTimeout=n=>timers.delete(n);

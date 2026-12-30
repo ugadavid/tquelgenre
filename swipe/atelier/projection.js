@@ -58,10 +58,11 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
    window.removeEventListener('message',launch);
    const {family,key,mode,instant}=e.data.studio;
    const syncClock=horlogeStudio(e.data.studio);
-   if(!friendship.canMove())return signalStudio('réduit');
+   if(!e.data.studio.direct&&!friendship.canMove())return signalStudio('réduit');
    try{
      if(family==='arch'){
-       if(key==='depart')departStudio(home,e.data.studio.original);
+       if(key==='voyage'||key==='reprise')voyageStudio(home,e.data.studio,scenes,caught,begin);
+       else if(key==='depart')departStudio(home,e.data.studio.original);
        else if(key==="envol")envolStudio(home);
        else if(key==="equipage")equipageStudio(home);
        else if(key==="traversee")traverseeStudio(home);
@@ -159,6 +160,7 @@ ${equipageStudio.toString()}
 ${traverseeStudio.toString()}
 ${revelationStudio.toString()}
 ${retourStudio.toString()}
+${voyageStudio.toString()}
 ${departStudio.toString()}
 ${commandeStudio.toString()}
 const laboHost=Object.freeze({
@@ -173,6 +175,11 @@ const laboHost=Object.freeze({
    if(!res.ok)throw Error(path);
    const code=await res.text();
    if(/<\/script/i.test(code)||!code.startsWith("'use strict';"))throw Error('Module invalide');
+   if(path.startsWith('js/25-accueil.js')){
+     const start='function begin(souvenir){';
+     if(!code.includes(start))throw Error('Accueil incompatible');
+     return code.replace(start,start+'if(window.embarquement)return window.embarquement();');
+   }
    return code
  }));
  let i=0;
