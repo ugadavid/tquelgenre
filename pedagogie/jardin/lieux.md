@@ -2,7 +2,7 @@
 
 [Charte](../charte.md) · [Dimensions du Jardin](README.md)
 
-Essai du 30 décembre 2026. Les deux principes de classement sont adoptés. Les rattachements ci-dessous restent à discuter.
+Premier essai du 30 décembre 2026. **Décision 025** — Les pièces et les moyens de transport, voiture comprise, sont des lieux. Les meubles et contenants restent hors de M03. Les espaces numériques sont traités à part. [Classement retenu](../php025/LIEUX.md). Les deux principes de classement sont adoptés. Les rattachements ci-dessous restent à discuter.
 
 ## Le test du lieu
 
@@ -24,7 +24,7 @@ Un objet peut être caché et rester caractéristique du lieu. Un mot peut aussi
 
 - Cuisine et salle de bains sont deux lieux. « Sous l’évier » exprime une position relative à conserver avec la scène ou la relation spatiale.
 - Le garage privé et l’atelier automobile partagent un nom. Une recherche de pont élévateur permet de voir pourquoi il faut les distinguer.
-- La roue de secours se range souvent dans le coffre. Tester si l’apprenant veut explorer aussi des espaces à l’intérieur d’un véhicule.
+- La roue de secours se range souvent dans le coffre. La carte coffre se retrouve par Voiture. Le coffre ne devient pas un lieu.
 - Le choix d’un lieu précis dans M03 peut être plus restrictif que le parcours complet d’une situation dans M09. Garder les deux accès indépendants.
 
 Aucun score de proximité. Si un lien est discutable, utiliser la relecture existante. Aucune modification de la base par cette note.

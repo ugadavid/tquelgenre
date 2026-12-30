@@ -109,3 +109,5 @@ La [022](022/README.md) détaille M02 et ses frontières avec les autres dimensi
 [024 · Nature des choses et croisements](../php024/README.md)
 
 [M03 · Premier essai sur les lieux](lieux.md) · [Principes de classement](../charte.md#classement-dans-le-jardin--30-décembre-2026)
+
+[025 · M03 Lieux et croisements à trois dimensions](../php025/README.md)
