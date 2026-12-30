@@ -34,9 +34,23 @@ ffmpeg -i film.mp4 -i cinema/fraise.m4a -c copy -movflags +faststart TQG-CINE-00
 
 Le rendu produit 888 images. Vérifier le sens de lecture féminin à gauche et masculin à droite, la correction avant le logo et les pattes de Miette après le logo. Pour remonter le son avec les deux prises WAV privées, utiliser `python cinema/mix.py musique.wav bruitages.wav` avec NumPy et SciPy puis encoder mix.wav en AAC à 128 kbit/s. Aucune connexion au Jeu, au compteur ou au corpus. Le retour arrière consiste à retirer le dossier et son lien dans le README principal.
 
+## TQG-CINE-002 · Le canapé
+
+[Voir le film](https://ugadavid.github.io/tquelgenre/cinema/canape.html) · 29,6 s · 1280 × 720 · 30 images/s
+
+Plume et Bulle tentent deux fois de franchir la porte. À 6 s, LA reçoit une croix rouge. À 7,2 s, disparition du meuble et double chute. À 12,25 s, LE CANAPÉ est validé. La musique se coupe à 14 s. Les regards montent l’un après l’autre. Impact à 18,55 s. Miette s’installe, puis revient après le logo avec son goûter.
+
+```sh
+SPOT=canape python cinema/test.py
+SPOT=canape python cinema/render.py
+ffmpeg -i canape.mp4 -i cinema/canape.m4a -c copy -movflags +faststart TQG-CINE-002-Le-canape.mp4
+```
+
+Le lecteur utilise le mixage fourni. Pour le reconstruire depuis les prises privées Sound, lancer `python cinema/mix2.py musique24.wav effets9.wav effets7.wav` (dernière prise commune avec La fraise), puis encoder mix2.wav en AAC à 128 kbit/s. Le jeu et son compteur restent indépendants des films.
+
 ## Campagne 1 · C’est pourtant simple !
 
-Le genre d’un nom provoque une conséquence complètement disproportionnée. Le premier épisode est **La fraise**. Les trois suivants restent des scénarios.
+Le genre d’un nom provoque une conséquence complètement disproportionnée. Le premier épisode est **La fraise**. Le deuxième est **Le canapé**. Les deux suivants restent des scénarios.
 
 - **Le canapé**. Plume et Bulle essaient de faire entrer un énorme canapé dans une maison. Mauvaise réponse, le canapé disparaît. Chute sur les fesses. Bonne réponse, il réapparaît… sur elles. « Le français, ça se travaille. Le mobilier aussi. »
 - **La fourmi**. Miette hésite devant FOURMI. Elle ouvre un dictionnaire, puis un deuxième, puis sort ses lunettes. Plume pousse la carte vers le féminin. Miette est profondément vexée. « Même les spécialistes ont parfois besoin de s’entraîner. »

@@ -9,7 +9,7 @@ with sync_playwright() as pw:
     errors=[]
     p.on('pageerror',lambda e: errors.append(str(e)))
     p.route('**/*',lambda r:r.fulfill(path=root/r.request.url.split('film.test/')[1]))
-    p.goto('https://film.test/cinema/fraise.html')
+    p.goto('https://film.test/cinema/'+os.getenv('SPOT','fraise')+'.html')
     p.evaluate('ready')
     p.click('button')
     p.wait_for_function('sound.currentTime>.2',timeout=9000)
