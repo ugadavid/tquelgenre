@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 url = (Path(__file__).resolve().parents[1]/'swipe/atelier/index.html').as_uri()
-game = 'https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#accueil'
+game = 'https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#accueil'
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
     context = browser.new_context()

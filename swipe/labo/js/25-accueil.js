@@ -1174,10 +1174,12 @@ function mountHome(){
   if(!panel.open){open();return}
   const label=back?.textContent;
   if(back)back.textContent='Retour à l’accueil';
-  panel.addEventListener('close',()=>{
+  function returnHome(){
+   if(ui.albumReplay){panel.addEventListener('close',returnHome,{once:true});return}
    if(back)back.textContent=label;
    if(!ui.trial&&!$('dialog[open]'))open()
-  },{once:true})
+  }
+  panel.addEventListener('close',returnHome,{once:true})
  }
  play.onclick=()=>replay<0?caught():watch(replay);
  $('#homeLogo').onclick=()=>{if(usable()&&!ui.drag){started=true;interruptGesture();open()}};

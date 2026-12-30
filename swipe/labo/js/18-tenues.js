@@ -100,9 +100,9 @@ function dress(){
   worn=id
  }
  if(scenery.refresh(calendarId)&&prefs.open&&ui.idx===0)pendingIntro=true;
- $('#replaySky').hidden=calendarId==='classic'||motion.matches||options.scenery!=='moments';
+ $('#replaySky').hidden=laboHost.player||calendarId==='classic'||motion.matches||options.scenery!=='moments';
  for(const b of chooser.querySelectorAll('button[data-suit]'))b.setAttribute('aria-pressed',String(b.dataset.suit===mode));
- $('#previewDay').hidden=mode!=='auto';
+ $('#previewDay').hidden=laboHost.player||mode!=='auto';
  $('#today').hidden=!previewDate;
  $('#dayLabel').textContent=date.toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'});
  dayTest.value=dayKey(date);

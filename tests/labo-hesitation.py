@@ -9,6 +9,7 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
     p = browser.new_page(viewport={'width':390,'height':844})
     p.set_default_timeout(4000)
+    p.set_default_navigation_timeout(30000)
     hits, errors = [], []
     def block(route):
         hits.append(route.request.url)
@@ -39,7 +40,7 @@ with sync_playwright() as pw:
     p.keyboard.press('Escape')
     p.click('#leaveList')
     assert p.is_visible('#islandScenes')
-    p.goto(url+'?test=game#accueil')
+    p.goto(url+'?test=legacy#accueil')
     p.click('#hPlay')
     if p.is_visible('#welcome'):
         p.click('#wSkip')
@@ -49,13 +50,11 @@ with sync_playwright() as pw:
     p.click('#homeLogo')
     before = p.inner_text('#hSub')
     assert '2 sur 16' in before, before
-    p.click('#hLab')
-    p.click('#openSkits')
-    p.click('#islandScenes')
-    buttons.nth(17).click()
-    p.click('#back99')
-    p.click('#leaveList')
-    p.click('#endTrial')
+    assert not p.locator('#hLab,#hSurprises').count()
+    p.click('#hSettings')
+    p.click('#startTrial')
+    p.click('#optionDone')
+    p.click('#resume')
     assert p.inner_text('#hSub')==before
     assert p.inner_text('#hPlay')=='Reprendre'
     assert len(hits)==2 and not errors, (hits,errors)

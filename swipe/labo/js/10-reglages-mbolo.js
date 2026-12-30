@@ -4,7 +4,7 @@ motion.addEventListener('change',()=>{interruptGesture();renderOptions()});
 function fitSheet(){if(prefs.open)app.style.setProperty('--sheet',prefs.offsetHeight+'px')}
 new ResizeObserver(fitSheet).observe(prefs);
 function bindTabs(root){
- const tabs=Array.from(root.querySelectorAll('[role=tab]'));
+ const tabs=Array.from(root.querySelectorAll('[role=tab]')).filter(tab=>!laboHost.player||tab.id!=='partyTab');
  function showTab(next){
  friendship.touch();
  stopPreview();stopDemo();stopParty();
@@ -40,8 +40,33 @@ $('#defaults').onclick=()=>{stopPreview();stopPaper();setOptions(defaults)};
 prefs.addEventListener('close',()=>stopPreview());
 $('#prefsClose').onclick=$('#resume').onclick=()=>prefs.close();
 $('#startTrial').onclick=()=>{if(prefs.open)enterTrial()};
+function mountPlayerOptions(){
+ const dialog=$('#playerOptions'),button=$('#startTrial');
+ button.querySelector('span').textContent='Carte, gestes et duo';
+ button.querySelector('use').setAttribute('href','#tune');
+ button.setAttribute('aria-haspopup','dialog');
+ button.setAttribute('aria-controls',dialog.id);
+ trialSheet.setAttribute('aria-label','Réglages de la carte et du duo');
+ dialog.insertBefore(trialSheet,$('#optionDone'));
+ for(const [id,title] of Object.entries({flying:'Lancer',stock:'Matière',type:'Écriture',gesture:'Geste',buzz:'Vibrations',friends:'Duo'})){
+  const tab=$('#'+id+'Tab');tab.textContent=title;tab.setAttribute('aria-label',title)
+ }
+ $('#labTab').textContent='Lumière';
+ const auto=$('#autoSkits');
+ auto.firstChild.nodeValue='Surprises spontanées';
+ auto.title='Autoriser les petites scènes en cours de partie';
+ $('#friendsPane').append(auto,partySwitch);
+ $('#partyTab').remove();
+ for(const id of ['tryRepairs','tryBook','wReplay','openSkits','duo','hLab','hSurprises'])$('#'+id).remove();
+ button.onclick=()=>{
+  stopPreview();stopPaper();dialog.showModal();
+  trialSheet.querySelector('[aria-selected=true]').focus({preventScroll:true})
+ };
+ $('#optionDone').onclick=()=>dialog.close();
+ dialog.onclose=()=>{stopBuzz();button.focus({preventScroll:true})};
+}
 function enterTrial(focusCard=true){
- if(ui.trial||ui.phase!=='ready'||ui.finished)return;
+ if(laboHost.player||ui.trial||ui.phase!=='ready'||ui.finished)return;
  resetCalendar();stopParty();
  finishTurn();shutFold();showTrialBack(false);
  if(prefs.open)prefs.close();

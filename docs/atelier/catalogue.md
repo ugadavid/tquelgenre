@@ -1,6 +1,6 @@
-# Catalogue de la référence alpha-0.1.1.124
+# Catalogue de la référence alpha-0.1.1.125
 
-Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#surprises).
+Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#surprises).
 
 ## Île et interruptions
 

@@ -9,7 +9,7 @@ let demo=null;
 function updateHint(){
  const active=!friendsPane.inert,still=options.mascots!=='float',quiet=motion.matches;
  const parties=!$('#partyPane').inert;
- partySwitch.hidden=!parties;
+ partySwitch.hidden=!laboHost.player&&!parties;
  partySwitch.setAttribute('aria-checked',String(options.celebrate));
  for(const b of partyPads.children)b.disabled=ui.phase!=='ready';
  const note=$('#partyNote');

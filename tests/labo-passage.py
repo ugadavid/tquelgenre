@@ -32,7 +32,7 @@ with sync_playwright() as pw:
   p.click('#'+id);p.wait_for_timeout(200)
  click('hPlay');click('wSkip');p.wait_for_timeout(450);p.keyboard.press('ArrowRight');p.wait_for_timeout(1400)
  click('homeLogo');assert '2 sur 16' in p.inner_text('#hSub')
- for x,y in [('Settings','resume'),('Help','guideBack'),('Album','bookClose'),('Lab','endTrial'),('Surprises','endTrial'),('Meet','wSkip')]:
+ for x,y in [('Settings','resume'),('Help','guideBack'),('Album','bookClose'),('Meet','wSkip')]:
   click('h'+x);click(y)
  p.evaluate("location.hash='accueil'");p.wait_for_timeout(300);assert len(hits)==1
  p.reload();p.wait_for_timeout(500);assert len(hits)==2;click('hPlay');assert not p.is_visible('#home')

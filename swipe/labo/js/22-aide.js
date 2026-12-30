@@ -2,7 +2,7 @@
 // One help dialog for the board and the practice card. Never draw from the deck.
 function fillGuide(){
  guide.classList.toggle('guideDemo',ui.trial);
- $('#guideBadge').textContent=ui.trial?'MBolo':'Le Labo';
+ $('#guideBadge').textContent=ui.trial?'MBolo':laboHost.player?'Le Jeu':'Le Labo';
  $('#guideBack').textContent=ui.trial?'Retour à MBolo':'Retour au jeu';
  $('#guideNumber').textContent=$('meta[name="application-version"]').content;
  $('#guideMode').textContent=ui.trial?'MBolo · sans score':'Partie';

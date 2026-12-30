@@ -242,7 +242,7 @@ const hiddenShots=(()=>{
   glare(){if(!ui.trial&&++glares===3)award('quit')},
   // Count an actual on-screen pose, not an idle timer or a rehearsal.
   pose(run,t){
-   if(ui.trial||run.button||run.observed||document.hidden||!current())return;
+   if(ui.trial||ui.albumReplay||run.button||run.observed||document.hidden||!current())return;
    if(run.id==='wake'&&t>=760&&t<2700){run.observed=true;napCard=current()}
    if(run.id==='rps'&&t>=1920&&t<3630){run.observed=true;duel()}
   },

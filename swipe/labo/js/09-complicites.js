@@ -1233,7 +1233,8 @@ for(const [id,title,detail,art] of pairSceneList){
 }
 function end(){
  const run=active;if(!run)return;
- active=null;run.close()
+ active=null;run.close();
+ if(ui.albumReplay&&run.albumDone)queueMicrotask(run.albumDone)
 }
 function stop(){
  cancelTilt();forgetTap();
@@ -1362,7 +1363,7 @@ function perform(id,lead,button){
   const t=doubleTurn?elapsed*.60:elapsed;
   if(!present()||!canMove()||t>=durations[id]){
    const done=t>=durations[id]&&present()&&run.albumDone;
-   end();if(done)done();return
+   end();if(done&&!ui.albumReplay)done();return
   }
   if(doubleTurn&&!returning&&elapsed>=655){returning=true;flip(true)}
   for(const part of pair)part.frame(t);
@@ -1492,6 +1493,13 @@ function roundStart(){
 function boot(){
  ready=true;
  const onUser=e=>{
+  if(ui.albumReplay){
+   if(e.type==='keydown'){
+    e.stopImmediatePropagation();
+    if(e.key==='Escape'){e.preventDefault();end()}
+   }
+   return
+  }
   if(e.type==='pointerdown'&&knockDown(e))return;
   if(e.target.closest?.('#skitGrid button')&&(e.type==='pointerdown'||[' ','Enter'].includes(e.key)))return;
   touch()
@@ -1531,7 +1539,7 @@ function boot(){
  wait();launchHello()
 }
 return {boot,choose,canMove,replayAlbum(id,done){
- if(!ui.trial||!present()||!canMove()){done();return}
+ if((!ui.trial&&!ui.albumReplay)||!present()||!canMove()){done();return}
  touch();stopParty();stopDemo();resetFriends(true,true);finishTurn();shutFold();
  start(id,actor++%2);if(active)active.albumDone=done;else done()
 },board(){if(firstBoard)launchHello()},refresh,expand,touch,stop,end,settings,roundStart,turn,perch,origins,sent,trySulk,

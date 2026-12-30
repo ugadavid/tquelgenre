@@ -5,6 +5,7 @@ const absenceAlbum=(()=>{
  const key='tquelgenre.swipe.labo.absences.v1.';
  let pos=0,variant=0,temporary=false;
  const found=new Map();
+ const visible=()=>laboHost.player?entries.filter(e=>found.has(e.id)):entries;
  function read(){
   try{
    for(const {id} of entries){
@@ -20,13 +21,15 @@ const absenceAlbum=(()=>{
   const stamp=laboClock.stamp();
   found.set(id,stamp);
   try{laboStorage.setItem(key+id,String(stamp))}catch{temporary=true}
-  pos=entries.findIndex(e=>e.id===id);
+  pos=visible().findIndex(e=>e.id===id);
   read()
  }
  function view(index){
-  pos=(index+entries.length)%entries.length;variant=0;
+  const photos=visible();
+  if(!photos.length)return;
+  pos=(index+photos.length)%photos.length;variant=0;
   grid.hidden=true;page.hidden=false;
-  const e=entries[pos],stamp=found.get(e.id);
+  const e=photos[pos],stamp=found.get(e.id);
   $('#absenceImage').src=e.photo;$('#absenceImage').alt=e.alt;
   $('#absenceName').textContent=String(pos+1).padStart(2,'0')+' · '+e.title;
   $('#absenceQuote').textContent='« '+e.lines[0]+' »';
@@ -38,7 +41,7 @@ const absenceAlbum=(()=>{
  }
  function all(){
   page.hidden=true;grid.hidden=false;grid.replaceChildren();
-  entries.forEach((e,i)=>{
+  visible().forEach((e,i)=>{
    const b=document.createElement('button'),img=new Image();
    img.alt='';img.src=e.photo;img.width=662;img.height=534;
    b.append(img,(found.has(e.id)?'♥ ':'')+(i+1)+' · '+e.title);
@@ -49,7 +52,12 @@ const absenceAlbum=(()=>{
   const selected=grid.children[pos];selected.focus({preventScroll:true});selected.scrollIntoView({block:'nearest'})
  }
  function open(){
-  read();view(pos);dialog.showModal();dialog.scrollTop=0
+  read();
+  const empty=!visible().length;
+  $('#absenceEmpty').hidden=!empty;
+  page.hidden=grid.hidden=true;
+  if(!empty)view(pos);
+  dialog.showModal();dialog.scrollTop=0
  }
  $('#absenceOpen').onclick=open;
  $('#absenceClose').onclick=()=>dialog.close();
@@ -73,7 +81,20 @@ const absenceAlbum=(()=>{
  },{passive:true});
  $('#absenceReplay').onclick=()=>{
   if(!friendship.canMove())return;
-  const trial=ui.trial,id=entries[pos].id;
+  const trial=ui.trial,id=visible()[pos]?.id;
+  if(!id)return;
+  if(laboHost.player){
+   const skip=$('#stopMemory');
+   ui.albumReplay=true;
+   dialog.close();book.close();app.inert=true;skip.hidden=false;skip.focus();
+   skip.onclick=()=>friendship.end();
+   friendship.replayAlbum(id,()=>{
+    ui.albumReplay=false;app.inert=false;skip.hidden=true;skip.onclick=null;
+    scrapbook.show('play');
+    if(book.open)open()
+   });
+   return
+  }
   dialog.close();book.close();
   if(!trial)enterTrial(false);
   friendship.replayAlbum(id,()=>{

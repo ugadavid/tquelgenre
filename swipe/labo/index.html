@@ -3,31 +3,32 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f6f7ff">
-<title>TQuel Genre ? · Labo</title>
-<meta name="application-version" content="alpha-0.1.1.124">
-<link rel="stylesheet" href="style-01-fondations-plateau.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-02-adaptations-plateau.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-03-composants-reglages.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-04-ecrans-mbolo.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-05-personnages-expressions.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-06-mouvements-fetes.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-07-personnages-costumes.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-08-decors-saisons.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-09-ecrans-lumiere-pannes.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-10-personnages-quotidien.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-11-mouvements-cartes.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-12-composants-matieres.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-13-composants-typographie.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-14-ecrans-recompenses.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-15-ecrans-albums.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-16-composants-mixage.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-17-ecrans-aide.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-18-ecrans-absence.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-19-ecrans-bienvenue.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-20-ecrans-ile.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-21-mouvements-ile.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-22-composants-relecture.css?v=0.1.1.124">
-<link rel="stylesheet" href="style-23-mouvements-reactions.css?v=0.1.1.124">
+<title>TQuel Genre ?</title>
+<meta name="application-version" content="alpha-0.1.1.125">
+<link rel="stylesheet" href="style-01-fondations-plateau.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-02-adaptations-plateau.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-03-composants-reglages.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-04-ecrans-mbolo.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-05-personnages-expressions.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-06-mouvements-fetes.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-07-personnages-costumes.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-08-decors-saisons.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-09-ecrans-lumiere-pannes.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-10-personnages-quotidien.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-11-mouvements-cartes.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-12-composants-matieres.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-13-composants-typographie.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-14-ecrans-recompenses.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-15-ecrans-albums.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-16-composants-mixage.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-17-ecrans-aide.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-18-ecrans-absence.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-19-ecrans-bienvenue.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-20-ecrans-ile.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-21-mouvements-ile.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-22-composants-relecture.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-23-mouvements-reactions.css?v=0.1.1.125">
+<link rel="stylesheet" href="style-24-jeu.css?v=0.1.1.125">
 </head>
 <body>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
@@ -285,6 +286,11 @@
 <div class="sr" role="status" id="rareLive"></div>
 <div class="sr" aria-live="polite" aria-atomic="true" id="live"></div>
 </main>
+<dialog id="playerOptions" aria-labelledby="optionTitle">
+ <h2 id="optionTitle">Carte et gestes</h2>
+ <button type="button" class="primary" id="optionDone">Retour aux réglages</button>
+</dialog>
+<button id="stopMemory" hidden>Retour à l’album</button>
 <canvas id="trailFX" hidden aria-hidden="true"></canvas>
 <div id="effects" aria-hidden="true"></div>
 <dialog id="prefs" aria-labelledby="prefsTitle">
@@ -886,6 +892,7 @@
 </dialog>
 <dialog id="absenceBook" aria-labelledby="absenceTitle">
  <div class="memoryTop"><div><h2 id="absenceTitle">Pendant ton absence…</h2><div id="absenceProgress"></div></div><button id="absenceClose" aria-label="Fermer les souvenirs">×</button></div>
+ <p id="absenceEmpty" hidden>Ton album attend sa première photo. En revenant après une pause, tu surprendras peut-être Plume et Bulle en pleine bêtise !</p>
  <div id="absenceGrid" hidden></div>
  <div id="absencePage">
   <article class="print" aria-live="polite"><img id="absenceImage" alt=""><h3 id="absenceName"></h3><div id="absenceQuote"></div></article>
@@ -1103,7 +1110,7 @@
    <p>« Lune » et « soleil » alternent, sans score. À <strong>gauche</strong> pour le féminin, à <strong>droite</strong> pour le masculin.</p>
    <p class="guideTip"><svg aria-hidden="true"><use href="#photo"/></svg><span><strong>En partie,</strong> touche la grande carte pour voir l’image ou <strong>ⓘ</strong> pour lire la fiche.</span></p>
    <p class="guideTip"><svg aria-hidden="true"><use href="#tick"/></svg><span>Touche les <strong>compteurs</strong> pour revoir tes réponses. Au bilan, rejoue tes erreurs.</span></p>
-   <p class="guideTip"><svg aria-hidden="true"><use href="#tune"/></svg><span><strong>Pour aller plus loin</strong> · Réglages → Tester le glissé avec MBolo.</span></p>
+   <p class="guideTip"><svg aria-hidden="true"><use href="#tune"/></svg><span id="guideTune"><strong>Pour aller plus loin</strong> · Réglages → Tester le glissé avec MBolo.</span></p>
   </div>
   <div data-demo>
    <h3>À toi de jouer, MBolo !</h3>
@@ -1140,14 +1147,14 @@
    <span id="guideNumber"></span>
   </div>
   <dl class="guideList">
-   <div><dt>Édition</dt><dd>Labo</dd></div>
+   <div><dt>Édition</dt><dd id="guideEdition">Labo</dd></div>
    <div><dt>Mode</dt><dd id="guideMode"></dd></div>
   </dl>
   <p class="guideTip"><svg aria-hidden="true"><use href="#info"/></svg><span><strong>Un souci ?</strong> Note cette version, le mode, ton appareil et ton navigateur. Décris le geste qui a déclenché le problème.</span></p>
  </section>
  <section role="tabpanel" tabindex="0" aria-labelledby="toolsTab" id="guideTools" hidden>
   <h3>Dans les coulisses</h3>
-  <p><strong>HTML, CSS et JavaScript</strong> affichent les cartes, suivent ton geste et comptent les réponses. GitHub Pages héberge le Labo.</p>
+  <p><strong>HTML, CSS et JavaScript</strong> affichent les cartes, suivent ton geste et comptent les réponses. <span id="guidePlatform">GitHub Pages héberge le Labo.</span></p>
   <p><strong>SVG et Canvas</strong> dessinent les effets et les photos. Web Animations donne vie au duo.</p>
   <p><strong>Web Audio</strong> produit les sons. Les vibrations dépendent du navigateur et de l’appareil.</p>
   <p><strong>Le stockage local</strong> garde tes réglages et tes collections sur cet appareil. Pour garder une photo ailleurs, télécharge son PNG depuis l’album.</p>
@@ -1157,33 +1164,33 @@
  </section>
  <div class="guideFoot"><button type="button" class="primary" id="guideBack">Retour au jeu</button></div>
 </dialog>
-<script defer src="js/00-environnement.js?v=0.1.1.124"></script>
-<script defer src="js/01-services.js?v=0.1.1.124"></script>
-<script defer src="js/02-etat.js?v=0.1.1.124"></script>
-<script defer src="js/03-apparence.js?v=0.1.1.124"></script>
-<script defer src="js/04-mixage.js?v=0.1.1.124"></script>
-<script defer src="js/05-preferences.js?v=0.1.1.124"></script>
-<script defer src="js/06-lumiere-pannes.js?v=0.1.1.124"></script>
-<script defer src="js/07-audio.js?v=0.1.1.124"></script>
-<script defer src="js/08-decors-duo.js?v=0.1.1.124"></script>
-<script defer src="js/09-complicites.js?v=0.1.1.124"></script>
-<script defer src="js/10-reglages-mbolo.js?v=0.1.1.124"></script>
-<script defer src="js/11-partie.js?v=0.1.1.124"></script>
-<script defer src="js/12-papier.js?v=0.1.1.124"></script>
-<script defer src="js/13-personnages.js?v=0.1.1.124"></script>
-<script defer src="js/14-gestes.js?v=0.1.1.124"></script>
-<script defer src="js/15-fetes.js?v=0.1.1.124"></script>
-<script defer src="js/16-photos.js?v=0.1.1.124"></script>
-<script defer src="js/17-reponses.js?v=0.1.1.124"></script>
-<script defer src="js/18-tenues.js?v=0.1.1.124"></script>
-<script defer src="js/19-paysage.js?v=0.1.1.124"></script>
-<script defer src="js/20-collections.js?v=0.1.1.124"></script>
-<script defer src="js/21-album.js?v=0.1.1.124"></script>
-<script defer src="js/22-aide.js?v=0.1.1.124"></script>
-<script defer src="js/23-absence.js?v=0.1.1.124"></script>
-<script defer src="js/24-bienvenue.js?v=0.1.1.124"></script>
-<script defer src="js/25-accueil.js?v=0.1.1.124"></script>
-<script defer src="js/26-demarrage.js?v=0.1.1.124"></script>
+<script defer src="js/00-environnement.js?v=0.1.1.125"></script>
+<script defer src="js/01-services.js?v=0.1.1.125"></script>
+<script defer src="js/02-etat.js?v=0.1.1.125"></script>
+<script defer src="js/03-apparence.js?v=0.1.1.125"></script>
+<script defer src="js/04-mixage.js?v=0.1.1.125"></script>
+<script defer src="js/05-preferences.js?v=0.1.1.125"></script>
+<script defer src="js/06-lumiere-pannes.js?v=0.1.1.125"></script>
+<script defer src="js/07-audio.js?v=0.1.1.125"></script>
+<script defer src="js/08-decors-duo.js?v=0.1.1.125"></script>
+<script defer src="js/09-complicites.js?v=0.1.1.125"></script>
+<script defer src="js/10-reglages-mbolo.js?v=0.1.1.125"></script>
+<script defer src="js/11-partie.js?v=0.1.1.125"></script>
+<script defer src="js/12-papier.js?v=0.1.1.125"></script>
+<script defer src="js/13-personnages.js?v=0.1.1.125"></script>
+<script defer src="js/14-gestes.js?v=0.1.1.125"></script>
+<script defer src="js/15-fetes.js?v=0.1.1.125"></script>
+<script defer src="js/16-photos.js?v=0.1.1.125"></script>
+<script defer src="js/17-reponses.js?v=0.1.1.125"></script>
+<script defer src="js/18-tenues.js?v=0.1.1.125"></script>
+<script defer src="js/19-paysage.js?v=0.1.1.125"></script>
+<script defer src="js/20-collections.js?v=0.1.1.125"></script>
+<script defer src="js/21-album.js?v=0.1.1.125"></script>
+<script defer src="js/22-aide.js?v=0.1.1.125"></script>
+<script defer src="js/23-absence.js?v=0.1.1.125"></script>
+<script defer src="js/24-bienvenue.js?v=0.1.1.125"></script>
+<script defer src="js/25-accueil.js?v=0.1.1.125"></script>
+<script defer src="js/26-demarrage.js?v=0.1.1.125"></script>
 <!-- Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -1757,6 +1764,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <template id="gustave"><img src="https://passage.skys.fr/p.php?p=3af6be365cd84b6f26757f943b78a5f3" width="1" height="1" alt="" referrerpolicy="no-referrer"></template>
 <script>
 window.addEventListener('load', () => {
+  // Un aperçu explicitement lancé depuis l’Atelier ne mesure pas de partie.
+  if(new URLSearchParams(location.search).get('demo')==='1')return;
   const pixel = document.getElementById('gustave').content.querySelector('img');
   fetch(pixel.src, {
     mode: 'no-cors', credentials: 'omit', cache: 'no-store', keepalive: true,

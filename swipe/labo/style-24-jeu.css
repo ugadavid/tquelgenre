@@ -1,0 +1,27 @@
+/* Le lecteur utilise sa propre interface. Le jeu garde seulement l’album. */
+[data-interface=jeu] #home .hLinks{grid-template-columns:1fr;justify-items:center}
+[data-interface=jeu] #home #hAlbum{flex-direction:row;width:min(78%,265px);height:clamp(44px,7.8dvh,64px);gap:12px;border-radius:22px}
+[data-interface=jeu] #hAlbum svg{height:30px;width:30px}
+[data-interface=jeu] #prefs #defaults{display:flex}
+[data-interface=jeu] #prefs .paperLine{grid-template-columns:1fr}
+[data-interface=jeu] #prefs #startTrial{justify-content:flex-start}
+[data-interface=jeu] #labTab{font-size:clamp(10px,3vw,14px)}
+#playerOptions{width:min(94vw,448px);padding:clamp(12px,4vw,20px);border-radius:26px;background:var(--panel,#fff);overflow:auto}
+#playerOptions h2{margin:2px 0 16px;font-size:1.42rem}
+#playerOptions #trialSheet{display:block;width:100%;margin:0;padding:0}
+#playerOptions #trialSheet .tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+#playerOptions #trialSheet .tabs button{font-size:clamp(13px,4cqw,16px);min-height:39px}
+#playerOptions .panes>section[inert]{display:none}
+#playerOptions .panes{margin:16px 0;height:auto}
+#playerOptions #friendsPane{grid-template-columns:1fr}
+#playerOptions #autoSkits{width:100%;margin:10px 0 0;padding:10px;gap:12px;border-radius:14px;color:var(--violet);background:var(--picked)}
+#optionDone{width:100%;margin-top:5px}
+#stopMemory{position:fixed;bottom:8%;left:50%;translate:-50%;z-index:500;border-radius:22px;background:#fff;color:#453288;box-shadow:0 6px 24px #25224633;padding:12px 20px}
+#absenceEmpty{text-align:center;padding:24px;color:var(--ink);background:#fff;border-radius:20px;margin-top:24px}
+[data-interface=demo] #home #hAlbum::after{content:"Démo";font-size:.72rem}
+[data-interface=jeu] #prefs:has(#tenuesPane:not([inert])) #defaults{display:flex}
+#playerOptions #autoSkits i{display:block;width:36px;padding:3px;border-radius:20px;background:#888ca7}
+#playerOptions #autoSkits i::before{content:"";display:block;width:15px;height:15px;border-radius:50%;background:white}
+#playerOptions #autoSkits[aria-checked=true] i{background:var(--violet)}
+#playerOptions #autoSkits[aria-checked=true] i::before{margin-left:auto}
+#playerOptions #celebrate{width:100%;margin-top:8px;justify-content:center}

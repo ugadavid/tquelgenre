@@ -1,10 +1,15 @@
 'use strict';
 // Accès différé pour les contextes sans stockage et les horloges de relecture.
-const laboStorage=Object.freeze({
- getItem:key=>window.localStorage.getItem(key),
- setItem:(key,value)=>window.localStorage.setItem(key,value),
- removeItem:key=>window.localStorage.removeItem(key)
-});
+const laboStorage=(()=>{
+ // La lecture du stockage peut elle-même échouer dans un cadre isolé.
+ const store=()=>laboHost.demo?window.sessionStorage:window.localStorage;
+ const name=key=>laboHost.demo?'demo.'+key:key;
+ return Object.freeze({
+  getItem:key=>store().getItem(name(key)),
+  setItem:(key,value)=>store().setItem(name(key),value),
+  removeItem:key=>store().removeItem(name(key))
+ })
+})();
 const laboClock=Object.freeze({
  now:()=>performance.now(),
  stamp:()=>Date.now(),

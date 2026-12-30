@@ -6,6 +6,10 @@ Ces parcours décrivent les **résultats attendus**. Choisis les essais qui corr
 
 Pour les sons, consulter la [recette audio](atelier/sons.md). Pour les fichiers graphiques, suivre la [recette HTTP et PNG](atelier/ressources.md).
 
+## Jeu et Atelier
+
+Suivre la [recette des interfaces](atelier/interfaces.md) et lancer `python tests/jeu-atelier.py`. Les fiches qui mentionnent MBolo, les réglages de date ou les pannes décrivent la démo. Les ouvrir dans un autre onglet.
+
 ## Le tour rapide
 
 Ouvre [le jeu](https://ugadavid.github.io/tquelgenre/swipe/labo/) sans fragment d’adresse. Reste dans cet onglet jusqu’à la fin du parcours.
@@ -16,7 +20,7 @@ Ouvre [le jeu](https://ugadavid.github.io/tquelgenre/swipe/labo/) sans fragment 
 | 2. Ouvrir la fiche avec **I** ou le bouton d’information, puis la fermer | La fiche donne « un éclair ». La carte est encore là. |
 | 3. Faire un petit glissé lent et revenir au centre avant de relâcher | La carte revient en place. Aucune réponse enregistrée. |
 | 4. Envoyer « éclair » à droite puis ouvrir **Mes réponses** | Une seule entrée, « un éclair », 1 OK et 0 KO. Noter le mot de la deuxième carte. |
-| 5. Continuer, puis ouvrir **Personnaliser le jeu → Tester le glissé avec MBolo** | Un envoi à gauche simule un KO, un envoi à droite un OK. |
+| 5. Ouvrir **Personnaliser → Carte, gestes et duo** | Modifier la matière et la taille du mot. Aucun envoi de carte. |
 | 6. Choisir **Retour au jeu** | Même deuxième carte, 1 OK, 0 KO, une seule entrée dans le journal. |
 | 7. Depuis **Mes réponses**, demander à recommencer puis choisir **Continuer la partie** | La demande est annulée. La carte et les compteurs restent identiques. |
 
@@ -28,7 +32,7 @@ Ouvre [le jeu](https://ugadavid.github.io/tquelgenre/swipe/labo/) sans fragment 
 2. Sur un écran étroit puis en paysage, ouvrir les quatre rubriques dans l’ordre. Le contenu défile verticalement. Les onglets et la croix restent accessibles. Essayer aussi le thème Minuit. Dans **Présentation**, ramener le glissé au centre avant de relâcher. Vérifier que le mot reste en place sans résultat. Toucher deux fois le même côté pendant le retour de la carte. Le mot doit changer une seule fois. Essayer aussi les flèches sur la miniature. Changer de rubrique pendant la correction, puis revenir à **Présentation**. Vérifier que la lune reste en place.
 3. Dans **Raccourcis**, vérifier les réglages affichés après une modification de police, de taille ou de son. Dans **Version**, comparer le numéro à la balise `application-version` de la page livrée. Dans **Outils**, déplier les crédits et vérifier les six polices et la licence.
 4. Fermer par la croix. Rouvrir avec **F1** puis utiliser les flèches, Début et Fin sur les onglets. **I** ne doit pas ouvrir une fiche pendant la lecture. **Échap** referme seulement l’aide. Vérifier la face, le score et le focus, puis essayer un geste indiqué dans **Raccourcis**.
-5. Ouvrir MBolo depuis la même partie. Retourner la carte d’essai, puis toucher **?** en haut. Vérifier le KO simulé à gauche et le OK simulé à droite sans changer de miniature, puis le mode **MBolo · sans score**. Fermer l’aide et vérifier le verso et le panneau d’essai. Revenir au jeu et contrôler le score.
+5. Ouvrir la démo MBolo dans un onglet séparé. Retourner la carte d’essai, puis toucher **?** en haut. Vérifier le KO simulé à gauche et le OK simulé à droite sans changer de miniature, puis le mode **MBolo · sans score**. Fermer l’aide et vérifier le verso et le panneau d’essai. Revenir au jeu et contrôler le score.
 6. Dans un nouvel onglet, ouvrir le [lien direct](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide). Vérifier que l’entraînement reste jouable quand les mascottes sont masquées ou les animations réduites. **Échap** doit rendre le clavier à la première carte. Appuyer sur **→** pour obtenir 1 OK sur « éclair ».
 
 ## Au doigt, sur téléphone
@@ -78,7 +82,7 @@ En partie réelle, déplacer la carte d’un côté à l’autre avant de répon
 
 ## Album et son
 
-Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
+Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
 
 
 1. Dans [Fêtes](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprise), essayer **Fiesta** puis **Surprise**. Vérifier les deux photos dans **Essais MBolo**. Le nombre de cases remplies dans **Mes parties** doit rester identique.
@@ -95,10 +99,10 @@ Les écrans **M. et Mme Erreur** dans [Personnaliser → Labo](https://ugadavid.
 
 ## Première rencontre
 
-Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#bienvenue). Vérifier la pancarte « ET MOI ?! », le prénom Miette, la réplique « Vous habitez chez moi. », la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
+Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis le bandeau de l’île puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#bienvenue). Vérifier la pancarte « ET MOI ?! », le prénom Miette, la réplique « Vous habitez chez moi. », la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
 
 
-Depuis la deuxième carte, toucher le logo, ouvrir MBolo, revenir à l’accueil puis reprendre. Vérifier la carte et le score.
+Depuis la deuxième carte, toucher le logo, ouvrir Carte, gestes et duo, revenir à l’accueil puis reprendre. Vérifier la carte et le score.
 
 ## Accueil aléatoire
 

@@ -1,312 +1,318 @@
 {
- "version": "alpha-0.1.1.124",
+ "version": "alpha-0.1.1.125",
  "scripts": [
   {
-   "href": "js/00-environnement.js?v=0.1.1.124",
+   "href": "js/00-environnement.js?v=0.1.1.125",
    "fichier": "js/00-environnement.js",
-   "octets": 123,
-   "sha256": "611e0c5f8f6d101adca829a804527a8529890aeeb292badae5164f38480946c8"
+   "octets": 652,
+   "sha256": "e40f9da503d88ede1f7440781e0e30bb74de724ec4928363b29cf655f622076a"
   },
   {
-   "href": "js/01-services.js?v=0.1.1.124",
+   "href": "js/01-services.js?v=0.1.1.125",
    "fichier": "js/01-services.js",
-   "octets": 1398,
-   "sha256": "1db3f525a0b4d607c28957f336a5859915c07bb324f65c3d97bf1d5561ab2fcf"
+   "octets": 1600,
+   "sha256": "e09cf37114a6489fadb1559d8eb34008fdff3ead7077c8bd7f306ef09d37b7d6"
   },
   {
-   "href": "js/02-etat.js?v=0.1.1.124",
+   "href": "js/02-etat.js?v=0.1.1.125",
    "fichier": "js/02-etat.js",
    "octets": 3964,
    "sha256": "2b20521aaa2fe38d267550b13e95e838814c0498d61d995d99613ac16a9481a9"
   },
   {
-   "href": "js/03-apparence.js?v=0.1.1.124",
+   "href": "js/03-apparence.js?v=0.1.1.125",
    "fichier": "js/03-apparence.js",
    "octets": 11284,
    "sha256": "dc0b9380c9d33e4a0d341a3bf6ae62046671959a61c16ad05be3a73dc2276dbf"
   },
   {
-   "href": "js/04-mixage.js?v=0.1.1.124",
+   "href": "js/04-mixage.js?v=0.1.1.125",
    "fichier": "js/04-mixage.js",
    "octets": 3758,
    "sha256": "65a9a0ac09fe235adde0809da6aa8d2ae6ff9bc7147afb00fa1f7073da79189f"
   },
   {
-   "href": "js/05-preferences.js?v=0.1.1.124",
+   "href": "js/05-preferences.js?v=0.1.1.125",
    "fichier": "js/05-preferences.js",
-   "octets": 11311,
-   "sha256": "308cb1ee8c080f8e43dfc3ae3eaabbc21a948ed87c0a4211834620f8ae0353c2"
+   "octets": 11329,
+   "sha256": "c628e8e6da3a0ce8890a466f257b0359504b030e81567697a660786406c24078"
   },
   {
-   "href": "js/06-lumiere-pannes.js?v=0.1.1.124",
+   "href": "js/06-lumiere-pannes.js?v=0.1.1.125",
    "fichier": "js/06-lumiere-pannes.js",
    "octets": 3396,
    "sha256": "fc0c33d068712d42a1d845822e153de5cdb99dd40b49ff43868f7c19feee45e4"
   },
   {
-   "href": "js/07-audio.js?v=0.1.1.124",
+   "href": "js/07-audio.js?v=0.1.1.125",
    "fichier": "js/07-audio.js",
    "octets": 11928,
    "sha256": "77481f3a6f7ad8b732286b952aa90fcb93f5b21a0d8777ac78b0ba952808c028"
   },
   {
-   "href": "js/08-decors-duo.js?v=0.1.1.124",
+   "href": "js/08-decors-duo.js?v=0.1.1.125",
    "fichier": "js/08-decors-duo.js",
    "octets": 38837,
    "sha256": "1918f7ec1206b137c0406e3c109a34ae923f7fa7f70a6e6b459a699c799dc53f"
   },
   {
-   "href": "js/09-complicites.js?v=0.1.1.124",
+   "href": "js/09-complicites.js?v=0.1.1.125",
    "fichier": "js/09-complicites.js",
-   "octets": 97859,
-   "sha256": "8ba8440e64be1b8d22b80e178153cbfcd503ee51d9c8ef8c93f46c8c7fd625ae"
+   "octets": 98113,
+   "sha256": "1da7987492d65f488c4d37274fdc8004427f468d9d9a685f496eb6c4a9ab2a10"
   },
   {
-   "href": "js/10-reglages-mbolo.js?v=0.1.1.124",
+   "href": "js/10-reglages-mbolo.js?v=0.1.1.125",
    "fichier": "js/10-reglages-mbolo.js",
-   "octets": 4333,
-   "sha256": "2b42354fb35542289a0483c35b76014ea1fbdf5f5caf43dcc6c6dd6440f8a6d7"
+   "octets": 5705,
+   "sha256": "34c789c641352727c89c920823146f24da42bb4210cddb3b1b2e428af5703fab"
   },
   {
-   "href": "js/11-partie.js?v=0.1.1.124",
+   "href": "js/11-partie.js?v=0.1.1.125",
    "fichier": "js/11-partie.js",
    "octets": 2661,
    "sha256": "c8523622397da71f5fe13718213b2a0f5f871363ac4e5d23910af6932a0fe0eb"
   },
   {
-   "href": "js/12-papier.js?v=0.1.1.124",
+   "href": "js/12-papier.js?v=0.1.1.125",
    "fichier": "js/12-papier.js",
    "octets": 13840,
    "sha256": "45ada00d91d596a37718e3ce03e457ed0f9f8f431a729feaf3dfdb4338dba414"
   },
   {
-   "href": "js/13-personnages.js?v=0.1.1.124",
+   "href": "js/13-personnages.js?v=0.1.1.125",
    "fichier": "js/13-personnages.js",
    "octets": 25845,
    "sha256": "4a5b73aa5df5f8db04cf940e32c82e349b6e6325670bcb0c7af533adaab5a740"
   },
   {
-   "href": "js/14-gestes.js?v=0.1.1.124",
+   "href": "js/14-gestes.js?v=0.1.1.125",
    "fichier": "js/14-gestes.js",
    "octets": 11451,
    "sha256": "8abdc76e2e2f907b12b7fe9ba84cdaa882a4d5d75c0b2f02e90001954e3a74de"
   },
   {
-   "href": "js/15-fetes.js?v=0.1.1.124",
+   "href": "js/15-fetes.js?v=0.1.1.125",
    "fichier": "js/15-fetes.js",
    "octets": 32805,
    "sha256": "6e4817cd92501bc06809e76eb0aac1f1a64b7bc56b31f2992fbe4c7acfe81571"
   },
   {
-   "href": "js/16-photos.js?v=0.1.1.124",
+   "href": "js/16-photos.js?v=0.1.1.125",
    "fichier": "js/16-photos.js",
    "octets": 26304,
    "sha256": "eb0a24487282e5c14cb61eda4e58a2d428a8a0c3e4e8c0791e25dc97685ac988"
   },
   {
-   "href": "js/17-reponses.js?v=0.1.1.124",
+   "href": "js/17-reponses.js?v=0.1.1.125",
    "fichier": "js/17-reponses.js",
    "octets": 13357,
    "sha256": "dab283773ac28271ca1cf701a9d8d586a5ca182d8be01136432e3f5657ea947c"
   },
   {
-   "href": "js/18-tenues.js?v=0.1.1.124",
+   "href": "js/18-tenues.js?v=0.1.1.125",
    "fichier": "js/18-tenues.js",
-   "octets": 8706,
-   "sha256": "8668bf783bca21985174bfe35eb5fa1327fcfc53379f59e4172dd410191c8f90"
+   "octets": 8740,
+   "sha256": "f16b87aa7f1f1aa2e4c52cf8d496a468a4dc82aa392a64aeffa3ef1815dd9145"
   },
   {
-   "href": "js/19-paysage.js?v=0.1.1.124",
+   "href": "js/19-paysage.js?v=0.1.1.125",
    "fichier": "js/19-paysage.js",
    "octets": 10675,
    "sha256": "32f1776081cd4274fa28c531040f2d6d1d2ab2a622dab938472307faf0ad3cd1"
   },
   {
-   "href": "js/20-collections.js?v=0.1.1.124",
+   "href": "js/20-collections.js?v=0.1.1.125",
    "fichier": "js/20-collections.js",
-   "octets": 20813,
-   "sha256": "b7f0563c2ab07ad50d7af878975c03b09003538f0265011d62bcca21656c474b"
+   "octets": 20829,
+   "sha256": "c4c3497d136e7d77c80d1549cc38d3e3d5645d7deae64964116f5a8b0a4a681f"
   },
   {
-   "href": "js/21-album.js?v=0.1.1.124",
+   "href": "js/21-album.js?v=0.1.1.125",
    "fichier": "js/21-album.js",
-   "octets": 40849,
-   "sha256": "5071b597a50f4263571f20113d71dfba4fb30257b01b80df46c70bb7eea8a619"
+   "octets": 40953,
+   "sha256": "a4facb8c01c4ac1dd86e64387030342d0d3eec9839e115e33476d630a53216bf"
   },
   {
-   "href": "js/22-aide.js?v=0.1.1.124",
+   "href": "js/22-aide.js?v=0.1.1.125",
    "fichier": "js/22-aide.js",
-   "octets": 10150,
-   "sha256": "2b89f995451ae314beab300425f3f642a7194520602b653141c3e1d439ff04ec"
+   "octets": 10175,
+   "sha256": "b277102f4ef138d3d002ebed403e94801877fa6d53688abbb2a7f28b69db6975"
   },
   {
-   "href": "js/23-absence.js?v=0.1.1.124",
+   "href": "js/23-absence.js?v=0.1.1.125",
    "fichier": "js/23-absence.js",
-   "octets": 11765,
-   "sha256": "34f90bb7734529bd0bca47afe2ed8eaf5b0f9f0f85b9369c9bc848ff5f44dfec"
+   "octets": 12416,
+   "sha256": "1595edb34d8a8f7e21c03003e38eece60a49c6c57de89357f86fcc7bf2d298f9"
   },
   {
-   "href": "js/24-bienvenue.js?v=0.1.1.124",
+   "href": "js/24-bienvenue.js?v=0.1.1.125",
    "fichier": "js/24-bienvenue.js",
    "octets": 9341,
    "sha256": "6ebf878f24d05a9d3433a4e824e7eba86e839cae13a97696bad8ac095964064f"
   },
   {
-   "href": "js/25-accueil.js?v=0.1.1.124",
+   "href": "js/25-accueil.js?v=0.1.1.125",
    "fichier": "js/25-accueil.js",
-   "octets": 89749,
-   "sha256": "ad893ca496ad25f117c4421b89c88684ce02a27de5bae30e1110a107363c0ba8"
+   "octets": 89864,
+   "sha256": "c1325157d3ab2d412b46ea02d6f454df59a6f5c79eee03a90d7d4e46e05827d4"
   },
   {
-   "href": "js/26-demarrage.js?v=0.1.1.124",
+   "href": "js/26-demarrage.js?v=0.1.1.125",
    "fichier": "js/26-demarrage.js",
-   "octets": 593,
-   "sha256": "a2d315b2cccaff19d4559a0ff3e04d070cce573e80b7130521e251f2098a60e7"
+   "octets": 1477,
+   "sha256": "1310daa4ae1b12555ac492aca22858e871f12e7d0df42bb57a9a2ef564eb45bb"
   }
  ],
  "styles": [
   {
-   "href": "style-01-fondations-plateau.css?v=0.1.1.124",
+   "href": "style-01-fondations-plateau.css?v=0.1.1.125",
    "fichier": "style-01-fondations-plateau.css",
    "octets": 11409,
    "sha256": "d15c8ff76131e5dc7901821604857ac7e47c7cb6a9d1560b91c54761f349c1ca"
   },
   {
-   "href": "style-02-adaptations-plateau.css?v=0.1.1.124",
+   "href": "style-02-adaptations-plateau.css?v=0.1.1.125",
    "fichier": "style-02-adaptations-plateau.css",
    "octets": 2794,
    "sha256": "9362152863601aebeddd889d1e8dc28e6fc2553083f0b1f87bf8982ca845aa3d"
   },
   {
-   "href": "style-03-composants-reglages.css?v=0.1.1.124",
+   "href": "style-03-composants-reglages.css?v=0.1.1.125",
    "fichier": "style-03-composants-reglages.css",
    "octets": 16470,
    "sha256": "080cffa42d1823c48bb924a6d69456a0051cea1bd66610be29017f1461f1ae2e"
   },
   {
-   "href": "style-04-ecrans-mbolo.css?v=0.1.1.124",
+   "href": "style-04-ecrans-mbolo.css?v=0.1.1.125",
    "fichier": "style-04-ecrans-mbolo.css",
    "octets": 10126,
    "sha256": "f8f8a41a10fe94285590b6c248d71566fd22ea0f376a54e088b2c6d18be3c0ee"
   },
   {
-   "href": "style-05-personnages-expressions.css?v=0.1.1.124",
+   "href": "style-05-personnages-expressions.css?v=0.1.1.125",
    "fichier": "style-05-personnages-expressions.css",
    "octets": 5156,
    "sha256": "90bb856b66b013ab9f9a01b7bf87b51a42c1b67ebc4eb308230e7572cec82acf"
   },
   {
-   "href": "style-06-mouvements-fetes.css?v=0.1.1.124",
+   "href": "style-06-mouvements-fetes.css?v=0.1.1.125",
    "fichier": "style-06-mouvements-fetes.css",
    "octets": 1776,
    "sha256": "307e66b95177cda3d4c5c993e1560b66abf57a7389ea2a5e79c4424e5c0972dd"
   },
   {
-   "href": "style-07-personnages-costumes.css?v=0.1.1.124",
+   "href": "style-07-personnages-costumes.css?v=0.1.1.125",
    "fichier": "style-07-personnages-costumes.css",
    "octets": 8063,
    "sha256": "f74f53d4a1425ed3cec50faabb956da4d748bbfb3793260fdf8abeee0286f56a"
   },
   {
-   "href": "style-08-decors-saisons.css?v=0.1.1.124",
+   "href": "style-08-decors-saisons.css?v=0.1.1.125",
    "fichier": "style-08-decors-saisons.css",
    "octets": 3379,
    "sha256": "ceb846074ee484d9cd3e5c224d734d624bd0f0c2378b2540d5e2a8602093e32e"
   },
   {
-   "href": "style-09-ecrans-lumiere-pannes.css?v=0.1.1.124",
+   "href": "style-09-ecrans-lumiere-pannes.css?v=0.1.1.125",
    "fichier": "style-09-ecrans-lumiere-pannes.css",
    "octets": 8844,
    "sha256": "065628a720ca2dc13434975e7cc50ef25c22a0fe6c8116448b857a9eeaf35360"
   },
   {
-   "href": "style-10-personnages-quotidien.css?v=0.1.1.124",
+   "href": "style-10-personnages-quotidien.css?v=0.1.1.125",
    "fichier": "style-10-personnages-quotidien.css",
    "octets": 6653,
    "sha256": "96549f7edd409091c5d2fe68e2cdecfe617eb4d317e90859f9cf68a00d83f712"
   },
   {
-   "href": "style-11-mouvements-cartes.css?v=0.1.1.124",
+   "href": "style-11-mouvements-cartes.css?v=0.1.1.125",
    "fichier": "style-11-mouvements-cartes.css",
    "octets": 3019,
    "sha256": "b22abdef1ef8b34bdf186077756c13f48ecfab54229e1c1b8b01c59ea1be4514"
   },
   {
-   "href": "style-12-composants-matieres.css?v=0.1.1.124",
+   "href": "style-12-composants-matieres.css?v=0.1.1.125",
    "fichier": "style-12-composants-matieres.css",
    "octets": 12330,
    "sha256": "3774759aa9d5fb46949ef725ff09b02edddfc5ccaad85206e66e51477575cc44"
   },
   {
-   "href": "style-13-composants-typographie.css?v=0.1.1.124",
+   "href": "style-13-composants-typographie.css?v=0.1.1.125",
    "fichier": "style-13-composants-typographie.css",
    "octets": 15974,
    "sha256": "f52d22a431117aa9773f6257928fa68d7a707d2bfcd9b3f5c60bd83122352111"
   },
   {
-   "href": "style-14-ecrans-recompenses.css?v=0.1.1.124",
+   "href": "style-14-ecrans-recompenses.css?v=0.1.1.125",
    "fichier": "style-14-ecrans-recompenses.css",
    "octets": 7824,
    "sha256": "251c9ef73a7cc910b010cf0acc1f2252d7faaa9ae0d141f82d8576f11ea2f2c1"
   },
   {
-   "href": "style-15-ecrans-albums.css?v=0.1.1.124",
+   "href": "style-15-ecrans-albums.css?v=0.1.1.125",
    "fichier": "style-15-ecrans-albums.css",
    "octets": 37927,
    "sha256": "8e758257f76d260207fe3fcdb5518f7a75aca503b22752c4cdbc10ac8d2f17e7"
   },
   {
-   "href": "style-16-composants-mixage.css?v=0.1.1.124",
+   "href": "style-16-composants-mixage.css?v=0.1.1.125",
    "fichier": "style-16-composants-mixage.css",
    "octets": 7631,
    "sha256": "d434a4c7516c26d1c5c1a65cd6275e081296d1e0b7ddeb41fa964a5cba489c6a"
   },
   {
-   "href": "style-17-ecrans-aide.css?v=0.1.1.124",
+   "href": "style-17-ecrans-aide.css?v=0.1.1.125",
    "fichier": "style-17-ecrans-aide.css",
    "octets": 9417,
    "sha256": "04c06c81eec461268d316210819561fb88caf7232e23eef6a62fad682c3a8afd"
   },
   {
-   "href": "style-18-ecrans-absence.css?v=0.1.1.124",
+   "href": "style-18-ecrans-absence.css?v=0.1.1.125",
    "fichier": "style-18-ecrans-absence.css",
    "octets": 3253,
    "sha256": "92813c518832abf441e02774dbbcf6e72def0496673853fac44fb49f5dfbb86d"
   },
   {
-   "href": "style-19-ecrans-bienvenue.css?v=0.1.1.124",
+   "href": "style-19-ecrans-bienvenue.css?v=0.1.1.125",
    "fichier": "style-19-ecrans-bienvenue.css",
    "octets": 4179,
    "sha256": "926007e223029b6ee0501677de380dfa7607a75edcca993202b9b5145c13c852"
   },
   {
-   "href": "style-20-ecrans-ile.css?v=0.1.1.124",
+   "href": "style-20-ecrans-ile.css?v=0.1.1.125",
    "fichier": "style-20-ecrans-ile.css",
    "octets": 15169,
    "sha256": "7ee54d03680e4aaa597b06871ec67d692b03cacceb198defbe5a43481816928e"
   },
   {
-   "href": "style-21-mouvements-ile.css?v=0.1.1.124",
+   "href": "style-21-mouvements-ile.css?v=0.1.1.125",
    "fichier": "style-21-mouvements-ile.css",
    "octets": 7323,
    "sha256": "89d54066fc0a9b0a75c50c22da7d9f02b872b6f8ad7e5a7d35fdbf9e0b166405"
   },
   {
-   "href": "style-22-composants-relecture.css?v=0.1.1.124",
+   "href": "style-22-composants-relecture.css?v=0.1.1.125",
    "fichier": "style-22-composants-relecture.css",
    "octets": 2703,
    "sha256": "6aaafb3fd0e9d5c514833f3a0ebdb6866c6638b4d4a513acc2549f89a6de0816"
   },
   {
-   "href": "style-23-mouvements-reactions.css?v=0.1.1.124",
+   "href": "style-23-mouvements-reactions.css?v=0.1.1.125",
    "fichier": "style-23-mouvements-reactions.css",
    "octets": 11065,
    "sha256": "1929973b5b89622d06b40c82390df07b25c5db647b9c6700c4b085c29a8e7c62"
+  },
+  {
+   "href": "style-24-jeu.css?v=0.1.1.125",
+   "fichier": "style-24-jeu.css",
+   "octets": 2261,
+   "sha256": "9a8a11bd228815d3cb0a4a2c1c502bb42b74304b8ebfa55ba037937b7fd3a5a1"
   }
  ],
- "sha256": "34e372aaf82b8cefbbeb84573a02374d50ec783a4a20d962f9921f84ab1196d2",
- "octets": 128555,
- "lignes": 1767,
+ "sha256": "c435361d1200d876529b0e194f7ba5dda158ea24a4651700575039d4c191a56e",
+ "octets": 129238,
+ "lignes": 1776,
  "taillesBase64": {
   "font/ttf": 0,
   "image/webp": 0,
@@ -2607,549 +2613,535 @@
  ],
  "dom": [
   [
-   33,
+   34,
    "svg",
    null,
    null,
    null
   ],
   [
-   35,
+   36,
    "clippath",
    "bodyF",
    null,
    null
   ],
   [
-   38,
+   39,
    "clippath",
    "bodyM",
    null,
    null
   ],
   [
-   41,
+   42,
    "clippath",
    "closeF",
    null,
    null
   ],
   [
-   44,
+   45,
    "clippath",
    "closeM",
    null,
    null
   ],
   [
-   47,
+   48,
    "clippath",
    "farF",
    null,
    null
   ],
   [
-   50,
+   51,
    "clippath",
    "farM",
    null,
    null
   ],
   [
-   53,
+   54,
    "radialgradient",
    "pearl",
    null,
    null
   ],
   [
-   54,
+   55,
    "radialgradient",
    "pupil",
    null,
    null
   ],
   [
-   55,
+   56,
    "radialgradient",
    "cherry",
    null,
    null
   ],
   [
-   56,
+   57,
    "radialgradient",
    "peach",
    null,
    null
   ],
   [
-   57,
+   58,
    "lineargradient",
    "roseTint",
    null,
    null
   ],
   [
-   58,
+   59,
    "lineargradient",
    "skyTint",
    null,
    null
   ],
   [
-   59,
+   60,
    "symbol",
    "dizzyEye",
    null,
    null
   ],
   [
-   60,
+   61,
    "symbol",
    "littleStar",
    null,
    null
   ],
   [
-   62,
+   63,
    "clippath",
    "faceF",
    null,
    null
   ],
   [
-   70,
+   71,
    "clippath",
    "faceM",
    null,
    null
   ],
   [
-   77,
+   78,
    "symbol",
    "keepsakes",
    null,
    null
   ],
   [
-   79,
+   80,
    "lineargradient",
    "binder",
    null,
    null
   ],
   [
-   80,
+   81,
    "lineargradient",
    "foil",
    null,
    null
   ],
   [
-   92,
+   93,
    "symbol",
    "lockPrint",
    null,
    null
   ],
   [
-   93,
+   94,
    "symbol",
    "askGuide",
    null,
    null
   ],
   [
-   94,
+   95,
    "symbol",
    "readGuide",
    null,
    null
   ],
   [
-   95,
+   96,
    "symbol",
    "tick",
    null,
    null
   ],
   [
-   96,
+   97,
    "symbol",
    "cross",
    null,
    null
   ],
   [
-   97,
+   98,
    "symbol",
    "vol",
    null,
    null
   ],
   [
-   98,
+   99,
    "symbol",
    "mute",
    null,
    null
   ],
   [
-   99,
+   100,
    "symbol",
    "resetIcon",
    null,
    null
   ],
   [
-   100,
+   101,
    "symbol",
    "tune",
    null,
    null
   ],
   [
-   101,
+   102,
    "symbol",
    "palette",
    null,
    null
   ],
   [
-   102,
+   103,
    "symbol",
    "glint",
    null,
    null
   ],
   [
-   103,
+   104,
    "symbol",
    "music",
    null,
    null
   ],
   [
-   104,
+   105,
    "symbol",
    "plane",
    null,
    null
   ],
   [
-   105,
+   106,
    "symbol",
    "vibrate",
    null,
    null
   ],
   [
-   106,
+   107,
    "symbol",
    "classic",
    null,
    null
   ],
   [
-   107,
+   108,
    "symbol",
    "spring",
    null,
    null
   ],
   [
-   108,
+   109,
    "symbol",
    "comet",
    null,
    null
   ],
   [
-   109,
+   110,
    "symbol",
    "twister",
    null,
    null
   ],
   [
-   110,
+   111,
    "symbol",
    "magic",
    null,
    null
   ],
   [
-   111,
+   112,
    "symbol",
    "fast",
    null,
    null
   ],
   [
-   112,
+   113,
    "symbol",
    "beaker",
    null,
    null
   ],
   [
-   113,
+   114,
    "symbol",
    "bubbles",
    null,
    null
   ],
   [
-   114,
+   115,
    "symbol",
    "crystal",
    null,
    null
   ],
   [
-   115,
+   116,
    "symbol",
    "wood",
    null,
    null
   ],
   [
-   116,
+   117,
    "symbol",
    "arcade",
    null,
    null
   ],
   [
-   117,
+   118,
    "symbol",
    "info",
    null,
    null
   ],
   [
-   118,
+   119,
    "symbol",
    "photo",
    null,
    null
   ],
   [
-   119,
+   120,
    "symbol",
    "typeIcon",
    null,
    null
   ],
   [
-   120,
+   121,
    "symbol",
    "leftArrow",
    null,
    null
   ],
   [
-   121,
+   122,
    "symbol",
    "hand",
    null,
    null
   ],
   [
-   122,
+   123,
    "symbol",
    "clouds",
    null,
    null
   ],
   [
-   128,
+   129,
    "main",
    "app",
    null,
    null
   ],
   [
-   130,
+   131,
    "button",
    "homeLogo",
    "Retour à l’accueil",
    null
   ],
   [
-   130,
+   131,
    "svg",
    "logo",
    null,
    null
   ],
   [
-   131,
+   132,
    "button",
    "scores",
    "Voir mes réponses",
    null
   ],
   [
-   131,
+   132,
    "svg",
    null,
    null,
    null
   ],
   [
-   131,
+   132,
    "strong",
    "yes",
    null,
    null
   ],
   [
-   131,
+   132,
    "svg",
    null,
    null,
    null
   ],
   [
-   131,
+   132,
    "strong",
    "no",
    null,
    null
   ],
   [
-   133,
+   134,
    "button",
    "openBook",
    "Mon album",
    null
   ],
   [
-   133,
+   134,
    "svg",
    null,
    null,
    null
   ],
   [
-   134,
+   135,
    "button",
    "sound",
    "Couper le son",
    null
   ],
   [
-   134,
+   135,
    "svg",
    null,
    null,
    null
   ],
   [
-   135,
+   136,
    "button",
    "settings",
    "Personnaliser le jeu",
    null
   ],
   [
-   135,
+   136,
    "svg",
    null,
    null,
    null
   ],
   [
-   138,
+   139,
    "div",
    "trialHead",
    null,
    null
   ],
   [
-   139,
+   140,
    "button",
    "backPrefs",
    null,
    null
   ],
   [
-   139,
+   140,
    "svg",
    null,
    null,
    null
   ],
   [
-   140,
+   141,
    "button",
    "openDemoBook",
    "Album de MBolo",
    null
   ],
   [
-   140,
+   141,
    "svg",
    null,
    null,
    null
   ],
   [
-   141,
+   142,
    "button",
    "trialHelp",
    "Aide",
    "button"
   ],
   [
-   141,
+   142,
    "svg",
    null,
    null,
    null
   ],
   [
-   142,
+   143,
    "button",
    "endTrial",
    null,
    null
   ],
   [
-   142,
+   143,
    "svg",
    null,
    null,
    null
   ],
   [
-   144,
+   145,
    "section",
    "field",
    "Choisis le genre du mot",
    null
   ],
   [
-   145,
+   146,
    "button",
    "fem",
    "Féminin, à gauche",
-   null
-  ],
-  [
-   145,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   145,
-   "canvas",
-   null,
-   null,
    null
   ],
   [
@@ -3160,45 +3152,45 @@
    null
   ],
   [
-   153,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   157,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   160,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   166,
-   "button",
-   "mas",
-   "Masculin, à droite",
-   null
-  ],
-  [
-   166,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   166,
+   146,
    "canvas",
    null,
    null,
+   null
+  ],
+  [
+   147,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   154,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   158,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   161,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   167,
+   "button",
+   "mas",
+   "Masculin, à droite",
    null
   ],
   [
@@ -3209,147 +3201,154 @@
    null
   ],
   [
-   174,
+   167,
+   "canvas",
+   null,
+   null,
+   null
+  ],
+  [
+   168,
    "svg",
    null,
    null,
    null
   ],
   [
-   178,
+   175,
    "svg",
    null,
    null,
    null
   ],
   [
-   181,
+   179,
    "svg",
    null,
    null,
    null
   ],
   [
-   187,
+   182,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   188,
    "div",
    "deck",
    null,
    null
   ],
   [
-   189,
+   190,
    "div",
    "card",
    "Carte à glisser",
    null
   ],
   [
-   190,
+   191,
    "div",
    "sheet",
    null,
    null
   ],
   [
-   191,
+   192,
    "span",
    "finish",
    null,
    null
   ],
   [
-   191,
+   192,
    "span",
    "lustre",
    null,
    null
   ],
   [
-   193,
+   194,
    "button",
    "turn",
    "Voir l’image",
    null
   ],
   [
-   193,
+   194,
    "svg",
    null,
    null,
    null
   ],
   [
-   194,
+   195,
    "span",
    "count",
    null,
    null
   ],
   [
-   195,
+   196,
    "button",
    "learn",
    "En savoir plus",
    null
   ],
   [
-   195,
+   196,
    "svg",
    null,
    null,
    null
   ],
   [
-   197,
+   198,
    "div",
    "face",
    null,
    null
   ],
   [
-   197,
+   198,
    "span",
    "word",
    null,
    null
   ],
   [
-   197,
+   198,
    "img",
    "art",
    null,
    null
   ],
   [
-   198,
+   199,
    "div",
    "mbolo",
    null,
    null
   ],
   [
-   198,
+   199,
    "svg",
    null,
    null,
    null
   ],
   [
-   199,
+   200,
    "div",
    "grip",
    null,
    null
   ],
   [
-   199,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   199,
+   200,
    "svg",
    null,
    null,
@@ -3357,379 +3356,379 @@
   ],
   [
    200,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   201,
    "div",
    "tabsCurl",
    null,
    null
   ],
   [
-   200,
+   201,
    "div",
    "touchLight",
    null,
    null
   ],
   [
-   202,
+   203,
    "canvas",
    "paperCurl",
    null,
    null
   ],
   [
-   205,
+   206,
    "div",
    "party",
    null,
    null
   ],
   [
-   206,
+   207,
    "button",
    "toScore",
    null,
    null
   ],
   [
-   206,
+   207,
    "svg",
    null,
    null,
    null
   ],
   [
-   208,
+   209,
    "div",
    "bar",
    null,
    null
   ],
   [
-   208,
+   209,
    "span",
    "hint",
    null,
    null
   ],
   [
-   208,
+   209,
    "svg",
    null,
    null,
    null
   ],
   [
-   208,
+   209,
    "button",
    "last",
    "Revoir le dernier mot",
    null
   ],
   [
-   208,
+   209,
    "button",
    "playHelp",
    "Aide",
    "button"
   ],
   [
-   208,
+   209,
    "svg",
    null,
    null,
    null
   ],
   [
-   209,
+   210,
    "div",
    "trialHint",
    null,
    null
   ],
   [
-   209,
+   210,
    "div",
    "skitBar",
    null,
    null
   ],
   [
-   210,
+   211,
    "button",
    "closeSkits",
    null,
    "button"
   ],
   [
-   210,
+   211,
    "svg",
    null,
    null,
    null
   ],
   [
-   211,
+   212,
    "button",
    "autoSkits",
    "Scènes spontanées pendant le jeu et les essais",
    "button"
   ],
   [
-   213,
+   214,
    "svg",
    "trialHand",
    null,
    null
   ],
   [
-   213,
+   214,
    "span",
    "hintText",
    null,
    null
   ],
   [
-   213,
+   214,
    "button",
    "exampleWord",
    null,
    "button"
   ],
   [
-   213,
+   214,
    "svg",
    null,
    null,
    null
   ],
   [
-   213,
+   214,
    "button",
    "showMoves",
    null,
    null
   ],
   [
-   213,
+   214,
    "button",
    "celebrate",
    null,
    null
   ],
   [
-   214,
+   215,
    "section",
    "trialSheet",
    "Essai du glissé sans score",
    null
   ],
   [
-   216,
+   217,
    "button",
    "flyingTab",
    "Animations",
    null
   ],
   [
-   217,
+   218,
    "button",
    "stockTab",
    null,
    null
   ],
   [
-   218,
+   219,
    "button",
    "typeTab",
    "Police",
    null
   ],
   [
-   219,
+   220,
    "button",
    "gestureTab",
    null,
    null
   ],
   [
-   219,
+   220,
    "svg",
    null,
    null,
    null
   ],
   [
-   220,
+   221,
    "button",
    "buzzTab",
    "Vibrations",
    null
   ],
   [
-   221,
+   222,
    "button",
    "friendsTab",
    "Interactions",
    null
   ],
   [
-   222,
+   223,
    "button",
    "partyTab",
    null,
    null
   ],
   [
-   225,
+   226,
    "section",
    "flyingPane",
    null,
    null
   ],
   [
-   226,
+   227,
    "div",
    "styles",
    "Animation du glissé",
    null
   ],
   [
-   227,
+   228,
    "small",
    "quietTrial",
    null,
    null
   ],
   [
-   229,
+   230,
    "section",
    "stockPane",
    null,
    null
   ],
   [
-   230,
+   231,
    "div",
    "stocks",
    "Matière de la carte",
    null
   ],
   [
-   232,
+   233,
    "section",
    "typePane",
    null,
    null
   ],
   [
-   233,
+   234,
    "div",
    "letters",
    "Police des mots",
    null
   ],
   [
-   234,
+   235,
    "div",
    "inks",
    "Couleur des mots",
    null
   ],
   [
-   235,
+   236,
    "div",
    "wordSizeRow",
    null,
    null
   ],
   [
-   237,
+   238,
    "input",
    "wordSize",
    "Taille des mots",
    "range"
   ],
   [
-   239,
+   240,
    "button",
    "resetWordSize",
    "Revenir à la taille de 100 %",
    "button"
   ],
   [
-   239,
+   240,
    "svg",
    null,
    null,
    null
   ],
   [
-   239,
+   240,
    "b",
    "wordSizeValue",
    null,
    null
   ],
   [
-   240,
+   241,
    "span",
    "sizeInfo",
    null,
    null
   ],
   [
-   243,
+   244,
    "section",
    "gesturePane",
    null,
    null
   ],
   [
-   244,
+   245,
    "output",
    "paceValue",
    null,
    null
   ],
   [
-   245,
+   246,
    "input",
    "pace",
    null,
    "range"
   ],
   [
-   246,
+   247,
    "output",
    "distanceValue",
    null,
    null
   ],
   [
-   247,
+   248,
    "input",
    "sensitivity",
    null,
    "range"
   ],
   [
-   249,
+   250,
    "section",
    "buzzPane",
    null,
    null
   ],
   [
-   250,
+   251,
    "div",
    "buzzControls",
-   null,
-   null
-  ],
-  [
-   251,
-   "button",
-   null,
    null,
    null
   ],
@@ -3755,55 +3754,48 @@
    null
   ],
   [
-   256,
+   255,
+   "button",
+   null,
+   null,
+   null
+  ],
+  [
+   257,
    "div",
    "buzzNote",
    null,
    null
   ],
   [
-   256,
+   257,
    "span",
    "buzzStatus",
    null,
    null
   ],
   [
-   256,
+   257,
    "button",
    "toggleBuzz",
    null,
    null
   ],
   [
-   258,
+   259,
    "section",
    "friendsPane",
    null,
    null
   ],
   [
-   259,
+   260,
    "div",
    "levels",
    "Interactions des mascottes",
    null
   ],
   [
-   260,
-   "input",
-   null,
-   null,
-   "radio"
-  ],
-  [
-   260,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
    261,
    "input",
    null,
@@ -3846,25 +3838,32 @@
    null
   ],
   [
-   265,
+   264,
+   "input",
+   null,
+   null,
+   "radio"
+  ],
+  [
+   264,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   266,
    "button",
    "wReplay",
    null,
    "button"
   ],
   [
-   266,
+   267,
    "button",
    "openSkits",
    null,
    "button"
-  ],
-  [
-   267,
-   "svg",
-   null,
-   null,
-   null
   ],
   [
    268,
@@ -3874,303 +3873,296 @@
    null
   ],
   [
-   270,
+   269,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   271,
    "div",
    "sceneKinds",
    "Catégorie de scènes",
    null
   ],
   [
-   271,
+   272,
    "button",
    "regularScenes",
    null,
    "button"
   ],
   [
-   271,
+   272,
    "svg",
    null,
    null,
    null
   ],
   [
-   272,
+   273,
    "button",
    "returnScenes",
    null,
    "button"
   ],
   [
-   272,
+   273,
    "svg",
    null,
    null,
    null
   ],
   [
-   272,
+   273,
    "button",
    "islandScenes",
    "Pendant ton hésitation…",
    "button"
   ],
   [
-   272,
+   273,
    "svg",
    null,
    null,
    null
   ],
   [
-   274,
+   275,
    "div",
    "skitGrid",
    "Leurs petites scènes, sans score",
    null
   ],
   [
-   276,
+   277,
    "section",
    "partyPane",
    null,
    null
   ],
   [
-   277,
+   278,
    "div",
    "partyPads",
    "Aperçus des célébrations sans modifier la série",
    null
   ],
   [
-   278,
+   279,
    "small",
    "partyNote",
    null,
    null
   ],
   [
-   281,
+   282,
    "small",
    "trialStorage",
    null,
    null
   ],
   [
-   283,
+   284,
    "div",
    "tryGesture",
    null,
    null
   ],
   [
-   284,
+   285,
    "div",
    "gesture",
    null,
    null
   ],
   [
-   285,
+   286,
    "div",
    "rareLive",
    null,
    null
   ],
   [
-   286,
+   287,
    "div",
    "live",
    null,
    null
   ],
   [
-   288,
+   289,
+   "dialog",
+   "playerOptions",
+   null,
+   null
+  ],
+  [
+   290,
+   "h2",
+   "optionTitle",
+   null,
+   null
+  ],
+  [
+   291,
+   "button",
+   "optionDone",
+   null,
+   "button"
+  ],
+  [
+   293,
+   "button",
+   "stopMemory",
+   null,
+   null
+  ],
+  [
+   294,
    "canvas",
    "trailFX",
    null,
    null
   ],
   [
-   289,
+   295,
    "div",
    "effects",
    null,
    null
   ],
   [
-   290,
+   296,
    "dialog",
    "prefs",
    null,
    null
   ],
   [
-   291,
+   297,
    "h2",
    "prefsTitle",
    null,
    null
   ],
   [
-   292,
+   298,
    "button",
    "prefsClose",
    "Fermer",
    null
   ],
   [
-   292,
+   298,
    "svg",
    null,
    null,
    null
   ],
   [
-   294,
+   300,
    "button",
    "colorsTab",
    null,
    null
   ],
   [
-   294,
+   300,
    "svg",
    null,
    null,
    null
   ],
   [
-   295,
+   301,
    "button",
    "tenuesTab",
    null,
    null
   ],
   [
-   295,
+   301,
    "svg",
    null,
    null,
    null
   ],
   [
-   297,
+   303,
    "button",
    "decorTab",
    null,
    null
   ],
   [
-   297,
+   303,
    "svg",
    null,
    null,
    null
   ],
   [
-   298,
+   304,
    "button",
    "tonesTab",
    null,
    null
   ],
   [
-   298,
+   304,
    "svg",
    null,
    null,
    null
   ],
   [
-   299,
+   305,
    "button",
    "labTab",
    null,
    null
   ],
   [
-   299,
+   305,
    "svg",
    null,
    null,
    null
   ],
   [
-   302,
+   308,
    "section",
    "labPane",
    null,
    null
   ],
   [
-   303,
+   309,
    "div",
    "dayControls",
    null,
    null
   ],
   [
-   304,
+   310,
    "strong",
    "lightTitle",
    null,
    null
   ],
   [
-   304,
+   310,
    "span",
    "clockReadout",
    null,
    null
   ],
   [
-   305,
+   311,
    "div",
    "autoLight",
-   null,
-   null
-  ],
-  [
-   306,
-   "button",
-   null,
-   null,
-   null
-  ],
-  [
-   307,
-   "button",
-   null,
-   null,
-   null
-  ],
-  [
-   307,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   309,
-   "div",
-   "dayChoices",
-   null,
-   null
-  ],
-  [
-   310,
-   "button",
-   null,
-   null,
-   null
-  ],
-  [
-   311,
-   "button",
-   null,
    null,
    null
   ],
@@ -4189,42 +4181,70 @@
    null
   ],
   [
-   316,
-   "button",
-   "dailyLook",
-   null,
-   "button"
-  ],
-  [
-   318,
-   "strong",
-   "dailyTitle",
-   null,
-   null
-  ],
-  [
-   318,
-   "small",
-   "dailyNote",
-   null,
-   null
-  ],
-  [
-   319,
+   313,
    "svg",
    null,
    null,
    null
   ],
   [
-   321,
+   315,
+   "div",
+   "dayChoices",
+   null,
+   null
+  ],
+  [
+   316,
    "button",
-   "tryRepairs",
+   null,
+   null,
+   null
+  ],
+  [
+   317,
+   "button",
+   null,
+   null,
+   null
+  ],
+  [
+   318,
+   "button",
+   null,
+   null,
+   null
+  ],
+  [
+   319,
+   "button",
+   null,
+   null,
+   null
+  ],
+  [
+   322,
+   "button",
+   "dailyLook",
+   null,
+   "button"
+  ],
+  [
+   324,
+   "strong",
+   "dailyTitle",
    null,
    null
   ],
   [
    324,
+   "small",
+   "dailyNote",
+   null,
+   null
+  ],
+  [
+   325,
    "svg",
    null,
    null,
@@ -4232,104 +4252,97 @@
   ],
   [
    327,
+   "button",
+   "tryRepairs",
+   null,
+   null
+  ],
+  [
+   330,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   333,
    "section",
    "tenuesPane",
    null,
    null
   ],
   [
-   328,
+   334,
    "div",
    "modeBar",
    "Choix de la tenue",
    null
   ],
   [
-   329,
+   335,
    "button",
    null,
    null,
    null
   ],
   [
-   329,
+   335,
    "svg",
    null,
    null,
    null
   ],
   [
-   330,
+   336,
    "button",
    null,
    null,
    null
   ],
   [
-   330,
+   336,
    "svg",
    null,
    null,
    null
   ],
   [
-   332,
+   338,
    "div",
    "collections",
    "Tenues personnalisées",
    null
   ],
   [
-   333,
+   339,
    "div",
    "suitStatus",
    null,
    null
   ],
   [
-   334,
+   340,
    "span",
    "suitName",
    null,
    null
   ],
   [
-   335,
+   341,
    "span",
    "previewDay",
    null,
    null
   ],
   [
-   336,
+   342,
    "span",
    "dayLabel",
    null,
    null
   ],
   [
-   336,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   336,
-   "input",
-   "dateTest",
-   "Essayer une date",
-   "date"
-  ],
-  [
-   337,
-   "button",
-   "today",
-   "Retour à aujourd’hui",
-   null
-  ],
-  [
-   337,
+   342,
    "svg",
    null,
    null,
@@ -4337,87 +4350,80 @@
   ],
   [
    342,
+   "input",
+   "dateTest",
+   "Essayer une date",
+   "date"
+  ],
+  [
+   343,
+   "button",
+   "today",
+   "Retour à aujourd’hui",
+   null
+  ],
+  [
+   343,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   348,
    "section",
    "colorsPane",
    null,
    null
   ],
   [
-   343,
+   349,
    "div",
    "swatches",
    "Palette de couleurs",
    null
   ],
   [
-   345,
+   351,
    "section",
    "decorPane",
    null,
    null
   ],
   [
-   349,
+   355,
    "input",
    null,
    null,
    "radio"
   ],
   [
-   349,
+   355,
    "svg",
    null,
-   null,
-   null
-  ],
-  [
-   350,
-   "input",
-   null,
-   null,
-   "radio"
-  ],
-  [
-   350,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   351,
-   "input",
-   null,
-   null,
-   "radio"
-  ],
-  [
-   351,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   354,
-   "div",
-   "weather",
    null,
    null
   ],
   [
    356,
-   "span",
-   "weatherLabel",
+   "input",
+   null,
+   null,
+   "radio"
+  ],
+  [
+   356,
+   "svg",
+   null,
    null,
    null
   ],
   [
    357,
-   "button",
-   "replaySky",
-   "Revoir les 4 secondes du début",
-   "button"
+   "input",
+   null,
+   null,
+   "radio"
   ],
   [
    357,
@@ -4428,171 +4434,157 @@
   ],
   [
    360,
-   "input",
+   "div",
+   "weather",
    null,
-   null,
-   "radio"
-  ],
-  [
-   361,
-   "input",
-   null,
-   null,
-   "radio"
+   null
   ],
   [
    362,
-   "input",
+   "span",
+   "weatherLabel",
    null,
-   null,
-   "radio"
+   null
   ],
   [
    363,
+   "button",
+   "replaySky",
+   "Revoir les 4 secondes du début",
+   "button"
+  ],
+  [
+   363,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   366,
    "input",
    null,
    null,
    "radio"
   ],
   [
-   365,
+   367,
+   "input",
+   null,
+   null,
+   "radio"
+  ],
+  [
+   368,
+   "input",
+   null,
+   null,
+   "radio"
+  ],
+  [
+   369,
+   "input",
+   null,
+   null,
+   "radio"
+  ],
+  [
+   371,
    "span",
    "momentsHint",
    null,
    null
   ],
   [
-   367,
+   373,
    "button",
    "decor",
    null,
    null
   ],
   [
-   367,
+   373,
    "svg",
    null,
    null,
    null
   ],
   [
-   368,
+   374,
    "button",
    "confetti",
    null,
    null
   ],
   [
-   368,
+   374,
    "svg",
    null,
    null,
    null
   ],
   [
-   369,
+   375,
    "small",
    "quiet",
    null,
    null
   ],
   [
-   371,
+   377,
    "section",
    "tonesPane",
    null,
    null
   ],
   [
-   372,
+   378,
    "div",
    "mixMain",
    null,
    null
   ],
   [
-   373,
+   379,
    "button",
    "mainSwitch",
    "Son général",
    "button"
   ],
   [
-   373,
+   379,
    "svg",
    null,
    null,
    null
   ],
   [
-   376,
+   382,
    "div",
    "paperBox",
    null,
    null
   ],
   [
-   378,
+   384,
    "button",
    "paperSwitch",
    "Bruit du papier",
    "button"
   ],
   [
-   378,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   379,
-   "button",
-   "tryBook",
-   "Feuilleter l’album de MBolo",
-   "button"
-  ],
-  [
-   379,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   381,
-   "button",
-   null,
-   null,
-   "button"
-  ],
-  [
-   383,
-   "div",
-   "listen",
-   null,
-   null
-  ],
-  [
-   383,
-   "span",
-   "toneHint",
-   null,
-   null
-  ],
-  [
    384,
-   "div",
-   "okPads",
+   "svg",
+   null,
    null,
    null
   ],
   [
    385,
-   "strong",
-   "okLabel",
-   null,
-   null
+   "button",
+   "tryBook",
+   "Feuilleter l’album de MBolo",
+   "button"
   ],
   [
    385,
@@ -4603,29 +4595,36 @@
   ],
   [
    387,
+   "button",
+   null,
+   null,
+   "button"
+  ],
+  [
+   389,
    "div",
-   "koPads",
+   "listen",
    null,
    null
   ],
   [
-   388,
-   "strong",
-   "koLabel",
-   null,
-   null
-  ],
-  [
-   388,
-   "svg",
-   null,
+   389,
+   "span",
+   "toneHint",
    null,
    null
   ],
   [
    390,
-   "details",
-   "moreSounds",
+   "div",
+   "okPads",
+   null,
+   null
+  ],
+  [
+   391,
+   "strong",
+   "okLabel",
    null,
    null
   ],
@@ -4637,46 +4636,39 @@
    null
   ],
   [
-   392,
-   "button",
-   null,
-   null,
-   "button"
-  ],
-  [
    393,
-   "button",
+   "div",
+   "koPads",
    null,
-   null,
-   "button"
+   null
   ],
   [
    394,
-   "button",
+   "strong",
+   "koLabel",
    null,
-   null,
-   "button"
+   null
   ],
   [
-   395,
-   "button",
+   394,
+   "svg",
    null,
    null,
-   "button"
+   null
   ],
   [
    396,
-   "button",
+   "details",
+   "moreSounds",
    null,
-   null,
-   "button"
+   null
   ],
   [
    397,
-   "button",
+   "svg",
    null,
    null,
-   "button"
+   null
   ],
   [
    398,
@@ -4805,294 +4797,301 @@
    "button"
   ],
   [
+   416,
+   "button",
+   null,
+   null,
+   "button"
+  ],
+  [
    417,
+   "button",
+   null,
+   null,
+   "button"
+  ],
+  [
+   418,
+   "button",
+   null,
+   null,
+   "button"
+  ],
+  [
+   419,
+   "button",
+   null,
+   null,
+   "button"
+  ],
+  [
+   420,
+   "button",
+   null,
+   null,
+   "button"
+  ],
+  [
+   421,
+   "button",
+   null,
+   null,
+   "button"
+  ],
+  [
+   423,
    "small",
    "audioNotice",
    null,
    null
   ],
   [
-   420,
+   426,
    "small",
    "volatile",
    null,
    null
   ],
   [
-   421,
+   427,
    "button",
    "startTrial",
    null,
    null
   ],
   [
-   421,
+   427,
    "svg",
    null,
    null,
    null
   ],
   [
-   421,
+   427,
    "svg",
    null,
    null,
    null
   ],
   [
-   423,
+   429,
    "button",
    "duo",
    null,
    null
   ],
   [
-   423,
+   429,
    "svg",
    null,
    null,
    null
   ],
   [
-   424,
+   430,
    "button",
    "defaults",
    "Rétablir les réglages par défaut",
    null
   ],
   [
-   424,
+   430,
    "svg",
    null,
    null,
    null
   ],
   [
-   425,
+   431,
    "button",
    "resume",
    null,
    null
   ],
   [
-   428,
+   434,
    "dialog",
    "repairs",
    null,
    null
   ],
   [
-   430,
+   436,
    "span",
    "repairsLabel",
    null,
    null
   ],
   [
-   430,
+   436,
    "svg",
    null,
    null,
    null
   ],
   [
-   431,
+   437,
    "button",
    "repairClose",
    "Fermer la simulation",
    null
   ],
   [
-   431,
+   437,
    "svg",
    null,
    null,
    null
   ],
   [
-   433,
+   439,
    "div",
    "faultCodes",
    "Choisir le code d’erreur",
    null
   ],
   [
-   434,
+   440,
    "button",
    null,
    null,
    null
   ],
   [
-   434,
+   440,
    "button",
    null,
    null,
    null
   ],
   [
-   434,
+   440,
    "button",
    null,
    null,
    null
   ],
   [
-   434,
+   440,
    "button",
    null,
    null,
    null
   ],
   [
-   436,
+   442,
    "div",
    "troubleArt",
    null,
    null
   ],
   [
-   438,
+   444,
    "h2",
    "faultTitle",
    null,
    null
   ],
   [
-   439,
+   445,
    "p",
    "faultDescription",
    null,
    null
   ],
   [
-   441,
+   447,
    "button",
    "returnLab",
    null,
    null
   ],
   [
-   443,
+   449,
    "dialog",
    "islandList",
    null,
    null
   ],
   [
-   444,
+   450,
    "h2",
    "islandTitle",
    null,
    null
   ],
   [
-   444,
+   450,
    "button",
    "leaveList",
    "Retour à MBolo",
    null
   ],
   [
-   445,
+   451,
    "div",
    "islandChoices",
    null,
    null
   ],
   [
-   447,
+   453,
    "dialog",
    "home",
    null,
    null
   ],
   [
-   450,
+   456,
    "svg",
    null,
    null,
    null
   ],
   [
-   452,
+   458,
    "radialgradient",
    "berry86",
    null,
    null
   ],
   [
-   453,
+   459,
    "lineargradient",
    "cloudFill",
    null,
    null
   ],
   [
-   454,
+   460,
    "path",
    "hCloud",
    null,
    null
   ],
   [
-   455,
+   461,
    "path",
    "hSpark",
    null,
    null
   ],
   [
-   464,
+   470,
    "button",
    "back99",
    null,
    null
   ],
   [
-   465,
+   471,
    "button",
    "hMeet",
    "Rejouer Bienvenue chez nous !",
    null
   ],
   [
-   465,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   466,
-   "button",
-   "hAudio",
-   null,
-   null
-  ],
-  [
-   467,
-   "button",
-   "hSettings",
-   "Personnaliser",
-   null
-  ],
-  [
-   467,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   468,
-   "button",
-   "hHelp",
-   "Aide",
-   null
-  ],
-  [
-   468,
+   471,
    "svg",
    null,
    null,
@@ -5100,1000 +5099,1021 @@
   ],
   [
    472,
+   "button",
+   "hAudio",
+   null,
+   null
+  ],
+  [
+   473,
+   "button",
+   "hSettings",
+   "Personnaliser",
+   null
+  ],
+  [
+   473,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   474,
+   "button",
+   "hHelp",
+   "Aide",
+   null
+  ],
+  [
+   474,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   478,
    "h2",
    "homeTitle",
    null,
    null
   ],
   [
-   475,
+   481,
    "svg",
    null,
    null,
    null
   ],
   [
-   477,
+   483,
    "lineargradient",
    "hCliff",
    null,
    null
   ],
   [
-   478,
+   484,
    "lineargradient",
    "hGrass",
    null,
    null
   ],
   [
-   479,
+   485,
    "g",
    "hFlower",
    null,
    null
   ],
   [
-   490,
+   496,
    "button",
    "hPlume",
    "Saluer Plume",
    null
   ],
   [
-   490,
+   496,
    "svg",
    "innocent116",
    null,
    null
   ],
   [
-   492,
+   498,
    "g",
    "grin116",
    null,
    null
   ],
   [
-   498,
+   504,
    "path",
    "glint116",
    null,
    null
   ],
   [
-   499,
+   505,
    "g",
    "halo116",
    null,
    null
   ],
   [
-   503,
+   509,
    "svg",
    "glasses95",
    null,
    null
   ],
   [
-   503,
+   509,
    "svg",
    "brows95",
    null,
    null
   ],
   [
-   503,
+   509,
    "b",
    "sigh101",
    null,
    null
   ],
   [
-   503,
+   509,
    "svg",
    "deadpan109",
    null,
    null
   ],
   [
-   503,
+   509,
    "svg",
    "clap115",
    null,
    null
   ],
   [
-   504,
+   510,
    "radialgradient",
    "pink115",
    null,
    null
   ],
   [
-   506,
+   512,
    "g",
    "left115",
    null,
    null
   ],
   [
-   507,
+   513,
    "g",
    "right115",
    null,
    null
   ],
   [
-   509,
+   515,
    "path",
    "rays115",
    null,
    null
   ],
   [
-   511,
+   517,
    "svg",
    "fold108",
    null,
    null
   ],
   [
-   512,
+   518,
    "g",
    "flap108",
    null,
    null
   ],
   [
-   521,
+   527,
    "svg",
    "beach84",
    null,
    null
   ],
   [
-   523,
+   529,
    "lineargradient",
    "wood84",
    null,
    null
   ],
   [
-   524,
+   530,
    "g",
    "shade84",
    null,
    null
   ],
   [
-   531,
+   537,
    "g",
    "lounger84",
    null,
    null
   ],
   [
-   540,
+   546,
    "g",
    "bigShade84",
    null,
    null
   ],
   [
-   541,
+   547,
    "g",
    "bigSeat84",
    null,
    null
   ],
   [
-   542,
+   548,
    "g",
    "tinySeat84",
    null,
    null
   ],
   [
-   544,
+   550,
    "button",
    "hBulle",
    "Saluer Bulle",
    null
   ],
   [
-   544,
+   550,
    "svg",
    "rag95",
    null,
    null
   ],
   [
-   544,
+   550,
    "b",
    "fame96",
    null,
    null
   ],
   [
-   544,
+   550,
    "svg",
    "case98",
    null,
    null
   ],
   [
-   551,
+   557,
    "b",
    "bye98",
    null,
    null
   ],
   [
-   552,
+   558,
    "svg",
    "eyes101",
    null,
    null
   ],
   [
-   553,
+   559,
    "radialgradient",
    "cheek101",
    null,
    null
   ],
   [
-   557,
+   563,
    "g",
    "look101",
    null,
    null
   ],
   [
-   559,
+   565,
    "b",
    "poc101",
    null,
    null
   ],
   [
-   559,
+   565,
    "svg",
    "cap105",
    null,
    null
   ],
   [
-   570,
+   576,
    "b",
    "bye117",
    null,
    null
   ],
   [
-   571,
+   577,
    "b",
    "you115",
    null,
    null
   ],
   [
-   571,
+   577,
    "svg",
    "arrow96",
    null,
    null
   ],
   [
-   571,
+   577,
    "div",
    "office98",
    null,
    null
   ],
   [
-   572,
+   578,
    "svg",
    "bear98",
    null,
    null
   ],
   [
-   573,
+   579,
    "radialgradient",
    "fur98",
    null,
    null
   ],
   [
-   584,
+   590,
    "svg",
    "clerk98",
    null,
    null
   ],
   [
-   585,
+   591,
    "b",
    "seal98",
    null,
    null
   ],
   [
-   586,
+   592,
    "svg",
    "bag120",
    null,
    null
   ],
   [
-   593,
+   599,
    "b",
    "cancel120",
    null,
    null
   ],
   [
-   594,
+   600,
    "svg",
    "stamp120",
    null,
    null
   ],
   [
-   599,
+   605,
    "b",
    "heart98",
    null,
    null
   ],
   [
-   601,
+   607,
    "button",
    "hDemo",
    "Découvrir le geste avec l’aide",
    null
   ],
   [
-   602,
+   608,
    "svg",
    "reel113",
    null,
    null
   ],
   [
-   604,
+   610,
    "radialgradient",
    "palm113",
    null,
    null
   ],
   [
-   606,
+   612,
    "path",
    "reach113",
    null,
    null
   ],
   [
-   607,
+   613,
    "g",
    "coil113",
    null,
    null
   ],
   [
-   612,
+   618,
    "g",
    "grip113",
    null,
    null
   ],
   [
-   614,
+   620,
    "svg",
    "census89",
    null,
    null
   ],
   [
-   615,
+   621,
    "g",
    "welcome89",
    null,
    null
   ],
   [
-   629,
+   635,
    "g",
    "four112",
    null,
    null
   ],
   [
-   639,
+   645,
    "g",
    "fourth112",
    null,
    null
   ],
   [
-   648,
+   654,
    "g",
    "resident89",
    null,
    null
   ],
   [
-   648,
+   654,
    "g",
    "paw112",
    null,
    null
   ],
   [
-   652,
+   658,
    "g",
    "three89",
    null,
    null
   ],
   [
-   658,
+   664,
    "g",
    "hammer89",
    null,
    null
   ],
   [
-   663,
+   669,
    "g",
    "tap89",
    null,
    null
   ],
   [
-   666,
+   672,
    "g",
    "love89",
    null,
    null
   ],
   [
-   668,
+   674,
    "svg",
    "village88",
    null,
    null
   ],
   [
-   670,
+   676,
    "lineargradient",
    "boards88",
    null,
    null
   ],
   [
-   671,
+   677,
    "lineargradient",
    "roof88",
    null,
    null
   ],
   [
-   672,
+   678,
    "g",
    "plant88",
    null,
    null
   ],
   [
-   677,
+   683,
    "g",
    "hut88",
    null,
    null
   ],
   [
-   678,
+   684,
    "g",
    "flue111",
    null,
    null
   ],
   [
-   682,
+   688,
    "path",
    "puff111",
    null,
    null
   ],
   [
-   695,
+   701,
    "g",
    "mail88",
    null,
    null
   ],
   [
-   702,
+   708,
    "g",
    "plot88",
    null,
    null
   ],
   [
-   708,
+   714,
    "g",
    "haul88",
    null,
    null
   ],
   [
-   709,
+   715,
    "g",
    "cart88",
    null,
    null
   ],
   [
-   714,
+   720,
    "use",
    "fruitA88",
    null,
    null
   ],
   [
-   714,
+   720,
    "use",
    "fruitB88",
    null,
    null
   ],
   [
-   714,
+   720,
    "use",
    "fruitC88",
    null,
    null
   ],
   [
-   715,
+   721,
    "path",
    "tray88",
    null,
    null
   ],
   [
-   718,
+   724,
    "svg",
    "camp87",
    null,
    null
   ],
   [
-   720,
+   726,
    "lineargradient",
    "canvas87",
    null,
    null
   ],
   [
-   721,
+   727,
    "radialgradient",
    "light87",
    null,
    null
   ],
   [
-   723,
+   729,
    "g",
    "moon87",
    null,
    null
   ],
   [
-   724,
+   730,
    "g",
    "tent87",
    null,
    null
   ],
   [
-   731,
+   737,
    "g",
    "eyes87",
    null,
    null
   ],
   [
-   733,
+   739,
    "g",
    "fire87",
    null,
    null
   ],
   [
-   737,
+   743,
    "g",
    "flame87",
    null,
    null
   ],
   [
-   739,
+   745,
    "g",
    "camper87",
    null,
    null
   ],
   [
-   740,
+   746,
    "g",
    "stick87",
    null,
    null
   ],
   [
-   744,
+   750,
    "svg",
    "hLunch",
    null,
    null
   ],
   [
-   746,
+   752,
    "pattern",
    "gingham86",
    null,
    null
   ],
   [
-   748,
+   754,
    "g",
    "haul110",
    null,
    null
   ],
   [
-   748,
+   754,
    "g",
    "cloth86",
    null,
    null
   ],
   [
-   750,
+   756,
    "g",
    "dish110",
    null,
    null
   ],
   [
-   752,
+   758,
    "g",
    "hamper86",
    null,
    null
   ],
   [
-   754,
+   760,
    "g",
    "snack110",
    null,
    null
   ],
   [
-   760,
+   766,
    "g",
    "lastBerry86",
    null,
    null
   ],
   [
-   765,
+   771,
    "g",
    "guest86",
    null,
    null
   ],
   [
-   768,
+   774,
    "g",
    "wave86",
    null,
    null
   ],
   [
-   771,
+   777,
    "g",
    "spin110",
    null,
    null
   ],
   [
-   772,
+   778,
    "svg",
    "hNotice",
    null,
    null
   ],
   [
-   773,
+   779,
    "g",
    "hPole",
    null,
    null
   ],
   [
-   777,
+   783,
    "g",
    "hBoard",
    null,
    null
   ],
   [
-   783,
+   789,
    "g",
    "ready109",
    null,
    null
   ],
   [
-   791,
+   797,
    "g",
    "hIdea",
    null,
    null
   ],
   [
-   793,
+   799,
    "svg",
    "cloudCatch",
    null,
    null
   ],
   [
-   793,
+   799,
    "g",
    "sun105",
    null,
    null
   ],
   [
-   795,
+   801,
    "lineargradient",
    "wool83",
    null,
    null
   ],
   [
-   796,
+   802,
    "lineargradient",
    "mist83",
    null,
    null
   ],
   [
-   797,
+   803,
    "g",
    "sock83",
    null,
    null
   ],
   [
-   805,
+   811,
    "g",
    "rod83",
    null,
    null
   ],
   [
-   812,
+   818,
    "g",
    "line83",
    null,
    null
   ],
   [
-   813,
+   819,
    "g",
    "float83",
    null,
    null
   ],
   [
-   814,
+   820,
    "g",
    "mate83",
    null,
    null
   ],
   [
-   815,
+   821,
    "g",
    "catch83",
    null,
    null
   ],
   [
-   816,
+   822,
    "g",
    "mistCloud83",
    null,
    null
   ],
   [
-   821,
+   827,
    "g",
    "oops83",
    null,
    null
   ],
   [
-   823,
+   829,
    "svg",
    "hWish",
    null,
    null
   ],
   [
-   824,
+   830,
    "radialgradient",
    "wishGold",
    null,
    null
   ],
   [
-   825,
+   831,
    "g",
    "gold104",
    null,
    null
   ],
   [
-   831,
+   837,
    "button",
    "hPlay",
    null,
    null
   ],
   [
-   831,
+   837,
    "svg",
    null,
    null,
    null
   ],
   [
-   831,
+   837,
    "b",
    "streak95",
    null,
    null
   ],
   [
-   831,
+   837,
    "svg",
    "print95",
    null,
    null
   ],
   [
-   831,
+   837,
    "svg",
    "spark95",
    null,
    null
   ],
   [
-   831,
+   837,
    "b",
    "swap97",
    null,
    null
   ],
   [
-   831,
+   837,
    "svg",
    null,
    null,
    null
   ],
   [
-   831,
+   837,
    "svg",
    "miette97",
    null,
    null
   ],
   [
-   831,
+   837,
    "b",
    "label97",
    null,
    null
   ],
   [
-   831,
+   837,
    "svg",
    null,
    null,
    null
   ],
   [
-   832,
+   838,
    "button",
    "catch101",
    null,
    "button"
   ],
   [
-   832,
+   838,
    "div",
    "hSub",
    null,
    null
   ],
   [
-   833,
+   839,
    "button",
    "prev99",
    null,
    null
   ],
   [
-   833,
+   839,
    "button",
    "again99",
    null,
    null
   ],
   [
-   833,
+   839,
    "button",
    "next99",
    null,
    null
   ],
   [
-   834,
+   840,
    "button",
    "hLab",
    null,
    null
   ],
   [
-   834,
+   840,
    "svg",
    null,
    null,
    null
   ],
   [
-   835,
+   841,
    "button",
    "hAlbum",
    null,
    null
   ],
   [
-   835,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   836,
-   "button",
-   "hSurprises",
-   null,
-   null
-  ],
-  [
-   836,
+   841,
    "svg",
    null,
    null,
@@ -6101,377 +6121,328 @@
   ],
   [
    842,
+   "button",
+   "hSurprises",
+   null,
+   null
+  ],
+  [
+   842,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   848,
    "dialog",
    "welcome",
    null,
    null
   ],
   [
-   843,
+   849,
    "button",
    "wSkip",
    null,
    null
   ],
   [
-   844,
+   850,
    "div",
    "wStage",
    null,
    null
   ],
   [
-   845,
+   851,
    "svg",
    null,
    null,
    null
   ],
   [
-   846,
+   852,
    "lineargradient",
    "wDawn",
    null,
    null
   ],
   [
-   847,
+   853,
    "path",
    "wCloud",
    null,
    null
   ],
   [
-   848,
+   854,
    "path",
    "wStar",
    null,
    null
   ],
   [
-   860,
+   866,
    "div",
    "wPlume",
    null,
    null
   ],
   [
-   861,
+   867,
    "div",
    "wBulle",
    null,
    null
   ],
   [
-   862,
+   868,
    "svg",
    "wMiette",
    null,
    null
   ],
   [
-   863,
+   869,
    "g",
    "wTiny",
    null,
    null
   ],
   [
-   865,
+   871,
    "g",
    "wPlacard",
    null,
    null
   ],
   [
-   870,
+   876,
    "text",
    "wClaim",
    null,
    null
   ],
   [
-   875,
+   881,
    "div",
    "wWord",
    null,
    null
   ],
   [
-   876,
+   882,
    "div",
    "wBanner",
    null,
    null
   ],
   [
-   879,
+   885,
    "h2",
    "wTitle",
    null,
    null
   ],
   [
-   880,
+   886,
    "form",
    "wForm",
    null,
    null
   ],
   [
-   881,
+   887,
    "input",
    "wName",
    "Ton prénom, facultatif",
    null
   ],
   [
-   882,
+   888,
    "button",
    null,
    null,
    null
   ],
   [
-   884,
+   890,
    "button",
    "wSound",
    "Son de la présentation",
    null
   ],
   [
-   884,
+   890,
    "button",
    "wGo",
    null,
    null
   ],
   [
-   887,
+   893,
    "dialog",
    "absenceBook",
    null,
    null
   ],
   [
-   888,
+   894,
    "h2",
    "absenceTitle",
    null,
    null
   ],
   [
-   888,
+   894,
    "div",
    "absenceProgress",
    null,
    null
   ],
   [
-   888,
+   894,
    "button",
    "absenceClose",
    "Fermer les souvenirs",
    null
   ],
   [
-   889,
+   895,
+   "p",
+   "absenceEmpty",
+   null,
+   null
+  ],
+  [
+   896,
    "div",
    "absenceGrid",
    null,
    null
   ],
   [
-   890,
+   897,
    "div",
    "absencePage",
    null,
    null
   ],
   [
-   891,
+   898,
    "img",
    "absenceImage",
    null,
    null
   ],
   [
-   891,
+   898,
    "h3",
    "absenceName",
    null,
    null
   ],
   [
-   891,
+   898,
    "div",
    "absenceQuote",
    null,
    null
   ],
   [
-   892,
+   899,
    "button",
    "absencePrev",
    "Souvenir précédent",
    null
   ],
   [
-   892,
+   899,
    "button",
    "absenceReplay",
    null,
    null
   ],
   [
-   892,
+   899,
    "button",
    "absenceNext",
    "Souvenir suivant",
    null
   ],
   [
-   893,
+   900,
    "button",
    "absenceAll",
    null,
    null
   ],
   [
-   893,
+   900,
    "button",
    "absenceMore",
    null,
    null
   ],
   [
-   894,
+   901,
    "div",
    "absenceInfo",
    null,
    null
   ],
   [
-   897,
+   904,
    "dialog",
    "book",
    null,
    null
   ],
   [
-   899,
+   906,
    "h2",
    "bookTitle",
    null,
    null
   ],
   [
-   899,
+   906,
    "button",
    "coverTab",
    "Voir la couverture",
    "button"
   ],
   [
-   900,
+   907,
    "svg",
    null,
    null,
    null
   ],
   [
-   901,
+   908,
    "svg",
    null,
    null,
    null
   ],
   [
-   903,
+   910,
    "span",
    "bookCount",
    null,
    null
   ],
   [
-   904,
+   911,
    "button",
    "bookClose",
    "Fermer l’album",
    "button"
   ],
   [
-   904,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   906,
-   "button",
-   "absenceOpen",
-   null,
-   "button"
-  ],
-  [
-   906,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   907,
-   "div",
-   "bookModes",
-   "Choisir la collection",
-   null
-  ],
-  [
-   908,
-   "button",
-   null,
-   null,
-   "button"
-  ],
-  [
-   908,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   909,
-   "button",
-   null,
-   null,
-   "button"
-  ],
-  [
-   909,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
    911,
-   "div",
-   "bookTypes",
-   "Pages de l’album",
-   null
-  ],
-  [
-   912,
-   "button",
-   "classicTab",
-   null,
-   "button"
-  ],
-  [
-   912,
    "svg",
    null,
    null,
@@ -6480,12 +6451,33 @@
   [
    913,
    "button",
-   "rareTab",
+   "absenceOpen",
    null,
    "button"
   ],
   [
+   913,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
    914,
+   "div",
+   "bookModes",
+   "Choisir la collection",
+   null
+  ],
+  [
+   915,
+   "button",
+   null,
+   null,
+   "button"
+  ],
+  [
+   915,
    "svg",
    null,
    null,
@@ -6494,558 +6486,558 @@
   [
    916,
    "button",
-   "secretTab",
+   null,
    null,
    "button"
   ],
   [
-   917,
+   916,
    "svg",
    null,
    null,
    null
   ],
   [
+   918,
+   "div",
+   "bookTypes",
+   "Pages de l’album",
+   null
+  ],
+  [
    919,
+   "button",
+   "classicTab",
+   null,
+   "button"
+  ],
+  [
+   919,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   920,
+   "button",
+   "rareTab",
+   null,
+   "button"
+  ],
+  [
+   921,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   923,
+   "button",
+   "secretTab",
+   null,
+   "button"
+  ],
+  [
+   924,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   926,
    "button",
    "goldTab",
    null,
    "button"
   ],
   [
-   920,
+   927,
    "svg",
    "goldCrown",
    null,
    null
   ],
   [
-   923,
+   930,
    "section",
    "mythPane",
    "Couverture de l’album",
    null
   ],
   [
-   924,
+   931,
    "div",
    "mythStage",
    null,
    null
   ],
   [
-   925,
+   932,
    "div",
    "mythVolume",
    null,
    null
   ],
   [
-   926,
+   933,
    "div",
    "mythLeaf",
    null,
    null
   ],
   [
-   927,
+   934,
    "button",
    "hiddenPrint",
    null,
    "button"
   ],
   [
-   927,
+   934,
    "img",
    "hiddenImage",
    null,
    null
   ],
   [
-   929,
+   936,
    "div",
    "mythSheets",
    null,
    null
   ],
   [
-   930,
+   937,
    "button",
    "mythHold",
    "Couverture de l’album",
    "button"
   ],
   [
-   931,
+   938,
    "span",
    "mythLeather",
    null,
    null
   ],
   [
-   932,
+   939,
    "span",
    "mythLining",
    null,
    null
   ],
   [
-   934,
+   941,
    "div",
    "mythLight",
    null,
    null
   ],
   [
-   937,
+   944,
    "div",
    "mythFoot",
    null,
    null
   ],
   [
-   938,
+   945,
    "div",
    "mythMeter",
    null,
    null
   ],
   [
-   939,
+   946,
    "div",
    "mythPrompt",
    null,
    null
   ],
   [
-   940,
+   947,
    "div",
    "mythActions",
    null,
    null
   ],
   [
-   941,
+   948,
    "button",
    "mythSee",
    null,
    "button"
   ],
   [
-   941,
+   948,
    "svg",
    null,
-   null,
-   null
-  ],
-  [
-   942,
-   "button",
-   "mythAgain",
-   null,
-   "button"
-  ],
-  [
-   944,
-   "small",
-   "mythNote",
-   null,
-   null
-  ],
-  [
-   947,
-   "section",
-   "rarePane",
-   "Les cinq photos rares",
-   null
-  ],
-  [
-   948,
-   "div",
-   "rareStage",
    null,
    null
   ],
   [
    949,
    "button",
+   "mythAgain",
+   null,
+   "button"
+  ],
+  [
+   951,
+   "small",
+   "mythNote",
+   null,
+   null
+  ],
+  [
+   954,
+   "section",
+   "rarePane",
+   "Les cinq photos rares",
+   null
+  ],
+  [
+   955,
+   "div",
+   "rareStage",
+   null,
+   null
+  ],
+  [
+   956,
+   "button",
    "rarePrint",
    null,
    "button"
   ],
   [
-   950,
+   957,
    "span",
    "rareWindow",
    null,
    null
   ],
   [
-   950,
+   957,
    "svg",
    "goldCover",
    null,
    null
   ],
   [
-   952,
+   959,
    "radialgradient",
    "lSky",
    null,
    null
   ],
   [
-   953,
+   960,
    "lineargradient",
    "lGold",
    null,
    null
   ],
   [
-   954,
+   961,
    "lineargradient",
    "lMetal",
    null,
    null
   ],
   [
-   955,
+   962,
    "path",
    "lFlare",
    null,
    null
   ],
   [
-   956,
+   963,
    "pattern",
    "lSpark",
    null,
    null
   ],
   [
-   957,
+   964,
    "g",
    "lWings",
    null,
    null
   ],
   [
-   978,
+   985,
    "text",
    "goldNo",
    null,
    null
   ],
   [
-   987,
+   994,
    "svg",
    "secretEnvelope",
    null,
    null
   ],
   [
-   989,
+   996,
    "radialgradient",
    "svSky",
    null,
    null
   ],
   [
-   990,
+   997,
    "lineargradient",
    "svPaper",
    null,
    null
   ],
   [
-   991,
+   998,
    "lineargradient",
    "svRim",
    null,
    null
   ],
   [
-   992,
+   999,
    "path",
    "svStar",
    null,
    null
   ],
   [
-   993,
+   1000,
    "pattern",
    "svDots",
    null,
    null
   ],
   [
-   1009,
+   1016,
    "span",
    "rareShadow",
    null,
    null
   ],
   [
-   1009,
+   1016,
    "span",
    "rareKey",
    null,
    null
   ],
   [
-   1009,
+   1016,
    "svg",
    null,
    null,
    null
   ],
   [
-   1010,
+   1017,
    "span",
    "rareLegend",
    null,
    null
   ],
   [
-   1010,
+   1017,
    "b",
    "rareName",
    null,
    null
   ],
   [
-   1010,
+   1017,
    "small",
    "rareNumber",
    null,
    null
   ],
   [
-   1014,
+   1021,
    "div",
    "rareActions",
    null,
    null
   ],
   [
-   1015,
+   1022,
    "div",
    "goldRail",
    "Choisir une photo légendaire",
    null
   ],
   [
-   1016,
+   1023,
    "div",
    "secretRail",
    "Choisir une photo secrète",
    null
   ],
   [
-   1017,
+   1024,
    "div",
    "rareRail",
    "Choisir une photo rare",
    null
   ],
   [
-   1018,
+   1025,
    "div",
    "rareInfo",
    null,
    null
   ],
   [
-   1019,
+   1026,
    "button",
    "rareVisit",
    null,
    "button"
   ],
   [
-   1019,
+   1026,
    "svg",
    null,
    null,
    null
   ],
   [
-   1020,
+   1027,
    "button",
    "rareTip",
    null,
    "button"
   ],
   [
-   1022,
+   1029,
    "p",
    "rareHint",
    null,
    null
   ],
   [
-   1023,
+   1030,
    "small",
    "rareStatus",
    null,
    null
   ],
   [
-   1026,
+   1033,
    "div",
    "bookPaper",
    null,
    null
   ],
   [
-   1027,
+   1034,
    "div",
    "bookPage",
    null,
    null
   ],
   [
-   1028,
+   1035,
    "div",
    "bookStage",
    null,
    null
   ],
   [
-   1029,
+   1036,
    "button",
    "suitPrev",
    "Tenue précédente",
    null
   ],
   [
-   1029,
+   1036,
    "svg",
    null,
    null,
    null
   ],
   [
-   1030,
+   1037,
    "div",
    "bookPair",
    null,
    null
   ],
   [
-   1031,
+   1038,
    "button",
    "suitNext",
    "Tenue suivante",
    null
   ],
   [
-   1031,
+   1038,
    "svg",
    null,
    null,
    null
   ],
   [
-   1033,
+   1040,
    "h3",
    "bookSuit",
    null,
    null
   ],
   [
-   1034,
+   1041,
    "div",
    "bookSlots",
    null,
    null
   ],
   [
-   1038,
+   1045,
    "p",
    "bookHelp",
    null,
    null
   ],
   [
-   1039,
+   1046,
    "div",
    "bookRail",
    "Les treize tenues",
    null
   ],
   [
-   1040,
+   1047,
    "small",
    "bookLocal",
    null,
    null
   ],
   [
-   1044,
+   1051,
    "dialog",
    "album",
    null,
    null
   ],
   [
-   1045,
+   1052,
    "button",
    "closePhoto",
    "Fermer la photo",
    "button"
   ],
   [
-   1045,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   1046,
-   "h2",
-   "albumTitle",
-   null,
-   null
-  ],
-  [
-   1047,
-   "div",
-   "printFrame",
-   null,
-   null
-  ],
-  [
-   1048,
-   "img",
-   "fiestaPrint",
-   null,
-   null
-  ],
-  [
-   1049,
-   "span",
-   "foilGlints",
-   null,
-   null
-  ],
-  [
-   1050,
-   "button",
-   "pilotTap",
-   "Toucher le petit extraterrestre",
-   "button"
-  ],
-  [
-   1051,
-   "span",
-   "printWait",
-   null,
-   null
-  ],
-  [
-   1051,
+   1052,
    "svg",
    null,
    null,
@@ -7053,223 +7045,265 @@
   ],
   [
    1053,
+   "h2",
+   "albumTitle",
+   null,
+   null
+  ],
+  [
+   1054,
+   "div",
+   "printFrame",
+   null,
+   null
+  ],
+  [
+   1055,
+   "img",
+   "fiestaPrint",
+   null,
+   null
+  ],
+  [
+   1056,
+   "span",
+   "foilGlints",
+   null,
+   null
+  ],
+  [
+   1057,
+   "button",
+   "pilotTap",
+   "Toucher le petit extraterrestre",
+   "button"
+  ],
+  [
+   1058,
+   "span",
+   "printWait",
+   null,
+   null
+  ],
+  [
+   1058,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   1060,
    "div",
    "photoActions",
    null,
    null
   ],
   [
-   1054,
+   1061,
    "a",
    "savePrint",
    null,
    null
   ],
   [
-   1055,
+   1062,
    "svg",
    null,
    null,
    null
   ],
   [
-   1058,
+   1065,
    "button",
    "retryPrint",
    null,
    "button"
   ],
   [
-   1059,
+   1066,
    "button",
    "pilotBack",
    null,
    "button"
   ],
   [
-   1060,
+   1067,
    "button",
    "seeBook",
    null,
    "button"
   ],
   [
-   1060,
+   1067,
    "svg",
    null,
    null,
    null
   ],
   [
-   1061,
+   1068,
    "small",
    "printDate",
    null,
    null
   ],
   [
-   1062,
+   1069,
    "p",
    "photoStatus",
    null,
    null
   ],
   [
-   1065,
+   1072,
    "dialog",
    "modal",
    null,
    null
   ],
   [
-   1066,
+   1073,
    "button",
    "close",
    "Fermer",
    null
   ],
   [
-   1066,
+   1073,
    "svg",
    null,
    null,
    null
   ],
   [
-   1067,
+   1074,
    "div",
    "panel",
    null,
    null
   ],
   [
-   1069,
+   1076,
    "dialog",
    "guide",
    null,
    null
   ],
   [
-   1071,
+   1078,
    "svg",
    null,
    null,
    null
   ],
   [
-   1072,
+   1079,
    "h2",
    "guideTitle",
    null,
    null
   ],
   [
-   1073,
+   1080,
    "span",
    "guideBadge",
    null,
    null
   ],
   [
-   1074,
+   1081,
    "button",
    "guideClose",
    "Fermer l’aide",
    "button"
   ],
   [
-   1074,
+   1081,
    "svg",
    null,
-   null,
-   null
-  ],
-  [
-   1076,
-   "div",
-   "guideTabs",
-   "Rubriques de l’aide",
-   null
-  ],
-  [
-   1077,
-   "button",
-   "welcomeTab",
-   null,
-   null
-  ],
-  [
-   1078,
-   "button",
-   "keysTab",
-   null,
-   null
-  ],
-  [
-   1079,
-   "button",
-   "versionTab",
-   null,
-   null
-  ],
-  [
-   1080,
-   "button",
-   "toolsTab",
-   null,
-   null
-  ],
-  [
-   1082,
-   "section",
-   "guideStart",
    null,
    null
   ],
   [
    1083,
    "div",
+   "guideTabs",
+   "Rubriques de l’aide",
+   null
+  ],
+  [
+   1084,
+   "button",
+   "welcomeTab",
+   null,
+   null
+  ],
+  [
+   1085,
+   "button",
+   "keysTab",
+   null,
+   null
+  ],
+  [
+   1086,
+   "button",
+   "versionTab",
+   null,
+   null
+  ],
+  [
+   1087,
+   "button",
+   "toolsTab",
+   null,
+   null
+  ],
+  [
+   1089,
+   "section",
+   "guideStart",
+   null,
+   null
+  ],
+  [
+   1090,
+   "div",
    "guidePractice",
    "Entraînement sans score",
    null
   ],
   [
-   1084,
+   1091,
    "div",
    "guideScene",
    null,
    null
   ],
   [
-   1085,
+   1092,
    "button",
    null,
    null,
    "button"
   ],
   [
-   1085,
+   1092,
    "svg",
    null,
    null,
    null
   ],
   [
-   1086,
+   1093,
    "button",
    null,
    null,
    "button"
   ],
   [
-   1086,
-   "svg",
-   null,
-   null,
-   null
-  ],
-  [
-   1088,
+   1093,
    "svg",
    null,
    null,
@@ -7283,21 +7317,7 @@
    null
   ],
   [
-   1098,
-   "span",
-   "guideHint",
-   null,
-   null
-  ],
-  [
-   1099,
-   "div",
-   "guideCue",
-   null,
-   null
-  ],
-  [
-   1104,
+   1102,
    "svg",
    null,
    null,
@@ -7305,15 +7325,15 @@
   ],
   [
    1105,
-   "svg",
-   null,
+   "span",
+   "guideHint",
    null,
    null
   ],
   [
    1106,
-   "svg",
-   null,
+   "div",
+   "guideCue",
    null,
    null
   ],
@@ -7339,91 +7359,133 @@
    null
   ],
   [
-   1117,
+   1113,
+   "span",
+   "guideTune",
+   null,
+   null
+  ],
+  [
+   1118,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   1119,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   1120,
+   "svg",
+   null,
+   null,
+   null
+  ],
+  [
+   1124,
    "section",
    "guideKeys",
    null,
    null
   ],
   [
-   1134,
+   1141,
    "dl",
    "guideOptions",
    null,
    null
   ],
   [
-   1136,
+   1143,
    "section",
    "guideVersion",
    null,
    null
   ],
   [
-   1138,
+   1145,
    "svg",
    null,
    null,
    null
   ],
   [
-   1140,
+   1147,
    "span",
    "guideNumber",
    null,
    null
   ],
   [
-   1144,
+   1150,
+   "dd",
+   "guideEdition",
+   null,
+   null
+  ],
+  [
+   1151,
    "dd",
    "guideMode",
    null,
    null
   ],
   [
-   1146,
+   1153,
    "svg",
    null,
    null,
    null
   ],
   [
-   1148,
+   1155,
    "section",
    "guideTools",
    null,
    null
   ],
   [
-   1155,
+   1157,
+   "span",
+   "guidePlatform",
+   null,
+   null
+  ],
+  [
+   1162,
    "p",
    "guideFonts",
    null,
    null
   ],
   [
-   1156,
+   1163,
    "details",
    "guideCredits",
    null,
    null
   ],
   [
-   1156,
+   1163,
    "pre",
    "guideLicence",
    null,
    null
   ],
   [
-   1158,
+   1165,
    "button",
    "guideBack",
    null,
    "button"
   ],
   [
-   1757,
+   1764,
    "template",
    "gustave",
    null,
@@ -7434,17 +7496,17 @@
   "fonctions": [
    [
     "js/01-services.js",
-    15,
+    20,
     "createPerformance"
    ],
    [
     "js/01-services.js",
-    29,
+    34,
     "islandOrder"
    ],
    [
     "js/01-services.js",
-    37,
+    42,
     "returnChoice"
    ],
    [
@@ -7934,117 +7996,117 @@
    ],
    [
     "js/09-complicites.js",
-    1238,
+    1239,
     "stop"
    ],
    [
     "js/09-complicites.js",
-    1245,
+    1246,
     "wait"
    ],
    [
     "js/09-complicites.js",
-    1256,
+    1257,
     "touch"
    ],
    [
     "js/09-complicites.js",
-    1257,
+    1258,
     "settings"
    ],
    [
     "js/09-complicites.js",
-    1262,
+    1263,
     "trySulk"
    ],
    [
     "js/09-complicites.js",
-    1270,
+    1271,
     "sent"
    ],
    [
     "js/09-complicites.js",
-    1281,
+    1282,
     "turn"
    ],
    [
     "js/09-complicites.js",
-    1285,
+    1286,
     "climb"
    ],
    [
     "js/09-complicites.js",
-    1292,
+    1293,
     "perch"
    ],
    [
     "js/09-complicites.js",
-    1306,
+    1307,
     "hideDemo"
    ],
    [
     "js/09-complicites.js",
-    1319,
+    1320,
     "origins"
    ],
    [
     "js/09-complicites.js",
-    1329,
+    1330,
     "start"
    ],
    [
     "js/09-complicites.js",
-    1332,
+    1333,
     "perform"
    ],
    [
     "js/09-complicites.js",
-    1359,
+    1360,
     "frame"
    ],
    [
     "js/09-complicites.js",
-    1406,
+    1407,
     "step"
    ],
    [
     "js/09-complicites.js",
-    1409,
+    1410,
     "preview"
    ],
    [
     "js/09-complicites.js",
-    1421,
+    1422,
     "cancelTilt"
    ],
    [
     "js/09-complicites.js",
-    1424,
+    1425,
     "watchRotation"
    ],
    [
     "js/09-complicites.js",
-    1428,
+    1429,
     "screenPose"
    ],
    [
     "js/09-complicites.js",
-    1441,
+    1442,
     "detect"
    ],
    [
     "js/09-complicites.js",
-    1484,
+    1485,
     "launchHello"
    ],
    [
     "js/09-complicites.js",
-    1489,
+    1490,
     "roundStart"
    ],
    [
     "js/09-complicites.js",
-    1492,
+    1493,
     "boot"
    ],
    [
@@ -8070,11 +8132,16 @@
    [
     "js/10-reglages-mbolo.js",
     43,
+    "mountPlayerOptions"
+   ],
+   [
+    "js/10-reglages-mbolo.js",
+    68,
     "enterTrial"
    ],
    [
     "js/10-reglages-mbolo.js",
-    56,
+    81,
     "leaveTrial"
    ],
    [
@@ -9229,27 +9296,27 @@
    ],
    [
     "js/23-absence.js",
-    8,
+    9,
     "read"
    ],
    [
     "js/23-absence.js",
-    18,
+    19,
     "record"
    ],
    [
     "js/23-absence.js",
-    26,
+    27,
     "view"
    ],
    [
     "js/23-absence.js",
-    39,
+    42,
     "all"
    ],
    [
     "js/23-absence.js",
-    51,
+    54,
     "open"
    ],
    [
@@ -9649,20 +9716,35 @@
    ],
    [
     "js/25-accueil.js",
-    1189,
+    1177,
+    "returnHome"
+   ],
+   [
+    "js/25-accueil.js",
+    1191,
     "trial"
    ]
   ],
   "constantes": [
    [
     "index.html",
-    1760,
+    1769,
     "pixel"
    ],
    [
     "js/00-environnement.js",
-    3,
+    4,
     "laboHost"
+   ],
+   [
+    "js/00-environnement.js",
+    5,
+    "legacy"
+   ],
+   [
+    "js/00-environnement.js",
+    7,
+    "demo"
    ],
    [
     "js/01-services.js",
@@ -9671,27 +9753,37 @@
    ],
    [
     "js/01-services.js",
-    8,
+    5,
+    "store"
+   ],
+   [
+    "js/01-services.js",
+    6,
+    "name"
+   ],
+   [
+    "js/01-services.js",
+    13,
     "laboClock"
    ],
    [
     "js/01-services.js",
-    16,
+    21,
     "dispose"
    ],
    [
     "js/01-services.js",
-    30,
+    35,
     "order"
    ],
    [
     "js/01-services.js",
-    32,
+    37,
     "j"
    ],
    [
     "js/01-services.js",
-    39,
+    44,
     "choices"
    ],
    [
@@ -12381,302 +12473,302 @@
    ],
    [
     "js/09-complicites.js",
-    1244,
+    1245,
     "pauses"
    ],
    [
     "js/09-complicites.js",
-    1249,
+    1250,
     "emit"
    ],
    [
     "js/09-complicites.js",
-    1267,
+    1268,
     "side"
    ],
    [
     "js/09-complicites.js",
-    1271,
+    1272,
     "run"
-   ],
-   [
-    "js/09-complicites.js",
-    1288,
-    "x"
    ],
    [
     "js/09-complicites.js",
     1289,
+    "x"
+   ],
+   [
+    "js/09-complicites.js",
+    1290,
     "horizontal"
    ],
    [
     "js/09-complicites.js",
-    1293,
+    1294,
     "k"
    ],
    [
     "js/09-complicites.js",
-    1297,
+    1298,
     "demand"
    ],
    [
     "js/09-complicites.js",
-    1298,
+    1299,
     "up"
    ],
    [
     "js/09-complicites.js",
-    1299,
+    1300,
     "sign"
    ],
    [
     "js/09-complicites.js",
-    1307,
+    1308,
     "r"
    ],
    [
     "js/09-complicites.js",
-    1308,
+    1309,
     "orig"
    ],
    [
     "js/09-complicites.js",
-    1309,
+    1310,
     "excursion"
    ],
    [
     "js/09-complicites.js",
-    1310,
+    1311,
     "p"
    ],
    [
     "js/09-complicites.js",
-    1312,
+    1313,
     "amount"
    ],
    [
     "js/09-complicites.js",
-    1321,
+    1322,
     "box"
    ],
    [
     "js/09-complicites.js",
-    1322,
+    1323,
     "head"
    ],
    [
     "js/09-complicites.js",
-    1327,
+    1328,
     "decor"
    ],
    [
     "js/09-complicites.js",
-    1335,
+    1336,
     "run"
    ],
    [
     "js/09-complicites.js",
-    1336,
+    1337,
     "swapPane"
    ],
    [
     "js/09-complicites.js",
-    1338,
+    1339,
     "hand"
    ],
    [
     "js/09-complicites.js",
-    1339,
+    1340,
     "pair"
    ],
    [
     "js/09-complicites.js",
-    1340,
+    1341,
     "pane"
    ],
    [
     "js/09-complicites.js",
-    1345,
+    1346,
     "before"
    ],
    [
     "js/09-complicites.js",
-    1349,
+    1350,
     "doubleTurn"
    ],
    [
     "js/09-complicites.js",
-    1352,
+    1353,
     "before"
-   ],
-   [
-    "js/09-complicites.js",
-    1357,
-    "concert"
    ],
    [
     "js/09-complicites.js",
     1358,
+    "concert"
+   ],
+   [
+    "js/09-complicites.js",
+    1359,
     "begin"
    ],
    [
     "js/09-complicites.js",
-    1361,
+    1362,
     "elapsed"
    ],
    [
     "js/09-complicites.js",
-    1362,
+    1363,
     "t"
    ],
    [
     "js/09-complicites.js",
-    1364,
+    1365,
     "done"
    ],
    [
     "js/09-complicites.js",
-    1371,
+    1372,
     "latency"
    ],
    [
     "js/09-complicites.js",
-    1372,
+    1373,
     "cursor"
    ],
    [
     "js/09-complicites.js",
-    1375,
+    1376,
     "start"
    ],
    [
     "js/09-complicites.js",
-    1377,
+    1378,
     "part"
    ],
    [
     "js/09-complicites.js",
-    1384,
+    1385,
     "hit"
    ],
    [
     "js/09-complicites.js",
-    1392,
+    1393,
     "click"
    ],
    [
     "js/09-complicites.js",
-    1400,
+    1401,
     "dx"
    ],
    [
     "js/09-complicites.js",
-    1411,
+    1412,
     "was"
    ],
    [
     "js/09-complicites.js",
-    1414,
+    1415,
     "lead"
-   ],
-   [
-    "js/09-complicites.js",
-    1425,
-    "wide"
    ],
    [
     "js/09-complicites.js",
     1426,
-    "orientation"
+    "wide"
    ],
    [
     "js/09-complicites.js",
     1427,
+    "orientation"
+   ],
+   [
+    "js/09-complicites.js",
+    1428,
     "coarse"
    ],
    [
     "js/09-complicites.js",
-    1429,
+    1430,
     "type"
    ],
    [
     "js/09-complicites.js",
-    1430,
+    1431,
     "angle"
    ],
    [
     "js/09-complicites.js",
-    1437,
+    1438,
     "s"
    ],
    [
     "js/09-complicites.js",
-    1442,
+    1443,
     "before"
    ],
    [
     "js/09-complicites.js",
-    1443,
+    1444,
     "changed"
    ],
    [
     "js/09-complicites.js",
-    1444,
+    1445,
     "time"
    ],
    [
     "js/09-complicites.js",
-    1449,
+    1450,
     "delta"
    ],
    [
     "js/09-complicites.js",
-    1450,
+    1451,
     "fallback"
    ],
    [
     "js/09-complicites.js",
-    1451,
+    1452,
     "direction"
    ],
    [
     "js/09-complicites.js",
-    1452,
+    1453,
     "lead"
    ],
    [
     "js/09-complicites.js",
-    1475,
+    1476,
     "sync"
    ],
    [
     "js/09-complicites.js",
-    1494,
+    1495,
     "onUser"
    ],
    [
     "js/09-complicites.js",
-    1504,
+    1512,
     "suspend"
    ],
    [
     "js/09-complicites.js",
-    1508,
+    1516,
     "resume"
    ],
    [
     "js/09-complicites.js",
-    1510,
+    1518,
     "elapsed"
    ],
    [
     "js/09-complicites.js",
-    1511,
+    1519,
     "caught"
    ],
    [
     "js/09-complicites.js",
-    1514,
+    1522,
     "id"
    ],
    [
@@ -12691,12 +12783,27 @@
    ],
    [
     "js/10-reglages-mbolo.js",
-    77,
+    44,
+    "dialog"
+   ],
+   [
+    "js/10-reglages-mbolo.js",
+    52,
+    "tab"
+   ],
+   [
+    "js/10-reglages-mbolo.js",
+    55,
+    "auto"
+   ],
+   [
+    "js/10-reglages-mbolo.js",
+    102,
     "key"
    ],
    [
     "js/10-reglages-mbolo.js",
-    81,
+    106,
     "keys"
    ],
    [
@@ -16626,48 +16733,68 @@
    ],
    [
     "js/23-absence.js",
-    11,
+    8,
+    "visible"
+   ],
+   [
+    "js/23-absence.js",
+    12,
     "stamp"
    ],
    [
     "js/23-absence.js",
-    20,
+    21,
     "stamp"
    ],
    [
     "js/23-absence.js",
-    29,
+    28,
+    "photos"
+   ],
+   [
+    "js/23-absence.js",
+    32,
     "e"
    ],
    [
     "js/23-absence.js",
-    34,
+    37,
     "replay"
    ],
    [
     "js/23-absence.js",
-    42,
+    45,
     "b"
    ],
    [
     "js/23-absence.js",
-    49,
+    52,
     "selected"
    ],
    [
     "js/23-absence.js",
-    59,
+    56,
+    "empty"
+   ],
+   [
+    "js/23-absence.js",
+    67,
     "lines"
    ],
    [
     "js/23-absence.js",
-    70,
+    78,
     "dx"
    ],
    [
     "js/23-absence.js",
-    76,
+    84,
     "trial"
+   ],
+   [
+    "js/23-absence.js",
+    87,
+    "skip"
    ],
    [
     "js/24-bienvenue.js",
@@ -18003,6 +18130,11 @@
     "js/25-accueil.js",
     1175,
     "label"
+   ],
+   [
+    "js/26-demarrage.js",
+    20,
+    "tip"
    ]
   ],
   "animationsCSS": [
@@ -18235,7 +18367,7 @@
   "événements": [
    [
     "index.html",
-    1759,
+    1766,
     "load"
    ],
    [
@@ -18270,82 +18402,82 @@
    ],
    [
     "js/09-complicites.js",
-    1477,
+    1478,
     "orientationchange"
    ],
    [
     "js/09-complicites.js",
-    1478,
-    "change"
-   ],
-   [
-    "js/09-complicites.js",
     1479,
-    "resize"
+    "change"
    ],
    [
     "js/09-complicites.js",
     1480,
-    "visibilitychange"
+    "resize"
    ],
    [
     "js/09-complicites.js",
     1481,
-    "pageshow"
-   ],
-   [
-    "js/09-complicites.js",
-    1499,
-    "pointerdown"
-   ],
-   [
-    "js/09-complicites.js",
-    1500,
-    "keydown"
-   ],
-   [
-    "js/09-complicites.js",
-    1501,
-    "pointerup"
-   ],
-   [
-    "js/09-complicites.js",
-    1502,
-    "pointercancel"
-   ],
-   [
-    "js/09-complicites.js",
-    1522,
-    "blur"
-   ],
-   [
-    "js/09-complicites.js",
-    1523,
-    "focus"
-   ],
-   [
-    "js/09-complicites.js",
-    1525,
-    "pagehide"
-   ],
-   [
-    "js/09-complicites.js",
-    1526,
-    "pageshow"
-   ],
-   [
-    "js/09-complicites.js",
-    1528,
     "visibilitychange"
    ],
    [
     "js/09-complicites.js",
-    1529,
-    "change"
+    1482,
+    "pageshow"
+   ],
+   [
+    "js/09-complicites.js",
+    1507,
+    "pointerdown"
+   ],
+   [
+    "js/09-complicites.js",
+    1508,
+    "keydown"
+   ],
+   [
+    "js/09-complicites.js",
+    1509,
+    "pointerup"
+   ],
+   [
+    "js/09-complicites.js",
+    1510,
+    "pointercancel"
    ],
    [
     "js/09-complicites.js",
     1530,
+    "blur"
+   ],
+   [
+    "js/09-complicites.js",
+    1531,
+    "focus"
+   ],
+   [
+    "js/09-complicites.js",
+    1533,
+    "pagehide"
+   ],
+   [
+    "js/09-complicites.js",
+    1534,
+    "pageshow"
+   ],
+   [
+    "js/09-complicites.js",
+    1536,
+    "visibilitychange"
+   ],
+   [
+    "js/09-complicites.js",
+    1537,
+    "change"
+   ],
+   [
+    "js/09-complicites.js",
+    1538,
     "close"
    ],
    [
@@ -18650,17 +18782,17 @@
    ],
    [
     "js/23-absence.js",
-    63,
+    71,
     "keydown"
    ],
    [
     "js/23-absence.js",
-    67,
+    75,
     "touchstart"
    ],
    [
     "js/23-absence.js",
-    68,
+    76,
     "touchend"
    ],
    [
@@ -18710,17 +18842,22 @@
    ],
    [
     "js/25-accueil.js",
-    1177,
+    1178,
     "close"
    ],
    [
     "js/25-accueil.js",
-    1213,
+    1182,
+    "close"
+   ],
+   [
+    "js/25-accueil.js",
+    1215,
     "keydown"
    ],
    [
     "js/25-accueil.js",
-    1223,
+    1225,
     "change"
    ]
   ],
@@ -18907,37 +19044,52 @@
    ],
    [
     "js/10-reglages-mbolo.js",
-    71,
+    61,
     "click"
    ],
    [
     "js/10-reglages-mbolo.js",
-    72,
+    65,
     "click"
    ],
    [
     "js/10-reglages-mbolo.js",
-    73,
+    66,
+    "close"
+   ],
+   [
+    "js/10-reglages-mbolo.js",
+    96,
+    "click"
+   ],
+   [
+    "js/10-reglages-mbolo.js",
+    97,
+    "click"
+   ],
+   [
+    "js/10-reglages-mbolo.js",
+    98,
     "change"
    ],
    [
     "js/10-reglages-mbolo.js",
-    74,
+    99,
     "change"
    ],
    [
     "js/10-reglages-mbolo.js",
-    75,
+    100,
     "input"
    ],
    [
     "js/10-reglages-mbolo.js",
-    76,
+    101,
     "click"
    ],
    [
     "js/10-reglages-mbolo.js",
-    80,
+    105,
     "click"
    ],
    [
@@ -19322,32 +19474,7 @@
    ],
    [
     "js/23-absence.js",
-    46,
-    "click"
-   ],
-   [
-    "js/23-absence.js",
-    54,
-    "click"
-   ],
-   [
-    "js/23-absence.js",
-    55,
-    "click"
-   ],
-   [
-    "js/23-absence.js",
-    56,
-    "click"
-   ],
-   [
-    "js/23-absence.js",
-    57,
-    "click"
-   ],
-   [
-    "js/23-absence.js",
-    58,
+    49,
     "click"
    ],
    [
@@ -19357,7 +19484,42 @@
    ],
    [
     "js/23-absence.js",
-    74,
+    63,
+    "click"
+   ],
+   [
+    "js/23-absence.js",
+    64,
+    "click"
+   ],
+   [
+    "js/23-absence.js",
+    65,
+    "click"
+   ],
+   [
+    "js/23-absence.js",
+    66,
+    "click"
+   ],
+   [
+    "js/23-absence.js",
+    70,
+    "click"
+   ],
+   [
+    "js/23-absence.js",
+    82,
+    "click"
+   ],
+   [
+    "js/23-absence.js",
+    90,
+    "click"
+   ],
+   [
+    "js/23-absence.js",
+    92,
     "click"
    ],
    [
@@ -19432,16 +19594,6 @@
    ],
    [
     "js/25-accueil.js",
-    1182,
-    "click"
-   ],
-   [
-    "js/25-accueil.js",
-    1183,
-    "click"
-   ],
-   [
-    "js/25-accueil.js",
     1184,
     "click"
    ],
@@ -19462,22 +19614,22 @@
    ],
    [
     "js/25-accueil.js",
-    1187,
-    "click"
-   ],
-   [
-    "js/25-accueil.js",
     1188,
     "click"
    ],
    [
     "js/25-accueil.js",
-    1196,
+    1189,
     "click"
    ],
    [
     "js/25-accueil.js",
-    1197,
+    1189,
+    "click"
+   ],
+   [
+    "js/25-accueil.js",
+    1190,
     "click"
    ],
    [
@@ -19487,17 +19639,27 @@
    ],
    [
     "js/25-accueil.js",
-    1202,
+    1199,
     "click"
    ],
    [
     "js/25-accueil.js",
-    1207,
+    1200,
     "click"
    ],
    [
     "js/25-accueil.js",
-    1212,
+    1204,
+    "click"
+   ],
+   [
+    "js/25-accueil.js",
+    1209,
+    "click"
+   ],
+   [
+    "js/25-accueil.js",
+    1214,
     "cancel"
    ]
   ],

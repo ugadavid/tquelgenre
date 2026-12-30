@@ -2,7 +2,7 @@
 
 [Inventaire de référence](README.md) · [Conception fonctionnelle](conception.md) · [Contrôles](recette.md)
 
-Les missions **TQG-FRONT-001, 002, 003, 004, 005, 006, 007, 008 et 009** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
+Les missions **TQG-FRONT-001, 002, 003, 004, 005, 006, 007, 008, 009 et 010** sont réalisées. La dernière mission décrit le travail à venir. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
 
 ## Chantier A · Accéder à notre travail
 
@@ -60,7 +60,9 @@ Extraire d’abord à ordre constant puis regrouper fondations, écrans, composa
 
 Dégager état, stockage, horloge, son et cycle de vie avant les contrôleurs d’écrans. Découpler le choix d’une scène de son exécution. Migrer une famille à la fois en gardant la même implémentation pour les deux interfaces. Démarrer, interrompre, rejouer et fermer sans écouteur, minuterie, décor ou son résiduel. Maintenir les URL, la série et le retour direct à la fiche.
 
-### TQG-FRONT-010 · Deux interfaces distinctes
+### TQG-FRONT-010 · Deux interfaces distinctes — réalisée
+
+[Accès et recette](interfaces.md) · Jeu 0.1.1.125 et Atelier 010.
 
 Assembler le Jeu et l’Atelier autour des composants communs. Retirer les outils de production des menus du Jeu. Test d’entrée sans compte, reprise, mode démo isolé, anciennes URL et contrôle des accès. Vérifier une mesure par chargement du Jeu et aucune pour l’Atelier. Le contenu privé ne doit jamais être livré par un fichier public.
 

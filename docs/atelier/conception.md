@@ -20,7 +20,7 @@ Trois autres recherches de référence :
 | Apprenant | Équipe graphique et développement | Équipe éditoriale |
 | Réglages, score et souvenirs du joueur | Préférences d’essai, données fictives et favoris | Données éditoriales et médias autorisés |
 
-Le jeu conserve les tenues, l’apparence des cartes, les préférences sonores, les gestes, l’accessibilité et l’album personnel. Les surprises restent spontanées. Les boutons de développement MBolo et Surprise quittent l’accueil public au moment de la séparation. La disponibilité des relectures des scènes déjà découvertes se décide séparément de l’accès intégral au catalogue.
+Le jeu conserve les tenues, l’apparence des cartes, les préférences sonores, les gestes, l’accessibilité et l’album personnel. Les surprises restent spontanées. Les boutons de développement MBolo et Surprise quittent l’accueil public au moment de la séparation. Depuis FRONT-010, les relectures personnelles portent sur les découvertes. Le catalogue complet reste en démonstration.
 
 L’Atelier reçoit les simulations d’absence, les dates et saisons forcées, les commandes de réaction, la galerie complète, les pannes simulées, les réglages techniques et les prototypes. Les préférences du joueur sont accessibles directement dans le Jeu, sans détour obligatoire par MBolo. Les Coulisses restent sur leur branche. Aucun identifiant d’administration dans le front.
 
@@ -72,7 +72,7 @@ Chaque fiche porte un identifiant stable indépendant du titre et du rang, le no
 
 ## Séparation et limites
 
-**État FRONT-005** · Les [simulations](simulations.md) sont publiques par adresse, sans compte ni données privées. La suppression des commandes de production dans le Jeu relève de FRONT-010.
+**État FRONT-005** · Les [simulations](simulations.md) sont publiques par adresse, sans compte ni données privées. La séparation des commandes est documentée dans [FRONT-010](interfaces.md).
 
 Une route discrète sur GitHub Pages reste publique. Décision à prendre avant publication de l’Atelier : démonstrateur sans données privées ou accès authentifié sur un hébergement adapté, par exemple OVH. Le serveur doit contrôler l’accès aux ressources privées. Les outils graphiques ne reçoivent aucun droit d’écriture dans les Coulisses.
 

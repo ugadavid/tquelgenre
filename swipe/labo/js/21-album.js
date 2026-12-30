@@ -320,7 +320,7 @@ const scrapbook=(()=>{
   function message(){
    note.textContent=unavailable||temporary.size?'Stockage limité. Pense à enregistrer la photo.':
     mode==='demo'?'Cet essai reste chez MBolo.':found()?'Photo conservée dans ce navigateur.':
-    ready?'Une lueur s’échappe de la reliure…':'Les essais de MBolo sont à part.'
+    ready?'Une lueur s’échappe de la reliure…':(laboHost.player?'Continue à remplir ton album.':'Les essais de MBolo sont à part.')
   }
   function cancel(){
    if(!run)return;
@@ -802,7 +802,7 @@ const scrapbook=(()=>{
   page(pick||recent[mode]||latest?.suit||worn||'classic')
  }
  function show(group,pick,rare=null,secret=null,gold=null,front=false){
-  if(book.open||$('#album').open)return;
+  if((laboHost.player&&group!=='play')||book.open||$('#album').open)return;
   const fromMixer=group==='demo'&&prefs.open&&!$('#tonesPane').inert;
   if(!modal.open&&!fromMixer){
    if(!usable())return;
@@ -828,7 +828,7 @@ const scrapbook=(()=>{
  };
  $('#openBook').onclick=()=>show('play');$('#openDemoBook').onclick=()=>show('demo');
  $('#bookClose').onclick=()=>book.close();
- for(const b of $('#bookModes').children)b.onclick=()=>{if(mode!==b.dataset.mode)choose(b.dataset.mode,suit)};
+ for(const b of $('#bookModes').children)b.onclick=()=>{if(!laboHost.player&&mode!==b.dataset.mode)choose(b.dataset.mode,suit)};
  $('#suitPrev').onclick=()=>step(-1);$('#suitNext').onclick=()=>step(1);
  book.addEventListener('keydown',e=>{
   if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;

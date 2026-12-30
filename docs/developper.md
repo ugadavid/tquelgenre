@@ -25,7 +25,7 @@ Aucune compilation ni installation de paquets pour ces deux pages. Le serveur lo
 
 Le [Labo](../swipe/labo/index.html) utilise désormais le dossier voisin [assets](../swipe/labo/assets/). Toujours servir et livrer le dossier complet en HTTP. Le [prototype](../swipe/index.html) reste indépendant. Pour une démonstration autonome, lancer `python tools/export_labo.py demo.html` depuis la racine en choisissant un fichier neuf.
 
-Les [23 feuilles de style](atelier/styles.md) sont à côté de l’index. Les [27 scripts du jeu](atelier/modules.md) sont dans [js](../swipe/labo/js/). Le HTML conserve les SVG et le déclenchement du pixel. Les images WebP, les polices et les [sept sons PCM](atelier/sons.md) sont séparés. Suivre le [guide des ressources](atelier/ressources.md) pour remplacer un fichier, contrôler ses usages ou reconstruire un export.
+Les [24 feuilles de style](atelier/styles.md) sont à côté de l’index. Les [27 scripts du jeu](atelier/modules.md) sont dans [js](../swipe/labo/js/). Le HTML conserve les SVG et le déclenchement du pixel. Les images WebP, les polices et les [sept sons PCM](atelier/sons.md) sont séparés. Suivre le [guide des ressources](atelier/ressources.md) pour remplacer un fichier, contrôler ses usages ou reconstruire un export.
 
 | Pour modifier… | Chercher dans le fichier |
 | --- | --- |
@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.124#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.125#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -154,9 +154,13 @@ Dans `escapeScene`, la trappe, le seau et les fonds temporaires sont retirés à
 
 `welcomeTour` réutilise `mountFriend` avec des identifiants SVG distincts. La clé `tquelgenre.swipe.labo.bienvenue.v1` conserve uniquement le fait que la présentation a été fermée. Le lien `#bienvenue` force son ouverture. Les autres liens directs la contournent. L’animation et le bus Web Audio sont arrêtés à la fermeture. Le prénom est affiché par `textContent` et ne fait partie ni des réglages ni de l’album.
 
+## Jeu et démo
+
+[Contrat des deux interfaces](atelier/interfaces.md). `laboHost.player` sélectionne le parcours personnel. Les anciennes entrées de production et le paramètre `demo=1` utilisent le stockage de session dédié. Pour les relectures personnelles, `ui.albumReplay` rend le plateau inerte. La fin ou l’interruption rend la photo active sans entrer chez MBolo.
+
 ## Y a quelqu’un ?
 
-Le modèle HTML inerte `#gustave` conserve le pixel du Labo. Le navigateur ne charge pas directement son image. Un seul gestionnaire de `load` lit son adresse et sa politique de provenance et lance un GET sans cookies, sans cache et sans nouvelle tentative. Le jeu ne dépend jamais de la réponse. Garder ce bloc hors des fonctions d’affichage, de reprise et de navigation. La clé fixe désigne le Labo et ne varie pas selon le joueur.
+Le modèle HTML inerte `#gustave` conserve le pixel du Labo. Le navigateur ne charge pas directement son image. Un seul gestionnaire de `load` lit son adresse et sa politique de provenance et lance un GET sans cookies, sans cache et sans nouvelle tentative. Le jeu ne dépend jamais de la réponse. Garder ce bloc hors des fonctions d’affichage, de reprise et de navigation. Le cadre de l’Atelier exclut le modèle et la démo explicite `?demo=1` ignore le compteur. La clé fixe désigne le Labo et ne varie pas selon le joueur.
 
 ## Le trampoline
 
@@ -184,7 +188,7 @@ Dans le Labo, `trampoline()` mesure les positions de Plume, de Bulle et du bouto
 
 ## Relecture des scènes de l’île
 
-Le fragment `#hesitation` ouvre le catalogue dans l’essai Duo de MBolo. Dans `homeScreen`, le tableau `scenes` associe les titres aux fonctions de l’accueil. L’indice `replay` vaut −1 hors aperçu. En aperçu, `finishScene` ne programme aucune suite. `watch` annule les animations et sons précédents via `resetIdle`, puis joue la scène sélectionnée. L’essai reste ouvert sous les dialogues. Fermer l’aperçu restaure les commandes de l’accueil et replace le focus dans la liste. Le catalogue est soumis aux mêmes conditions d’animation que les autres scènes de Duo.
+Le fragment `#hesitation` ouvre le catalogue dans l’essai Duo de MBolo. Dans `mountHome`, le tableau `scenes` associe les titres aux fonctions de l’accueil. L’indice `replay` vaut −1 hors aperçu. En aperçu, `finishScene` ne programme aucune suite. `watch` annule les animations et sons précédents via `resetIdle`, puis joue la scène sélectionnée. L’essai reste ouvert sous les dialogues. Fermer l’aperçu restaure les commandes de l’accueil et replace le focus dans la liste. Le catalogue est soumis aux mêmes conditions d’animation que les autres scènes de Duo.
 
 ## Ordre et pauses sur l’accueil
 

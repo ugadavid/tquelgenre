@@ -178,7 +178,7 @@ print(Counter(x[1] for x in page.items).most_common(10),{k:len(v) for k,v in sym
 print(hashes,{k:len(v) for k,v in objects.items()})
 
 md = ['# Catalogue de la référence '+version,'',
-      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#surprises).','',
+      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.125#surprises).','',
       '## Île et interruptions','',
       '| N° | Scène et source | Durée | Repères de recherche | Réaction et durée | En partie |',
       '|---|---|---:|---|---|---|']

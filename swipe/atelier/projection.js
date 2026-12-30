@@ -1,4 +1,4 @@
-// Adaptateur pour la référence 0.1.1.124. Cette fonction est exécutée uniquement
+// Adaptateur pour la référence 0.1.1.125. Cette fonction est exécutée uniquement
 // dans le bac à sable, avec le contrôleur d’accueil. Aucun code saisi par le visiteur.
 function commandeStudio({scenes,menu,home,watch,caught,begin}){
  for(const key of Object.keys(pulses))options[key]=false;
@@ -119,11 +119,11 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
 
 let sourceStudio;
 async function moteurStudio(){
- const response=await fetch('../labo/index.html?v=0.1.1.124',{credentials:'omit',referrerPolicy:'no-referrer'});
+ const response=await fetch('../labo/index.html?v=0.1.1.125',{credentials:'omit',referrerPolicy:'no-referrer'});
  if(!response.ok)throw Error('Labo indisponible');
  const source=await response.text();
  const limit=source.indexOf('<template id="gustave">');
- if(limit<0||!source.includes('content="alpha-0.1.1.124"'))throw Error('Version incompatible');
+ if(limit<0||!source.includes('content="alpha-0.1.1.125"'))throw Error('Version incompatible');
  const frame=await ressourcesStudio(source.slice(0,limit)+'</body></html>',response.url);
  if(frame.includes('passage.skys.fr'))throw Error('Source non isolée');
  return frame.replaceAll(' autofocus','').replace('<head>',`<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src data: blob:; connect-src 'none'">
