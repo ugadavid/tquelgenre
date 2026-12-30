@@ -124,3 +124,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-032 · [Installation parallèle MySQL 8.4](modele032/README.md)** · Installation autonome, sans exécuter les scripts 029 à 031.
+
+
+**TQG-PED-033 · [Les Coulisses sur irl32_](php033/README.md)** · Bibliothèque, dictionnaire, Jardin, besoins, essais et correction ciblée.
