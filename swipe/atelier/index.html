@@ -6,8 +6,13 @@
 <title>L’Atelier de Miette · TQuel Genre ?</title>
 <link rel="stylesheet" href="studio.css">
 <link rel="icon" href="ile.webp">
-<script defer src="donnees.js"></script>
-<script defer src="studio.js"></script>
+<link rel="stylesheet" href="galerie.css">
+<script defer src="catalogue.js?v=003"></script>
+<script defer src="planches.js?v=003"></script>
+<script defer src="projection.js?v=003"></script>
+<script defer src="donnees.js?v=003"></script>
+<script defer src="studio.js?v=003"></script>
+<script defer src="galerie.js?v=003"></script>
 </head>
 <body>
 <a href="#contenu" class="skip">Aller au contenu</a>
@@ -26,4 +31,5 @@
 <main id="contenu" tabindex="-1"></main>
 </div>
 <dialog aria-labelledby="titre"><button id="close" aria-label="Fermer le portrait" autofocus>×</button><img src="miette.webp" alt="Miette en blazer violet, lunettes rondes et broche fraise, à son bureau de production."><div><h2 id="titre">Miette</h2>Directrice générale de la production<p>Direction artistique, ressources humaines et approvisionnement en fraises.</p><a download="Miette-directrice.webp" href="miette.webp">Télécharger le portrait</a></div></dialog>
+<dialog id="projection" aria-labelledby="movieTitle"><section id="screen"></section><section id="notes"></section><button id="leave" aria-label="Fermer la projection" autofocus>×</button></dialog>
 </body></html>

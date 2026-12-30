@@ -50,7 +50,7 @@ with sync_playwright() as pw:
         assert p.evaluate('document.activeElement.type')=='search'
         for term,match in [('valise','La demande de mutation'),('chaussette','La pêche aux nuages'),('Coucou','Coucou !'),('miette','Directrice générale'),('etoile','La courte échelle')]:
             p.fill('input[type=search]',term)
-            assert match in p.inner_text('.rows'),term
+            assert match in p.inner_text('main'),term
         p.fill('input[type=search]','aucunresultat!')
         assert p.is_visible('#clear') and not p.locator('article').count()
         p.keyboard.press('Escape')

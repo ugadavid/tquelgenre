@@ -35,7 +35,8 @@ const extra=[
 [10,'Tester le glissé avec MBolo','Essai sans score','labo'],[10,'Tenues du jour','Simulation de l’heure et de la saison','labo'],[10,'Pannes simulées','404, 500, 503 et 504','labo'],[10,'Retour du joueur','Rejouer les 26 surprises','surprises'],
 [11,'Inventaire du front','112 ressources encodées · référence 0.1.1.120','README.md'],[11,'Catalogue technique','Durées, graphisme, son et poids des ressources','catalogue.md'],[11,'Recette de référence','24 entrées contrôlées dans Chromium','recette.md'],[11,'Plan de production','Les onze missions du front','missions.md'],[11,'Licence Nunito','SIL Open Font License 1.1','OFL.txt']
 ];
-const rows=[...inventaire,...extra];
+const sceneRows=catalogue.map(c=>[c.group==='Île'?1:2,c.title,c.note,'', [c.story,c.carry,c.group,c.sound,c.release,...(c.lines||[]),'Plume Bulle',c.variants?'réaction':'',c.carry?'souvenir':'',c.id].join(' '),c]);
+const rows=[...sceneRows,...inventaire,...extra];
 const groups={1:'Création',8:'Mise en scène',10:'Production'};
 $('#logo').innerHTML=icon(2);$('#menu').innerHTML=icon(16);$('#lens').innerHTML=icon(15);
 $('#game').href=base+'accueil';$('#game').insertAdjacentHTML('afterbegin',icon(17));
@@ -59,7 +60,7 @@ function external(key,title){
  const url=key.endsWith('.md')?docs+key:key==='OFL.txt'?key:base+key;
  return '<a class="out" target="_blank" rel="noopener noreferrer" href="'+url+'">'+title+icon(14)+'</a>'
 }
-function listing(list){
+function staticList(list){
  return '<div class="rows">'+list.map(([i,name,note,key])=>'<article><span class="symbol">'+icon(i)+'</span><div><strong>'+text(name)+'</strong><small>'+names[i]+' · '+text(note)+'</small></div>'+(key==='portrait'?'<button class="portrait">Portrait '+icon(13)+'</button>':external(key,labels[key]||'Consulter'))+'</article>').join('')+'</div>'
 }
 function home(){
@@ -67,24 +68,23 @@ function home(){
  <div class="eyebrow">Studio de production</div><h1>Le bureau de Miette</h1>
  <p>Directrice générale de la production, des grandes idées et de l’approvisionnement en fraises.</p>
  <button class="portrait">Portrait officiel ${icon(13)}</button></div></section>
- <div class="heading"><h2>Accès rapides</h2><a href="#animations">Animations du duo ${icon(13)}</a></div>
+ <div class="heading"><h2>Accès rapides</h2><a href="#catalogue">Tout le catalogue ${icon(13)}</a></div>
  <div class="tiles">${[[1,'L’île','19 scènes d’hésitation','<img src="ile.webp" alt="">'],[2,'Les surprises','26 retours du joueur','<img src="concert.webp" alt="">'],[4,'Le dressing','13 tenues','<img src="hiver0.webp" alt=""><img src="hiver1.webp" alt="">'],[3,'Les personnages','Plume, Bulle et Miette','<img src="bubble.webp" alt="">']].map(([i,n,s,p])=>'<a href="#'+(i===2?'surprises':ids[i])+'"><div class="art">'+p+'</div><div class="foot"><strong>'+n+'</strong><small>'+s+'</small>'+icon(13)+'</div></a>').join('')}</div>
  <div class="heading"><h2>À l’affiche</h2><a href="#ile">Les 19 scènes ${icon(13)}</a></div>
- ${listing([18,5,13].map(i=>inventaire[i]))}`
+ ${listing(['ile.transfer','ile.fish','ile.trampoline'].map(id=>sceneRows.find(r=>r[5].id===id)))}`
 }
 function render(){
  let id=location.hash.slice(1),query=norm(search.value),find=!!search.value.trim();
- let i=id==='surprises'?2:Math.max(0,ids.indexOf(id));
+ let i=['surprises','catalogue','favoris','recents','gestes'].includes(id)?2:Math.max(0,ids.indexOf(id));
  $('nav').querySelectorAll('a').forEach((a,j)=>{if(!find&&i===j)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- let list=find?rows.filter(r=>query&&query.split(' ').every(w=>norm([names[r[0]],...r.slice(1)].join(' ')).includes(w))):rows.filter(r=>r[0]===i&&(id!=='surprises'||r[3]==='surprises'));
- const title=find?'Résultats de recherche':names[i];
+ const specials=['surprises','catalogue','favoris','recents','gestes'];
+ if(!find&&specials.includes(id))i=2;
+ const title=find?'Résultats de recherche':({surprises:'Les surprises',catalogue:'Catalogue',favoris:'Mes favoris',recents:'Récemment consulté',gestes:'Gestes et accueil'}[id]||names[i]);
  document.title=title+' · L’Atelier de Miette';
  if(!find&&!i) main.innerHTML=home();
  else if(!find&&i===12) main.innerHTML='<h1>Réglages</h1><p>Ces choix concernent uniquement cette page de l’Atelier.</p><div class="settings"><label><input id="still" type="checkbox"> Réduire les mouvements</label><label><input id="dense" type="checkbox"> Listes compactes</label><button id="reset">Rétablir les réglages</button></div>';
- else main.innerHTML='<div class="heading first"><h1>'+title+'</h1>'+(find?'<button id="clear">Effacer</button>':external(links[i],i===11?'Recette':'Ouvrir le Labo'))+'</div>'+
- (i===2&&!find?'<div class="tabs"><a href="#animations">Tout le duo</a><a href="#surprises">Surprises</a><a href="#ile">Hésitations</a></div>':'')+
- '<p role="status">'+list.length+' résultat'+(list.length===1?'':'s')+(list.length&&i!==11?' · Les liens vers le Labo ouvrent la rubrique dans un nouvel onglet.':'')+'</p>'+
- (list.length?listing(list):'<h2>Aucun résultat</h2><p>Essaie « valise », « chaussette » ou « Miette ».</p>');
+ else if(find||i===1||i===2)gallery(id,find,query,title);
+ else main.innerHTML='<div class="heading first"><h1>'+title+'</h1>'+external(links[i],i===11?'Recette':'Ouvrir le Labo')+'</div>'+staticList(rows.filter(r=>r[0]===i));
  main.querySelectorAll('.portrait').forEach(b=>b.onclick=portrait);
  if($('#clear'))$('#clear').onclick=clear;
  if($('#still')){
@@ -93,17 +93,17 @@ function render(){
  $('#reset').onclick=()=>{document.body.classList.remove(...prefs);render();$('#still').focus()}
  }
 }
-function clear(){search.value='';render();search.focus()}
-function navigate(){drawer(false);search.value='';render();window.scrollTo(0,0);main.focus({preventScroll:true})}
+function clear(){resetFilters();search.value='';render();search.focus()}
+function navigate(){if(projector.open)projector.close();resetFilters();drawer(false);search.value='';render();window.scrollTo(0,0);main.focus({preventScroll:true})}
 window.onhashchange=navigate;
 document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();navigate()}});
-search.oninput=()=>{render();window.scrollTo(0,0)};
+search.oninput=()=>{resetFilters();render();window.scrollTo(0,0)};
 document.addEventListener('keydown',e=>{
- if(dialog.open)return;
+ if(dialog.open||projector.open)return;
  if(e.key==='Escape'){if(side.classList.contains('open')){$('#shade').click()}else if(search.value)clear()}
  if((e.key==='/'||((e.metaKey||e.ctrlKey)&&e.key==='k'))&&e.target!==search){e.preventDefault();drawer(false);search.focus()}
 });
-render();
+// Initialisation dans galerie.js
 function hint(){
  search.placeholder=mobile.matches?'Rechercher…':innerWidth<1180?'Scène, personnage, son…':'Rechercher une scène, un personnage, un son…';
 }

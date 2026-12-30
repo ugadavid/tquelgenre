@@ -2,7 +2,7 @@
 
 [Inventaire de référence](README.md) · [Conception fonctionnelle](conception.md) · [Contrôles](recette.md)
 
-Les missions **TQG-FRONT-001 et 002** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
+Les missions **TQG-FRONT-001, 002 et 003** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
 
 ## Chantier A · Accéder à notre travail
 
@@ -12,11 +12,13 @@ Figer les repères de la 0.1.1.120, inventorier le patrimoine visuel, sonore et 
 
 ### TQG-FRONT-002 · Première interface de l’Atelier — réalisée
 
-[Ouvrir le bureau](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=002#bureau) · [Guide et recette](bureau.md)
+[Ouvrir le bureau](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=003#bureau) · [Guide et recette](bureau.md)
 
 Dessiner le studio de Miette, le tableau de bord, les douze destinations et les états de recherche. Tester une première navigation sur ordinateur et téléphone, au clavier et au toucher. Un clic ouvre le jeu, sans forcer une situation. Valider le mode d’accès avant toute exposition publique. Un aperçu ne doit pas compter comme une visite du jeu.
 
-### TQG-FRONT-003 · Catalogue et accès directs
+### TQG-FRONT-003 · Catalogue et accès directs — réalisée
+
+[Catalogue](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=003#catalogue) · [Le tampon en un clic](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=003&scene=ile.transfer&mode=reaction#catalogue) · [Recette et limites](bureau.md)
 
 Brancher les fiches sur les fonctions existantes via des commandes partagées. Commencer par mutation, pêche, trampoline et les deux Coucou, puis couvrir les registres et les animations hors registre. Ajouter métadonnées, miniatures, filtres, favoris, historique local, tirage aléatoire et liens partageables. Depuis le résultat « valise », une action montre le tampon, sans traverser les menus ni attendre le final. Une scène ajoutée au registre apparaît automatiquement. Préserver les anciens fragments.
 
