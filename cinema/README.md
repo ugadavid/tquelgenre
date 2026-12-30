@@ -48,9 +48,27 @@ ffmpeg -i canape.mp4 -i cinema/canape.m4a -c copy -movflags +faststart TQG-CINE-
 
 Le lecteur utilise le mixage fourni. Pour le reconstruire depuis les prises privées Sound, lancer `python cinema/mix2.py musique24.wav effets9.wav effets7.wav` (dernière prise commune avec La fraise), puis encoder mix2.wav en AAC à 128 kbit/s. Le jeu et son compteur restent indépendants des films.
 
+## TQG-CINE-003 · La fourmi
+
+[Voir le film](https://ugadavid.github.io/tquelgenre/cinema/fourmi.html) · 29,6 s · 1280 × 720 · 30 images/s
+
+Miette hésite entre LA et LE. Deux dictionnaires atterrissent à 3,23 et 6,98 s. À 10,55 s, sa monture dorée grossit le mot entre FOURCHE et FOURNEAU. Plume glisse FOURMI à gauche. La musique s’interrompt à 15,2 s. Les lunettes descendent. « Je savais. » Après la signature, Miette remplace LA par MA devant la fraise.
+
+### Recette et reproduction
+
+Contrôler le cadrage de l’œil au-dessus du dictionnaire, la validation de LA FOURMI et le retour de Miette après le logo. Le lecteur se lance au clic et se met en pause avec Espace. Le rendu utilise le même dessin que le lecteur et le mixage AAC livré.
+
+```sh
+SPOT=fourmi python cinema/test.py
+SPOT=fourmi python cinema/render.py
+ffmpeg -i fourmi.mp4 -i cinema/fourmi.m4a -c copy -movflags +faststart TQG-CINE-003-La-fourmi.mp4
+```
+
+Pour refaire le mixage à partir des prises Sound privées, exécuter `python cinema/mix3.py musique24.wav livres9.wav effets7.wav` puis encoder mix3.wav en AAC à 128 kbit/s. Les effets de sept secondes viennent du premier film. Aucune modification du Labo ni du compteur.
+
 ## Campagne 1 · C’est pourtant simple !
 
-Le genre d’un nom provoque une conséquence complètement disproportionnée. Le premier épisode est **La fraise**. Le deuxième est **Le canapé**. Les deux suivants restent des scénarios.
+Le genre d’un nom provoque une conséquence complètement disproportionnée. Le premier épisode est **La fraise**. Le deuxième est **Le canapé**. Le troisième est **La fourmi**. Le quatrième reste à tourner.
 
 - **Le canapé**. Plume et Bulle essaient de faire entrer un énorme canapé dans une maison. Mauvaise réponse, le canapé disparaît. Chute sur les fesses. Bonne réponse, il réapparaît… sur elles. « Le français, ça se travaille. Le mobilier aussi. »
 - **La fourmi**. Miette hésite devant FOURMI. Elle ouvre un dictionnaire, puis un deuxième, puis sort ses lunettes. Plume pousse la carte vers le féminin. Miette est profondément vexée. « Même les spécialistes ont parfois besoin de s’entraîner. »
