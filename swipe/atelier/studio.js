@@ -20,7 +20,7 @@ const icons=[
 const icon=i=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[i]+'"/></svg>';
 const names=['Le bureau','L’île','Animations','Personnages','Dressing','Cartes','Décors','Sonothèque','Interactions','Écrans','Laboratoire','Contrôle technique','Réglages'];
 const ids=['bureau','ile','animations','personnages','dressing','cartes','decors','sons','interactions','ecrans','laboratoire','controle','reglages'];
-const base='https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#';
+const base='https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#';
 const docs='https://github.com/ugadavid/tquelgenre/blob/main/docs/atelier/';
 const main=$('main'), search=$('input'), side=$('aside'), mobile=matchMedia('(max-width: 930px)');
 const links=['','hesitation','complices','bienvenue','tenues','cartes','tenues','sons','labo','accueil','labo','recette.md',''];
@@ -33,7 +33,7 @@ const extra=[
 [8,'Glissé et seuil','MBolo → Geste','labo'],[8,'Vibrations','MBolo → Vibrations','labo'],[8,'Réactions du duo','MBolo → Interactions','complices'],[8,'Fêtes de série','MBolo → Fêtes','sans-faute'],
 [9,'Accueil','Jouer ou reprendre','accueil'],[9,'Bienvenue chez nous !','La présentation de Plume, Bulle et Miette','bienvenue'],[9,'Aide interactive','Présentation, clavier, version et outils','aide'],[9,'Album de démonstration','Collections de photos','album'],[9,'Pendant ton absence…','26 photos et leurs légendes','absence'],[9,'Série, fiche et bilan','Depuis Jouer, ouvrir une fiche ou terminer la série','accueil'],
 [10,'Tester le glissé avec MBolo','Essai sans score','labo'],[10,'Tenues du jour','Simulation de l’heure et de la saison','sim:board'],[10,'Pannes simulées','404, 500, 503 et 504','sim:fault'],[10,'Retour du joueur','Rejouer les 26 surprises','sim:absence'],
-[11,'Inventaire du front','105 fichiers graphiques et 7 fichiers sonores · référence 0.1.1.123','README.md'],[11,'Catalogue technique','Durées, graphisme, son et poids des ressources','catalogue.md'],[11,'Recette de référence','24 entrées contrôlées dans Chromium','recette.md'],[11,'Plan de production','Les onze missions du front','missions.md'],[11,'Licence Nunito','SIL Open Font License 1.1','OFL.txt']
+[11,'Inventaire du front','105 fichiers graphiques et 7 fichiers sonores · référence 0.1.1.124','README.md'],[11,'Catalogue technique','Durées, graphisme, son et poids des ressources','catalogue.md'],[11,'Recette de référence','24 entrées contrôlées dans Chromium','recette.md'],[11,'Plan de production','Les onze missions du front','missions.md'],[11,'Licence Nunito','SIL Open Font License 1.1','OFL.txt']
 ];
 const sceneRows=catalogue.map(c=>[c.group==='Île'?1:2,c.title,c.note,'', [c.story,c.carry,c.group,c.sound,c.release,...(c.lines||[]),'Plume Bulle',c.variants?'réaction':'',c.carry?'souvenir':'',c.id].join(' '),c]);
 const rows=[...sceneRows,...inventaire,...extra];

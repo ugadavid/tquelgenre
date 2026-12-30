@@ -14,6 +14,12 @@ index = json.loads((root / 'docs/atelier/inventaire.json').read_bytes())
 html = (folder / 'index.html').read_bytes()
 if hashlib.sha256(html).hexdigest() != index['sha256']:
     raise SystemExit('Inventaire à régénérer avant export')
+for script in index['scripts']:
+    code=(folder/script['fichier']).read_bytes()
+    tag=('<script defer src="'+script['href']+'"></script>').encode()
+    if html.count(tag)!=1 or hashlib.sha256(code).hexdigest()!=script['sha256'] or b'</script' in code.lower():
+        raise SystemExit('Module incohérent '+script['fichier'])
+    html=html.replace(tag,b'<script>'+code+b'</script>')
 for sheet in index['styles']:
     css=(folder/sheet['fichier']).read_bytes()
     if hashlib.sha256(css).hexdigest()!=sheet['sha256']:

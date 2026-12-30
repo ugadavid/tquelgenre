@@ -1,4 +1,4 @@
-"""Comparer le rendu avec l’index 122 fourni en argument."""
+"""Comparer le rendu avec l’index de référence fourni en argument."""
 import os,sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -29,6 +29,8 @@ def pose(html,scene,w,h,ms):
         document.querySelector('#catch101').click();
       }else if(scene!=='accueil'){
         setOptions({palette:'minuit',outfit:'classic',decor:false});
+        // Aligner le flottement avant que le décor ne mesure les épaules.
+        seek(0);
         document.querySelector('[data-scene="'+scene+'"]').click();
         now+=ms;queue.splice(0).forEach(f=>f(now));
       }

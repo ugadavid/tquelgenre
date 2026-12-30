@@ -2,7 +2,7 @@
 
 [Inventaire de référence](README.md) · [Conception fonctionnelle](conception.md) · [Contrôles](recette.md)
 
-Les missions **TQG-FRONT-001, 002, 003, 004, 005, 006, 007 et 008** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
+Les missions **TQG-FRONT-001, 002, 003, 004, 005, 006, 007, 008 et 009** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
 
 ## Chantier A · Accéder à notre travail
 
@@ -54,7 +54,9 @@ Séparer les 7 charges PCM mono 24 kHz des sons de synthèse. Conserver les 28 l
 
 Extraire d’abord à ordre constant puis regrouper fondations, écrans, composants, personnages, mouvements et adaptations. Vérifier cascade, sélecteurs, unités de conteneur, superpositions, thème Minuit, portrait, paysage et mouvements réduits. Comparer les captures aux mêmes instants. Repères de régression : carte sur le nez, bras uniques, tampon et valise.
 
-### TQG-FRONT-009 · Modules JavaScript
+### TQG-FRONT-009 · Modules JavaScript — réalisée
+
+[Plan du code partagé et recette](modules.md) · Labo 0.1.1.124 et Atelier 009.
 
 Dégager état, stockage, horloge, son et cycle de vie avant les contrôleurs d’écrans. Découpler le choix d’une scène de son exécution. Migrer une famille à la fois en gardant la même implémentation pour les deux interfaces. Démarrer, interrompre, rejouer et fermer sans écouteur, minuterie, décor ou son résiduel. Maintenir les URL, la série et le retour direct à la fiche.
 

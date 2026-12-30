@@ -92,7 +92,7 @@ function openScene(c,requested='scene',at=c.cue){
  $('#redo').onclick=()=>openScene(c,mode,current.t);
  $('#share').onclick=async()=>{
    const url=new URL(location.href);
-   url.search='?v=008';url.hash='catalogue';
+   url.search='?v=009';url.hash='catalogue';
    url.searchParams.set('scene',c.id);url.searchParams.set('mode',mode);
    url.searchParams.set('speed',player.speed);
    if(player.compare)url.searchParams.set('compare',player.compare);
@@ -118,8 +118,13 @@ document.addEventListener('click',e=>{
 });
 $('#leave').onclick=()=>projector.close();
 projector.onclose=()=>{
+ const last=current;
  disposeViews();player.queue=false;player.compare='';current=null;
- if(['#favoris','#recents'].includes(location.hash))render()
+ if(['#favoris','#recents'].includes(location.hash))render();
+ if(last){
+   const button=document.querySelector('.entry [data-play="'+last.c.id+'"][data-mode="'+last.mode+'"]');
+   button?.focus()
+ }
 };
 render();
 const params=new URLSearchParams(location.search),linked=byId(params.get('scene'));
@@ -130,5 +135,5 @@ if(linked){
  if(variants.some(v=>v[2]===+params.get('b')))player.phase=+params.get('b');
  openScene(linked,params.get('mode'),Number(params.get('t')));
  if(params.has('pause'))project(Math.max(0,Number(params.get('pause'))||0),false);
- history.replaceState(null,'',location.pathname+'?v=008'+location.hash)
+ history.replaceState(null,'',location.pathname+'?v=009'+location.hash)
 }

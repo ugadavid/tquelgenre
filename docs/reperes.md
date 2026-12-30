@@ -120,5 +120,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 121 | [Images et polices](atelier/ressources.md) · 105 fichiers séparés, album et impression PNG préservés. |
 | 122 | [Sons](atelier/sons.md) · Sept fichiers PCM séparés, mixage et synthèse conservés. |
 | 123 | [Styles](atelier/styles.md) · 23 feuilles ordonnées et contrôle des poses dans les deux orientations. |
+| 124 | [JavaScript](atelier/modules.md) · 27 scripts, sélection et lecture séparées, fin de scène et retour à la fiche. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

@@ -11,9 +11,18 @@ from html.parser import HTMLParser
 root = Path(__file__).resolve().parents[1]
 out = root / 'docs/atelier'
 raw = (root / 'swipe/labo/index.html').read_bytes()
-html = raw.decode()
-lines = html.splitlines()
-version = re.search('application-version" content="([^"]+)', html)[1]
+document = raw.decode()
+lines = document.splitlines()
+scripts = []
+modules = {}
+folder = root/'swipe/labo'
+for href, path in re.findall(r'<script defer src="((js/[a-z0-9-]+\.js)\?v=[0-9.]+)"></script>',document):
+    code = (folder/path).read_bytes()
+    modules[path] = code.decode()
+    scripts.append(dict(href=href,fichier=path,octets=len(code),sha256=hashlib.sha256(code).hexdigest()))
+assert [s['fichier'] for s in scripts]==sorted(p.relative_to(folder).as_posix() for p in (folder/'js').glob('*.js'))
+javascript = '\n'.join(modules.values())
+version = re.search('application-version" content="([^"]+)', document)[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--check', action='store_true')
 args = parser.parse_args()
@@ -28,7 +37,7 @@ def emit(name, data):
         path.write_bytes(data.encode())
 
 
-def capture(pattern, text=html):
+def capture(pattern, text=javascript):
     m = re.search(pattern, text, re.S)
     if not m:
         raise ValueError(pattern)
@@ -43,12 +52,13 @@ def block(key):
 assets = []
 styles = []
 sources = {}
-for href, path in re.findall(r'<link rel="stylesheet" href="((style-[a-z0-9-]+\.css)\?v=[0-9.]+)">',html):
+for href, path in re.findall(r'<link rel="stylesheet" href="((style-[a-z0-9-]+\.css)\?v=[0-9.]+)">',document):
     css = (root/'swipe/labo'/path).read_bytes()
     sources[path] = css.decode().splitlines()
     styles.append(dict(href=href,fichier=path,octets=len(css),sha256=hashlib.sha256(css).hexdigest()))
 assert list(sources)==sorted(p.relative_to(root/'swipe/labo').as_posix() for p in (root/'swipe/labo').glob('style-*.css'))
 sources['index.html']=lines
+sources.update({name:code.splitlines() for name,code in modules.items()})
 def numbered():
     for path,rows in sources.items():
         for n,line in enumerate(rows,1):
@@ -87,7 +97,7 @@ class Surface(HTMLParser):
 
 
 page = Surface()
-page.feed(html)
+page.feed(document)
 page.close()
 symbols = {}
 for key, regex in {
@@ -98,11 +108,8 @@ for key, regex in {
     'gestionnaires':r'\.on([a-z]+)\s*=',
     'stockage':r'tquelgenre\.swipe\.labo\.[\w.]+',
 }.items():
-    if key=='animationsCSS':
-        symbols[key]=[[path,n,v] for path,n,line in numbered() for v in re.findall(regex,line)]
-        continue
-    symbols[key] = [[n,v] for n,line in enumerate(lines,1) for v in re.findall(regex,line)]
-hashes = sorted(set(re.findall(r"'(#[\w-]+)'",'\n'.join(l for l in lines if 'location.hash' in l and ('Link=' in l or 'location.hash===' in l)))))
+    symbols[key]=[[path,n,v] for path,n,line in numbered() for v in re.findall(regex,line)]
+hashes = sorted(set(re.findall(r"'(#[\w-]+)'",'\n'.join(l for l in javascript.splitlines() if 'location.hash' in l and ('Link=' in l or 'location.hash===' in l)))))
 hashes = [x for x in hashes if not x.endswith('Level') and x != '#book']
 objects = {}
 for key in ('typefaces','stocks','inks','themes'):
@@ -136,11 +143,13 @@ props = ['regard, bouton','salut, main','carte mystère','joues de hamster','ét
          'bouton, étoiles','lunettes, chiffon','flèche, salut','Miette, autocollant, fraise','Miette, valise, doudou, tampon']
 carry = dict(star='Étoile',sock='Chaussette',night='Bonnet',read='Lunettes',berry='Autocollant')
 scenes = []
+islandFile=next(path for path,code in modules.items() if 'function finishScene(' in code)
+islandCode=modules[islandFile]
 for i, ((title,fn),kind,tags) in enumerate(zip(island,kinds,props,strict=True),1):
-    start = html.index('function '+fn+'()',html.index('function finishScene('))
-    part = html[start:html.index("finishScene('",start)+100]
+    start = islandCode.index('function '+fn+'()',islandCode.index('function finishScene('))
+    part = islandCode[start:islandCode.index("finishScene('",start)+100]
     duration = int(capture(r"duration[=:](\d+)",part)) if fn!='peek' else int(capture(r"finishScene\('peeking',(\d+)",part))
-    scenes.append(dict(id='île/'+fn, numéro=i, titre=title, ms=duration, ligne=html.count('\n',0,start)+1,
+    scenes.append(dict(id='île/'+fn, numéro=i, titre=title, ms=duration, document=islandFile, ligne=islandCode.count('\n',0,start)+1,
                        repères=tags, réactions={k:int(times[k]) for k in kind.split('/')}, souvenir=carry.get(kind)))
 assert len(objects['mots'])==16 and len([s for s in scenes if s['souvenir']])==5
 assert len(hashes)==24 and len(objects['fêtes'])==5
@@ -159,7 +168,7 @@ for a in assets:
         a['libellé']=capture(r'data-scene=(\w+)',sources[a['document']][a['ligne']-1])
     elif a['type']=='audio/pcm':
         a['ms']=round(a['octets']/48,2)
-data = dict(version=version,styles=styles,sha256=hashlib.sha256(raw).hexdigest(),octets=len(raw),lignes=len(lines),
+data = dict(version=version,scripts=scripts,styles=styles,sha256=hashlib.sha256(raw).hexdigest(),octets=len(raw),lignes=len(lines),
             taillesBase64=sizes,ressources=assets,fragments=hashes,réglagesEtCollections=objects,
             île=scenes,duos=duos,album=album,colonnesDOM=['ligne','balise','id','libellé','type'],
             dom=page.items,symboles=symbols)
@@ -169,13 +178,13 @@ print(Counter(x[1] for x in page.items).most_common(10),{k:len(v) for k,v in sym
 print(hashes,{k:len(v) for k,v in objects.items()})
 
 md = ['# Catalogue de la référence '+version,'',
-      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#surprises).','',
+      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#surprises).','',
       '## Île et interruptions','',
       '| N° | Scène et source | Durée | Repères de recherche | Réaction et durée | En partie |',
       '|---|---|---:|---|---|---|']
 for row in scenes:
     react = ', '.join(f'{k} ({v})' for k,v in row['réactions'].items())
-    md.append(f"| {row['numéro']} | {row['titre']} · `{row['id']}` L{row['ligne']} | {row['ms']} | {row['repères']} | {react} | {row['souvenir'] or '—'} |")
+    md.append(f"| {row['numéro']} | {row['titre']} · `{row['id']}` {row['document']} L{row['ligne']} | {row['ms']} | {row['repères']} | {react} | {row['souvenir'] or '—'} |")
 md += ['', 'Pour le trampoline, les seuils sont 680, 6 568 et 8 300 ms. Le [carnet](../pris-sur-le-fait.md) décrit les gags. Les mots-clés sont éditoriaux. Les identifiants qualifiés servent à distinguer les homonymes.','',
        '## Complicités et retour du joueur','',
        '| Identifiant | Titre | Durée | Indice |','|---|---|---:|---|']

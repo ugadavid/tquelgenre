@@ -1,30 +1,30 @@
-# Catalogue de la référence alpha-0.1.1.123
+# Catalogue de la référence alpha-0.1.1.124
 
-Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#surprises).
+Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.124#surprises).
 
 ## Île et interruptions
 
 | N° | Scène et source | Durée | Repères de recherche | Réaction et durée | En partie |
 |---|---|---:|---|---|---|
-| 1 | Alors ? · `île/ask` L8355 | 3800 | regard, bouton | grin (1200) | — |
-| 2 | Coucou ! · `île/wave` L8376 | 4800 | salut, main | tug (1200) | — |
-| 3 | La carte mystère · `île/peek` L8402 | 4800 | carte mystère | card (1200) | — |
-| 4 | Le bâillement contagieux · `île/yawn` L8445 | 6000 | joues de hamster | puff (1200) | — |
-| 5 | La courte échelle · `île/climb` L8471 | 8200 | étoile | star (1200) | Étoile |
-| 6 | La pêche aux nuages · `île/fish` L8502 | 9000 | canne, chaussette | sock (1200) | Chaussette |
-| 7 | Le déménagement · `île/vacation` L8550 | 10000 | chaise longue, parasol | fold (1200) | — |
-| 8 | On est là ! · `île/signal` L8574 | 9000 | pancarte | ready (1200) | — |
-| 9 | Le pique-nique · `île/lunch` L8590 | 11000 | Miette, nappe, assiette | picnic (1200) | — |
-| 10 | La nuit tombe ! · `île/camp` L8626 | 14000 | Miette, tente, bonnet | night (1150) | Bonnet |
-| 11 | La civilisation · `île/village` L8651 | 14000 | Miette, maison, brouette | house (1200) | — |
-| 12 | L’installation définitive · `île/census` L8682 | 14000 | Miette, recensement | roll (1200) | — |
-| 13 | Par ici ! · `île/insist` L8709 | 7400 | bras, moulinet | wind (1200) | — |
-| 14 | Le trampoline à ressorts · `île/trampoline` L8749 | 11400 | bouton, ressorts | stretch (800), flight (1200), foot (900), relief (850) | — |
-| 15 | Un petit coup de pousse · `île/pushTogether` L8826 | 9400 | bouton, étoiles | flip (1200) | — |
-| 16 | Ça va briller ! · `île/polish` L8857 | 10800 | lunettes, chiffon | read (1050) | Lunettes |
-| 17 | Suivez la flèche ! · `île/spotlight` L8895 | 9800 | flèche, salut | clap (1200) | — |
-| 18 | Une petite faute de frappe · `île/typo` L8930 | 11800 | Miette, autocollant, fraise | berry (1200) | Autocollant |
-| 19 | La demande de mutation · `île/transfer` L8960 | 16000 | Miette, valise, doudou, tampon | hug (1200) | — |
+| 1 | Alors ? · `île/ask` js/25-accueil.js L35 | 3800 | regard, bouton | grin (1200) | — |
+| 2 | Coucou ! · `île/wave` js/25-accueil.js L56 | 4800 | salut, main | tug (1200) | — |
+| 3 | La carte mystère · `île/peek` js/25-accueil.js L82 | 4800 | carte mystère | card (1200) | — |
+| 4 | Le bâillement contagieux · `île/yawn` js/25-accueil.js L125 | 6000 | joues de hamster | puff (1200) | — |
+| 5 | La courte échelle · `île/climb` js/25-accueil.js L151 | 8200 | étoile | star (1200) | Étoile |
+| 6 | La pêche aux nuages · `île/fish` js/25-accueil.js L182 | 9000 | canne, chaussette | sock (1200) | Chaussette |
+| 7 | Le déménagement · `île/vacation` js/25-accueil.js L230 | 10000 | chaise longue, parasol | fold (1200) | — |
+| 8 | On est là ! · `île/signal` js/25-accueil.js L254 | 9000 | pancarte | ready (1200) | — |
+| 9 | Le pique-nique · `île/lunch` js/25-accueil.js L270 | 11000 | Miette, nappe, assiette | picnic (1200) | — |
+| 10 | La nuit tombe ! · `île/camp` js/25-accueil.js L306 | 14000 | Miette, tente, bonnet | night (1150) | Bonnet |
+| 11 | La civilisation · `île/village` js/25-accueil.js L331 | 14000 | Miette, maison, brouette | house (1200) | — |
+| 12 | L’installation définitive · `île/census` js/25-accueil.js L362 | 14000 | Miette, recensement | roll (1200) | — |
+| 13 | Par ici ! · `île/insist` js/25-accueil.js L389 | 7400 | bras, moulinet | wind (1200) | — |
+| 14 | Le trampoline à ressorts · `île/trampoline` js/25-accueil.js L429 | 11400 | bouton, ressorts | stretch (800), flight (1200), foot (900), relief (850) | — |
+| 15 | Un petit coup de pousse · `île/pushTogether` js/25-accueil.js L506 | 9400 | bouton, étoiles | flip (1200) | — |
+| 16 | Ça va briller ! · `île/polish` js/25-accueil.js L537 | 10800 | lunettes, chiffon | read (1050) | Lunettes |
+| 17 | Suivez la flèche ! · `île/spotlight` js/25-accueil.js L575 | 9800 | flèche, salut | clap (1200) | — |
+| 18 | Une petite faute de frappe · `île/typo` js/25-accueil.js L610 | 11800 | Miette, autocollant, fraise | berry (1200) | Autocollant |
+| 19 | La demande de mutation · `île/transfer` js/25-accueil.js L640 | 16000 | Miette, valise, doudou, tampon | hug (1200) | — |
 
 Pour le trampoline, les seuils sont 680, 6 568 et 8 300 ms. Le [carnet](../pris-sur-le-fait.md) décrit les gags. Les mots-clés sont éditoriaux. Les identifiants qualifiés servent à distinguer les homonymes.
 
@@ -181,68 +181,68 @@ La colonne Base64 compte uniquement les caractères de la charge encodée. Zéro
 | style-13-composants-typographie.css L4.1 | font-family:TQGPlume  | font/woff | 0 | 37052 |
 | style-13-composants-typographie.css L5.1 | font-family:TQGMachine  | font/woff | 0 | 22660 |
 | style-15-ecrans-albums.css L334.1 | #mythLeather  | image/webp | 0 | 192274 |
-| index.html L1163.1 | const pictures éclair | image/webp | 0 | 16430 |
-| index.html L1163.2 | const pictures valise | image/webp | 0 | 23158 |
-| index.html L1163.3 | const pictures soleil | image/webp | 0 | 29696 |
-| index.html L1163.4 | const pictures fusée | image/webp | 0 | 23584 |
-| index.html L1163.5 | const pictures étoile | image/webp | 0 | 18016 |
-| index.html L1163.6 | const pictures arbre | image/webp | 0 | 21778 |
-| index.html L1163.7 | const pictures clé | image/webp | 0 | 22896 |
-| index.html L1163.8 | const pictures vélo | image/webp | 0 | 35150 |
-| index.html L1163.9 | const pictures guitare | image/webp | 0 | 22948 |
-| index.html L1163.10 | const pictures nuage | image/webp | 0 | 15026 |
-| index.html L1163.11 | const pictures cœur | image/webp | 0 | 16636 |
-| index.html L1163.12 | const pictures banane | image/webp | 0 | 17656 |
-| index.html L1163.13 | const pictures chapeau | image/webp | 0 | 17086 |
-| index.html L1163.14 | const pictures pomme | image/webp | 0 | 19246 |
-| index.html L1163.15 | const pictures parapluie | image/webp | 0 | 19850 |
-| index.html L1163.16 | const pictures fleur | image/webp | 0 | 24088 |
-| index.html L4050.1 | const pagePCM  | audio/pcm | 0 | 38400 |
-| index.html L4051.1 | const shutterPCM  | audio/pcm | 0 | 11520 |
-| index.html L4052.1 | const saucerPCM  | audio/pcm | 0 | 56160 |
-| index.html L4053.1 | const clothPCM  | audio/pcm | 0 | 28416 |
-| index.html L4054.1 | const guitarPCM  | audio/pcm | 0 | 69600 |
-| index.html L4055.1 | const drumsPCM  | audio/pcm | 0 | 69600 |
-| index.html L4056.1 | const pocPCM  | audio/pcm | 0 | 12000 |
-| index.html L6750.1 | const rareArt Café catastrophe | image/webp | 0 | 321540 |
-| index.html L6750.2 | const rareArt Même pas fatigués ! | image/webp | 0 | 238000 |
-| index.html L6750.3 | const rareArt On fait la paix ? | image/webp | 0 | 189134 |
-| index.html L6750.4 | const rareArt La remontada | image/webp | 0 | 230378 |
-| index.html L6750.5 | const rareArt Lucky Luke | image/webp | 0 | 147962 |
-| index.html L6829.1 | const secretArt Pris la main dans le sac | image/webp | 0 | 157236 |
-| index.html L6829.2 | const secretArt On démissionne ! | image/webp | 0 | 286240 |
-| index.html L6829.3 | const secretArt Le monde à l’envers | image/webp | 0 | 161562 |
-| index.html L6829.4 | const secretArt Championnat du monde | image/webp | 0 | 224980 |
-| index.html L6829.5 | const secretArt Le photographe photographié | image/webp | 0 | 156572 |
-| index.html L6838.1 | const goldArt La revanche des Terriens | image/webp | 0 | 188994 |
-| index.html L6838.2 | const goldArt Le tour du monde en quatre saisons | image/webp | 0 | 398970 |
-| index.html L6838.3 | const goldArt Le Noël clandestin | image/webp | 0 | 326720 |
-| index.html L6838.4 | const goldArt Le véritable maître du jeu | image/webp | 0 | 245822 |
-| index.html L6838.5 | const goldArt La photo de famille | image/webp | 0 | 333952 |
-| index.html L6906.1 | const mythArt Depuis le début… | image/webp | 0 | 144406 |
-| index.html L8050.1 | const entries Chifoumi | image/webp | 0 | 17418 |
-| index.html L8050.2 | const entries Discothèque | image/webp | 0 | 23326 |
-| index.html L8050.3 | const entries Sieste | image/webp | 0 | 14338 |
-| index.html L8050.4 | const entries Selfie | image/webp | 0 | 14132 |
-| index.html L8050.5 | const entries Cinéma | image/webp | 0 | 17182 |
-| index.html L8050.6 | const entries Partie de cartes | image/webp | 0 | 16914 |
-| index.html L8050.7 | const entries Goûter | image/webp | 0 | 15350 |
-| index.html L8050.8 | const entries Maquillage | image/webp | 0 | 13488 |
-| index.html L8050.9 | const entries Lecture | image/webp | 0 | 17432 |
-| index.html L8050.10 | const entries Yoga | image/webp | 0 | 15360 |
-| index.html L8050.11 | const entries Concert | image/webp | 0 | 19296 |
-| index.html L8050.12 | const entries Bulles de savon | image/webp | 0 | 18338 |
-| index.html L8050.13 | const entries Échange de places | image/webp | 0 | 14936 |
-| index.html L8050.14 | const entries Sabotage | image/webp | 0 | 14524 |
-| index.html L8050.15 | const entries Dessin interdit | image/webp | 0 | 19862 |
-| index.html L8050.16 | const entries Espionnage | image/webp | 0 | 15090 |
-| index.html L8050.17 | const entries Dispute | image/webp | 0 | 15080 |
-| index.html L8050.18 | const entries Portrait du joueur | image/webp | 0 | 19076 |
-| index.html L8050.19 | const entries Tentative d’évasion | image/webp | 0 | 14716 |
-| index.html L8050.20 | const entries Remplacement | image/webp | 0 | 17580 |
-| index.html L8050.21 | const entries Confidence | image/webp | 0 | 15460 |
-| index.html L8050.22 | const entries Câlin | image/webp | 0 | 12820 |
-| index.html L8050.23 | const entries Cadeau | image/webp | 0 | 16298 |
-| index.html L8050.24 | const entries Consolation | image/webp | 0 | 15132 |
-| index.html L8050.25 | const entries Attente | image/webp | 0 | 17084 |
-| index.html L8050.26 | const entries Tu nous as manqué | image/webp | 0 | 20486 |
+| js/02-etat.js L3.1 | const pictures éclair | image/webp | 0 | 16430 |
+| js/02-etat.js L3.2 | const pictures valise | image/webp | 0 | 23158 |
+| js/02-etat.js L3.3 | const pictures soleil | image/webp | 0 | 29696 |
+| js/02-etat.js L3.4 | const pictures fusée | image/webp | 0 | 23584 |
+| js/02-etat.js L3.5 | const pictures étoile | image/webp | 0 | 18016 |
+| js/02-etat.js L3.6 | const pictures arbre | image/webp | 0 | 21778 |
+| js/02-etat.js L3.7 | const pictures clé | image/webp | 0 | 22896 |
+| js/02-etat.js L3.8 | const pictures vélo | image/webp | 0 | 35150 |
+| js/02-etat.js L3.9 | const pictures guitare | image/webp | 0 | 22948 |
+| js/02-etat.js L3.10 | const pictures nuage | image/webp | 0 | 15026 |
+| js/02-etat.js L3.11 | const pictures cœur | image/webp | 0 | 16636 |
+| js/02-etat.js L3.12 | const pictures banane | image/webp | 0 | 17656 |
+| js/02-etat.js L3.13 | const pictures chapeau | image/webp | 0 | 17086 |
+| js/02-etat.js L3.14 | const pictures pomme | image/webp | 0 | 19246 |
+| js/02-etat.js L3.15 | const pictures parapluie | image/webp | 0 | 19850 |
+| js/02-etat.js L3.16 | const pictures fleur | image/webp | 0 | 24088 |
+| js/07-audio.js L46.1 | const pagePCM  | audio/pcm | 0 | 38400 |
+| js/07-audio.js L47.1 | const shutterPCM  | audio/pcm | 0 | 11520 |
+| js/07-audio.js L48.1 | const saucerPCM  | audio/pcm | 0 | 56160 |
+| js/07-audio.js L49.1 | const clothPCM  | audio/pcm | 0 | 28416 |
+| js/07-audio.js L50.1 | const guitarPCM  | audio/pcm | 0 | 69600 |
+| js/07-audio.js L51.1 | const drumsPCM  | audio/pcm | 0 | 69600 |
+| js/07-audio.js L52.1 | const pocPCM  | audio/pcm | 0 | 12000 |
+| js/20-collections.js L18.1 | const rareArt Café catastrophe | image/webp | 0 | 321540 |
+| js/20-collections.js L18.2 | const rareArt Même pas fatigués ! | image/webp | 0 | 238000 |
+| js/20-collections.js L18.3 | const rareArt On fait la paix ? | image/webp | 0 | 189134 |
+| js/20-collections.js L18.4 | const rareArt La remontada | image/webp | 0 | 230378 |
+| js/20-collections.js L18.5 | const rareArt Lucky Luke | image/webp | 0 | 147962 |
+| js/20-collections.js L97.1 | const secretArt Pris la main dans le sac | image/webp | 0 | 157236 |
+| js/20-collections.js L97.2 | const secretArt On démissionne ! | image/webp | 0 | 286240 |
+| js/20-collections.js L97.3 | const secretArt Le monde à l’envers | image/webp | 0 | 161562 |
+| js/20-collections.js L97.4 | const secretArt Championnat du monde | image/webp | 0 | 224980 |
+| js/20-collections.js L97.5 | const secretArt Le photographe photographié | image/webp | 0 | 156572 |
+| js/20-collections.js L106.1 | const goldArt La revanche des Terriens | image/webp | 0 | 188994 |
+| js/20-collections.js L106.2 | const goldArt Le tour du monde en quatre saisons | image/webp | 0 | 398970 |
+| js/20-collections.js L106.3 | const goldArt Le Noël clandestin | image/webp | 0 | 326720 |
+| js/20-collections.js L106.4 | const goldArt Le véritable maître du jeu | image/webp | 0 | 245822 |
+| js/20-collections.js L106.5 | const goldArt La photo de famille | image/webp | 0 | 333952 |
+| js/20-collections.js L174.1 | const mythArt Depuis le début… | image/webp | 0 | 144406 |
+| js/23-absence.js L3.1 | const entries Chifoumi | image/webp | 0 | 17418 |
+| js/23-absence.js L3.2 | const entries Discothèque | image/webp | 0 | 23326 |
+| js/23-absence.js L3.3 | const entries Sieste | image/webp | 0 | 14338 |
+| js/23-absence.js L3.4 | const entries Selfie | image/webp | 0 | 14132 |
+| js/23-absence.js L3.5 | const entries Cinéma | image/webp | 0 | 17182 |
+| js/23-absence.js L3.6 | const entries Partie de cartes | image/webp | 0 | 16914 |
+| js/23-absence.js L3.7 | const entries Goûter | image/webp | 0 | 15350 |
+| js/23-absence.js L3.8 | const entries Maquillage | image/webp | 0 | 13488 |
+| js/23-absence.js L3.9 | const entries Lecture | image/webp | 0 | 17432 |
+| js/23-absence.js L3.10 | const entries Yoga | image/webp | 0 | 15360 |
+| js/23-absence.js L3.11 | const entries Concert | image/webp | 0 | 19296 |
+| js/23-absence.js L3.12 | const entries Bulles de savon | image/webp | 0 | 18338 |
+| js/23-absence.js L3.13 | const entries Échange de places | image/webp | 0 | 14936 |
+| js/23-absence.js L3.14 | const entries Sabotage | image/webp | 0 | 14524 |
+| js/23-absence.js L3.15 | const entries Dessin interdit | image/webp | 0 | 19862 |
+| js/23-absence.js L3.16 | const entries Espionnage | image/webp | 0 | 15090 |
+| js/23-absence.js L3.17 | const entries Dispute | image/webp | 0 | 15080 |
+| js/23-absence.js L3.18 | const entries Portrait du joueur | image/webp | 0 | 19076 |
+| js/23-absence.js L3.19 | const entries Tentative d’évasion | image/webp | 0 | 14716 |
+| js/23-absence.js L3.20 | const entries Remplacement | image/webp | 0 | 17580 |
+| js/23-absence.js L3.21 | const entries Confidence | image/webp | 0 | 15460 |
+| js/23-absence.js L3.22 | const entries Câlin | image/webp | 0 | 12820 |
+| js/23-absence.js L3.23 | const entries Cadeau | image/webp | 0 | 16298 |
+| js/23-absence.js L3.24 | const entries Consolation | image/webp | 0 | 15132 |
+| js/23-absence.js L3.25 | const entries Attente | image/webp | 0 | 17084 |
+| js/23-absence.js L3.26 | const entries Tu nous as manqué | image/webp | 0 | 20486 |

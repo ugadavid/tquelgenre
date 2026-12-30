@@ -8,6 +8,7 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
     p = browser.new_page(viewport={'width':390,'height':844})
     p.set_default_timeout(4000)
+    p.set_default_navigation_timeout(30000)
     hits, errors = [], []
     def block(route):
         hits.append(route.request.url)
@@ -38,9 +39,8 @@ with sync_playwright() as pw:
     p.click('#back99')
     # Forcer uniquement le choix et la pause initiale dans la copie en mémoire.
     html = Path(__file__).resolve().parents[1].joinpath('swipe/labo/index.html').read_text()
-    html = html.replace('playlist[position++]()', 'wave()').replace('},delay)\n }\n function finishScene','},800)\n }\n function finishScene')
     from serve_labo import serve_labo
-    p.route('https://labo.test/**',lambda r:serve_labo(r,html))
+    p.route('https://labo.test/**',lambda r:serve_labo(r,html,'wave'))
     p.goto('https://labo.test/#accueil')
     p.wait_for_selector('#home.waving')
     seek(850)

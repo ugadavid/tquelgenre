@@ -1,6 +1,6 @@
-// Adaptateur pour la référence 0.1.1.123. Cette fonction est exécutée uniquement
-// dans le bac à sable, dans la portée de homeScreen. Aucun code saisi par le visiteur.
-function commandeStudio(){
+// Adaptateur pour la référence 0.1.1.124. Cette fonction est exécutée uniquement
+// dans le bac à sable, avec le contrôleur d’accueil. Aucun code saisi par le visiteur.
+function commandeStudio({scenes,menu,home,watch,caught,begin}){
  for(const key of Object.keys(pulses))options[key]=false;
  function simulate(s){
    const send=simulation=>parent.postMessage({simulation},'*');
@@ -102,7 +102,7 @@ function commandeStudio(){
        if(family==='essai'){
          if(key==='glisse')demoButton.click();
          else if(key==='flip')flip(true);
-         else studioThrow(key==='ok'?1:0);
+         else play(key==='ok'?1:0);
        }else if(family==='fete'){
          partyPads.querySelector('[data-reward="'+key+'"]').click();
        }else{
@@ -119,33 +119,14 @@ function commandeStudio(){
 
 let sourceStudio;
 async function moteurStudio(){
- const response=await fetch('../labo/index.html?v=0.1.1.123',{credentials:'omit',referrerPolicy:'no-referrer'});
+ const response=await fetch('../labo/index.html?v=0.1.1.124',{credentials:'omit',referrerPolicy:'no-referrer'});
  if(!response.ok)throw Error('Labo indisponible');
- const html=await ressourcesStudio(await response.text(),response.url);
- const start=html.indexOf(' if(!location.hash||location.hash===\x27#accueil\x27)open();');
- const end=html.indexOf('})();',start);
- const limit=html.indexOf('</script>',end);
- // Ne jamais monter une page entière si les repères ont changé.
- if(start<0||end<0||limit<0||!html.includes('content="alpha-0.1.1.123"'))throw Error('Version incompatible');
- const frame=html.slice(0,start).replace('async function play(g,d=null)', 'const studioThrow=play; async function play(g,d=null)')+'\n'+horlogeStudio.toString()+'\n('+commandeStudio.toString()+')();\n'+html.slice(end,limit)
-   +'</script></body></html>';
+ const source=await response.text();
+ const limit=source.indexOf('<template id="gustave">');
+ if(limit<0||!source.includes('content="alpha-0.1.1.124"'))throw Error('Version incompatible');
+ const frame=await ressourcesStudio(source.slice(0,limit)+'</body></html>',response.url);
  if(frame.includes('passage.skys.fr'))throw Error('Source non isolée');
- // Les points d’entrée de production restent confinés au cadre sans origine.
- const patches=[
-   ['const now=new Date(),current=daylightAt(now)','const now=window.studioDate||new Date(),current=daylightAt(now)'],
-   ['const date=previewDate||new Date();','const date=window.studioDate||previewDate||new Date();'],
-   ['const elapsed=away===null?0:Date.now()-away;', 'const elapsed=window.studioDelay??(away===null?0:Date.now()-away);'],
-   ["window.addEventListener('blur',suspend);",`window.studioAway=ms=>{suspend();window.studioDelay=ms;resume();delete window.studioDelay};
-    window.studioReturn=id=>start(id,actor++%2);`],
-   ["window.addEventListener('focus',resume);",''],
-   ['const options=readOptions();','const options=readOptions();options.sound=false;']
- ];
- let isolated=frame;
- for(const [marker,code] of patches){
-   if(!isolated.includes(marker))throw Error('Repère du Labo absent');
-   isolated=isolated.replace(marker,code)
- }
- return isolated.replaceAll(' autofocus','').replace('setTimeout(finishCatch,duration)', 'setTimeout(finishCatch,duration+(hug?1500:0))').replace('<head>',`<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src data: blob:; connect-src 'none'">
+ return frame.replaceAll(' autofocus','').replace('<head>',`<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src data: blob:; connect-src 'none'">
  <style>#home.replay99 :is(.hLinks,.hBar,#hSub,#catch101),#trialSheet,#trialHint,#trialHead,#trialStorage,#volatile{display:none!important}#app.trying{display:flex!important;flex-direction:column!important;height:100dvh!important;min-height:0!important;padding-bottom:18px!important}#app.trying #field{flex:1!important}</style>`);
 }
 
@@ -153,6 +134,29 @@ async function moteurStudio(){
 // depuis un canvas distant. Le parent prépare une copie autonome pour la session.
 async function ressourcesStudio(html,base){
  // Conserver l’ordre du document indépendamment de l’ordre des réponses.
+ const tags=/<script defer src="(js\/[a-z0-9-]+\.js\?v=[0-9.]+)"><\/script>/g;
+ const modules=[...html.matchAll(tags)];
+ if(modules.length!==27||!modules[0][1].startsWith('js/00-environnement.js?')||
+    !modules.at(-1)[1].startsWith('js/26-demarrage.js?'))throw Error('Modules incompatibles');
+ const scripts=await Promise.all(modules.map(async ([,path],i)=>{
+   if(!i)return `${horlogeStudio.toString()}
+${commandeStudio.toString()}
+const laboHost=Object.freeze({
+ configure(options){options.sound=false},
+ date:()=>window.studioDate,
+ bindReturn(away,show){window.studioAway=away;window.studioReturn=show},
+ stampHold:1500,ready:commandeStudio
+});`;
+   const url=new URL(path,base);
+   if(url.origin!==location.origin)throw Error('Origine inattendue');
+   const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'});
+   if(!res.ok)throw Error(path);
+   const code=await res.text();
+   if(/<\/script/i.test(code)||!code.startsWith("'use strict';"))throw Error('Module invalide');
+   return code
+ }));
+ let i=0;
+ html=html.replace(tags,()=>'<script>'+scripts[i++]+'</script>');
  const links=/<link rel="stylesheet" href="(style-[a-z0-9-]+\.css\?v=[0-9.]+)">/g;
  const sheets=[...html.matchAll(links)];
  if(!sheets.length||html.includes('<base '))throw Error('Feuilles incompatibles');

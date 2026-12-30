@@ -16,8 +16,8 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header('Content-Security-Policy',"connect-src 'self'")
         super().end_headers()
     def do_GET(self):
-        if self.path.startswith('/reference/assets/'):
-            self.path=self.path.replace('/reference/assets/','/swipe/labo/assets/',1)
+        if self.path.startswith(('/reference/assets/','/reference/style-','/reference/js/')):
+            self.path=self.path.replace('/reference/','/swipe/labo/',1)
         if self.path=='/reference/' and reference:
             self.send_response(200)
             self.send_header('Content-Type','text/html;charset=utf-8')
@@ -88,7 +88,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),Handler) as server,sync_playwright() as
     p.click('#hAlbum')
     p.wait_for_selector('.bookSlot.printed img',state='attached',timeout=8000)
     print('Album reconstitué')
-    source=(folder/'index.html').read_text()+''.join(f.read_text() for f in folder.glob('style-*.css'))
+    source=(folder/'index.html').read_text()+''.join(f.read_text() for f in [*folder.glob('style-*.css'),*folder.glob('js/*.js')])
     paths=re.findall(r'assets/(?:[a-z]+/)+[a-z0-9-]+\.(?:webp|ttf|woff)',source)
     assert len(set(paths))==len(paths)==105
     p.evaluate("""async paths=>{for(const path of paths.filter(x=>x.endsWith('.webp'))){

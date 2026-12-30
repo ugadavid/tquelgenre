@@ -49,9 +49,8 @@ with sync_playwright() as pw:
     p.click('#back99')
     # Forcer uniquement le choix et la pause initiale dans la copie en mémoire.
     html = Path(__file__).resolve().parents[1].joinpath('swipe/labo/index.html').read_text()
-    html = html.replace('playlist[position++]()', 'transfer()').replace('},delay)\n }\n function finishScene','},800)\n }\n function finishScene')
     from serve_labo import serve_labo
-    p.route('https://labo.test/**',lambda r:serve_labo(r,html))
+    p.route('https://labo.test/**',lambda r:serve_labo(r,html,'transfer'))
     p.goto('https://labo.test/#accueil')
     p.wait_for_selector('#home.transfer')
     seek(850)

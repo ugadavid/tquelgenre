@@ -7,7 +7,7 @@ with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
  c=b.new_context(viewport=dict(width=390,height=844),reduced_motion='reduce')
  c.add_cookies([dict(name='test',value='mock',url=pixel,secure=True,sameSite='None')])
- p=c.new_page();p.set_default_timeout(4500)
+ p=c.new_page();p.set_default_timeout(4500);p.set_default_navigation_timeout(30000)
  errors=[];hits=[];html=(Path(__file__).resolve().parents[1]/'swipe/labo/index.html').read_text(encoding='utf-8')
  assert html.count('passage.skys.fr')==1
  start=html.index('<template id="gustave">')
@@ -15,7 +15,7 @@ with sync_playwright() as pw:
  p.on('pageerror',lambda e:errors.append(str(e)))
  def mock(route):
   req=route.request
-  if req.url.startswith((site+'assets/',site+'style-')):
+  if req.url.startswith((site+'assets/',site+'style-',site+'js/')):
    return route.fulfill(path=Path(__file__).resolve().parents[1]/'swipe/labo'/req.url[len(site):].split('?')[0])
   if req.url.startswith(site):return route.fulfill(content_type='text/html',body=source)
   if req.url==pixel:

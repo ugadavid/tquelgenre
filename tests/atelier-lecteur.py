@@ -88,6 +88,7 @@ with sync_playwright() as pw:
     idle()
     assert p.frames[1].locator('#cancel120').bounding_box()['width']>80
     p.click('#leave')
+    p.wait_for_function("document.activeElement.dataset.play==='ile.transfer' && document.activeElement.dataset.mode==='reaction' && !player.items.length")
     p.fill('input','coucou')
     p.click('[data-play="duo.hello"]')
     ready()
