@@ -1,0 +1,29 @@
+#absenceOpen{display:flex;align-items:center;justify-content:center;gap:8px;width:90%;margin:3px auto 8px;padding:7px;border-radius:13px;font-size:14px;color:var(--ink);background:linear-gradient(105deg,var(--fizz),var(--frost))}
+#absenceOpen svg{width:20px;height:20px}
+#absenceOpen small{font-weight:900;color:var(--iris)}
+#absenceBook{width:min(94vw,480px);max-width:96vw;max-height:95dvh;padding:0;border:0;border-radius:25px;overflow:auto;overscroll-behavior:contain;color:#31294e;background:radial-gradient(#9b78c021 1px,transparent 1.3px) 0 0/14px 14px,#f6f1ff;box-shadow:0 12px 50px #130a4d50;scrollbar-width:thin}
+#absenceBook::backdrop{background:#21173e87;backdrop-filter:blur(7px)}
+#absenceBook button{font:inherit;font-weight:800;cursor:pointer;background:white;color:#513f80;border:0;border-radius:14px;min-height:38px;box-shadow:0 3px 8px #33235412}
+#absenceBook button:focus-visible{outline:3px solid #7441da;outline-offset:1px}
+#absenceBook button:disabled{opacity:.55;cursor:default}
+#absenceBook .memoryTop{position:sticky;top:0;z-index:3;display:flex;gap:8px;align-items:center;justify-content:space-between;padding:12px 15px;background:#fffaf6;border-bottom:1px solid #e6daf7}
+#absenceBook h2{color:#352356;font:900 clamp(18px,5vw,25px)/1.15 Nu,sans-serif;letter-spacing:-.04em;margin:0}
+#absenceBook #absenceClose{min-width:36px;font-size:24px;padding:0;background:#f3ecff}
+#absenceProgress{font:800 12px/1.5 Nu,sans-serif;color:#7650ae}
+#absenceBook .print{background:#fffefa;padding:9px 9px 13px;width:89%;margin:17px auto 13px;box-shadow:1px 5px 17px #44296426,0 1px 0 #ccc0d9;position:relative;transform:rotate(-.8deg);border-radius:5px;text-align:center}
+#absenceBook .print:before{content:'';position:absolute;top:-8px;left:36%;width:28%;height:19px;background:repeating-linear-gradient(45deg,#ffdf81ca 0 6px,#ffedb2c9 6px 12px);transform:rotate(3deg)}
+#absenceBook img{display:block;width:100%;height:auto;border-radius:4px}
+#absenceBook .print img{max-height:41dvh;object-fit:contain}
+#absenceBook h3{margin:9px 0 3px;font:900 19px/1.2 Nu,sans-serif}
+#absenceQuote{margin:0 auto;width:95%;font:italic 700 clamp(14px,3.8vw,17px)/1.3 Nu,sans-serif;color:#553b76}
+#absenceBook nav,#absenceBook footer{display:flex;align-items:center;justify-content:center;gap:9px;margin:9px 12px}
+#absenceBook nav button{padding:0 12px;font-size:21px}
+#absenceBook #absenceReplay{background:#6540ca;color:#fff;flex:1;font-size:15px;min-height:43px}
+#absenceBook footer button{font-size:13px;padding:0 10px}
+#absenceBook #absenceGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px}
+#absenceBook #absenceGrid button{padding:4px 4px 7px;font-size:12px;line-height:1.15;color:#372958;border-radius:6px;white-space:normal;overflow-wrap:anywhere;display:block}
+#absenceGrid img{margin-bottom:5px}
+#absenceBook #absenceGrid [aria-current=true]{outline:3px solid #a87beb}
+#absenceBook [hidden]{display:none!important}
+#absenceInfo{text-align:center;font-size:12px;color:#614580;margin:6px 12px 12px}
+@media(max-height:650px){#absenceBook .memoryTop{padding:6px 11px}#absenceBook .print{margin:12px auto 8px;padding:6px}#absenceBook nav,#absenceBook footer{margin-block:5px}#absenceBook .print img{max-height:36dvh}}

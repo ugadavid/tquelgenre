@@ -14,6 +14,14 @@ index = json.loads((root / 'docs/atelier/inventaire.json').read_bytes())
 html = (folder / 'index.html').read_bytes()
 if hashlib.sha256(html).hexdigest() != index['sha256']:
     raise SystemExit('Inventaire à régénérer avant export')
+for sheet in index['styles']:
+    css=(folder/sheet['fichier']).read_bytes()
+    if hashlib.sha256(css).hexdigest()!=sheet['sha256']:
+        raise SystemExit('Feuille incohérente : '+sheet['fichier'])
+    link = ('<link rel="stylesheet" href="'+sheet['href']+'">').encode()
+    if html.count(link)!=1:
+        raise SystemExit('Lien CSS absent ou dupliqué')
+    html=html.replace(link,b'<style>'+css+b'</style>')
 for entry in index['ressources']:
     name = entry.get('fichier')
     if not name:

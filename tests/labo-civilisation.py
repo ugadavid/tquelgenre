@@ -39,7 +39,8 @@ with sync_playwright() as pw:
     # Forcer uniquement le choix et la pause initiale dans la copie en mémoire.
     html = Path(__file__).resolve().parents[1].joinpath('swipe/labo/index.html').read_text()
     html = html.replace('playlist[position++]()', 'village()').replace('},delay)\n }\n function finishScene','},800)\n }\n function finishScene')
-    p.route('https://labo.test/**',lambda r:r.fulfill(content_type='text/html',body=html))
+    from serve_labo import serve_labo
+    p.route('https://labo.test/**',lambda r:serve_labo(r,html))
     p.goto('https://labo.test/#accueil')
     p.wait_for_selector('#home.settling')
     seek(5100)

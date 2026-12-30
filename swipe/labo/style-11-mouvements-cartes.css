@@ -1,0 +1,39 @@
+/* The pointer stays on #card. Only the paper folds and turns over. */
+#card{perspective:780px;user-select:none;-webkit-user-select:none}
+#sheet,#paperCurl,#touchLight{position:absolute;inset:0;pointer-events:none}
+#sheet{border-radius:inherit;transition:transform 150ms ease-out;transform-origin:var(--px,50%) var(--py,50%)}
+#sheet .tools button{pointer-events:auto}
+#card.turning #sheet{transform-origin:50% 50%}
+#sheet:after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(112deg,#fff3,transparent 37%,#39316344);opacity:0}
+#card.turning #sheet:after{animation:lightTurn .39s ease-in-out}
+@keyframes lightTurn{50%{opacity:1}}
+#touchLight{border-radius:inherit;opacity:0;transition:opacity 135ms;background:
+ radial-gradient(ellipse 20% 19% at var(--px) var(--py),#34316122 0%,#34316110 43%,#eef1ff0a 70%,transparent 100%),
+ radial-gradient(ellipse 27% 26% at var(--px) calc(var(--py) - 4%),#fff6,transparent 84%)}
+#card.grabbing:not(.lifting) #touchLight{opacity:1}
+#card.lifting #sheet{transition:none;transform:none!important}
+#paperCurl{display:block;width:100%;height:100%;z-index:3;overflow:visible}
+#card.lifting{filter:drop-shadow(0 10px 12px #24204826)}
+/* Quiet arch on the turnable corners. The arrows retain their own colours. */
+#tabsCurl{position:absolute;inset:0;pointer-events:none;border-radius:inherit;overflow:hidden}
+#tabsCurl:before,#tabsCurl:after{content:'';position:absolute;width:18cqw;height:18cqw;right:0;bottom:0;
+ background:linear-gradient(135deg, transparent 37%,#949cc414 48%,#acb0d038 54%,#fff5 57%,#c2c6e05c 63%,#b5bad235 79%);border-bottom-right-radius:12cqw}
+#tabsCurl:before{left:0;right:auto;transform:scaleX(-1)}
+#card:is(.grabbing,.lifting) #tabsCurl{visibility:hidden}
+#app.trying #card.trialBack :is(#mbolo,#grip){display:none}
+.toy.curious .pose{transition:transform .28s cubic-bezier(.15,.83,.3,1.22)}
+.toy.curious .paw{transition:transform .25s ease-out}
+.curiosity{pointer-events:none;position:absolute;inset:0;width:100%;height:100%;overflow:visible;
+ stroke-linecap:round;stroke-linejoin:round;stroke-width:3.4;stroke:#fff9ce;
+ filter:drop-shadow(0 2px 1px #60287d50)}
+.curiosity text{font:900 27px Nu,sans-serif;fill:#fff6ae;stroke:#7d4b8c;stroke-width:2;paint-order:stroke}
+@media (prefers-reduced-motion:reduce){#card.grabbing #touchLight,.curiosity{display:none}#sheet{transform:none!important}}
+@media(prefers-reduced-motion:no-preference){
+ #card.grabbing:not(.lifting){filter:drop-shadow(0 3px 1px #50558426) drop-shadow(0 15px 14px #1e18374a)}
+}
+/* "Nous ?". Eyes dart away just ahead of the shoulders. */
+.innocent .iris{transition:transform 78ms ease-out var(--late)}
+.innocent .pose{transition:transform 245ms cubic-bezier(.17,.8,.25,1.26) calc(var(--late) + 32ms)}
+.innocent .paw{transition:transform 210ms ease-out calc(var(--late) + 54ms)}
+.emotion .pucker{opacity:0;transition:opacity .11s}
+.whistling .muzzle,.whistling .pucker{opacity:1;transition:opacity 85ms linear calc(var(--late) + 42ms)}

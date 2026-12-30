@@ -1,0 +1,145 @@
+/* MBolo uses the game's own deck and targets. Only the controls and card face change. */
+#startTrial{width:100%;display:flex;gap:10px;justify-content:flex-start;border-radius:16px;min-height:48px;
+ background:var(--picked);color:var(--violet);padding:5px 13px;font-size:.98rem;letter-spacing:-.02em}
+#startTrial svg:last-child{margin-left:auto;transform:rotate(180deg);width:19px}
+#startTrial:hover{box-shadow:inset 0 0 0 2px var(--rim)}
+#startTrial:active{transform:scale(.98)}
+#trailFX{position:fixed;inset:0;pointer-events:none;z-index:7;width:100%;height:100%}
+.trialOnly,#app:not(.trying) #tryGesture,.trying #gesture{display:none}
+#app.trying{padding-top:max(14px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.trying :is(header,#bar,#face,.tools,.lane .title,.lane .article){display:none!important}
+.trying #trialHead{display:flex;align-items:center;justify-content:space-between;margin:0 2px 15px}
+#trialHead button{gap:7px;min-height:43px;padding:0 14px;border-radius:16px;font-size:.96rem;box-shadow:0 3px 10px #272c5f10}
+#backPrefs{background:var(--panel,#fff);color:var(--ink)}#endTrial{color:var(--paper);background:var(--ink)}
+#trialHead svg{width:20px;height:20px}
+.trying #field{--cw:min(51vw,25dvh,230px);--ch:min(51vw,24dvh,220px);--air:calc(var(--ch)*.45)}
+.trying .lane{border-radius:clamp(22px,6.6vw,43px)}
+.trying .sprite{top:46%;width:min(82cqw,42cqh)}
+.trying .orbit{top:68%}
+.trying .lane .testResult{display:inline-flex;position:absolute;align-items:center;justify-content:center;top:7%;left:0;right:0;
+ font-size:min(14cqw,10cqh);letter-spacing:-.045em;line-height:1.15;color:white;gap:.22em;
+ -webkit-text-stroke:.035em;text-shadow:0 .065em .01em color-mix(in srgb,var(--shadow) 55%,transparent)}
+.testResult svg{width:1em;height:1em;padding:.16em;background:#ec5069;stroke-width:3.7;border-radius:50%;box-shadow:0 2px 5px #22154619}
+#mas .testResult svg{background:#0bab81}
+#app.trying[data-mascots=off] .testResult{top:42%;font-size:min(22cqw,16cqh)}
+.trying #mbolo{display:grid;place-items:center;position:absolute;inset:0;pointer-events:none}
+#mbolo span{position:absolute;top:11%;border-radius:99px;background:#ece9ff;color:#6251c5;display:flex;align-items:center;gap:.35em;letter-spacing:.1em;
+ font-size:clamp(10px,6cqw,14px);padding:.26em .68em}
+#mbolo svg{width:1.14em;height:1.14em}
+#mbolo strong{font-size:23cqw;letter-spacing:-.045em;-webkit-text-stroke:.027em;line-height:1}
+.trying #trialHint{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--dim);font-size:clamp(13px,3.8vw,16px);
+ min-height:clamp(42px,6.2dvh,62px);padding-top:6px;flex-shrink:0}
+#trialHint svg{width:1.25em;height:1.25em}
+.trying #trialSheet{display:block;width:min(100%,478px);align-self:center;flex:none;
+ background:var(--panel,#fff);border-radius:26px;padding:15px;box-shadow:0 5px 23px #29245613,0 1px 5px #2924560d}
+#trialSheet .tabs{grid-template-columns:1.13fr .7fr 1.06fr 1.2fr .66fr;gap:1px}
+#trialSheet .tabs button{font-size:clamp(11px,3.38vw,14px);gap:3px}
+#trialSheet .tabs svg{display:none}
+#trialSheet .panes{margin:12px 0 0}
+#styles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#styles label{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;
+ font-size:.92rem;gap:3px;color:var(--soft);background:var(--chip);box-shadow:inset 0 0 0 1px var(--line);border-radius:15px;min-height:68px;cursor:pointer}
+#styles svg{width:26px;height:26px;color:var(--symbol);stroke-width:1.95}
+#styles input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer;touch-action:manipulation}
+#styles label:has(input:checked){color:var(--violet);background:var(--picked);box-shadow:inset 0 0 0 2px var(--rim)}
+#styles label:has(input:checked):after{content:'';position:absolute;top:8px;right:8px;background:var(--rim);width:6px;height:6px;border-radius:50%;pointer-events:none}
+#styles label:has(input:focus-visible){outline:3px solid var(--violet);outline-offset:2px}
+#gesturePane{padding:0 8px;display:grid;gap:4px}
+#gesturePane label{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:.95rem}
+#gesturePane output{border-radius:10px;color:var(--violet);background:var(--picked);font-size:.86rem;padding:3px 9px}
+#gesturePane input{accent-color:var(--rim);width:100%;margin:0;height:37px;cursor:pointer;touch-action:pan-y}
+#buzzControls{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#buzzControls button{justify-content:space-between;padding:0 12px;min-height:46px;background:var(--chip);border-radius:14px;box-shadow:inset 0 0 0 1px var(--line)}
+#buzzControls i{display:flex;align-items:center;width:42px;height:26px;padding:3px;border-radius:20px;background:#a5adc4;transition:background .15s}
+#buzzControls i:before{content:'';display:block;width:20px;height:20px;background:white;border-radius:50%;box-shadow:0 1px 4px #22134440;transition:transform .18s}
+#buzzControls [aria-checked=true] i{background:var(--rim)}
+#buzzControls [aria-checked=true] i:before{transform:translateX(16px)}
+#buzzNote{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px;font-size:.85rem;color:var(--soft);min-height:38px;line-height:1.22}
+#toggleBuzz{background:var(--picked);color:var(--violet);white-space:nowrap;min-height:38px;padding:0 11px;border-radius:12px}
+#trialSheet small{display:block;color:var(--soft);font-size:.82rem;margin-top:4px}
+:is([data-theme=minuit],[data-light=night]) #styles svg{color:color-mix(in srgb,var(--symbol) 55%,white)}
+:is([data-theme=minuit],[data-light=night]) #buzzControls .ok{color:#5ce8bf}
+:is([data-theme=minuit],[data-light=night]) #buzzControls .ko{color:#ff93a8}
+:is([data-theme=minuit],[data-light=night]) #buzzControls i{background:#545c80}
+@media(hover:hover){
+#styles label:hover,#buzzControls button:hover{box-shadow:inset 0 0 0 1.8px var(--rim)}
+}
+@media(max-height:740px),(max-width:365px){
+#startTrial{min-height:41px;font-size:.89rem;gap:7px;padding:4px 10px}
+#startTrial svg{width:20px}
+#app.trying{padding-top:max(9px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom))}
+.trying #trialHead{margin-bottom:10px}
+#trialHead button{font-size:.87rem;min-height:39px;border-radius:14px}
+.trying #trialSheet{padding:11px;border-radius:22px}
+#trialSheet .panes{margin-top:8px}
+#styles label{min-height:59px;font-size:.86rem}
+#styles svg{width:23px;height:23px}
+#buzzControls button{min-height:41px;font-size:.92rem}
+#gesturePane input{height:30px}
+}
+@media(max-width:395px),(max-height:500px){
+#trialSheet .tabs svg{display:none}
+#startTrial{font-size:.86rem}
+#buzzNote{font-size:.78rem}
+#gesturePane label{font-size:.86rem}
+}
+@media(max-height:610px){
+#styles label{min-height:54px}
+#buzzControls button{min-height:38px}
+#trialSheet .tabs button{min-height:34px}
+#trialHead button{min-height:36px}
+.trying #trialHint{min-height:36px;padding:3px 0 0}
+body:has(#prefs[open]) #app{padding-top:6px}
+body:has(#prefs[open]) header{margin-bottom:6px}
+}
+@media(orientation:landscape) and (max-height:600px){
+#app.trying{width:min(96vw,985px);min-height:285px;display:grid;grid-template-columns:1fr minmax(272px,46%);grid-template-rows:auto 1fr auto;column-gap:13px}
+.trying #field{grid-area:1/1/3/2;--gap:9px;--cw:min(24vw,39dvh);--ch:min(24vw,38dvh);margin:0}
+.trying #trialHead{grid-area:1/2/2/3;margin:0 0 6px}
+.trying #trialSheet{grid-area:2/2/4/3;align-self:center}
+.trying #trialHint{grid-area:3/1/4/2;font-size:12px;min-height:32px}
+#trialHead button{padding:0 10px}
+#startTrial{min-height:36px}
+#trialSheet .tabs svg{display:none}
+}
+@media(orientation:landscape) and (max-height:380px){
+#prefs:has(#startTrial) .panes{margin:3px 0}
+#prefs:has(#startTrial) h2{line-height:30px}
+#startTrial{min-height:32px;font-size:.79rem}
+#styles label{font-size:.78rem}
+}
+/* MBolo's four choices use the height reserved by the animation chooser. */
+#trialSheet{container:controls / inline-size}
+#levels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#levels label{position:relative;display:flex;align-items:center;text-align:left;gap:8px;cursor:pointer;background:var(--chip);
+ color:var(--soft);border-radius:15px;min-height:62px;padding:5px 13px 5px 10px;font-size:.925rem;line-height:1.13;
+ box-shadow:inset 0 0 0 1px var(--line)}
+#levels input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0;touch-action:manipulation}
+#levels svg{width:31px;height:31px;pointer-events:none}
+#levels label:nth-child(2) svg{stroke:#3985cc}
+#levels label:nth-child(3) svg{stroke:#129986}
+#levels label:nth-child(4) svg{stroke:#e95792}
+#levels label:has(input:checked){color:var(--violet);background:var(--picked);box-shadow:inset 0 0 0 2px var(--rim)}
+#levels label:has(input:checked):after{content:'';position:absolute;right:8px;top:8px;width:6px;height:6px;
+ border-radius:50%;background:var(--rim);pointer-events:none}
+#levels label:has(input:focus-visible){outline:3px solid var(--violet);outline-offset:2px}
+#showMoves{border-radius:24px;padding:3px 11px;gap:4px;min-height:34px;font-size:.93em;color:#5843c2;
+ background:#fff;box-shadow:0 2px 6px #29245612;white-space:nowrap}
+:is([data-theme=minuit],[data-light=night]) #showMoves{background:#393860;color:#e5e1ff}
+#showMoves svg{width:1em;height:1em;stroke:none;fill:currentColor}
+#showMoves:disabled{opacity:.6}
+#hintText{text-align:center;line-height:1.18}
+@media(max-height:740px),(max-width:365px){#levels label{min-height:55px}#showMoves{min-height:31px}}
+@media(max-height:610px){#levels label{min-height:50px}#showMoves{padding:3px 8px;min-height:29px}}
+@container controls (min-width:415px){#trialSheet .tabs button{font-size:15px}}
+@container controls (max-width:339px){
+ #levels label{gap:4px;padding:4px 8px;font-size:.82rem}
+ #levels svg{width:24px;height:24px}
+ #trialSheet .tabs button{font-size:clamp(10.5px,4cqw,13px)}
+ #trialSheet .tabs{gap:1px}
+}
+@container controls (max-width:270px){
+ #levels label{font-size:.76rem;padding-left:4px;padding-right:4px}
+ #levels svg{width:20px;height:20px}
+ #trialSheet .tabs button{font-size:10px}
+}

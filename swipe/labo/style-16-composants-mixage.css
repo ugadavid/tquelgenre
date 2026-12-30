@@ -1,0 +1,108 @@
+/* A compact mixer. Sliders keep the sound palette and the album in reach. */
+#tonesPane{gap:7px;--level:var(--rim);font-variant-numeric:tabular-nums}
+#tonesPane .mixLine,.paperLine,.mixSwitch,[data-fader],#tryBook,#moreSounds summary{display:flex;align-items:center}
+#tonesPane :is(#okPads,#koPads){display:block}
+.mixLine{gap:10px;min-height:40px}
+.mixSwitch{gap:7px;border-radius:12px;min-height:40px;font-size:.95rem;letter-spacing:-.02em;color:var(--ink);flex:none}
+.mixSwitch svg{width:21px;height:21px;color:var(--violet)}
+.mixSwitch i{position:relative;background:var(--soft);width:38px;height:23px;border-radius:20px;transition:background .16s}
+.mixSwitch i:before{content:'';position:absolute;left:3px;top:3px;width:17px;height:17px;border-radius:50%;background:white;box-shadow:0 1px 3px #2113444a;transition:transform .18s ease-out}
+.mixSwitch[aria-checked=true] i{background:var(--purple)}
+.mixSwitch[aria-checked=true] i:before{transform:translateX(15px)}
+#mixMain{padding-inline:3px}
+#paperBox{border:1px solid color-mix(in srgb,var(--rim) 25%,var(--line));border-radius:19px;padding:4px 11px 6px;
+ background:linear-gradient(115deg,color-mix(in srgb,#ffcb68 14%,var(--press)),var(--picked) 78%);--level:var(--rim)}
+#paperSwitch svg{width:30px;height:30px;filter:drop-shadow(0 2px 2px #53308329)}
+.paperLine{justify-content:space-between;gap:4px}
+#tryBook{font-size:.87rem;font-weight:700;color:var(--violet);border-radius:12px;min-height:38px;gap:5px;padding:0 11px;background:var(--press);box-shadow:0 2px 4px #39285d14}
+#tryBook svg{width:16px;height:16px;transform:rotate(180deg)}
+#tonesPane #listen{font-size:.81rem;min-height:16px;letter-spacing:-.01em}
+#tonesPane strong{width:auto;margin:0;font-size:.94rem;flex-shrink:0}
+#tonesPane strong svg{display:block}
+#okPads,#koPads{--level:var(--tone-ring)}
+#tonesPane .pads{margin-top:1px;flex:auto;width:100%}
+#tonesPane .pads button{height:clamp(47px,7dvh,60px)}
+[data-fader]{flex:1;min-width:0;gap:7px}
+[data-fader] span{font-size:.8rem;color:var(--soft);min-width:42px;text-align:right;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+[data-fader] input{appearance:none;-webkit-appearance:none;flex:1;min-width:48px;width:0;margin:0;padding:0 1px;border:0;background:transparent;
+ accent-color:var(--level);height:40px;cursor:pointer;touch-action:pan-y;
+ --fill:linear-gradient(to right,var(--level) var(--progress),color-mix(in srgb,var(--soft) 17%,var(--tray)) var(--progress)) center / 100% 7px no-repeat}
+[data-fader] input:disabled{opacity:.42;cursor:default}
+[data-fader] input:focus-visible{outline:2px solid var(--rim);outline-offset:2px;border-radius:9px}
+[data-fader] input::-webkit-slider-runnable-track{height:7px;border-radius:9px;background:var(--fill)}
+[data-fader] input::-moz-range-track{height:7px;border-radius:9px;background:var(--fill)}
+[data-fader] input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:21px;height:21px;margin-top:-7px;
+ background:var(--level);border:3px solid var(--press);border-radius:50%;box-shadow:0 1px 4px #29245650,0 0 0 1px var(--level)}
+[data-fader] input::-moz-range-thumb{width:16px;height:16px;background:var(--level);border:3px solid var(--press);
+ border-radius:50%;box-shadow:0 1px 4px #29245650,0 0 0 1px var(--level)}
+#tonesPane [data-test-sound]{gap:6px;min-height:40px;color:var(--violet);font-size:.87rem;padding:0 4px;border-radius:11px;justify-content:flex-start}
+[data-test-sound] svg{width:20px;height:20px;fill:currentColor;stroke:none}
+[data-test-sound]:disabled{opacity:.55;cursor:default}
+#moreSounds{border-top:1px solid var(--line);margin-top:3px;padding-top:2px}
+#moreSounds summary{justify-content:center;cursor:pointer;min-height:39px;font-size:.88rem;color:var(--violet);gap:8px;list-style:none;border-radius:12px}
+#moreSounds summary::-webkit-details-marker{display:none}
+#moreSounds summary svg{width:14px;height:14px}
+#moreSounds[open] summary svg{transform:rotate(180deg)}
+#moreSounds[open] summary{background:var(--picked)}
+#moreSounds [data-test-sound]{width:131px}
+#prefs:has(#tonesPane:not([inert])) .panes{margin:7px 0}
+#tonesPane:has(#mainSwitch[aria-checked=false]) #listen{color:var(--violet)}
+@media(max-height:780px),(max-width:365px){
+ #tonesPane{gap:4px}
+ #prefs:has(#tonesPane:not([inert])){--pad:10px}
+ #tonesPane :is(.mixLine,.mixSwitch,[data-test-sound],input,#tryBook,summary){min-height:35px}
+ #tonesPane [data-fader] input{height:36px}
+ #tonesPane .pads button{height:48px;font-size:.8rem;gap:2px}
+ #tonesPane .pads button>svg{width:19px;height:19px}
+ #paperBox{padding-block:3px}
+}
+@media(max-width:365px),(max-height:525px){
+ #tonesPane .mixLine{gap:6px}
+ #tonesPane .mixSwitch{font-size:.87rem;gap:4px}
+ #tonesPane .pads button{font-size:.72rem}
+ #tonesPane [data-fader]{gap:4px}
+ #tonesPane [data-fader] span{font-size:.74rem;min-width:37px}
+ #tonesPane [data-test-sound]{font-size:.8rem}
+ #moreSounds [data-test-sound]{width:119px}
+ #paperBox{padding-inline:7px}#tryBook{padding-inline:7px;font-size:.8rem}
+}
+@media(forced-colors:active){[data-fader] input{appearance:auto;width:50%}.mixSwitch i{border:1px solid ButtonText}.mixSwitch i:before{background:ButtonText}}
+/* The phone shows the mascots above the sound sheet. Leave room to scroll in the dialog itself. */
+@media(max-width:949px) and (min-height:501px), (orientation:portrait) and (max-width:949px){
+ body:has(#prefs[open] #tonesPane:not([inert])) #app{min-height:0;overflow:hidden;padding-bottom:min(calc(100dvh - 12px),calc(var(--sheet,346px) + 10px + max(14px,env(safe-area-inset-bottom))))}
+ body:has(#prefs[open] #tonesPane:not([inert])) #field{min-height:0}
+ body:has(#prefs[open] #tonesPane:not([inert])) #field .sprite{top:55%;width:min(78cqw,63cqh)}
+}
+@media(max-width:949px) and (min-height:501px) and (max-height:925px), (orientation:portrait) and (max-height:925px){
+ body:has(#prefs[open] #tonesPane:not([inert])) header{display:none}
+ body:has(#prefs[open] #tonesPane:not([inert])) #app{padding-top:10px}
+ #prefs:has(#tonesPane:not([inert])){--pad:11px}
+ #prefs:has(#tonesPane:not([inert])) h2{line-height:36px;margin-bottom:6px}
+ #prefs:has(#tonesPane:not([inert])) #prefsClose{width:35px}
+ #tonesPane{gap:4px}
+}
+@media(max-width:949px) and (min-height:501px) and (max-height:925px), (orientation:portrait) and (max-height:925px){
+ body:has(#prefs[open] #tonesPane:not([inert]) #moreSounds[open]) #field{visibility:hidden}
+}
+@media(max-height:650px){
+ #prefs:has(#tonesPane:not([inert])){--pad:8px}
+ #prefs:has(#tonesPane:not([inert])) h2{line-height:33px;margin-bottom:4px}
+ #prefs:has(#tonesPane:not([inert])) .panes{margin:4px 0}
+ #prefs:has(#tonesPane:not([inert])) footer{margin-top:4px}
+ #prefs:has(#tonesPane:not([inert])) footer button{min-height:37px}
+ #prefs:has(#tonesPane:not([inert])) #startTrial{min-height:36px}
+ #tonesPane{gap:3px}
+ #tonesPane .pads button{height:44px}
+}
+@media(orientation:portrait) and (max-height:615px){
+ body:has(#prefs[open] #tonesPane:not([inert])) #field{visibility:hidden}
+}
+/* Keep both footer buttons in reach with the extra sound controls expanded. */
+@media(max-height:880px) and (min-height:651px){
+ #tonesPane:has(#moreSounds[open]) :is(.mixLine,.mixSwitch,[data-test-sound],#tryBook,summary){min-height:36px}
+ #tonesPane:has(#moreSounds[open]) [data-fader] input{height:36px}
+ #tonesPane:has(#moreSounds[open]) .pads button{height:48px;gap:2px}
+ #tonesPane:has(#moreSounds[open]) .pads button>svg{width:20px;height:20px}
+ #prefs:has(#tonesPane:not([inert]) #moreSounds[open]) :is(footer button,#startTrial){min-height:42px}
+ #prefs:has(#tonesPane:not([inert]) #moreSounds[open]) .panes{margin:4px 0}
+}

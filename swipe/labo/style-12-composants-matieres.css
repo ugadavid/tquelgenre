@@ -1,0 +1,152 @@
+:root{
+--tex-paper:url("assets/cards/paper-882fc7b6c6.webp");
+--tex-wood:url("assets/cards/wood-c45ce5d0be.webp");
+--tex-metal:url("assets/cards/metal-23bcc8cca5.webp");
+}
+/* The small swatches and both faces of the playing card share one material. */
+#trialSheet .tabs{grid-template-columns:1.13fr 1fr 1fr 1.21fr .78fr .9fr}
+#trialSheet .tabs span{display:none}
+#trialSheet .tabs b{display:inline}
+#trialSheet .tabs button{font-size:clamp(10px,4cqw,15px);letter-spacing:-.025em;min-width:0}
+:is(#stocks,#letters){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+:is(#stocks,#letters) label{cursor:pointer;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+ color:var(--soft);background:var(--chip);box-shadow:inset 0 0 0 1px var(--line);border-radius:15px;min-height:68px;font-size:.9rem;line-height:1.1}
+:is(#stocks,#letters) input{position:absolute;inset:0;cursor:pointer;margin:0;width:100%;height:100%;opacity:0;touch-action:manipulation}
+:is(#stocks,#letters) label:has(input:checked){color:var(--violet);background:var(--picked);box-shadow:inset 0 0 0 2px var(--rim)}
+:is(#stocks,#letters) label:has(input:checked):after{position:absolute;content:'';top:7px;right:7px;width:13px;height:13px;border-radius:50%;
+ background:center/80% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6l3 3 5-6' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") #6953d1;pointer-events:none}
+:is(#stocks,#letters) label:has(input:focus-visible){outline:3px solid var(--violet);outline-offset:2px}
+:is(#stocks,#letters) i{pointer-events:none;position:relative;display:block;width:min(54%,57px);height:30px;border-radius:7px;
+ background:var(--surface,#fff);box-shadow:0 2px var(--edge,#d5dbf0),inset 0 0 0 1px var(--lip,#b5bdd64f),0 4px 7px #20204a1c}
+:is(#stocks,#letters) i:after{content:'';position:absolute;inset:0;border-radius:inherit;background:var(--shine,none) center/155% 118%;opacity:.8}
+@media(hover:hover){:is(#stocks,#letters) label:hover{box-shadow:inset 0 0 0 1.8px var(--rim)}}
+@media(max-height:740px),(max-width:365px){
+ :is(#stocks,#letters) label{min-height:59px;font-size:.85rem;gap:3px}
+ :is(#stocks,#letters) i{height:25px}
+ :is(#stocks,#letters) label:has(input:checked):after{width:11px;height:11px;top:5px;right:5px}
+}
+@media(max-height:610px){:is(#stocks,#letters) label{min-height:54px;font-size:.82rem}:is(#stocks,#letters) i{height:22px}}
+@container controls (max-width:290px){
+ #trialSheet .tabs button{font-size:clamp(10px,3.98cqw,11.5px)}
+ :is(#stocks,#letters) label:has(input:checked):after{width:10px;height:10px;right:4px}
+}
+[data-stock=paper]{
+ --surface:radial-gradient(#9d612c4d 7%,transparent 10%) center / var(--dot,6px) var(--dot,6px),
+    radial-gradient(ellipse at 48% 47%,#fff8eacc 0%,#fff9e854 57%,transparent 86%),
+    var(--tex-paper) center / var(--fiber,102px) #f7e6c6;
+ --edge:#ccb28c;--lip:#fffbef;--ink-stock:#49342d;--label-stock:#795536;
+ --rail:#935e3166;--engrave:#fffcee;--pile:#ebd5b1;
+ --shine:linear-gradient(112deg,transparent 30%,#fffaf245 49%,transparent 65%)
+}
+[data-stock=wood]{
+ --surface:radial-gradient(ellipse farthest-side at 50% 49%,#ffe8ba91 0%,#ffdfa750 55%,#a54b1314 100%),
+   var(--tex-wood) center / 100% 100% #d39252;
+ --edge:#95501c;--lip:#ffdc95;--ink-stock:#47220f;--label-stock:#593115;
+ --rail:#7d391b9e;--engrave:#ffe098;--pile:#bc763f;
+ --shine:linear-gradient(109deg,transparent 23%,#fff5cd45 43%,#ffe5ac56 47%,transparent 68%)
+}
+[data-stock=glass]{
+ --surface:linear-gradient(131deg,#fdffffe8 0%,#d1ffff33 27%,#fff7 27.5%,#fff1 44%,transparent 44.6%),
+   radial-gradient(ellipse closest-side,#f8fffffa,#e2faffc7 64%,#c6ebff25 100%),
+   linear-gradient(147deg,#87deedc9,#c4eeffdb 41%,#99dbf7ca 71%,#6aaedddd);
+ --edge:#499abe;--lip:#f8ffff;--ink-stock:#123754;--label-stock:#225578;
+ --rail:#ffffffbf;--engrave:#3f97ba49;--pile:#80c8e3;
+ --shine:linear-gradient(119deg,transparent 31%,#fff2 35%,#fff9 39%,#fffb 39.4%,#fff6 40%,#fff2 49%,transparent 49.5% 51%,#fff6 51.3%,transparent 55%),
+   radial-gradient(ellipse 20% 60% at 63% 73%,#7efcff69,transparent)
+}
+[data-stock=metal]{
+ --surface:linear-gradient(102deg,#141b2c9c 0%,#a5caf228 19%,transparent 32%,#1118324a 48%,#010b222e 63%,#a5caf224 84%,#07112294),
+    var(--tex-metal) center / 100% 100% #36465e;
+ --edge:#172135;--lip:#bbcde4;--ink-stock:#f5fbff;--label-stock:#e1eeff;--pile:#455772;
+ --rail:#121c32a8;--engrave:#d4edff69;
+ --shine:linear-gradient(107deg,transparent 32%,#c3eeff26 38%,#e0f6ff36 42%,#c8dbff0f 50%,transparent 60% 70%,#dbf7ff14,transparent 77%)
+}
+[data-stock=holo]{
+ --foil:conic-gradient(from 220deg at 48% 52%,#ffaeda,#c9adff,#96e1ff,#a6ffe6,#fff6bc,#ffa7d4,#c5a5ff,#83e7ff,#fff6a8,#ffaeda);
+ --sparkles:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 110'%3E%3Cpath fill='white' d='M19 11q1 10 8 11-7 1-8 11-1-10-8-11 7-1 8-11M92 75q1 7 6 8-5 1-6 8-1-7-6-8 5-1 6-8'/%3E%3Cg fill='white' opacity='.86'%3E%3Ccircle cx='47' cy='67' r='2'/%3E%3Ccircle cx='66' cy='30' r='1.5'/%3E%3Ccircle cx='13' cy='93' r='1.2'/%3E%3Ccircle cx='16' cy='67' r='1.6'/%3E%3Ccircle cx='96' cy='21' r='1'/%3E%3C/g%3E%3C/svg%3E");
+ --surface:radial-gradient(ellipse at center,#fffafff5 4%,#f7f3ffdc 32%,#f6fcff33 69%,transparent 75%),
+   var(--sparkles) 20% 17% / 42% auto,repeating-linear-gradient(45deg,#ffffff52 0 1px,transparent 1px 5px),
+   var(--foil),#dcc7ff;
+ --edge:#9b87cf;--lip:#fefbff;--ink-stock:#302060;--label-stock:#553581;
+ --rail:#fefcffe8;--engrave:#9175cd42;--pile:#b6adf5;
+ --shine:linear-gradient(123deg,transparent 30%,#98faff6b 35%,#fffce2b8 39%,#ffbfed80 42%,#b4baff6b 46%,#a2fffe57 50%,transparent 58%),
+   linear-gradient(59deg,transparent 49%,#fffb 54%,transparent 57%),
+   radial-gradient(ellipse 22% 55% at 59% 83%,#fc9aff85,transparent)
+}
+/* Night versions preserve the tone of the board and use pale lettering. */
+:is([data-theme=minuit],[data-light=night]) [data-stock=plain]{--surface:#373d60;--edge:#141934}
+:is([data-theme=minuit],[data-light=night]) [data-stock=paper]{
+ --surface:radial-gradient(#ffe8ae3b 7%,transparent 10%) center / var(--dot,6px) var(--dot,6px),
+   linear-gradient(130deg,#342636ed,#241c31eb),var(--tex-paper) center / var(--fiber,102px) #493642;
+ --edge:#291a21;--lip:#977768;--ink-stock:#fff2ce;--label-stock:#eed7ad;
+ --rail:#f2c99e6e;--engrave:#271920;--pile:#725457;
+ --shine:linear-gradient(112deg,transparent 30%,#fffaf21c 49%,transparent 65%)
+}
+:is([data-theme=minuit],[data-light=night]) [data-stock=wood]{
+ --surface:radial-gradient(ellipse farthest-side,#341624ca 4%,#361726bc 68%,#5f221ea9),
+    var(--tex-wood) center / 100% 100% #804523;
+ --edge:#331a18;--lip:#be8b67;--ink-stock:#fff4d7;--label-stock:#ffe2b6;
+ --rail:#361619bf;--engrave:#ffdf9782;--pile:#734034;
+ --shine:linear-gradient(109deg,transparent 23%,#ffd1a51c 46%,transparent 68%)
+}
+:is([data-theme=minuit],[data-light=night]) [data-stock=glass]{
+ --surface:linear-gradient(131deg,#b2edff68 0%,transparent 27%,#acfcff21 27.5%,transparent 44%),
+   radial-gradient(ellipse closest-side,#11324dfc,#183852da 65%,#18527538),
+   linear-gradient(142deg,#135979cf,#103355d9 42%,#23466fe6 67%,#267d93da);
+ --edge:#164861;--lip:#96eeff;--ink-stock:#e8ffff;--label-stock:#c1efff;
+ --rail:#cefdff7d;--engrave:#08365370;--pile:#1e587a;
+ --shine:linear-gradient(119deg,transparent 31%,#b1fdff30 39%,#ccfaff0d 49%,transparent 49.5% 51%,#e9ffff40 51.3%,transparent 55%)
+}
+:is([data-theme=minuit],[data-light=night]) [data-stock=holo]{
+ --surface:radial-gradient(ellipse at center,#241948fd 9%,#31236def 46%,#230d5b94 76%),
+    var(--sparkles) 20% 17% / 42% auto,repeating-linear-gradient(45deg,#ffffff3d 0 1px,transparent 1px 5px),
+    var(--foil),#744997;
+ --edge:#322051;--lip:#ffe7ff;--ink-stock:#fffbff;--label-stock:#fbf4ff;
+ --rail:#fdf5ff66;--engrave:#261752ad;--pile:#7156ae;
+ --shine:linear-gradient(123deg,transparent 30%,#66fff94a 35%,#fffbd83d 39%,#ff7ddb4a 42%,#8c93ff4a 46%,#55fffe3d 50%,transparent 58%)
+}
+#deck[data-stock]{--fiber:160px;--dot:5.7cqw}
+#deck[data-stock] .back:nth-child(n){background:linear-gradient(130deg,var(--lip),var(--pile) 72%,var(--edge));outline-color:var(--lip)}
+#deck[data-stock] .back:nth-child(2){background:linear-gradient(130deg,var(--pile),var(--lip) 75%,var(--pile))}
+#deck[data-stock] #sheet{background:var(--surface);color:var(--ink-stock);
+ box-shadow:0 3px var(--edge),0 10px 24px -6px #17183348,0 22px 40px -17px #201c4133}
+#deck[data-stock] #sheet:before{box-shadow:inset 0 0 0 1.6px var(--lip),inset 0 0 0 4px var(--accent,transparent),inset 0 -12px 45px var(--tint,transparent)}
+#deck[data-stock] #sheet :is(#count,#grip,#turn,.tools button){color:var(--label-stock)}
+#deck[data-stock] #sheet .tools button:hover{background:#ffffff4d;color:var(--ink-stock)}
+#deck[data-stock] #mbolo span{background:color-mix(in srgb,var(--lip) 70%,transparent);color:var(--ink-stock);box-shadow:0 1px 3px #201a4620}
+#deck[data-stock=metal] #mbolo span{background:#18223a92}
+#deck[data-stock] #grip i{opacity:.63}
+#deck[data-stock] #grip svg{filter:drop-shadow(0 1px 1px #23234559)}
+#deck[data-stock] #word,#deck[data-stock] #mbolo strong{text-shadow:0 1px 1px var(--engrave)}
+#deck[data-stock=metal] :is(#word,#mbolo strong){text-shadow:0 2px 1px #0f172dcc,0 -1px 1px #effaff88}
+#finish{position:absolute;inset:0;pointer-events:none;border-radius:inherit;overflow:hidden}
+#deck:not([data-stock]) #finish{display:none}
+#finish:before,#finish:after,#lustre{position:absolute;content:'';inset:0;border-radius:inherit}
+#finish:after{inset:3.4%;border:1px solid var(--rail);border-radius:9.2cqw;box-shadow:0 1px 0 var(--engrave)}
+#deck[data-stock=paper] #finish:after{border-style:dashed;border-radius:9cqw}
+#deck[data-stock=wood] #finish:after{border:1.6px solid var(--rail);box-shadow:0 1px 0 var(--engrave),inset 0 0 0 2px #f7c58150,inset 0 0 0 3px var(--rail)}
+#deck[data-stock=glass] #finish:before{box-shadow:inset 1px 2px 4px #ffffffe3,inset -2px -3px 4px #fff9,inset 6px -9px 13px #2996b65c,inset -9px 6px 13px #a0fffc59}
+#deck[data-stock=holo] #finish:after{inset:2.4%;border-radius:10cqw;box-shadow:0 0 0 2px var(--engrave),inset 0 0 8px #fff7}
+#deck[data-stock=metal] #finish:before{
+ background:linear-gradient(110deg,#c1d9f4,#43516a 19%,#94a9c5 33%,#212835 58%,#adb5c2 78%,#526880 93%,#d1e3ff);
+ padding:2.4%;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude}
+#deck[data-stock=metal] #finish:after{
+ inset:3.2%;box-shadow:inset 0 0 0 1px #9dc1fd61,0 0 0 1px #232739;
+ --stud:radial-gradient(circle at 42% 34%,#f1ffff 0 10%,#a7c3d9 14%,#4c607a 39%,#121725 48% 55%,#a6bede 63%,transparent 72%);
+ background:var(--stud) 5% 5%,var(--stud) 95% 5%,var(--stud) 5% 95%,var(--stud) 95% 95%;
+ background-size:4cqw 4cqw;background-repeat:no-repeat}
+#lustre{inset:-36% -75%;border-radius:0;background:var(--shine);transform:translate3d(-5%,0,0);transition:transform .28s ease-out}
+#card.grabbing #lustre{transition:transform .085s ease-out}
+@media (prefers-reduced-motion:reduce){#lustre{transition:none}}
+/* Keep controls clear of the two top studs, including in landscape. */
+#app:not(.trying) #deck[data-stock=metal] #finish:after{background-image:none,none,var(--stud),var(--stud)}
+#deck[data-stock=metal] #finish:after{background-position:4% 4%,96% 4%,4% 96%,96% 96%}
+:is([data-theme=minuit],[data-light=night]) #deck[data-stock] #mbolo span{background:#1b1936bc}
+:is([data-theme=minuit],[data-light=night]) #deck[data-stock] #sheet .tools button:hover,
+#deck[data-stock=metal] #sheet .tools button:hover{background:#0b152d88;color:#fff}
+#deck:is([data-stock=wood],[data-stock=glass],[data-stock=holo],[data-stock=paper]) #grip svg{filter:drop-shadow(0 1px 1px #fff9) brightness(.77) saturate(1.35)}
+:is([data-theme=minuit],[data-light=night]) #deck[data-stock] #grip svg,
+#deck[data-stock=metal] #grip svg{filter:drop-shadow(0 1px 1px #110c31bf) brightness(1.25)}
+#deck[data-stock=holo] #lustre:after{content:'';position:absolute;inset:0;background:var(--sparkles) 31% 55% / 26% auto;
+ mask-image:linear-gradient(123deg,transparent 28%,#000 38%,transparent 51%);opacity:.85}
+:is([data-theme=minuit],[data-light=night]) #deck[data-stock=holo] #lustre:after{opacity:.42}

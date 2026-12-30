@@ -1,0 +1,96 @@
+:root{--morning0:url("assets/costumes/morning-plume-0aaec35410.webp")}
+:root{--morning1:url("assets/costumes/morning-bulle-d3a792b3a3.webp")}
+:root{--noon0:url("assets/costumes/noon-plume-a7c166b290.webp")}
+:root{--noon1:url("assets/costumes/noon-bulle-3b5dcc9191.webp")}
+:root{--evening0:url("assets/costumes/evening-plume-b5a6633eb3.webp")}
+:root{--evening1:url("assets/costumes/evening-bulle-09d4a5b89f.webp")}
+:root{--night0:url("assets/costumes/night-plume-b337ef6f25.webp")}
+:root{--night1:url("assets/costumes/night-bulle-e0d2b10cb7.webp")}
+/* The two previews share their assets with the playing field. */
+#dailyLook{border:1px solid var(--line);border-radius:17px;background:linear-gradient(102deg,#ab83ff30,transparent 73%),var(--chip);padding:4px 12px 4px 7px;min-height:60px;gap:12px;color:inherit}
+#dailyLook .duet{display:flex;align-items:center;justify-content:center;flex:none;width:28%}
+#dailyLook .duet b{aspect-ratio:1;background-size:contain;background-repeat:no-repeat;filter:drop-shadow(0 2px 1.5px #29204426);width:48%;max-width:49px}
+#dailyLook .duet b:first-child{background-image:var(--leftThumb)}
+#dailyLook .duet b:last-child{background-image:var(--rightThumb)}
+#dailyLook strong{font-size:.98rem;letter-spacing:-.02em}
+#prefs #dailyNote{color:var(--soft);margin:1px 0 0;line-height:1.15}
+#dailyLook>svg{width:18px;height:18px;transform:rotate(180deg);margin-left:auto;background:transparent;color:var(--violet);padding:0}
+#dailyLook[role=switch]>svg,#dailyLook:not([role=switch])>i{display:none}
+#dailyLook[aria-checked=true]{box-shadow:inset 0 0 0 1px var(--rim);border-color:var(--rim);background:var(--picked)}
+#dailyLook[aria-checked=true]>i{background:#735bdf}
+@media(hover:hover){#dailyLook:hover{box-shadow:inset 0 0 0 2px var(--rim)}}
+@media(max-width:455px),(max-height:680px){
+ #dailyLook{min-height:53px;padding-block:2px;gap:9px}
+ #dailyLook .duet b{max-width:42px}
+}
+@media(max-height:680px),(max-width:365px){
+ #dailyLook,#tryRepairs{min-height:46px;gap:6px;padding:2px 8px}
+ #dailyLook strong,#tryRepairs strong{font-size:.86rem}
+ #prefs #dailyNote,#prefs #tryRepairs small{font-size:.75rem}
+ #dailyLook .duet b{max-width:36px}
+ #tryRepairs>span:first-child{height:39px}
+ #prefs:has(#labPane:not([inert])) #startTrial{min-height:34px}
+}
+@media(max-height:600px) and (orientation:portrait){
+ #prefs:has(#labPane:not([inert])) h2{display:none}
+ #prefs:has(#labPane:not([inert])) .tabs{margin-right:34px}
+ #prefs:has(#labPane:not([inert])) .tabs button{font-size:.71rem}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #prefs:has(#labPane:not([inert])){--pad:7px;--side:9px}
+ #prefs:has(#labPane:not([inert])) h2{display:none}
+ #prefs:has(#labPane:not([inert])) .tabs{margin-right:34px}
+ #prefs:has(#labPane:not([inert])) .tabs button{font-size:.70rem}
+ #labPane,#dayControls{gap:4px}
+ #dayChoices button{min-height:45px;padding:3px}
+ #dayChoices span{height:22px}
+ #autoLight button{min-height:32px}
+}
+/* Separate only the waving paw. Coffee, the book, the pillow and glasses stay attached. */
+#app[data-daily] #fem .articulated .skin{clip-path:polygon(0 0,100% 0,100% 37%,83% 37%,85% 43%,86.4% 50%,86.1% 55%,89.5% 57.5%,100% 59%,100% 100%,0 100%)}
+#app[data-daily] #fem .toy .paw.back{clip-path:polygon(82% 36%,100% 36%,100% 59%,89% 58%,85% 55%,82% 49%);transform-origin:84% 47%}
+#app[data-daily] #mas .articulated .skin{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 60%,13.4% 57%,14.8% 43%,16.6% 37%,0 37%)}
+#app[data-daily] #mas .toy .paw.back{clip-path:polygon(0 37%,16.6% 38%,16% 53%,12% 60%,0 60%);transform-origin:14% 48%}
+#app[data-suit=evening] #mas .articulated .skin{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 59%,13% 54%,15.5% 48%,17.5% 41%,14.7% 38%,9% 37%,0 37%)}
+#app[data-suit=evening] #mas .toy .paw.back{clip-path:polygon(0 36%,10% 37%,17.5% 40%,16% 51%,13% 55%,12% 60%,0 60%)}
+/* Leave room for the duo above the controls even with browser chrome visible. */
+@media(orientation:portrait) and (max-width:949px){
+ body:has(#prefs[open] #labPane:not([inert])) #app[data-daily] #field .sprite{width:min(78cqw,64cqh);top:56%}
+}
+@media(orientation:portrait) and (max-height:810px){
+ body:has(#prefs[open] #labPane:not([inert])) header{display:none}
+ body:has(#prefs[open] #labPane:not([inert])) #app{padding-top:10px}
+ #prefs:has(#labPane:not([inert])){--pad:10px}
+ #prefs:has(#labPane:not([inert])) .panes{margin:6px 0}
+ #prefs:has(#labPane:not([inert])) h2{line-height:36px;margin-bottom:5px}
+ #prefs:has(#labPane:not([inert])) #prefsClose{width:34px}
+}
+@media(orientation:landscape) and (max-height:380px){
+ #prefs:has(#labPane:not([inert])){--pad:5px;--side:7px}
+ #prefs:has(#labPane:not([inert])) .panes{margin:3px 0}
+ #prefs:has(#labPane:not([inert])) footer{margin-top:4px}
+ #prefs:has(#labPane:not([inert])) footer button{min-height:34px}
+ #prefs:has(#labPane:not([inert])) .tabs button{min-height:29px}
+ #labPane,#dayControls{gap:3px}
+ #labPane .labLabel{line-height:18px}
+ #dailyLook,#tryRepairs{min-height:40px;padding-block:0}
+ #tryRepairs>span:first-child{height:36px}
+}
+/* A little coffee above the mug, then free drops under the card. */
+.toy .coffeeLip{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;stroke:none}
+.coffeeFlight{position:absolute;inset:0;pointer-events:none;z-index:2;user-select:none;overflow:hidden}
+.coffeeFlight i{position:absolute;left:0;top:0;display:block;aspect-ratio:1;border-radius:49% 51% 49% 51% / 59% 59% 41% 41%;
+ background:radial-gradient(ellipse 20% 14% at 35% 29%,#fff5ce 45%,transparent 84%),radial-gradient(circle at 42% 33%,#c16b2c,#793213 48%,#431608 83%);
+ box-shadow:0 0 0 1px #fff0c1db,0 1px 2px #41150e49;transform-origin:center}
+@media(prefers-reduced-motion:reduce){.coffeeLip,.coffeeFlight{display:none}}
+/* A skit is painted in the character's own coordinates. The card stays in front. */
+.toy .skit{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:visible;
+ pointer-events:none;user-select:none;stroke:none;fill:none}
+.toy .decal{background:var(--look) 50% 50% / 100% 100% no-repeat}
+.toy.dizzy :is(.emotion,.daze){visibility:visible;opacity:1}
+.toy.fedUp{animation-play-state:paused}
+.toy.fedUp :is(.look,.emotion,.daze){opacity:0;transition:none}
+.toy.fedUp .pose{transform:translateX(var(--lean)) rotate(var(--tip))!important;transition:transform .19s ease-out}
+.toy.fedUp .paw{transform:none!important;transition:transform .18s ease-out}
+.toy .pageType{font:900 57px/1 ui-rounded,system-ui,sans-serif;letter-spacing:-2px;text-anchor:middle;stroke:#fffaf0;stroke-width:9;paint-order:stroke}
+@media(prefers-reduced-motion:reduce){.toy .skit{display:none}}

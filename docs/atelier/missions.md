@@ -2,7 +2,7 @@
 
 [Inventaire de référence](README.md) · [Conception fonctionnelle](conception.md) · [Contrôles](recette.md)
 
-Les missions **TQG-FRONT-001, 002, 003, 004, 005, 006 et 007** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
+Les missions **TQG-FRONT-001, 002, 003, 004, 005, 006, 007 et 008** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
 
 ## Chantier A · Accéder à notre travail
 
@@ -48,7 +48,9 @@ Extraire par lots les 99 WebP et 6 polices en contrôlant les empreintes des oct
 
 Séparer les 7 charges PCM mono 24 kHz des sons de synthèse. Conserver les 28 libellés de mixage, les niveaux par timbre, les préférences et la reprise après geste utilisateur. Comparer les échantillons, le son de page, le flash, la guitare, la batterie et les POC. Tester l’échec de chargement, le silence et l’interruption.
 
-### TQG-FRONT-008 · Feuilles de style
+### TQG-FRONT-008 · Feuilles de style — réalisée
+
+[Plan des feuilles et recette comparative](styles.md) · Labo 0.1.1.123 et Atelier 008.
 
 Extraire d’abord à ordre constant puis regrouper fondations, écrans, composants, personnages, mouvements et adaptations. Vérifier cascade, sélecteurs, unités de conteneur, superpositions, thème Minuit, portrait, paysage et mouvements réduits. Comparer les captures aux mêmes instants. Repères de régression : carte sur le nez, bras uniques, tampon et valise.
 

@@ -1,0 +1,120 @@
+:root{--noel0:url(assets/costumes/noel-plume-2b4e1cd3c8.webp);--noel1:url(assets/costumes/noel-bulle-3bc8c34b07.webp)}
+:root{--nouvelan0:url(assets/costumes/nouvelan-plume-0bc87b20f7.webp);--nouvelan1:url(assets/costumes/nouvelan-bulle-780646495c.webp)}
+:root{--paques0:url(assets/costumes/paques-plume-b353c7d4a1.webp);--paques1:url(assets/costumes/paques-bulle-8abe61ff36.webp)}
+:root{--halloween0:url(assets/costumes/halloween-plume-f79b808797.webp);--halloween1:url(assets/costumes/halloween-bulle-0fddc25201.webp)}
+:root{--printemps0:url(assets/costumes/printemps-plume-9a5901fc4c.webp);--printemps1:url(assets/costumes/printemps-bulle-177ff619aa.webp)}
+:root{--ete0:url(assets/costumes/ete-plume-66830145da.webp);--ete1:url(assets/costumes/ete-bulle-b7f0c42c23.webp)}
+:root{--automne0:url(assets/costumes/automne-plume-5cf9e1add4.webp);--automne1:url(assets/costumes/automne-bulle-b32201aae8.webp)}
+:root{--hiver0:url(assets/costumes/hiver-plume-4c7698ae20.webp);--hiver1:url(assets/costumes/hiver-bulle-aabcda5381.webp)}
+#prefs .tabs{grid-template-columns:1.15fr 1.03fr .96fr .86fr}
+#prefs .tabs button{font-size:.875rem;gap:4px}
+#prefs .tabs svg{width:17px}
+#prefs .panes>section[inert]{display:none}
+#tenuesPane{display:grid;gap:9px}
+#modeBar{display:grid;grid-template-columns:1fr 1.4fr;gap:7px}
+#modeBar svg,#suitStatus svg{width:17px;height:17px}
+#tenuesPane [data-suit]{color:var(--soft);background:var(--chip);box-shadow:inset 0 0 0 1px var(--line);border-radius:15px;position:relative;font-size:.86rem;gap:5px}
+#modeBar button{min-height:40px}
+#collections{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+#collections button{display:flex;flex-direction:column;justify-content:center;min-height:74px;padding:7px 2px 6px;font-size:.81rem;gap:4px;letter-spacing:-.02em}
+#collections .duet{display:flex;justify-content:center;align-items:center;width:100%;height:auto}
+.duet i{width:45%;display:block;aspect-ratio:1;background-size:100%;background-repeat:no-repeat;filter:drop-shadow(0 2px 1.5px #29204426)}
+.duet i+i{margin-left:-3%}
+#collections button svg{visibility:hidden;position:absolute;top:-3px;right:-3px;color:white;background:#7157df;border:2px solid var(--panel,#fff);padding:2px;width:19px;height:19px;border-radius:50%;stroke-width:3.3}
+#collections [aria-pressed=true] svg{visibility:visible}
+#tenuesPane button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--rim);background:var(--picked);color:var(--violet)}
+@media(hover:hover){#tenuesPane button[data-suit]:hover{box-shadow:inset 0 0 0 2px var(--rim);color:var(--violet);translate:0 -1px}}
+#suitStatus{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--soft);font-size:.85rem;min-height:32px;text-align:center}
+#previewDay,#previewDay label,#today{display:flex;align-items:center;gap:3px;position:relative;color:var(--violet)}
+#previewDay label,#today{cursor:pointer;min-height:32px;padding:0 10px;background:var(--picked);border-radius:12px}
+#previewDay input{position:absolute;inset:0;cursor:pointer;width:100%;height:100%;opacity:0}
+#previewDay input::-webkit-calendar-picker-indicator{position:absolute;width:100%;height:100%;inset:0;cursor:pointer}
+#previewDay label:focus-within{outline:2px solid var(--violet)}
+#previewDay #today{padding-inline:7px}
+#prefs:has(#tenuesPane:not([inert])) .panes{margin:10px 0 0}
+#prefs:has(#tenuesPane:not([inert])) #defaults,#prefs:has(#tenuesPane[inert]) #duo{display:none}
+#prefs:has(#tenuesPane:not([inert])) footer{grid-template-columns:1fr 1fr}
+#duo:disabled{opacity:.55;cursor:default}
+#prefs #duo{color:var(--violet);background:var(--picked)}
+#app[data-suit] #field .toy .skin,#app[data-suit] #field .toy .paw{background-image:var(--look);background-position:50% 50%;background-size:100% 100%;background-repeat:no-repeat;filter:none}
+#app[data-suit] .skin:before,#app[data-suit] .skin:after{display:none}
+#app[data-suit] .toy .muzzle{filter:none}
+#app[data-suit] .toy .paw.front,#app[data-suit=hiver] #fem .toy .paw.back{display:none}
+#app[data-suit] #fem .articulated .skin{clip-path:polygon(0 0,100% 0,100% 33%,81% 33%,85% 43%,85% 51%,84% 54%,100% 54%,100% 100%,0 100%)}
+#app[data-suit] #mas .articulated .skin{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 57%,12% 57%,14% 47%,18% 36%,0 36%)}
+#app[data-suit] #fem .toy .paw.back{clip-path:polygon(80% 35%,100% 30%,100% 54%,82% 54%);transform-origin:83% 47%}
+#app[data-suit] #mas .toy .paw.back{clip-path:polygon(0 33%,18% 37%,17% 56%,0 57%);transform-origin:16% 49%}
+#app:is([data-suit=printemps],[data-suit=ete],[data-suit=automne]) #fem .articulated .skin{clip-path:polygon(0 0,100% 0,100% 36%,83% 36%,86% 44%,86% 54%,100% 54%,100% 100%,0 100%)}
+#app[data-suit=hiver] #fem .articulated .skin{clip-path:none}
+@media(min-width:950px) and (min-height:600px){
+ body:has(#prefs[open]) #app{width:min(53vw,800px);margin:0 auto 0 max(2vw,calc(50vw - 636px));padding-bottom:4vh;max-height:850px;align-self:center}
+ #prefs{margin:auto max(2vw,calc(50vw - 636px)) auto auto;width:min(42vw,430px)}
+ #prefs::backdrop{background:transparent}
+ body:has(#prefs[open]) .sprite{width:min(83cqw,52cqh)}
+ body:has(#prefs[open]) .title{top:11%}
+ #collections button{min-height:87px}
+}
+@media (max-width:440px),(max-height:670px){
+ #prefs .tabs svg{display:none}
+ #prefs .tabs button{font-size:.87rem}
+ #prefs{--side:15px}
+ #collections button{min-height:62px;font-size:.79rem}
+ #modeBar button{font-size:.84rem}
+ #prefs footer #duo{font-size:.91rem}
+}
+@media(max-height:740px),(max-width:365px){
+ #tenuesPane{gap:5px}
+ #collections{gap:6px}
+ #collections button{font-size:.73rem;min-height:55px;gap:2px;border-radius:12px}
+ #suitStatus{font-size:.78rem;min-height:25px;gap:4px}
+ #modeBar button{min-height:36px;font-size:.78rem}
+ #modeBar svg{width:15px}
+ #prefs:has(#tenuesPane:not([inert])) .panes{margin-top:7px}
+}
+@media(max-height:680px) and (orientation:portrait){
+ body:has(#prefs[open]) header{display:none}
+ body:has(#prefs[open]) #app{padding-top:10px}
+ #prefs:has(#tenuesPane:not([inert])){--pad:9px}
+ #prefs:has(#tenuesPane:not([inert])) h2{line-height:30px}
+ #prefs:has(#tenuesPane:not([inert])) #prefsClose{width:32px}
+ #collections .duet i{max-width:30px}
+ #prefs:has(#tenuesPane:not([inert])) #startTrial{min-height:34px}
+}
+@media(max-height:510px) and (orientation:landscape){
+ #prefs #collections button{min-height:42px;font-size:11px;padding:3px 1px}
+ #collections .duet i{max-width:23px}
+ #prefs .tabs button{font-size:.79rem}
+ #prefs:has(#tenuesPane:not([inert])) h2{display:none}
+ #prefs:has(#tenuesPane:not([inert])) .tabs{margin-right:32px}
+ #prefs:has(#tenuesPane:not([inert])) .tabs button{font-size:.72rem;min-height:28px}
+ #modeBar button{min-height:31px}
+ #prefs:has(#tenuesPane:not([inert])){--pad:7px;--side:9px}
+ #modeBar svg{display:none}
+ #suitStatus{min-height:20px;font-size:.73rem}
+ #prefs:has(#tenuesPane:not([inert])) footer{margin-top:4px}
+ #prefs footer #duo{font-size:.8rem}
+}
+@media(min-width:950px) and (min-height:600px){
+ body:has(#prefs[open]) header{display:flex;justify-content:space-between;gap:14px}
+ body:has(#prefs[open]) h1{font-size:min(2.35vw,3.55vh,34px)}
+ body:has(#prefs[open]) #scores{font-size:min(2.05vw,2.9vh,25px);padding-inline:1.6vw;gap:1.2vw}
+ body:has(#prefs[open]) #scores span+span{padding-left:1.2vw}
+}
+@media(min-width:501px) and (max-width:949px){
+ body:has(#prefs[open]) header{display:flex;justify-content:space-between;gap:8px}
+ body:has(#prefs[open]) h1{font-size:min(4vw,3.55vh,34px)}
+}
+@media(max-width:365px){
+ #prefs{--side:12px}
+ #collections button{font-size:clamp(10px,3.45vw,12px);white-space:nowrap;letter-spacing:-.03em}
+}
+body:has(#prefs[open]) #partyBanner{font-size:min(4cqw,6.1cqh,24px)}
+body:has(#prefs[open]) #field .sprite{top:53%}
+body:has(#prefs[open]) #field .orbit{top:82%}
+body:has(#prefs[open]) #field .lane .title{top:6.5%}
+@media (max-height:680px) and (orientation:portrait){
+ #prefs:has(#tenuesPane:not([inert])) #startTrial{min-height:34px}
+}
+@media(min-width:950px) and (min-height:600px){
+ body:has(#prefs[open]) #field .lane .title{top:10%}
+}

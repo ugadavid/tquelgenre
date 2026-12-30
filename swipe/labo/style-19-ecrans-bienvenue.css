@@ -1,0 +1,55 @@
+#welcome{padding:0;margin:auto;max-height:96dvh;max-width:96vw;width:min(94vw,480px,calc(92dvh - 100px));min-width:min(94vw,305px);border:0;border-radius:26px;background:#fffafb;color:#302954;box-shadow:0 12px 55px #19114355;overflow:auto;overscroll-behavior:contain}
+#welcome::backdrop{background:#211c4f99;backdrop-filter:blur(8px)}
+#welcome [hidden]{display:none!important}
+#welcome button,#wReplay{font:800 15px Nu,sans-serif;min-height:40px;padding:0 15px;border-radius:15px;cursor:pointer;background:#eeeaff;color:#563eb0}
+#welcome .wTop,.wButtons{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#welcome .wTop{padding:7px 12px 7px 18px;font:900 19px Nu,sans-serif;letter-spacing:-.7px}
+#welcome #wSkip{background:none;font-size:14px}
+#wStage{position:relative;container-type:inline-size;overflow:hidden;width:100%;aspect-ratio:480/420}
+#wStage .wSky{position:absolute;inset:0;width:100%;height:100%;stroke:none}
+.wActor{position:absolute;left:0;top:31%;width:36%;aspect-ratio:1;text-align:center}
+.wActor:before{content:'';position:absolute;bottom:-4%;left:10%;width:80%;height:13%;border-radius:100%;background:#844c7530;filter:blur(3px)}
+.wActor .toy{position:absolute;inset:0;background-position:left center;filter:drop-shadow(0 1cqw 1cqw #74205a24)}
+#wBulle .toy{background-position:right center}
+#wStage .toy *{transition:none}
+#wPlume .skin{clip-path:url(#bodyF)}#wBulle .skin{clip-path:url(#bodyM)}
+#wPlume .front{clip-path:url(#closeF);transform-origin:22.3% 62.4%}
+#wBulle .front{clip-path:url(#closeM);transform-origin:79% 63%}
+#wPlume .back{clip-path:url(#farF);transform-origin:83% 49%}
+#wBulle .back{clip-path:url(#farM);transform-origin:17% 49%}
+.wActor b,#wBanner,#wWord{position:absolute;display:grid;place-items:center;line-height:1.04;font-weight:900;box-shadow:0 1cqw 0 #76376f33,0 1.5cqw 2cqw #67385214;text-align:center}
+.wActor b{top:103%;left:-6%;width:112%;height:38%;background:#ffe5ef;color:#a52a62;border:1cqw solid white;border-radius:3cqw;font-size:5.7cqw}
+#wBulle b{background:#daf5ff;color:#115597}
+#wBulle b.request{font-size:4cqw;line-height:1.07;padding:0 2cqw}
+#wWord{top:17%;left:33%;width:34%;height:23%;background:#fff;color:#332c58;font-size:6.1cqw;border-radius:3cqw;z-index:3}
+#wWord.revealed{color:#a72460;background:#fff3fa;border:.85cqw solid #ff7cb2}
+#wBanner{left:6%;width:88%;top:16%;min-height:21%;padding:2cqw 3cqw;background:#ffe171;border:.8cqw dashed #d9882c;outline:.9cqw solid #ffeb97;border-radius:2cqw;color:#612c46;font-size:5.7cqw;overflow-wrap:anywhere;transform-origin:4% 50%;z-index:4}
+.wBottom{padding:12px 16px 16px}
+#wTitle{font:900 clamp(18px,4.9vw,23px)/1.18 Nu,sans-serif;letter-spacing:-.5px;text-align:center;margin:0 0 12px}
+#welcome #wGo,#wForm button{flex:1;background:#6645d5;color:white;min-height:45px}
+#wForm{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px}
+#wName{font:700 16px Nu,sans-serif;border:2px solid #d5ccfd;color:#302954;background:white;border-radius:14px;padding:10px;width:100%;text-align:center}
+#welcome #wSound{font-size:13px;padding:0 9px}
+#wReplay{width:100%;margin-top:5px}
+#friendsPane.inSkits #wReplay{display:none}
+#wStage .wActor b:not(.request){grid-template-rows:1fr auto;padding:1cqw 0;font-size:5.1cqw}
+.wActor b:not(.request):after{font:800 3.35cqw/1 Nu,sans-serif}
+#wPlume b:after{content:"Côté féminin"}
+#wBulle b:not(.request):after{content:"Côté masculin"}
+#welcome #wWord{top:14%;font-size:5.85cqw}
+#welcome #wBanner{font-size:5.35cqw;line-height:1.04;top:15%;padding:1cqw 2cqw;min-height:19%}
+#welcome #wBanner.long{font-size:4.3cqw}
+#welcome #wBanner.long:not(.lift){top:12%}
+#welcome #wTitle{min-height:1.2em}
+#welcome:has(#wForm:not([hidden])) .wButtons{display:none}
+#welcome:has(#wForm:not([hidden])) #wForm{margin:0}
+#wStage .wActor b{height:42%}
+#wReplay{display:flex;align-items:center;justify-content:center}
+@media(max-height:500px){
+ #welcome{width:min(96vw,740px);max-height:98dvh}
+ #welcome[open]{display:grid;grid-template-columns:1.1fr 1fr}
+ #welcome .wTop{grid-column:1/-1;padding:2px 12px}
+ #welcome .wBottom{align-self:center;padding:8px}
+ #welcome .wButtons{flex-wrap:wrap}
+ #welcome #wGo{min-width:120px}
+}

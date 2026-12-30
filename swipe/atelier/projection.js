@@ -1,4 +1,4 @@
-// Adaptateur pour la référence 0.1.1.122. Cette fonction est exécutée uniquement
+// Adaptateur pour la référence 0.1.1.123. Cette fonction est exécutée uniquement
 // dans le bac à sable, dans la portée de homeScreen. Aucun code saisi par le visiteur.
 function commandeStudio(){
  for(const key of Object.keys(pulses))options[key]=false;
@@ -119,14 +119,14 @@ function commandeStudio(){
 
 let sourceStudio;
 async function moteurStudio(){
- const response=await fetch('../labo/index.html?v=0.1.1.122',{credentials:'omit',referrerPolicy:'no-referrer'});
+ const response=await fetch('../labo/index.html?v=0.1.1.123',{credentials:'omit',referrerPolicy:'no-referrer'});
  if(!response.ok)throw Error('Labo indisponible');
  const html=await ressourcesStudio(await response.text(),response.url);
  const start=html.indexOf(' if(!location.hash||location.hash===\x27#accueil\x27)open();');
  const end=html.indexOf('})();',start);
  const limit=html.indexOf('</script>',end);
  // Ne jamais monter une page entière si les repères ont changé.
- if(start<0||end<0||limit<0||!html.includes('content="alpha-0.1.1.122"'))throw Error('Version incompatible');
+ if(start<0||end<0||limit<0||!html.includes('content="alpha-0.1.1.123"'))throw Error('Version incompatible');
  const frame=html.slice(0,start).replace('async function play(g,d=null)', 'const studioThrow=play; async function play(g,d=null)')+'\n'+horlogeStudio.toString()+'\n('+commandeStudio.toString()+')();\n'+html.slice(end,limit)
    +'</script></body></html>';
  if(frame.includes('passage.skys.fr'))throw Error('Source non isolée');
@@ -152,6 +152,20 @@ async function moteurStudio(){
 // Le cadre sans origine ne peut ni charger les fichiers du jeu ni les exporter
 // depuis un canvas distant. Le parent prépare une copie autonome pour la session.
 async function ressourcesStudio(html,base){
+ // Conserver l’ordre du document indépendamment de l’ordre des réponses.
+ const links=/<link rel="stylesheet" href="(style-[a-z0-9-]+\.css\?v=[0-9.]+)">/g;
+ const sheets=[...html.matchAll(links)];
+ if(!sheets.length||html.includes('<base '))throw Error('Feuilles incompatibles');
+ const styles=new Map(await Promise.all(sheets.map(async ([,path])=>{
+   const url=new URL(path,base);
+   if(url.origin!==location.origin)throw Error('Origine inattendue');
+   const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'});
+   if(!res.ok)throw Error(path);
+   const css=await res.text();
+   if(/<\/style/i.test(css))throw Error('Feuille invalide');
+   return [path,css]
+ })));
+ html=html.replace(links,(_,path)=>'<style>'+styles.get(path)+'</style>');
  const pattern=/assets\/(?:[a-z]+\/)+[a-z0-9-]+-[a-f0-9]{10}\.(?:webp|woff|ttf|pcm)\b/g;
  const queue=[...new Set(html.match(pattern))],values=new Map();
  if(queue.length!==112)throw Error('Inventaire des ressources incompatible');

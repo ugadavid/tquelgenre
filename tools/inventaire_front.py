@@ -41,9 +41,21 @@ def block(key):
 
 # Une ligne de registre par occurrence, y compris les ressources identiques.
 assets = []
+styles = []
+sources = {}
+for href, path in re.findall(r'<link rel="stylesheet" href="((style-[a-z0-9-]+\.css)\?v=[0-9.]+)">',html):
+    css = (root/'swipe/labo'/path).read_bytes()
+    sources[path] = css.decode().splitlines()
+    styles.append(dict(href=href,fichier=path,octets=len(css),sha256=hashlib.sha256(css).hexdigest()))
+assert list(sources)==sorted(p.relative_to(root/'swipe/labo').as_posix() for p in (root/'swipe/labo').glob('style-*.css'))
+sources['index.html']=lines
+def numbered():
+    for path,rows in sources.items():
+        for n,line in enumerate(rows,1):
+            yield path,n,line
 pattern = r'(?:data:([\w+./-]+);base64,|const (\w+PCM)=\x27)([A-Za-z0-9+/=]+)'
 pattern += r'|(assets/(?:[a-z]+/)+[a-z0-9-]+-[a-f0-9]{10}\.(?:webp|ttf|woff|pcm))'
-for n, line in enumerate(lines, 1):
+for origin,n,line in numbered():
     for k, m in enumerate(re.finditer(pattern, line), 1):
         mime, pcm, payload, path = m.groups()
         if path:
@@ -57,7 +69,7 @@ for n, line in enumerate(lines, 1):
             assert data[:4] == b'RIFF' and data[8:12] == b'WEBP'
         context = re.findall(r'--[\w-]+|font-family:[\w -]+|const \w+', line[:m.start()])
         label = pcm or (context[-1] if context else line.split('{')[0][:40])
-        assets.append(dict(source=label, ligne=n, rang=k, type=mime or 'audio/pcm',
+        assets.append(dict(source=label, document=origin, ligne=n, rang=k, type=mime or 'audio/pcm',
                            fichier=path, base64=len(payload or ""), octets=len(data), sha256=hashlib.sha256(data).hexdigest()))
 counts = Counter(x['type'] for x in assets)
 sizes = {t: sum(x['base64'] for x in assets if x['type']==t) for t in counts}
@@ -86,6 +98,9 @@ for key, regex in {
     'gestionnaires':r'\.on([a-z]+)\s*=',
     'stockage':r'tquelgenre\.swipe\.labo\.[\w.]+',
 }.items():
+    if key=='animationsCSS':
+        symbols[key]=[[path,n,v] for path,n,line in numbered() for v in re.findall(regex,line)]
+        continue
     symbols[key] = [[n,v] for n,line in enumerate(lines,1) for v in re.findall(regex,line)]
 hashes = sorted(set(re.findall(r"'(#[\w-]+)'",'\n'.join(l for l in lines if 'location.hash' in l and ('Link=' in l or 'location.hash===' in l)))))
 hashes = [x for x in hashes if not x.endswith('Level') and x != '#book']
@@ -141,10 +156,10 @@ for a in assets:
         key=src.split()[1].replace('Art','Set').replace('mythSet','mythShot')
         a['libellé']=list(objects[key].values())[i]
     elif src=='--vista':
-        a['libellé']=capture(r'data-scene=(\w+)',lines[a['ligne']-1])
+        a['libellé']=capture(r'data-scene=(\w+)',sources[a['document']][a['ligne']-1])
     elif a['type']=='audio/pcm':
         a['ms']=round(a['octets']/48,2)
-data = dict(version=version,sha256=hashlib.sha256(raw).hexdigest(),octets=len(raw),lignes=len(lines),
+data = dict(version=version,styles=styles,sha256=hashlib.sha256(raw).hexdigest(),octets=len(raw),lignes=len(lines),
             taillesBase64=sizes,ressources=assets,fragments=hashes,réglagesEtCollections=objects,
             île=scenes,duos=duos,album=album,colonnesDOM=['ligne','balise','id','libellé','type'],
             dom=page.items,symboles=symbols)
@@ -154,7 +169,7 @@ print(Counter(x[1] for x in page.items).most_common(10),{k:len(v) for k,v in sym
 print(hashes,{k:len(v) for k,v in objects.items()})
 
 md = ['# Catalogue de la référence '+version,'',
-      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#surprises).','',
+      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.123#surprises).','',
       '## Île et interruptions','',
       '| N° | Scène et source | Durée | Repères de recherche | Réaction et durée | En partie |',
       '|---|---|---:|---|---|---|']
@@ -181,7 +196,7 @@ md += ['','Timbres de réponse · '+', '.join(objects['tones'].values())+'.','',
        'Vibrations en ms · '+', '.join(f'{k} {v}' for k,v in objects['pulses'].items())+'.','',
        '## Ressources du Labo','',
        'La colonne Base64 compte uniquement les caractères de la charge encodée. Zéro indique un fichier externe. Le registre JSON conserve les chemins et les empreintes SHA-256.','',
-       '| Ligne et rang | Repère | Format | Base64 | Octets décodés |','|---|---|---|---:|---:|']
+       '| Fichier, ligne et rang | Repère | Format | Base64 | Octets décodés |','|---|---|---|---:|---:|']
 for a in assets:
-    md.append(f"| {a['ligne']}.{a['rang']} | {a['source']} {a.get('libellé','')} | {a['type']} | {a['base64']} | {a['octets']} |")
+    md.append(f"| {a['document']} L{a['ligne']}.{a['rang']} | {a['source']} {a.get('libellé','')} | {a['type']} | {a['base64']} | {a['octets']} |")
 emit('catalogue.md','\n'.join(md)+'\n')

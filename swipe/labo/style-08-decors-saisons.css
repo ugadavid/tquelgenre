@@ -1,0 +1,50 @@
+#app[data-scene=noel]{--vista:url("assets/backgrounds/noel-eaa3ecb9aa.webp")}
+#app[data-scene=nouvelan]{--vista:url("assets/backgrounds/nouvelan-7c8b93b6cd.webp")}
+#app[data-scene=paques]{--vista:url("assets/backgrounds/paques-829a120441.webp")}
+#app[data-scene=halloween]{--vista:url("assets/backgrounds/halloween-3206681b74.webp")}
+#app[data-scene=printemps]{--vista:url("assets/backgrounds/printemps-f29c83d08e.webp")}
+#app[data-scene=ete]{--vista:url("assets/backgrounds/ete-e0fdbb5555.webp")}
+#app[data-scene=automne]{--vista:url("assets/backgrounds/automne-4206fb0017.webp")}
+#app[data-scene=hiver]{--vista:url("assets/backgrounds/hiver-84211c15a0.webp")}
+/* Each lane reveals its half of a panorama. Scale its edges with the height
+   of the scene so that only the open space in the middle needs to stretch. */
+#weather .options span{height:clamp(36px,5.4dvh,46px);border-radius:14px}
+.scenery{display:none;pointer-events:none;position:absolute;inset:0;z-index:-1;overflow:hidden;border-radius:inherit;
+ background:var(--airglow,linear-gradient(transparent 55%,#fff5));box-shadow:inset 0 2px 1px #fff3}
+[data-scene] .scenery{display:block}
+.scenery canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.horizon{position:absolute;bottom:-.5px;left:0;width:200%;height:min(61cqw,35cqh);
+ border-image-source:var(--vista);border-image-slice:0 31% fill;border-image-width:0 min(77cqw,44cqh)}
+#mas .horizon{left:auto;right:0}
+[data-scene] .wisps{opacity:.29}
+[data-scene] .orbit{opacity:.1}
+[data-scene] .sky{opacity:.6}
+#app[data-scene=nouvelan]{--airglow:linear-gradient(180deg,#100f4bd6,#29166c93 38%,#4820756e 65%,#fba54873)}
+#app[data-scene=halloween]{--airglow:linear-gradient(#200d44bf,#47116e87 46%,#ff962d59 90%)}
+#app[data-scene=ete]{--airglow:linear-gradient(175deg,transparent 58%,#fff7 76%,#00c6eda6 85%,#036adea8)}
+#app[data-scene=automne]{--airglow:linear-gradient(transparent 40%,#ffc65894 86%)}
+#app[data-scene=noel]{--airglow:linear-gradient(#43269365,transparent 62%,#dee8ffc4)}
+#app[data-scene=hiver]{--airglow:linear-gradient(#4c53ac44,transparent 59%,#c4f6ffd1)}
+:is([data-theme=minuit],[data-light=night]) .scenery{background:linear-gradient(transparent,#10122752),var(--airglow,linear-gradient(transparent,#fff2))}
+@media(max-height:650px){
+ #prefs:has(#decorPane:not([inert])){--tile:44px;--pad:8px;--row:37px}
+ #prefs #weather .options span{height:34px}
+}
+
+#app[data-scene][data-calm] .sky i{animation-play-state:paused}
+#weather{margin-bottom:6px;container-type:inline-size}
+#weather .weatherTitle{display:flex;align-items:center;justify-content:space-between;font-size:.95rem;color:var(--soft);min-height:33px;margin-bottom:4px}
+#replaySky{font-size:.82rem;color:var(--violet);border-radius:11px;background:var(--picked);gap:5px;padding:0 10px;min-height:32px}
+#replaySky svg{width:15px;height:15px}
+#weather .options{grid-template-columns:.69fr .65fr 1.38fr 1.18fr;gap:clamp(4px,1.5cqw,7px)}
+#weather .options span{font-size:clamp(.75rem,4.4cqw,.9rem);letter-spacing:-.02em;line-height:1.04;text-align:center}
+@container(max-width:305px){
+ #weather .weatherTitle{font-size:.85rem}
+ #replaySky{font-size:.75rem;padding:0 6px;gap:3px}
+ #weather .options span{border-radius:11px}
+}
+@media(max-height:650px){
+ #weather .weatherTitle{min-height:28px;margin-bottom:2px}
+ #replaySky{min-height:28px}
+ #weather{margin-bottom:2px}
+}

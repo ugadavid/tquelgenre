@@ -8,6 +8,7 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
     p = browser.new_page(viewport={'width':390,'height':844})
     p.set_default_timeout(4000)
+    p.set_default_navigation_timeout(30000)
     hits, errors = [], []
     def block(route):
         hits.append(route.request.url)
@@ -17,6 +18,9 @@ with sync_playwright() as pw:
     def seek(t):
         p.evaluate("""t=>document.querySelector('#home').getAnimations({subtree:true})
             .forEach(a=>{a.pause();a.currentTime=t})""", t)
+    # Figer aussi la minuterie JS de fermeture pendant les mesures de géométrie.
+    p.clock.install(time=1704283200)
+    p.clock.pause_at(1704283260)
     p.goto(url+'#hesitation')
     p.locator('#islandChoices button').nth(18).click()
     for t in [2300,7100,10100,14200]:
@@ -38,13 +42,16 @@ with sync_playwright() as pw:
         blue=p.locator('#hBulle').bounding_box()
         assert pink['x']<blue['x']<pink['x']+pink['width']
         assert p.locator('#bag120').bounding_box()['x']>blue['x']+blue['width']*.75
+        p.clock.fast_forward(2500)
         p.wait_for_selector('#home[data-caught]',state='detached')
         assert p.is_visible('#again99')
+    p.clock.resume()
     p.click('#back99')
     # Forcer uniquement le choix et la pause initiale dans la copie en mémoire.
     html = Path(__file__).resolve().parents[1].joinpath('swipe/labo/index.html').read_text()
     html = html.replace('playlist[position++]()', 'transfer()').replace('},delay)\n }\n function finishScene','},800)\n }\n function finishScene')
-    p.route('https://labo.test/**',lambda r:r.fulfill(content_type='text/html',body=html))
+    from serve_labo import serve_labo
+    p.route('https://labo.test/**',lambda r:serve_labo(r,html))
     p.goto('https://labo.test/#accueil')
     p.wait_for_selector('#home.transfer')
     seek(850)

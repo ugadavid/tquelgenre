@@ -15,8 +15,8 @@ with sync_playwright() as pw:
  p.on('pageerror',lambda e:errors.append(str(e)))
  def mock(route):
   req=route.request
-  if req.url.startswith(site+'assets/'):
-   return route.fulfill(path=Path(__file__).resolve().parents[1]/'swipe/labo'/req.url[len(site):])
+  if req.url.startswith((site+'assets/',site+'style-')):
+   return route.fulfill(path=Path(__file__).resolve().parents[1]/'swipe/labo'/req.url[len(site):].split('?')[0])
   if req.url.startswith(site):return route.fulfill(content_type='text/html',body=source)
   if req.url==pixel:
    hits.append((req.method,req.all_headers(),req.post_data))
