@@ -36,6 +36,8 @@ Le Labo et le prototype se jouent sans compte, sur téléphone ou ordinateur. Le
 
 ## Faire un tour en coulisses
 
+[Atelier graphique · TQG-FRONT-001](docs/atelier/README.md) · [Catalogue](docs/atelier/catalogue.md) · [Studio de Miette](docs/atelier/conception.md) · [Les onze missions](docs/atelier/missions.md)
+
 [Pendant ton hésitation…](docs/pendant-ton-hesitation.md) · Le carnet des occupations de Plume, Bulle et Miette sur l’île.
 
 [Pour découvrir les 26 scènes imaginées et le projet d’album, ouvrir le carnet « Pendant ton absence… »](docs/pendant-ton-absence.md)
