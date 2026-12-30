@@ -32,7 +32,7 @@ const extra=[
 [4,'Classique','Tenue d’origine','tenues'],
 [8,'Glissé et seuil','MBolo → Geste','labo'],[8,'Vibrations','MBolo → Vibrations','labo'],[8,'Réactions du duo','MBolo → Interactions','complices'],[8,'Fêtes de série','MBolo → Fêtes','sans-faute'],
 [9,'Accueil','Jouer ou reprendre','accueil'],[9,'Bienvenue chez nous !','La présentation de Plume, Bulle et Miette','bienvenue'],[9,'Aide interactive','Présentation, clavier, version et outils','aide'],[9,'Album de démonstration','Collections de photos','album'],[9,'Pendant ton absence…','26 photos et leurs légendes','absence'],[9,'Série, fiche et bilan','Depuis Jouer, ouvrir une fiche ou terminer la série','accueil'],
-[10,'Tester le glissé avec MBolo','Essai sans score','labo'],[10,'Tenues du jour','Simulation de l’heure et de la saison','labo'],[10,'Pannes simulées','404, 500, 503 et 504','labo'],[10,'Retour du joueur','Rejouer les 26 surprises','surprises'],
+[10,'Tester le glissé avec MBolo','Essai sans score','labo'],[10,'Tenues du jour','Simulation de l’heure et de la saison','sim:board'],[10,'Pannes simulées','404, 500, 503 et 504','sim:fault'],[10,'Retour du joueur','Rejouer les 26 surprises','sim:absence'],
 [11,'Inventaire du front','112 ressources encodées · référence 0.1.1.120','README.md'],[11,'Catalogue technique','Durées, graphisme, son et poids des ressources','catalogue.md'],[11,'Recette de référence','24 entrées contrôlées dans Chromium','recette.md'],[11,'Plan de production','Les onze missions du front','missions.md'],[11,'Licence Nunito','SIL Open Font License 1.1','OFL.txt']
 ];
 const sceneRows=catalogue.map(c=>[c.group==='Île'?1:2,c.title,c.note,'', [c.story,c.carry,c.group,c.sound,c.release,...(c.lines||[]),'Plume Bulle',c.variants?'réaction':'',c.carry?'souvenir':'',c.id].join(' '),c]);
@@ -57,6 +57,7 @@ mobile.onchange=()=>drawer(false);drawer(false);
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const text=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 function external(key,title){
+ if(key.startsWith('sim:'))return '<a class="out" data-sim="'+key.slice(4)+'" href="#simulations">Simuler '+icon(13)+'</a>';
  const url=key.endsWith('.md')?docs+key:key==='OFL.txt'?key:base+key;
  return '<a class="out" target="_blank" rel="noopener noreferrer" href="'+url+'">'+title+icon(14)+'</a>'
 }
@@ -68,23 +69,27 @@ function home(){
  <div class="eyebrow">Studio de production</div><h1>Le bureau de Miette</h1>
  <p>Directrice générale de la production, des grandes idées et de l’approvisionnement en fraises.</p>
  <button class="portrait">Portrait officiel ${icon(13)}</button></div></section>
+ <a class="benchLink" href="#simulations"><span>✦</span> Simulations <small>Calendrier, absences, fêtes et souvenirs</small> →</a>
  <div class="heading"><h2>Accès rapides</h2><a href="#catalogue">Tout le catalogue ${icon(13)}</a></div>
  <div class="tiles">${[[1,'L’île','19 scènes d’hésitation','<img src="ile.webp" alt="">'],[2,'Les surprises','26 retours du joueur','<img src="concert.webp" alt="">'],[4,'Le dressing','13 tenues','<img src="hiver0.webp" alt=""><img src="hiver1.webp" alt="">'],[3,'Les personnages','Plume, Bulle et Miette','<img src="bubble.webp" alt="">']].map(([i,n,s,p])=>'<a href="#'+(i===2?'surprises':ids[i])+'"><div class="art">'+p+'</div><div class="foot"><strong>'+n+'</strong><small>'+s+'</small>'+icon(13)+'</div></a>').join('')}</div>
  <div class="heading"><h2>À l’affiche</h2><a href="#ile">Les 19 scènes ${icon(13)}</a></div>
  ${listing(['ile.transfer','ile.fish','ile.trampoline'].map(id=>sceneRows.find(r=>r[5].id===id)))}`
 }
 function render(){
+ discardSimulation();
  let id=location.hash.slice(1),query=norm(search.value),find=!!search.value.trim();
- let i=['surprises','catalogue','favoris','recents','gestes'].includes(id)?2:Math.max(0,ids.indexOf(id));
+ let i=id==='simulations'?10:['surprises','catalogue','favoris','recents','gestes'].includes(id)?2:Math.max(0,ids.indexOf(id));
  $('nav').querySelectorAll('a').forEach((a,j)=>{if(!find&&i===j)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const specials=['surprises','catalogue','favoris','recents','gestes'];
  if(!find&&specials.includes(id))i=2;
- const title=find?'Résultats de recherche':({surprises:'Les surprises',catalogue:'Catalogue',favoris:'Mes favoris',recents:'Récemment consulté',gestes:'Gestes et accueil'}[id]||names[i]);
+ const title=find?'Résultats de recherche':({simulations:'Simulations',surprises:'Les surprises',catalogue:'Catalogue',favoris:'Mes favoris',recents:'Récemment consulté',gestes:'Gestes et accueil'}[id]||names[i]);
  document.title=title+' · L’Atelier de Miette';
+ if(!find&&id==='simulations'){simulationForm();return}
  if(!find&&!i) main.innerHTML=home();
  else if(!find&&i===12) main.innerHTML='<h1>Réglages</h1><p>Ces choix concernent uniquement cette page de l’Atelier.</p><div class="settings"><label><input id="still" type="checkbox"> Réduire les mouvements</label><label><input id="dense" type="checkbox"> Listes compactes</label><button id="reset">Rétablir les réglages</button></div>';
  else if(find||i===1||i===2)gallery(id,find,query,title);
  else main.innerHTML='<div class="heading first"><h1>'+title+'</h1>'+external(links[i],i===11?'Recette':'Ouvrir le Labo')+'</div>'+staticList(rows.filter(r=>r[0]===i));
+ if(!find&&[10,12].includes(i))main.querySelector('h1').insertAdjacentHTML('afterend','<a class="benchLink" href="#simulations">Ouvrir les simulations →</a>');
  main.querySelectorAll('.portrait').forEach(b=>b.onclick=portrait);
  if($('#clear'))$('#clear').onclick=clear;
  if($('#still')){

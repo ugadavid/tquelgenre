@@ -72,6 +72,8 @@ Chaque fiche porte un identifiant stable indépendant du titre et du rang, le no
 
 ## Séparation et limites
 
+**État FRONT-005** · Les [simulations](simulations.md) sont publiques par adresse, sans compte ni données privées. La suppression des commandes de production dans le Jeu relève de FRONT-010.
+
 Une route discrète sur GitHub Pages reste publique. Décision à prendre avant publication de l’Atelier : démonstrateur sans données privées ou accès authentifié sur un hébergement adapté, par exemple OVH. Le serveur doit contrôler l’accès aux ressources privées. Les outils graphiques ne reçoivent aucun droit d’écriture dans les Coulisses.
 
 Isoler les données d’essai en mémoire ou dans un stockage dédié. Un préfixe distinct prévient les collisions accidentelles, pas les lectures entre applications de même origine. Prévoir un véritable isolement d’origine si nécessaire. Une remise à zéro de l’Atelier ne touche jamais au Jeu. Garder Gustave hors de l’Atelier, y compris les aperçus. Conserver le pixel du Labo à un seul chargement, sans rappel interne, cookie, identifiant ni référent.

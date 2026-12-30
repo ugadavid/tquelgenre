@@ -1,17 +1,19 @@
-# TQG-FRONT-002, FRONT-003 et FRONT-004 · Le bureau de Miette
+# TQG-FRONT-002 à FRONT-005 · Le bureau de Miette
 
-[Ouvrir l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=004#bureau) · [Portrait officiel](../../swipe/atelier/miette.webp) · [Missions](missions.md)
+[Ouvrir l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=005#bureau) · [Portrait officiel](../../swipe/atelier/miette.webp) · [Missions](missions.md)
 
 Le bureau est une page publique accessible par son adresse. Aucune entrée dans le jeu, aucun compte, aucune donnée privée, aucun droit d’administration. **Ouvrir le jeu** lance l’accueil ordinaire du Labo dans un nouvel onglet. Seul un départ volontaire vers le Labo charge le jeu et son compteur habituel.
 
 ## Faire un tour
 
+Le bouton **Simulations** ouvre la [régie de FRONT-005](simulations.md). On la retrouve aussi dans Laboratoire et Réglages. Chaque changement crée une nouvelle copie de la partie fictive.
+
 1. Choisir **Portrait officiel** ou le profil de Miette. Afficher le portrait en 1 536 × 1 024, le télécharger ou fermer avec Échap.
 2. Essayer les raccourcis vers l’île, les surprises, le dressing et les personnages. Le volet latéral donne accès aux douze rubriques. Sur téléphone, utiliser le menu en haut à gauche.
 3. Appuyer sur **/** ou **Ctrl + K** (⌘ K sur Mac). Chercher « valise », « chaussette », « étoile » ou « Miette ». Les accents sont facultatifs. Échap efface la recherche. Essayer une recherche sans résultat, puis **Effacer**.
-4. Dans « valise », choisir **Réaction**. Miette tamponne la demande. L’inscription reste 1,5 s de plus dans cet aperçu. [Revoir le tampon](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=004&scene=ile.transfer&mode=reaction#catalogue).
+4. Dans « valise », choisir **Réaction**. Miette tamponne la demande. L’inscription reste 1,5 s de plus dans cet aperçu. [Revoir le tampon](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=005&scene=ile.transfer&mode=reaction#catalogue).
 5. Dans « chaussette », comparer **Scène**, **Réaction** et **Souvenir**. Dans « Coucou », distinguer le duo et l’île. Sur le trampoline, choisir une des quatre phases. **Copier le lien** conserve le mode et la phase. **Rejouer** relance le même essai. Échap ferme la projection.
-6. [Tout le catalogue](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=004#catalogue) propose 64 fiches, 22 réactions avec variantes et 5 souvenirs au premier mot. Filtrer par collection, personnage, durée ou disponibilité. **Surprends-moi !** respecte la sélection. Les repères sonores et les versions de réaction sont aussi recherchables. Les sons identifiés ne forment pas encore une liste exhaustive.
+6. [Tout le catalogue](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=005#catalogue) propose 64 fiches, 22 réactions avec variantes et 5 souvenirs au premier mot. Filtrer par collection, personnage, durée ou disponibilité. **Surprends-moi !** respecte la sélection. Les repères sonores et les versions de réaction sont aussi recherchables. Les sons identifiés ne forment pas encore une liste exhaustive.
 7. L’étoile et les vingt dernières fiches utilisent uniquement les clés locales tquelgenre.atelier.v1.favoris et tquelgenre.atelier.v1.recents. Vider les récents depuis leur onglet. Si le stockage est refusé, la sélection reste en mémoire. Les réglages de densité et de mouvement durent le temps de la page.
 
 ## Repères techniques

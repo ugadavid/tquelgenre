@@ -1,6 +1,8 @@
 # TQG-FRONT-001 · Inventaire de l’Atelier
 
-**État au 30 décembre 2026** · Inventaire réalisé sur [le Labo 0.1.1.120](https://github.com/ugadavid/tquelgenre/blob/389aa1620f3f938a8941d88e36f27409cdefcd22/swipe/labo/index.html). Le [bureau de Miette et ses lectures directes](bureau.md) sont livrés séparément en FRONT-002, FRONT-003 et FRONT-004. Le site universitaire, le prototype tactile et les Coulisses pédagogiques ne font pas partie de cette mesure.
+**État au 30 décembre 2026** · Inventaire réalisé sur [le Labo 0.1.1.120](https://github.com/ugadavid/tquelgenre/blob/389aa1620f3f938a8941d88e36f27409cdefcd22/swipe/labo/index.html). Le [bureau de Miette et ses lectures directes](bureau.md) sont livrés séparément en FRONT-002 à FRONT-005. Le site universitaire, le prototype tactile et les Coulisses pédagogiques ne font pas partie de cette mesure.
+
+[Simulations et préférences d’essai](simulations.md) · [Lecteur et comparateur](lecteur.md)
 
 [Catalogue des scènes et ressources](catalogue.md) · [Inventaire JSON](inventaire.json) · [Conception de l’Atelier](conception.md) · [11 missions](missions.md) · [Recette](recette.md)
 
