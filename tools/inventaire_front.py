@@ -42,16 +42,23 @@ def block(key):
 # Une ligne de registre par occurrence, y compris les ressources identiques.
 assets = []
 pattern = r'(?:data:([\w+./-]+);base64,|const (\w+PCM)=\x27)([A-Za-z0-9+/=]+)'
+pattern += r'|(assets/(?:[a-z]+/)+[a-z0-9-]+-[a-f0-9]{10}\.(?:webp|ttf|woff))'
 for n, line in enumerate(lines, 1):
     for k, m in enumerate(re.finditer(pattern, line), 1):
-        mime, pcm, payload = m.groups()
-        data = base64.b64decode(payload, validate=True)
+        mime, pcm, payload, path = m.groups()
+        if path:
+            data = (root/'swipe/labo'/path).read_bytes()
+            mime = 'image/webp' if path.endswith('.webp') else 'font/'+path.split('.')[-1]
+            if not path.endswith('-'+hashlib.sha256(data).hexdigest()[:10]+'.'+path.split('.')[-1]):
+                raise ValueError('Empreinte incorrecte : '+path)
+        else:
+            data = base64.b64decode(payload, validate=True)
         if mime == 'image/webp':
             assert data[:4] == b'RIFF' and data[8:12] == b'WEBP'
         context = re.findall(r'--[\w-]+|font-family:[\w -]+|const \w+', line[:m.start()])
         label = pcm or (context[-1] if context else line.split('{')[0][:40])
         assets.append(dict(source=label, ligne=n, rang=k, type=mime or 'audio/pcm',
-                           base64=len(payload), octets=len(data), sha256=hashlib.sha256(data).hexdigest()))
+                           fichier=path, base64=len(payload or ""), octets=len(data), sha256=hashlib.sha256(data).hexdigest()))
 counts = Counter(x['type'] for x in assets)
 sizes = {t: sum(x['base64'] for x in assets if x['type']==t) for t in counts}
 
@@ -147,7 +154,7 @@ print(Counter(x[1] for x in page.items).most_common(10),{k:len(v) for k,v in sym
 print(hashes,{k:len(v) for k,v in objects.items()})
 
 md = ['# Catalogue de la référence '+version,'',
-      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.120#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.120#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.120#surprises).','',
+      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#surprises).','',
       '## Île et interruptions','',
       '| N° | Scène et source | Durée | Repères de recherche | Réaction et durée | En partie |',
       '|---|---|---:|---|---|---|']
@@ -172,8 +179,8 @@ for key,name in objects['soundNames'].items():
     md.append(f"| `{key}` | {name} | {objects['volumeDefaults'].get(key+'Level','—')} |")
 md += ['','Timbres de réponse · '+', '.join(objects['tones'].values())+'.','',
        'Vibrations en ms · '+', '.join(f'{k} {v}' for k,v in objects['pulses'].items())+'.','',
-       '## Ressources encodées','',
-       'La colonne Base64 compte uniquement les caractères de la charge encodée. Le registre JSON conserve aussi les empreintes des fichiers décodés.','',
+       '## Ressources du Labo','',
+       'La colonne Base64 compte uniquement les caractères de la charge encodée. Zéro indique un fichier externe. Le registre JSON conserve les chemins et les empreintes SHA-256.','',
        '| Ligne et rang | Repère | Format | Base64 | Octets décodés |','|---|---|---|---:|---:|']
 for a in assets:
     md.append(f"| {a['ligne']}.{a['rang']} | {a['source']} {a.get('libellé','')} | {a['type']} | {a['base64']} | {a['octets']} |")

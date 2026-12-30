@@ -1,4 +1,4 @@
-// Adaptateur pour la référence 0.1.1.120. Cette fonction est exécutée uniquement
+// Adaptateur pour la référence 0.1.1.121. Cette fonction est exécutée uniquement
 // dans le bac à sable, dans la portée de homeScreen. Aucun code saisi par le visiteur.
 function commandeStudio(){
  for(const key of Object.keys(pulses))options[key]=false;
@@ -119,14 +119,14 @@ function commandeStudio(){
 
 let sourceStudio;
 async function moteurStudio(){
- const response=await fetch('../labo/index.html?v=0.1.1.120',{credentials:'omit',referrerPolicy:'no-referrer'});
+ const response=await fetch('../labo/index.html?v=0.1.1.121',{credentials:'omit',referrerPolicy:'no-referrer'});
  if(!response.ok)throw Error('Labo indisponible');
- const html=await response.text();
+ const html=await ressourcesStudio(await response.text(),response.url);
  const start=html.indexOf(' if(!location.hash||location.hash===\x27#accueil\x27)open();');
  const end=html.indexOf('})();',start);
  const limit=html.indexOf('</script>',end);
  // Ne jamais monter une page entière si les repères ont changé.
- if(start<0||end<0||limit<0||!html.includes('content="alpha-0.1.1.120"'))throw Error('Version incompatible');
+ if(start<0||end<0||limit<0||!html.includes('content="alpha-0.1.1.121"'))throw Error('Version incompatible');
  const frame=html.slice(0,start).replace('async function play(g,d=null)', 'const studioThrow=play; async function play(g,d=null)')+'\n'+horlogeStudio.toString()+'\n('+commandeStudio.toString()+')();\n'+html.slice(end,limit)
    +'</script></body></html>';
  if(frame.includes('passage.skys.fr'))throw Error('Source non isolée');
@@ -147,4 +147,30 @@ async function moteurStudio(){
  }
  return isolated.replaceAll(' autofocus','').replace('setTimeout(finishCatch,duration)', 'setTimeout(finishCatch,duration+(hug?1500:0))').replace('<head>',`<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src data: blob:; connect-src 'none'">
  <style>#home.replay99 :is(.hLinks,.hBar,#hSub,#catch101),#trialSheet,#trialHint,#trialHead,#trialStorage,#volatile{display:none!important}#app.trying{display:flex!important;flex-direction:column!important;height:100dvh!important;min-height:0!important;padding-bottom:18px!important}#app.trying #field{flex:1!important}</style>`);
+}
+
+// Le cadre sans origine ne peut ni charger les fichiers du jeu ni les exporter
+// depuis un canvas distant. Le parent prépare une copie autonome pour la session.
+async function ressourcesStudio(html,base){
+ const pattern=/assets\/(?:[a-z]+\/)+[a-z0-9-]+-[a-f0-9]{10}\.(?:webp|woff|ttf)\b/g;
+ const queue=[...new Set(html.match(pattern))],values=new Map();
+ if(queue.length!==105)throw Error('Inventaire graphique incompatible');
+ async function load(){
+   while(queue.length){
+     const path=queue.shift(),url=new URL(path,base);
+     if(url.origin!==location.origin)throw Error('Origine inattendue');
+     const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'});
+     if(!res.ok)throw Error(path);
+     const type=path.endsWith('.webp')?'image/webp':'font/'+path.split('.').pop();
+     const blob=new Blob([await res.arrayBuffer()],{type});
+     const data=await new Promise((resolve,reject)=>{
+       const reader=new FileReader();
+       reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(reader.error);
+       reader.readAsDataURL(blob)
+     });
+     values.set(path,data)
+   }
+ }
+ await Promise.all(Array.from({length:6},load));
+ return html.replace(pattern,path=>values.get(path))
 }

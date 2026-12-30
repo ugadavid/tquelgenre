@@ -6,11 +6,11 @@
 
 [Catalogue des scènes et ressources](catalogue.md) · [Inventaire JSON](inventaire.json) · [Conception de l’Atelier](conception.md) · [11 missions](missions.md) · [Recette](recette.md)
 
-## Le chemin à raccourcir
+## Labo actuel · 0.1.1.121
 
-Aujourd’hui, pour voir le tampon de Miette, il faut passer par Personnaliser → Tester le glissé avec MBolo → Duo → Complicité et surprises → Hésitation → 19 → Pris sur le fait ! Le [raccourci Hésitation](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.120#hesitation) saute les menus. Il reste à choisir la scène et le moment du clic. Dans l’Atelier, une recherche « tampon » devra proposer directement **Voir la réaction**.
+[FRONT-006 · Images, polices et export](ressources.md) · Le document pèse 1 232 777 octets. L’inventaire et le catalogue suivent cette version. Les mesures historiques ci-dessous décrivent la version avant extraction. Pour lancer le tampon depuis l’Atelier, chercher « valise » puis choisir **Réaction**.
 
-## Ce que contient le fichier
+## Référence avant extraction · 0.1.1.120
 
 | Charge de la référence | Occurrences | Octets dans le HTML |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Aujourd’hui, pour voir le tampon de Miette, il faut passer par Personnaliser �
 | Tout le reste, y compris les préfixes des ressources, SVG, styles, texte et logique | — | 849 901 |
 | **Document autonome** | **12 823 lignes** | **11 461 257** |
 
-Les 112 charges ont chacune une empreinte distincte. Elles représentent 10 611 356 octets, soit 92,6 % du fichier. Décodées, elles pèsent 7 958 400 octets. Ces mesures portent sur les fichiers, pas sur le transfert HTTP compressé ni la mémoire graphique. Le découpage permettra une mise en cache indépendante. Le gain au démarrage dépendra de ce qui sera réellement chargé.
+Les 112 charges ont chacune une empreinte distincte. Elles représentent 10 611 356 octets, soit 92,6 % du fichier. Décodées, elles pèsent 7 958 400 octets. Ces mesures portent sur les fichiers, pas sur le transfert HTTP compressé ni la mémoire graphique. Le découpage permet une mise en cache indépendante. Le gain au démarrage dépendra de ce qui sera réellement chargé.
 
 Les 99 WebP se répartissent entre 25 planches de mascottes (une commune, 16 saisonnières et 8 du jour), 8 décors, 4 illustrations de panne, 4 textures dont la couverture mythique, 16 cartes, 16 images spéciales et 26 photos d’absence. Les dessins SVG et les décors générés sur canvas seront à préserver séparément.
 
@@ -64,7 +64,7 @@ Les numéros de ligne sont ceux du commit de référence. Les noms permettent de
 | `#surprise`, `#sans-faute` | Fêtes. Le singulier n’ouvre pas les 26 surprises |
 | `#album`, `#rares`, `#secretes`, `#legendaires`, `#mythique` | Album de démonstration et collections |
 
-Sans fragment, l’accueil s’ouvre. Le paramètre `?v=0.1.1.120` distingue des URL de cache. Seul le commit fige le contenu. Aucun de ces fragments ne sélectionne une réaction à un instant donné.
+Sans fragment, l’accueil s’ouvre. Le paramètre `?v=0.1.1.121` distingue des URL de cache. Seul le commit fige le contenu. Aucun de ces fragments ne sélectionne une réaction à un instant donné.
 
 ## Ce qu’il faut protéger
 

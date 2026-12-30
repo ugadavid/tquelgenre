@@ -2,7 +2,7 @@
 
 [Inventaire de référence](README.md) · [Conception fonctionnelle](conception.md) · [Contrôles](recette.md)
 
-Les missions **TQG-FRONT-001, 002, 003, 004 et 005** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
+Les missions **TQG-FRONT-001, 002, 003, 004, 005 et 006** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
 
 ## Chantier A · Accéder à notre travail
 
@@ -36,7 +36,9 @@ Distinguer ce que le joueur choisit de ce que l’équipe force. Séparer donné
 
 ## Chantier B · Organiser le code et les ressources
 
-### TQG-FRONT-006 · Images et polices
+### TQG-FRONT-006 · Images et polices — réalisée
+
+[Mesures, recette, licences et retour arrière](ressources.md)
 
 Extraire par lots les 99 WebP et 6 polices en contrôlant les empreintes des octets décodés. Stabiliser les chemins relatifs sous GitHub Pages et les licences. Vérifier polices chargées, textures, illustration des mots, capture PNG, photos spéciales et reconstitution d’album. Comparer le premier affichage et le cache chaud. N’enlever les données intégrées qu’après validation des usages.
 
