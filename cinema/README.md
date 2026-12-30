@@ -126,6 +126,20 @@ ffmpeg -i lecture.mp4 -i cinema/lecture.m4a -c copy -movflags +faststart TQG-CIN
 
 Contrôler le sens du livre à 19,6 s et à 20,2 s, le bruit du papier pendant le demi-tour et la réplique de Miette. Le mixage AAC est fourni. Pour le reconstruire depuis les prises Sound privées, lancer `python cinema/mix6.py musique23.wav livres9.wav effets7.wav` puis encoder mix6.wav en AAC à 128 kbit/s.
 
+### TQG-CINE-007 · Le cinéma clandestin
+
+[Voir le film](https://ugadavid.github.io/tquelgenre/cinema/cinema.html) · 29,6 s · 1280 × 720 · 30 images/s
+
+Sur l’écran, Miette poursuit une fraise géante. Plume tient le seau. À l’alerte, l’écran et le seau disparaissent en moins d’une seconde. Trente-quatre grains retombent devant les deux complices qui sourient déjà. Dans la salle, Miette ajuste sa position à 18,64 s. Le dernier grain arrive à 20 s et reste visible entre ses mandibules avant le CROC. Après le logo, elle réclame la suite.
+
+```sh
+SPOT=cinema python cinema/test.py
+SPOT=cinema python cinema/render.py
+ffmpeg -i cinema.mp4 -i cinema/cinema.m4a -c copy -movflags +faststart TQG-CINE-007-Le-cinema-clandestin.mp4
+```
+
+Contrôler le seau au premier plan, la chute après disparition de l’écran, la prise à 20,1 s et le croquement à 20,24 s. Le mixage AAC est fourni. Pour le reconstruire depuis les prises Sound privées, lancer `python cinema/mix7.py musique21.wav popcorn7.wav effets7.wav` puis encoder mix7.wav en AAC à 128 kbit/s.
+
 ### Programme de la campagne
 
 1. **Le concert**. Au retour du joueur, dissimulation des instruments et dernier POC sur la tête.
