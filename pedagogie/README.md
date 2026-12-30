@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **V1 · À REPRENDRE EN PRIORITÉ — Le tribunal du genre**
 >
-> Écarter du jeu les usages dont la correction reste ambiguë. Revoir [les dix cas, d’après-midi à ciseaux](decisions.md#à-reprendre-en-priorité--le-tribunal-du-genre) avant d’automatiser leur sélection. Ne jamais sanctionner une réponse valable.
+> **Après-midi reste en V1.** Accepter les deux genres pour le même sens. Revoir [les neuf cas en attente, à commencer par amour](decisions.md#à-reprendre-en-priorité--le-tribunal-du-genre) avant d’automatiser leur sélection. Ne jamais sanctionner une réponse valable.
 
 **TQG-PED-021 · [Les dimensions du Jardin](jardin/README.md)** · Monde, langue, personne et suivi éditorial. [Cas de vérification](jardin/cas.md).
 

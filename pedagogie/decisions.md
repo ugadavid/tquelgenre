@@ -60,13 +60,16 @@ David souhaite constituer sa propre bibliothèque sonore du français pour l’e
 
 **30 décembre 2026 · Suite de TQG-PED-029 · Décision de périmètre pour la V1**
 
-Pour la première version, privilégier les usages où le joueur peut identifier une réponse juste à partir du sens illustré. Si plusieurs réponses se défendent ou si la correction exige une règle que le jeu ne sait pas traiter, laisser cet usage hors des parties, y compris « Surprends-moi ! ». Conserver les pistes dans le corpus de travail. Cette consigne éditoriale reste à appliquer lors de la sélection des cartes.
+Pour la première version, privilégier les usages que le jeu sait corriger équitablement. Si la correction exige une règle que le jeu ne sait pas traiter, laisser cet usage hors des parties, y compris « Surprends-moi ! ». Conserver les pistes dans le corpus de travail. Cette consigne éditoriale reste à appliquer lors de la sélection des cartes.
 
-**Rouvrir ce dossier dès la prochaine revue du modèle de genre, avant d’automatiser la sélection des cas ambigus.** Commencer par comparer *voile* et *après-midi*. Pour *voile*, l’image peut distinguer deux sens de genres différents. Pour *après-midi*, une même scène convient aux deux genres. Une réponse valable ne doit jamais être comptée comme une erreur.
+**Rouvrir ce dossier dès la prochaine revue du modèle de genre, avant d’automatiser la sélection des cas ambigus.** Commencer par *amour*. Garder comme repère la distinction entre *voile* et *après-midi*. Pour *voile*, l’image peut distinguer deux sens de genres différents. Pour *après-midi*, une même scène convient aux deux genres. Une réponse valable ne doit jamais être comptée comme une erreur.
 
-### Dix cas à instruire
+### Après-midi reste dans la V1
 
-- [ ] **Après-midi** — Comment accepter les deux genres pour un même sens et choisir l’exemple après la réponse ?
+**Décision éditoriale du 30 décembre 2026.** Un seul sens et une seule carte par partie. Accepter le masculin et le féminin. Après la réponse, montrer les deux possibilités, par exemple « un bel après-midi » et « une belle après-midi ». L’exemple affiché ne détermine pas les réponses admises. La prise en charge des deux réponses reste à développer et à tester avant de rendre cette carte jouable.
+
+### Neuf cas à instruire ultérieurement
+
 - [ ] **Amour** — Quels emplois retenir selon le nombre et le registre ?
 - [ ] **Délice** — Quels exemples au singulier et au pluriel donnent une réponse claire ?
 - [ ] **Orgue** — Comment distinguer les sens et les emplois au pluriel ?
