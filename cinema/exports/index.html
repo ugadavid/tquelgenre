@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La fraise · Les quatre films | TQuel Genre ?</title>
+<style>
+@font-face{font-family:Nu;src:url(../../swipe/labo/assets/fonts/nu-ad443e4799.ttf);font-display:swap}
+*{box-sizing:border-box}body{margin:0;color:#28203e;background:#f7f6fc;font:700 16px Nu,system-ui,sans-serif}
+header{background:#251d3d;color:#fff;padding:16px 5%;display:flex;justify-content:space-between;align-items:center}
+b{font-size:21px;color:#ff94c3}b span{color:#8ed8ff}
+a{color:inherit;text-underline-offset:4px}main{width:min(1120px,94%);margin:24px auto}
+h1{font-size:clamp(28px,4vw,48px);margin:0;line-height:1.15}
+small{font-size:13px;letter-spacing:1px;color:#685d83}section{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:15px 0}
+nav{display:flex;gap:6px;flex-wrap:wrap}button,#save{font:inherit;cursor:pointer;background:white;border:1px solid #dfdaee;color:inherit;padding:10px 16px;border-radius:12px}
+button[aria-pressed=true],#save{background:#6440bf;color:white;border-color:#6440bf;text-decoration:none}
+button:hover,a:hover{filter:brightness(.91)}article{background:radial-gradient(ellipse at 42% 40%,#453668,#1a132f);border-radius:20px;position:relative;display:grid;place-items:center;overflow:hidden}
+video{display:block;width:100%;height:min(62vh,630px);object-fit:contain}
+#status{position:absolute;color:white;text-align:center;padding:12px;background:#20173ded;border-radius:10px}
+p{font-size:14px;color:#675e7b}#jumps button{font-size:14px;padding:8px 11px}
+@media(max-width:620px){header{font-size:13px}b{font-size:17px}main{margin:16px auto}button,#save{padding:9px 12px}video{height:min(61vh,150vw)}article.wide video{height:auto;aspect-ratio:16/9}article.square video{height:auto;aspect-ratio:1}article.portrait video{height:auto;aspect-ratio:4/5}}
+</style>
+<header><b>TQuel <span>Genre ?</span></b><a href="../atelier.html">← Atelier des formats</a></header>
+<main><section><div><small>CINÉMA　/　01</small><h1>La fraise</h1></div><nav id="choices" aria-label="Format"></nav></section>
+<article><video playsinline controls preload="auto" aria-label="La fraise"></video><div role="status" id="status">Chargement…</div></article>
+<section><span id="spec"></span><a id="save" hidden>Télécharger le MP4 ↓</a></section>
+<nav id="jumps" aria-label="Scènes"></nav>
+<p>Change de format pour comparer le même instant. Les quatre vidéos reprennent le son original et durent 29,6 secondes.</p></main>
+<script>
+const versions=[["16x9", 1920, 1080, 4, 9817300], ["9x16", 1080, 1920, 3, 8865147], ["1x1", 1080, 1080, 3, 6158973], ["4x5", 1080, 1350, 3, 7090963]]
+const get=x=>document.querySelector(x),v=get('video'),msg=get('#status'),save=get('#save'),cache={}
+let ticket=0,time=0,running=false,ready=false
+async function select(i){
+ const token=++ticket
+ if(ready){time=v.ended?0:v.currentTime;running=!v.paused}
+ ready=false;v.pause();save.hidden=true;msg.hidden=false;msg.textContent='Chargement…'
+ const [name,w,h,n,size]=versions[i]
+ history.replaceState(null,'','#'+name)
+ get('article').className=['wide','vertical','square','portrait'][i]
+ get('#spec').textContent=w+' × '+h+'　·　30 i/s　·　'+(size/1e6).toFixed(1).replace('.',',')+' Mo'
+ Array.from(get('#choices').children).forEach((el,j)=>el.setAttribute('aria-pressed',j===i))
+ const file='TQG-SOC-004-La-fraise-'+name+'.mp4'
+ try{
+ if(!cache[name]){
+ const pieces=await Promise.all(Array.from({length:n},async(_,j)=>{
+ const res=await fetch(n===1?file:file+'.0'+j)
+ if(!res.ok)throw Error()
+ return res.arrayBuffer()}))
+ const blob=new Blob(pieces,{type:'video/mp4'})
+ if(blob.size!==size)throw Error()
+ cache[name]=URL.createObjectURL(blob)
+ }
+ if(token!==ticket)return
+ v.onloadedmetadata=async()=>{
+ if(token!==ticket)return
+ v.currentTime=time;ready=true;msg.hidden=true
+ if(running)try{await v.play()}catch{running=false}
+ }
+ v.onerror=()=>{msg.textContent='Lecture indisponible. Télécharge le MP4.';msg.hidden=false}
+ v.src=save.href=cache[name];save.download=file;save.hidden=false
+ }catch{if(token===ticket)msg.textContent='Chargement interrompu. Clique à nouveau sur le format.'}
+}
+versions.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name.replace('x',':');b.onclick=()=>select(i);get('#choices').append(b)})
+for(let [at,label] of [[0,'Début'],[8.5,'La carte'],[12.1,'La faute'],[14.6,'La colère'],[18.6,'Correction'],[26.8,'La fuite']]){
+ let b=document.createElement('button');b.textContent=label;b.onclick=()=>{time=at;if(ready)v.currentTime=at};get('#jumps').append(b)
+}
+select(Math.max(0,versions.findIndex(([name])=>name===location.hash.slice(1))))
+</script></html>

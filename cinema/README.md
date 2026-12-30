@@ -2,6 +2,23 @@
 
 [Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le voyage interactif de l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
 
+## TQG-SOC-004 · La fraise en MP4
+
+[Voir les quatre exports](https://ugadavid.github.io/tquelgenre/cinema/exports/) · [Ouvrir en vertical](https://ugadavid.github.io/tquelgenre/cinema/exports/#9x16)
+
+Le lecteur garde la position quand on change de format. Il rassemble les morceaux du format sélectionné dans le navigateur. Le bouton de téléchargement fournit un MP4 complet.
+
+Les quatre exports utilisent le dessin recomposé de SOC-003, avec ses marges par défaut et sans habillage de réseau social. Chaque film contient 888 images sur 29,6 secondes en H.264 à 30 images/s et la piste AAC de fraise.m4a sans réencodage.
+
+| Format | Dimensions en pixels |
+|---|---|
+| Paysage | 1920 × 1080 |
+| Vertical | 1080 × 1920 |
+| Carré | 1080 × 1080 |
+| Portrait | 1080 × 1350 |
+
+Pour refaire les rendus à partir de cette version du dépôt, installer Python, Playwright avec Chromium et FFmpeg avec libx264. Depuis la racine, lancer `python cinema/exports/fraise.py`. La variable OUTPUT permet de choisir la destination et CHROMIUM le chemin du navigateur.
+
 ## TQG-SOC-003 · Recomposition des onze films
 
 [Comparer les six manches](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#triche) · [Voir le tampon de Miette](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#mutation) · [Survoler les îles](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#voyage)
