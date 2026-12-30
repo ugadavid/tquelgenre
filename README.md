@@ -2,6 +2,8 @@
 
 **[🎬 Le grand voyage · Le film de l’archipel](https://ugadavid.github.io/tquelgenre/cinema/voyage.html)** · 1 min · Version musicale avec guide de narration facultatif
 
+[Comparer les onze films dans quatre formats](https://ugadavid.github.io/tquelgenre/cinema/atelier.html)
+
 [Atelier des formats · La fraise sur quatre écrans](https://ugadavid.github.io/tquelgenre/cinema/formats.html)
 
 [La fraise · Premier spot de TQuel Genre ?](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le canapé](https://ugadavid.github.io/tquelgenre/cinema/canape.html) · [La fourmi](https://ugadavid.github.io/tquelgenre/cinema/fourmi.html) · [Après-midi](https://ugadavid.github.io/tquelgenre/cinema/apres-midi.html) · [Le concert clandestin](https://ugadavid.github.io/tquelgenre/cinema/concert.html) · [La lecture clandestine](https://ugadavid.github.io/tquelgenre/cinema/lecture.html) · [Le cinéma clandestin](https://ugadavid.github.io/tquelgenre/cinema/cinema.html) · [La triche](https://ugadavid.github.io/tquelgenre/cinema/triche.html) · [La sieste](https://ugadavid.github.io/tquelgenre/cinema/sieste.html) · [La mutation](https://ugadavid.github.io/tquelgenre/cinema/mutation.html) · [Carnet des trois campagnes](cinema/README.md)

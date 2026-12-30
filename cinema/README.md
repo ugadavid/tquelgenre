@@ -2,6 +2,14 @@
 
 [Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le voyage interactif de l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
 
+## TQG-SOC-002 · Les onze films sur quatre écrans
+
+[Ouvrir l’atelier](https://ugadavid.github.io/tquelgenre/cinema/atelier.html) · [La triche](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#triche) · [Le grand voyage](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#voyage)
+
+Choisir un film dans la bande de vignettes ou le menu. Les quatre vues partagent la même horloge et une seule bande-son. La première lecture démarre au début, sauf si un repère ou le curseur a déjà été utilisé.
+
+Le recadrage brut remplit chaque cadre. La fraise conserve sa recomposition scène par scène. Pour les dix autres films, Plan entier place le plan original dans la zone utile. En mode Manuel, choisir le format et ajuster le zoom et la position. Chaque couple film et format garde ses réglages jusqu’au rechargement. Les interfaces et les zones masquées sont des simulations indicatives.
+
 ## TQG-SOC-001 · La fraise sur quatre écrans
 
 [Ouvrir la maquette](https://ugadavid.github.io/tquelgenre/cinema/formats.html) · [Retrouver le film original](fraise.html)
