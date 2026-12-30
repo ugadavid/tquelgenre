@@ -118,5 +118,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 119 | [Le bâillement contagieux](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.119#hesitation) · Scène 4, Bulle garde ses joues de hamster. |
 | 120 | [La demande de mutation](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.120#hesitation) · Miette annule la demande. Les 19 réactions sont jouables. |
 | 121 | [Images et polices](atelier/ressources.md) · 105 fichiers séparés, album et impression PNG préservés. |
+| 122 | [Sons](atelier/sons.md) · Sept fichiers PCM séparés, mixage et synthèse conservés. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)

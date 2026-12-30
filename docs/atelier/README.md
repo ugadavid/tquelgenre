@@ -6,9 +6,9 @@
 
 [Catalogue des scènes et ressources](catalogue.md) · [Inventaire JSON](inventaire.json) · [Conception de l’Atelier](conception.md) · [11 missions](missions.md) · [Recette](recette.md)
 
-## Labo actuel · 0.1.1.121
+## Labo actuel · 0.1.1.122
 
-[FRONT-006 · Images, polices et export](ressources.md) · Le document pèse 1 232 777 octets. L’inventaire et le catalogue suivent cette version. Les mesures historiques ci-dessous décrivent la version avant extraction. Pour lancer le tampon depuis l’Atelier, chercher « valise » puis choisir **Réaction**.
+[FRONT-007 · Sons](sons.md) · [FRONT-006 · Images, polices et export](ressources.md) · Le document pèse 853 441 octets. L’inventaire et le catalogue suivent cette version. Les mesures historiques ci-dessous décrivent la version avant extraction. Pour lancer le tampon depuis l’Atelier, chercher « valise » puis choisir **Réaction**.
 
 ## Référence avant extraction · 0.1.1.120
 
@@ -64,7 +64,7 @@ Les numéros de ligne sont ceux du commit de référence. Les noms permettent de
 | `#surprise`, `#sans-faute` | Fêtes. Le singulier n’ouvre pas les 26 surprises |
 | `#album`, `#rares`, `#secretes`, `#legendaires`, `#mythique` | Album de démonstration et collections |
 
-Sans fragment, l’accueil s’ouvre. Le paramètre `?v=0.1.1.121` distingue des URL de cache. Seul le commit fige le contenu. Aucun de ces fragments ne sélectionne une réaction à un instant donné.
+Sans fragment, l’accueil s’ouvre. Le paramètre `?v=0.1.1.122` distingue des URL de cache. Seul le commit fige le contenu. Aucun de ces fragments ne sélectionne une réaction à un instant donné.
 
 ## Ce qu’il faut protéger
 

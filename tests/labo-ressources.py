@@ -13,7 +13,7 @@ class Handler(SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
     def end_headers(self):
         self.send_header('Cache-Control','public, max-age=600')
-        self.send_header('Content-Security-Policy',"connect-src 'none'")
+        self.send_header('Content-Security-Policy',"connect-src 'self'")
         super().end_headers()
     def do_GET(self):
         if self.path=='/reference/' and reference:

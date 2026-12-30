@@ -1,30 +1,30 @@
-# Catalogue de la référence alpha-0.1.1.121
+# Catalogue de la référence alpha-0.1.1.122
 
-Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#surprises).
+Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#surprises).
 
 ## Île et interruptions
 
 | N° | Scène et source | Durée | Repères de recherche | Réaction et durée | En partie |
 |---|---|---:|---|---|---|
-| 1 | Alors ? · `île/ask` L11049 | 3800 | regard, bouton | grin (1200) | — |
-| 2 | Coucou ! · `île/wave` L11070 | 4800 | salut, main | tug (1200) | — |
-| 3 | La carte mystère · `île/peek` L11096 | 4800 | carte mystère | card (1200) | — |
-| 4 | Le bâillement contagieux · `île/yawn` L11139 | 6000 | joues de hamster | puff (1200) | — |
-| 5 | La courte échelle · `île/climb` L11165 | 8200 | étoile | star (1200) | Étoile |
-| 6 | La pêche aux nuages · `île/fish` L11196 | 9000 | canne, chaussette | sock (1200) | Chaussette |
-| 7 | Le déménagement · `île/vacation` L11244 | 10000 | chaise longue, parasol | fold (1200) | — |
-| 8 | On est là ! · `île/signal` L11268 | 9000 | pancarte | ready (1200) | — |
-| 9 | Le pique-nique · `île/lunch` L11284 | 11000 | Miette, nappe, assiette | picnic (1200) | — |
-| 10 | La nuit tombe ! · `île/camp` L11320 | 14000 | Miette, tente, bonnet | night (1150) | Bonnet |
-| 11 | La civilisation · `île/village` L11345 | 14000 | Miette, maison, brouette | house (1200) | — |
-| 12 | L’installation définitive · `île/census` L11376 | 14000 | Miette, recensement | roll (1200) | — |
-| 13 | Par ici ! · `île/insist` L11403 | 7400 | bras, moulinet | wind (1200) | — |
-| 14 | Le trampoline à ressorts · `île/trampoline` L11443 | 11400 | bouton, ressorts | stretch (800), flight (1200), foot (900), relief (850) | — |
-| 15 | Un petit coup de pousse · `île/pushTogether` L11520 | 9400 | bouton, étoiles | flip (1200) | — |
-| 16 | Ça va briller ! · `île/polish` L11551 | 10800 | lunettes, chiffon | read (1050) | Lunettes |
-| 17 | Suivez la flèche ! · `île/spotlight` L11589 | 9800 | flèche, salut | clap (1200) | — |
-| 18 | Une petite faute de frappe · `île/typo` L11624 | 11800 | Miette, autocollant, fraise | berry (1200) | Autocollant |
-| 19 | La demande de mutation · `île/transfer` L11654 | 16000 | Miette, valise, doudou, tampon | hug (1200) | — |
+| 1 | Alors ? · `île/ask` L11083 | 3800 | regard, bouton | grin (1200) | — |
+| 2 | Coucou ! · `île/wave` L11104 | 4800 | salut, main | tug (1200) | — |
+| 3 | La carte mystère · `île/peek` L11130 | 4800 | carte mystère | card (1200) | — |
+| 4 | Le bâillement contagieux · `île/yawn` L11173 | 6000 | joues de hamster | puff (1200) | — |
+| 5 | La courte échelle · `île/climb` L11199 | 8200 | étoile | star (1200) | Étoile |
+| 6 | La pêche aux nuages · `île/fish` L11230 | 9000 | canne, chaussette | sock (1200) | Chaussette |
+| 7 | Le déménagement · `île/vacation` L11278 | 10000 | chaise longue, parasol | fold (1200) | — |
+| 8 | On est là ! · `île/signal` L11302 | 9000 | pancarte | ready (1200) | — |
+| 9 | Le pique-nique · `île/lunch` L11318 | 11000 | Miette, nappe, assiette | picnic (1200) | — |
+| 10 | La nuit tombe ! · `île/camp` L11354 | 14000 | Miette, tente, bonnet | night (1150) | Bonnet |
+| 11 | La civilisation · `île/village` L11379 | 14000 | Miette, maison, brouette | house (1200) | — |
+| 12 | L’installation définitive · `île/census` L11410 | 14000 | Miette, recensement | roll (1200) | — |
+| 13 | Par ici ! · `île/insist` L11437 | 7400 | bras, moulinet | wind (1200) | — |
+| 14 | Le trampoline à ressorts · `île/trampoline` L11477 | 11400 | bouton, ressorts | stretch (800), flight (1200), foot (900), relief (850) | — |
+| 15 | Un petit coup de pousse · `île/pushTogether` L11554 | 9400 | bouton, étoiles | flip (1200) | — |
+| 16 | Ça va briller ! · `île/polish` L11585 | 10800 | lunettes, chiffon | read (1050) | Lunettes |
+| 17 | Suivez la flèche ! · `île/spotlight` L11623 | 9800 | flèche, salut | clap (1200) | — |
+| 18 | Une petite faute de frappe · `île/typo` L11658 | 11800 | Miette, autocollant, fraise | berry (1200) | Autocollant |
+| 19 | La demande de mutation · `île/transfer` L11688 | 16000 | Miette, valise, doudou, tampon | hug (1200) | — |
 
 Pour le trampoline, les seuils sont 680, 6 568 et 8 300 ms. Le [carnet](../pris-sur-le-fait.md) décrit les gags. Les mots-clés sont éditoriaux. Les identifiants qualifiés servent à distinguer les homonymes.
 
@@ -197,52 +197,52 @@ La colonne Base64 compte uniquement les caractères de la charge encodée. Zéro
 | 3891.14 | const pictures pomme | image/webp | 0 | 19246 |
 | 3891.15 | const pictures parapluie | image/webp | 0 | 19850 |
 | 3891.16 | const pictures fleur | image/webp | 0 | 24088 |
-| 6777.1 | pagePCM  | audio/pcm | 51200 | 38400 |
-| 6778.1 | shutterPCM  | audio/pcm | 15360 | 11520 |
-| 6779.1 | saucerPCM  | audio/pcm | 74880 | 56160 |
-| 6780.1 | clothPCM  | audio/pcm | 37888 | 28416 |
-| 6781.1 | guitarPCM  | audio/pcm | 92800 | 69600 |
-| 6782.1 | drumsPCM  | audio/pcm | 92800 | 69600 |
-| 6783.1 | pocPCM  | audio/pcm | 16000 | 12000 |
-| 9444.1 | const rareArt Café catastrophe | image/webp | 0 | 321540 |
-| 9444.2 | const rareArt Même pas fatigués ! | image/webp | 0 | 238000 |
-| 9444.3 | const rareArt On fait la paix ? | image/webp | 0 | 189134 |
-| 9444.4 | const rareArt La remontada | image/webp | 0 | 230378 |
-| 9444.5 | const rareArt Lucky Luke | image/webp | 0 | 147962 |
-| 9523.1 | const secretArt Pris la main dans le sac | image/webp | 0 | 157236 |
-| 9523.2 | const secretArt On démissionne ! | image/webp | 0 | 286240 |
-| 9523.3 | const secretArt Le monde à l’envers | image/webp | 0 | 161562 |
-| 9523.4 | const secretArt Championnat du monde | image/webp | 0 | 224980 |
-| 9523.5 | const secretArt Le photographe photographié | image/webp | 0 | 156572 |
-| 9532.1 | const goldArt La revanche des Terriens | image/webp | 0 | 188994 |
-| 9532.2 | const goldArt Le tour du monde en quatre saisons | image/webp | 0 | 398970 |
-| 9532.3 | const goldArt Le Noël clandestin | image/webp | 0 | 326720 |
-| 9532.4 | const goldArt Le véritable maître du jeu | image/webp | 0 | 245822 |
-| 9532.5 | const goldArt La photo de famille | image/webp | 0 | 333952 |
-| 9600.1 | const mythArt Depuis le début… | image/webp | 0 | 144406 |
-| 10744.1 | const entries Chifoumi | image/webp | 0 | 17418 |
-| 10744.2 | const entries Discothèque | image/webp | 0 | 23326 |
-| 10744.3 | const entries Sieste | image/webp | 0 | 14338 |
-| 10744.4 | const entries Selfie | image/webp | 0 | 14132 |
-| 10744.5 | const entries Cinéma | image/webp | 0 | 17182 |
-| 10744.6 | const entries Partie de cartes | image/webp | 0 | 16914 |
-| 10744.7 | const entries Goûter | image/webp | 0 | 15350 |
-| 10744.8 | const entries Maquillage | image/webp | 0 | 13488 |
-| 10744.9 | const entries Lecture | image/webp | 0 | 17432 |
-| 10744.10 | const entries Yoga | image/webp | 0 | 15360 |
-| 10744.11 | const entries Concert | image/webp | 0 | 19296 |
-| 10744.12 | const entries Bulles de savon | image/webp | 0 | 18338 |
-| 10744.13 | const entries Échange de places | image/webp | 0 | 14936 |
-| 10744.14 | const entries Sabotage | image/webp | 0 | 14524 |
-| 10744.15 | const entries Dessin interdit | image/webp | 0 | 19862 |
-| 10744.16 | const entries Espionnage | image/webp | 0 | 15090 |
-| 10744.17 | const entries Dispute | image/webp | 0 | 15080 |
-| 10744.18 | const entries Portrait du joueur | image/webp | 0 | 19076 |
-| 10744.19 | const entries Tentative d’évasion | image/webp | 0 | 14716 |
-| 10744.20 | const entries Remplacement | image/webp | 0 | 17580 |
-| 10744.21 | const entries Confidence | image/webp | 0 | 15460 |
-| 10744.22 | const entries Câlin | image/webp | 0 | 12820 |
-| 10744.23 | const entries Cadeau | image/webp | 0 | 16298 |
-| 10744.24 | const entries Consolation | image/webp | 0 | 15132 |
-| 10744.25 | const entries Attente | image/webp | 0 | 17084 |
-| 10744.26 | const entries Tu nous as manqué | image/webp | 0 | 20486 |
+| 6778.1 | const pagePCM  | audio/pcm | 0 | 38400 |
+| 6779.1 | const shutterPCM  | audio/pcm | 0 | 11520 |
+| 6780.1 | const saucerPCM  | audio/pcm | 0 | 56160 |
+| 6781.1 | const clothPCM  | audio/pcm | 0 | 28416 |
+| 6782.1 | const guitarPCM  | audio/pcm | 0 | 69600 |
+| 6783.1 | const drumsPCM  | audio/pcm | 0 | 69600 |
+| 6784.1 | const pocPCM  | audio/pcm | 0 | 12000 |
+| 9478.1 | const rareArt Café catastrophe | image/webp | 0 | 321540 |
+| 9478.2 | const rareArt Même pas fatigués ! | image/webp | 0 | 238000 |
+| 9478.3 | const rareArt On fait la paix ? | image/webp | 0 | 189134 |
+| 9478.4 | const rareArt La remontada | image/webp | 0 | 230378 |
+| 9478.5 | const rareArt Lucky Luke | image/webp | 0 | 147962 |
+| 9557.1 | const secretArt Pris la main dans le sac | image/webp | 0 | 157236 |
+| 9557.2 | const secretArt On démissionne ! | image/webp | 0 | 286240 |
+| 9557.3 | const secretArt Le monde à l’envers | image/webp | 0 | 161562 |
+| 9557.4 | const secretArt Championnat du monde | image/webp | 0 | 224980 |
+| 9557.5 | const secretArt Le photographe photographié | image/webp | 0 | 156572 |
+| 9566.1 | const goldArt La revanche des Terriens | image/webp | 0 | 188994 |
+| 9566.2 | const goldArt Le tour du monde en quatre saisons | image/webp | 0 | 398970 |
+| 9566.3 | const goldArt Le Noël clandestin | image/webp | 0 | 326720 |
+| 9566.4 | const goldArt Le véritable maître du jeu | image/webp | 0 | 245822 |
+| 9566.5 | const goldArt La photo de famille | image/webp | 0 | 333952 |
+| 9634.1 | const mythArt Depuis le début… | image/webp | 0 | 144406 |
+| 10778.1 | const entries Chifoumi | image/webp | 0 | 17418 |
+| 10778.2 | const entries Discothèque | image/webp | 0 | 23326 |
+| 10778.3 | const entries Sieste | image/webp | 0 | 14338 |
+| 10778.4 | const entries Selfie | image/webp | 0 | 14132 |
+| 10778.5 | const entries Cinéma | image/webp | 0 | 17182 |
+| 10778.6 | const entries Partie de cartes | image/webp | 0 | 16914 |
+| 10778.7 | const entries Goûter | image/webp | 0 | 15350 |
+| 10778.8 | const entries Maquillage | image/webp | 0 | 13488 |
+| 10778.9 | const entries Lecture | image/webp | 0 | 17432 |
+| 10778.10 | const entries Yoga | image/webp | 0 | 15360 |
+| 10778.11 | const entries Concert | image/webp | 0 | 19296 |
+| 10778.12 | const entries Bulles de savon | image/webp | 0 | 18338 |
+| 10778.13 | const entries Échange de places | image/webp | 0 | 14936 |
+| 10778.14 | const entries Sabotage | image/webp | 0 | 14524 |
+| 10778.15 | const entries Dessin interdit | image/webp | 0 | 19862 |
+| 10778.16 | const entries Espionnage | image/webp | 0 | 15090 |
+| 10778.17 | const entries Dispute | image/webp | 0 | 15080 |
+| 10778.18 | const entries Portrait du joueur | image/webp | 0 | 19076 |
+| 10778.19 | const entries Tentative d’évasion | image/webp | 0 | 14716 |
+| 10778.20 | const entries Remplacement | image/webp | 0 | 17580 |
+| 10778.21 | const entries Confidence | image/webp | 0 | 15460 |
+| 10778.22 | const entries Câlin | image/webp | 0 | 12820 |
+| 10778.23 | const entries Cadeau | image/webp | 0 | 16298 |
+| 10778.24 | const entries Consolation | image/webp | 0 | 15132 |
+| 10778.25 | const entries Attente | image/webp | 0 | 17084 |
+| 10778.26 | const entries Tu nous as manqué | image/webp | 0 | 20486 |

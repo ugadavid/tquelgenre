@@ -1,13 +1,13 @@
 {
- "version": "alpha-0.1.1.121",
- "sha256": "065e81b13153f5d846955ec7bff13d965ebb86effd60018cfefdee47e4618131",
- "octets": 1232777,
- "lignes": 12823,
+ "version": "alpha-0.1.1.122",
+ "sha256": "b01b2fa9bb3c25e9954843be84eb0d058ff37fe4c1cca0e234472cf1212c6691",
+ "octets": 853441,
+ "lignes": 12857,
  "taillesBase64": {
   "font/ttf": 0,
   "image/webp": 0,
   "font/woff": 0,
-  "audio/pcm": 380928
+  "audio/pcm": 0
  },
  "ressources": [
   {
@@ -665,85 +665,85 @@
    "libellé": "fleur"
   },
   {
-   "source": "pagePCM",
-   "ligne": 6777,
+   "source": "const pagePCM",
+   "ligne": 6778,
    "rang": 1,
    "type": "audio/pcm",
-   "fichier": null,
-   "base64": 51200,
+   "fichier": "assets/sounds/page-d0bbf7acd1.pcm",
+   "base64": 0,
    "octets": 38400,
    "sha256": "d0bbf7acd1c8c36fa8fe93f18f8e3669d11ed4944eefe827a23e80879f3e5f7c",
    "ms": 800.0
   },
   {
-   "source": "shutterPCM",
-   "ligne": 6778,
+   "source": "const shutterPCM",
+   "ligne": 6779,
    "rang": 1,
    "type": "audio/pcm",
-   "fichier": null,
-   "base64": 15360,
+   "fichier": "assets/sounds/shutter-332686c6fb.pcm",
+   "base64": 0,
    "octets": 11520,
    "sha256": "332686c6fb08ff44989204ef1347964a130a8ba80d71b1880771d732b9ac5c36",
    "ms": 240.0
   },
   {
-   "source": "saucerPCM",
-   "ligne": 6779,
+   "source": "const saucerPCM",
+   "ligne": 6780,
    "rang": 1,
    "type": "audio/pcm",
-   "fichier": null,
-   "base64": 74880,
+   "fichier": "assets/sounds/saucer-1899baf854.pcm",
+   "base64": 0,
    "octets": 56160,
    "sha256": "1899baf854910219f3f7d49d6bf53b24e3e5f6830ef6468b5bfcb62921bd7e4b",
    "ms": 1170.0
   },
   {
-   "source": "clothPCM",
-   "ligne": 6780,
+   "source": "const clothPCM",
+   "ligne": 6781,
    "rang": 1,
    "type": "audio/pcm",
-   "fichier": null,
-   "base64": 37888,
+   "fichier": "assets/sounds/cloth-082ab72a7f.pcm",
+   "base64": 0,
    "octets": 28416,
    "sha256": "082ab72a7fd8b6a4d311c26a143548ce3090fc65698b9beba1e730e433e19a97",
    "ms": 592.0
   },
   {
-   "source": "guitarPCM",
-   "ligne": 6781,
+   "source": "const guitarPCM",
+   "ligne": 6782,
    "rang": 1,
    "type": "audio/pcm",
-   "fichier": null,
-   "base64": 92800,
+   "fichier": "assets/sounds/guitar-1b1cdaff21.pcm",
+   "base64": 0,
    "octets": 69600,
    "sha256": "1b1cdaff211d9152a282ffc5240fdb16ad6384a73bd483703c21ec1e6ee9212d",
    "ms": 1450.0
   },
   {
-   "source": "drumsPCM",
-   "ligne": 6782,
+   "source": "const drumsPCM",
+   "ligne": 6783,
    "rang": 1,
    "type": "audio/pcm",
-   "fichier": null,
-   "base64": 92800,
+   "fichier": "assets/sounds/drums-3e6efa8582.pcm",
+   "base64": 0,
    "octets": 69600,
    "sha256": "3e6efa8582b1a235f750c9b56c0704e467b50927d57120962603d372f47f5362",
    "ms": 1450.0
   },
   {
-   "source": "pocPCM",
-   "ligne": 6783,
+   "source": "const pocPCM",
+   "ligne": 6784,
    "rang": 1,
    "type": "audio/pcm",
-   "fichier": null,
-   "base64": 16000,
+   "fichier": "assets/sounds/poc-437739036f.pcm",
+   "base64": 0,
    "octets": 12000,
    "sha256": "437739036f081f6d12d7334853819b2240ebb8d1400a6fdc2b9b0f17cd9d5718",
    "ms": 250.0
   },
   {
    "source": "const rareArt",
-   "ligne": 9444,
+   "ligne": 9478,
    "rang": 1,
    "type": "image/webp",
    "fichier": "assets/album/rare-1-458bbb1263.webp",
@@ -754,7 +754,7 @@
   },
   {
    "source": "const rareArt",
-   "ligne": 9444,
+   "ligne": 9478,
    "rang": 2,
    "type": "image/webp",
    "fichier": "assets/album/rare-2-533eb6e421.webp",
@@ -765,7 +765,7 @@
   },
   {
    "source": "const rareArt",
-   "ligne": 9444,
+   "ligne": 9478,
    "rang": 3,
    "type": "image/webp",
    "fichier": "assets/album/rare-3-48812e5e4f.webp",
@@ -776,7 +776,7 @@
   },
   {
    "source": "const rareArt",
-   "ligne": 9444,
+   "ligne": 9478,
    "rang": 4,
    "type": "image/webp",
    "fichier": "assets/album/rare-4-0ddf046282.webp",
@@ -787,7 +787,7 @@
   },
   {
    "source": "const rareArt",
-   "ligne": 9444,
+   "ligne": 9478,
    "rang": 5,
    "type": "image/webp",
    "fichier": "assets/album/rare-5-2a9c37eba1.webp",
@@ -798,7 +798,7 @@
   },
   {
    "source": "const secretArt",
-   "ligne": 9523,
+   "ligne": 9557,
    "rang": 1,
    "type": "image/webp",
    "fichier": "assets/album/secret-1-59ca227b70.webp",
@@ -809,7 +809,7 @@
   },
   {
    "source": "const secretArt",
-   "ligne": 9523,
+   "ligne": 9557,
    "rang": 2,
    "type": "image/webp",
    "fichier": "assets/album/secret-2-fb1d9298ba.webp",
@@ -820,7 +820,7 @@
   },
   {
    "source": "const secretArt",
-   "ligne": 9523,
+   "ligne": 9557,
    "rang": 3,
    "type": "image/webp",
    "fichier": "assets/album/secret-3-91897ccc85.webp",
@@ -831,7 +831,7 @@
   },
   {
    "source": "const secretArt",
-   "ligne": 9523,
+   "ligne": 9557,
    "rang": 4,
    "type": "image/webp",
    "fichier": "assets/album/secret-4-3537f2144f.webp",
@@ -842,7 +842,7 @@
   },
   {
    "source": "const secretArt",
-   "ligne": 9523,
+   "ligne": 9557,
    "rang": 5,
    "type": "image/webp",
    "fichier": "assets/album/secret-5-b06169b13e.webp",
@@ -853,7 +853,7 @@
   },
   {
    "source": "const goldArt",
-   "ligne": 9532,
+   "ligne": 9566,
    "rang": 1,
    "type": "image/webp",
    "fichier": "assets/album/gold-1-1392ae964b.webp",
@@ -864,7 +864,7 @@
   },
   {
    "source": "const goldArt",
-   "ligne": 9532,
+   "ligne": 9566,
    "rang": 2,
    "type": "image/webp",
    "fichier": "assets/album/gold-2-cbaf70828b.webp",
@@ -875,7 +875,7 @@
   },
   {
    "source": "const goldArt",
-   "ligne": 9532,
+   "ligne": 9566,
    "rang": 3,
    "type": "image/webp",
    "fichier": "assets/album/gold-3-0a397b4205.webp",
@@ -886,7 +886,7 @@
   },
   {
    "source": "const goldArt",
-   "ligne": 9532,
+   "ligne": 9566,
    "rang": 4,
    "type": "image/webp",
    "fichier": "assets/album/gold-4-daeba36be8.webp",
@@ -897,7 +897,7 @@
   },
   {
    "source": "const goldArt",
-   "ligne": 9532,
+   "ligne": 9566,
    "rang": 5,
    "type": "image/webp",
    "fichier": "assets/album/gold-5-2594965b35.webp",
@@ -908,7 +908,7 @@
   },
   {
    "source": "const mythArt",
-   "ligne": 9600,
+   "ligne": 9634,
    "rang": 1,
    "type": "image/webp",
    "fichier": "assets/album/myth-1-58912cfcc6.webp",
@@ -919,7 +919,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 1,
    "type": "image/webp",
    "fichier": "assets/album/absence/caught-2614632efe.webp",
@@ -930,7 +930,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 2,
    "type": "image/webp",
    "fichier": "assets/album/absence/disco-61dcd3506a.webp",
@@ -941,7 +941,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 3,
    "type": "image/webp",
    "fichier": "assets/album/absence/nap-87befd95f4.webp",
@@ -952,7 +952,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 4,
    "type": "image/webp",
    "fichier": "assets/album/absence/selfie-e1bbe39b39.webp",
@@ -963,7 +963,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 5,
    "type": "image/webp",
    "fichier": "assets/album/absence/cinema-49dd9c9749.webp",
@@ -974,7 +974,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 6,
    "type": "image/webp",
    "fichier": "assets/album/absence/cards-a3c304d00c.webp",
@@ -985,7 +985,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 7,
    "type": "image/webp",
    "fichier": "assets/album/absence/snack-d5329ec988.webp",
@@ -996,7 +996,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 8,
    "type": "image/webp",
    "fichier": "assets/album/absence/makeup-4a386f8e64.webp",
@@ -1007,7 +1007,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 9,
    "type": "image/webp",
    "fichier": "assets/album/absence/reading-c60e3130da.webp",
@@ -1018,7 +1018,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 10,
    "type": "image/webp",
    "fichier": "assets/album/absence/yoga-4b2a0f6a5d.webp",
@@ -1029,7 +1029,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 11,
    "type": "image/webp",
    "fichier": "assets/album/absence/concert-c172a816bc.webp",
@@ -1040,7 +1040,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 12,
    "type": "image/webp",
    "fichier": "assets/album/absence/soap-293617b8e1.webp",
@@ -1051,7 +1051,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 13,
    "type": "image/webp",
    "fichier": "assets/album/absence/swap-c4bf84265f.webp",
@@ -1062,7 +1062,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 14,
    "type": "image/webp",
    "fichier": "assets/album/absence/sabotage-0189e6ab08.webp",
@@ -1073,7 +1073,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 15,
    "type": "image/webp",
    "fichier": "assets/album/absence/doodle-c412f67826.webp",
@@ -1084,7 +1084,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 16,
    "type": "image/webp",
    "fichier": "assets/album/absence/spy-84277af109.webp",
@@ -1095,7 +1095,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 17,
    "type": "image/webp",
    "fichier": "assets/album/absence/row-278e609e60.webp",
@@ -1106,7 +1106,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 18,
    "type": "image/webp",
    "fichier": "assets/album/absence/portrait-130f12d266.webp",
@@ -1117,7 +1117,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 19,
    "type": "image/webp",
    "fichier": "assets/album/absence/escape-9e6ec8c8b2.webp",
@@ -1128,7 +1128,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 20,
    "type": "image/webp",
    "fichier": "assets/album/absence/standin-a3bd80df69.webp",
@@ -1139,7 +1139,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 21,
    "type": "image/webp",
    "fichier": "assets/album/absence/secret-ffd9254368.webp",
@@ -1150,7 +1150,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 22,
    "type": "image/webp",
    "fichier": "assets/album/absence/hug-05d44d1178.webp",
@@ -1161,7 +1161,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 23,
    "type": "image/webp",
    "fichier": "assets/album/absence/gift-5ea93679e4.webp",
@@ -1172,7 +1172,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 24,
    "type": "image/webp",
    "fichier": "assets/album/absence/comfort-aa130f1a07.webp",
@@ -1183,7 +1183,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 25,
    "type": "image/webp",
    "fichier": "assets/album/absence/reunion-2eefaea801.webp",
@@ -1194,7 +1194,7 @@
   },
   {
    "source": "const entries",
-   "ligne": 10744,
+   "ligne": 10778,
    "rang": 26,
    "type": "image/webp",
    "fichier": "assets/album/absence/missed-8a4296dc31.webp",
@@ -1512,7 +1512,7 @@
    "numéro": 1,
    "titre": "Alors ?",
    "ms": 3800,
-   "ligne": 11049,
+   "ligne": 11083,
    "repères": "regard, bouton",
    "réactions": {
     "grin": 1200
@@ -1524,7 +1524,7 @@
    "numéro": 2,
    "titre": "Coucou !",
    "ms": 4800,
-   "ligne": 11070,
+   "ligne": 11104,
    "repères": "salut, main",
    "réactions": {
     "tug": 1200
@@ -1536,7 +1536,7 @@
    "numéro": 3,
    "titre": "La carte mystère",
    "ms": 4800,
-   "ligne": 11096,
+   "ligne": 11130,
    "repères": "carte mystère",
    "réactions": {
     "card": 1200
@@ -1548,7 +1548,7 @@
    "numéro": 4,
    "titre": "Le bâillement contagieux",
    "ms": 6000,
-   "ligne": 11139,
+   "ligne": 11173,
    "repères": "joues de hamster",
    "réactions": {
     "puff": 1200
@@ -1560,7 +1560,7 @@
    "numéro": 5,
    "titre": "La courte échelle",
    "ms": 8200,
-   "ligne": 11165,
+   "ligne": 11199,
    "repères": "étoile",
    "réactions": {
     "star": 1200
@@ -1572,7 +1572,7 @@
    "numéro": 6,
    "titre": "La pêche aux nuages",
    "ms": 9000,
-   "ligne": 11196,
+   "ligne": 11230,
    "repères": "canne, chaussette",
    "réactions": {
     "sock": 1200
@@ -1584,7 +1584,7 @@
    "numéro": 7,
    "titre": "Le déménagement",
    "ms": 10000,
-   "ligne": 11244,
+   "ligne": 11278,
    "repères": "chaise longue, parasol",
    "réactions": {
     "fold": 1200
@@ -1596,7 +1596,7 @@
    "numéro": 8,
    "titre": "On est là !",
    "ms": 9000,
-   "ligne": 11268,
+   "ligne": 11302,
    "repères": "pancarte",
    "réactions": {
     "ready": 1200
@@ -1608,7 +1608,7 @@
    "numéro": 9,
    "titre": "Le pique-nique",
    "ms": 11000,
-   "ligne": 11284,
+   "ligne": 11318,
    "repères": "Miette, nappe, assiette",
    "réactions": {
     "picnic": 1200
@@ -1620,7 +1620,7 @@
    "numéro": 10,
    "titre": "La nuit tombe !",
    "ms": 14000,
-   "ligne": 11320,
+   "ligne": 11354,
    "repères": "Miette, tente, bonnet",
    "réactions": {
     "night": 1150
@@ -1632,7 +1632,7 @@
    "numéro": 11,
    "titre": "La civilisation",
    "ms": 14000,
-   "ligne": 11345,
+   "ligne": 11379,
    "repères": "Miette, maison, brouette",
    "réactions": {
     "house": 1200
@@ -1644,7 +1644,7 @@
    "numéro": 12,
    "titre": "L’installation définitive",
    "ms": 14000,
-   "ligne": 11376,
+   "ligne": 11410,
    "repères": "Miette, recensement",
    "réactions": {
     "roll": 1200
@@ -1656,7 +1656,7 @@
    "numéro": 13,
    "titre": "Par ici !",
    "ms": 7400,
-   "ligne": 11403,
+   "ligne": 11437,
    "repères": "bras, moulinet",
    "réactions": {
     "wind": 1200
@@ -1668,7 +1668,7 @@
    "numéro": 14,
    "titre": "Le trampoline à ressorts",
    "ms": 11400,
-   "ligne": 11443,
+   "ligne": 11477,
    "repères": "bouton, ressorts",
    "réactions": {
     "stretch": 800,
@@ -1683,7 +1683,7 @@
    "numéro": 15,
    "titre": "Un petit coup de pousse",
    "ms": 9400,
-   "ligne": 11520,
+   "ligne": 11554,
    "repères": "bouton, étoiles",
    "réactions": {
     "flip": 1200
@@ -1695,7 +1695,7 @@
    "numéro": 16,
    "titre": "Ça va briller !",
    "ms": 10800,
-   "ligne": 11551,
+   "ligne": 11585,
    "repères": "lunettes, chiffon",
    "réactions": {
     "read": 1050
@@ -1707,7 +1707,7 @@
    "numéro": 17,
    "titre": "Suivez la flèche !",
    "ms": 9800,
-   "ligne": 11589,
+   "ligne": 11623,
    "repères": "flèche, salut",
    "réactions": {
     "clap": 1200
@@ -1719,7 +1719,7 @@
    "numéro": 18,
    "titre": "Une petite faute de frappe",
    "ms": 11800,
-   "ligne": 11624,
+   "ligne": 11658,
    "repères": "Miette, autocollant, fraise",
    "réactions": {
     "berry": 1200
@@ -1731,7 +1731,7 @@
    "numéro": 19,
    "titre": "La demande de mutation",
    "ms": 16000,
-   "ligne": 11654,
+   "ligne": 11688,
    "repères": "Miette, valise, doudou, tampon",
    "réactions": {
     "hug": 1200
@@ -6988,7 +6988,7 @@
    "button"
   ],
   [
-   12813,
+   12847,
    "template",
    "gustave",
    null,
@@ -7442,1291 +7442,1307 @@
     "arm"
    ],
    [
-    6751,
+    6752,
     "setGain"
    ],
    [
-    6759,
+    6760,
     "channel"
    ],
    [
-    6768,
+    6769,
     "silence"
    ],
    [
-    6787,
-    "decodeMono"
+    6788,
+    "prepareSample"
    ],
    [
-    6795,
+    6792,
+    "accept"
+   ],
+   [
+    6796,
+    "failed"
+   ],
+   [
+    6808,
+    "warmSamples"
+   ],
+   [
+    6814,
+    "sampleBuffer"
+   ],
+   [
+    6828,
     "stopPaper"
    ],
    [
-    6802,
+    6835,
     "rustle"
    ],
    [
-    6815,
+    6849,
     "effect"
    ],
    [
-    6938,
+    6972,
     "audition"
    ],
    [
-    6944,
+    6978,
     "testEffect"
    ],
    [
-    6950,
+    6984,
     "note"
    ],
    [
-    6961,
+    6995,
     "answerSound"
    ],
    [
-    6996,
+    7030,
     "stopPreview"
    ],
    [
-    7002,
+    7036,
     "previewSound"
    ],
    [
-    7012,
+    7046,
     "showTrialBack"
    ],
    [
-    7016,
+    7050,
     "finishTurn"
    ],
    [
-    7022,
+    7056,
     "flip"
    ],
    [
-    7046,
+    7080,
     "paintCurl"
    ],
    [
-    7061,
+    7095,
     "point"
    ],
    [
-    7067,
+    7101,
     "boundary"
    ],
    [
-    7099,
+    7133,
     "shutFold"
    ],
    [
-    7105,
+    7139,
     "rollFold"
    ],
    [
-    7107,
+    7141,
     "step"
    ],
    [
-    7124,
+    7158,
     "pullFold"
    ],
    [
-    7137,
+    7171,
     "liftCorner"
    ],
    [
-    7165,
+    7199,
     "questionMarks"
    ],
    [
-    7178,
+    7212,
     "sneak"
    ],
    [
-    7187,
+    7221,
     "clearCuriosity"
    ],
    [
-    7196,
+    7230,
     "pinch"
    ],
    [
-    7198,
+    7232,
     "edge"
    ],
    [
-    7208,
+    7242,
     "holdPaper"
    ],
    [
-    7228,
+    7262,
     "orientPaper"
    ],
    [
-    7235,
+    7269,
     "animateGrip"
    ],
    [
-    7242,
+    7276,
     "tick"
    ],
    [
-    7262,
+    7296,
     "releasePaper"
    ],
    [
-    7272,
+    7306,
     "stopCatch"
    ],
    [
-    7277,
+    7311,
     "catchCard"
    ],
    [
-    7290,
+    7324,
     "usable"
    ],
    [
-    7291,
+    7325,
     "aim"
    ],
    [
-    7295,
+    7329,
     "pose"
    ],
    [
-    7297,
+    7331,
     "bounceBack"
    ],
    [
-    7302,
+    7336,
     "mountFriend"
    ],
    [
-    7358,
+    7392,
     "clearCoffee"
    ],
    [
-    7368,
+    7402,
     "coffeeCup"
    ],
    [
-    7384,
+    7418,
     "takeOff"
    ],
    [
-    7401,
+    7435,
     "pour"
    ],
    [
-    7421,
+    7455,
     "spillCoffee"
    ],
    [
-    7429,
+    7463,
     "step"
    ],
    [
-    7440,
+    7474,
     "endGag"
    ],
    [
-    7451,
+    7485,
     "startGag"
    ],
    [
-    7465,
+    7499,
     "step"
-   ],
-   [
-    7483,
-    "sceneKit"
-   ],
-   [
-    7484,
-    "add"
-   ],
-   [
-    7490,
-    "vector"
-   ],
-   [
-    7496,
-    "detach"
-   ],
-   [
-    7515,
-    "soft"
    ],
    [
     7517,
-    "place"
+    "sceneKit"
    ],
    [
-    7520,
-    "glint"
+    7518,
+    "add"
    ],
    [
-    7523,
-    "sideEye"
-   ],
-   [
-    7556,
-    "picnic"
-   ],
-   [
-    7611,
-    "reading"
-   ],
-   [
-    7658,
-    "bedtime"
-   ],
-   [
-    7712,
-    "lookAway"
-   ],
-   [
-    7734,
-    "resetFriends"
-   ],
-   [
-    7751,
-    "watchCard"
-   ],
-   [
-    7765,
-    "followCard"
-   ],
-   [
-    7775,
-    "poseFriends"
-   ],
-   [
-    7803,
-    "stopDemo"
-   ],
-   [
-    7825,
-    "tick"
-   ],
-   [
-    7839,
-    "dragFactor"
-   ],
-   [
-    7840,
-    "dragThreshold"
-   ],
-   [
-    7843,
-    "changeDrag"
-   ],
-   [
-    7867,
-    "release"
-   ],
-   [
-    7904,
-    "interruptGesture"
-   ],
-   [
-    7908,
-    "burst"
-   ],
-   [
-    7928,
-    "react"
-   ],
-   [
-    7948,
-    "earnedParty"
-   ],
-   [
-    7977,
-    "stopParty"
-   ],
-   [
-    7991,
-    "cueFinale"
-   ],
-   [
-    8017,
-    "surpriseFinale"
-   ],
-   [
-    8024,
-    "track"
-   ],
-   [
-    8027,
-    "fade"
-   ],
-   [
-    8135,
-    "perfectFinale"
-   ],
-   [
-    8143,
-    "sequence"
-   ],
-   [
-    8150,
-    "part"
-   ],
-   [
-    8153,
-    "position"
-   ],
-   [
-    8276,
-    "souvenirLook"
-   ],
-   [
-    8279,
-    "souvenirPNG"
-   ],
-   [
-    8292,
+    7524,
     "vector"
    ],
    [
-    8307,
-    "artwork"
+    7530,
+    "detach"
    ],
    [
-    8315,
-    "portrait"
+    7549,
+    "soft"
    ],
    [
-    8342,
-    "paint"
+    7551,
+    "place"
    ],
    [
-    8364,
-    "stops"
-   ],
-   [
-    8365,
-    "roundBox"
-   ],
-   [
-    8366,
-    "shadow"
-   ],
-   [
-    8394,
-    "lettering"
-   ],
-   [
-    8411,
-    "planet"
-   ],
-   [
-    8413,
-    "ring"
-   ],
-   [
-    8426,
-    "orbitCaption"
-   ],
-   [
-    8434,
-    "drawEncounter"
-   ],
-   [
-    8437,
-    "glow"
-   ],
-   [
-    8441,
+    7554,
     "glint"
    ],
    [
-    8502,
-    "hoop"
+    7557,
+    "sideEye"
    ],
    [
-    8560,
-    "forget"
+    7590,
+    "picnic"
    ],
    [
-    8571,
-    "filename"
+    7645,
+    "reading"
    ],
    [
-    8576,
-    "develop"
+    7692,
+    "bedtime"
    ],
    [
-    8599,
-    "open"
+    7746,
+    "lookAway"
    ],
    [
-    8636,
-    "showParty"
+    7768,
+    "resetFriends"
    ],
    [
-    8714,
-    "accent"
+    7785,
+    "watchCard"
    ],
    [
-    8761,
-    "clearTrail"
+    7799,
+    "followCard"
    ],
    [
-    8764,
-    "paintFlight"
+    7809,
+    "poseFriends"
    ],
    [
-    8785,
-    "dot"
+    7837,
+    "stopDemo"
    ],
    [
-    8793,
-    "trace"
-   ],
-   [
-    8838,
-    "launch"
-   ],
-   [
-    8891,
-    "play"
-   ],
-   [
-    8930,
-    "command"
-   ],
-   [
-    8934,
-    "openDialog"
-   ],
-   [
-    8940,
-    "closeDialog"
-   ],
-   [
-    8945,
-    "info"
-   ],
-   [
-    8953,
-    "showFinish"
-   ],
-   [
-    8961,
-    "showLog"
-   ],
-   [
-    8977,
-    "restart"
-   ],
-   [
-    9011,
-    "outfitFor"
-   ],
-   [
-    9017,
-    "dailyControl"
-   ],
-   [
-    9040,
-    "dailyFeatures"
-   ],
-   [
-    9056,
-    "features"
-   ],
-   [
-    9078,
-    "enterBoard"
-   ],
-   [
-    9085,
-    "dress"
-   ],
-   [
-    9118,
-    "resetCalendar"
-   ],
-   [
-    9119,
-    "localDayChange"
-   ],
-   [
-    9129,
-    "initWardrobe"
-   ],
-   [
-    9192,
-    "disk"
-   ],
-   [
-    9195,
-    "line"
-   ],
-   [
-    9198,
-    "halo"
-   ],
-   [
-    9202,
-    "lights"
-   ],
-   [
-    9219,
-    "snow"
-   ],
-   [
-    9228,
-    "firework"
-   ],
-   [
-    9258,
-    "fireworks"
-   ],
-   [
-    9294,
-    "drift"
-   ],
-   [
-    9350,
-    "paint"
-   ],
-   [
-    9373,
-    "active"
-   ],
-   [
-    9374,
-    "loop"
-   ],
-   [
-    9381,
-    "restart"
-   ],
-   [
-    9387,
-    "trigger"
-   ],
-   [
-    9447,
-    "rareById"
-   ],
-   [
-    9449,
-    "rarePrintPNG"
-   ],
-   [
-    9469,
-    "rareOutcomes"
-   ],
-   [
-    9488,
-    "reset"
-   ],
-   [
-    9489,
-    "begin"
-   ],
-   [
-    9490,
-    "win"
-   ],
-   [
-    9498,
-    "seen"
-   ],
-   [
-    9533,
-    "goldLook"
-   ],
-   [
-    9536,
-    "goldOutcomes"
-   ],
-   [
-    9548,
-    "goldPNG"
-   ],
-   [
-    9553,
-    "grad"
-   ],
-   [
-    9559,
-    "rect"
-   ],
-   [
-    9581,
-    "revealGold"
-   ],
-   [
-    9601,
-    "mythPNG"
-   ],
-   [
-    9606,
-    "grad"
-   ],
-   [
-    9609,
-    "rect"
-   ],
-   [
-    9636,
-    "reset"
-   ],
-   [
-    9637,
-    "award"
-   ],
-   [
-    9647,
-    "seen"
-   ],
-   [
-    9652,
-    "duel"
-   ],
-   [
-    9695,
-    "read"
-   ],
-   [
-    9708,
-    "keep"
-   ],
-   [
-    9720,
-    "reload"
-   ],
-   [
-    9728,
-    "get"
-   ],
-   [
-    9736,
-    "markZero"
-   ],
-   [
-    9743,
-    "checkGold"
-   ],
-   [
-    9755,
-    "goldScore"
-   ],
-   [
-    9770,
-    "goldOffer"
-   ],
-   [
-    9776,
-    "seenGold"
-   ],
-   [
-    9782,
-    "dressPair"
-   ],
-   [
-    9800,
-    "count"
-   ],
-   [
-    9818,
-    "thumbnail"
-   ],
-   [
-    9831,
-    "miniature"
-   ],
-   [
-    9843,
-    "plate"
-   ],
-   [
-    9879,
-    "secretPage"
-   ],
-   [
-    9911,
-    "viewSecret"
-   ],
-   [
-    9921,
-    "pilot"
-   ],
-   [
-    9934,
-    "goldPage"
-   ],
-   [
-    9962,
-    "viewGold"
-   ],
-   [
-    9981,
-    "owned"
-   ],
-   [
-    9989,
-    "mark"
-   ],
-   [
-    9992,
-    "badge"
-   ],
-   [
-    9999,
-    "light"
-   ],
-   [
-    10002,
-    "message"
-   ],
-   [
-    10007,
-    "cancel"
-   ],
-   [
-    10014,
-    "clear"
-   ],
-   [
-    10022,
-    "select"
-   ],
-   [
-    10026,
-    "prepare"
-   ],
-   [
-    10036,
-    "showPhoto"
-   ],
-   [
-    10040,
-    "reveal"
-   ],
-   [
-    10069,
-    "render"
-   ],
-   [
-    10082,
-    "startHold"
-   ],
-   [
-    10087,
-    "step"
-   ],
-   [
-    10101,
-    "complete"
-   ],
-   [
-    10111,
-    "endHold"
-   ],
-   [
-    10143,
-    "classicHint"
-   ],
-   [
-    10149,
-    "section"
-   ],
-   [
-    10165,
-    "reveal"
-   ],
-   [
-    10171,
-    "rarePage"
-   ],
-   [
-    10195,
-    "viewRare"
-   ],
-   [
-    10210,
-    "drawSlots"
-   ],
-   [
-    10237,
-    "page"
-   ],
-   [
-    10265,
-    "locationInBook"
-   ],
-   [
-    10274,
-    "visit"
-   ],
-   [
-    10282,
-    "localInk"
-   ],
-   [
-    10296,
-    "pattern"
-   ],
-   [
-    10307,
-    "proof"
-   ],
-   [
-    10319,
-    "build"
-   ],
-   [
-    10336,
-    "paint"
-   ],
-   [
-    10354,
-    "drop"
-   ],
-   [
-    10359,
-    "glide"
-   ],
-   [
-    10365,
+    7859,
     "tick"
    ],
    [
-    10375,
+    7873,
+    "dragFactor"
+   ],
+   [
+    7874,
+    "dragThreshold"
+   ],
+   [
+    7877,
+    "changeDrag"
+   ],
+   [
+    7901,
     "release"
    ],
    [
-    10382,
+    7938,
+    "interruptGesture"
+   ],
+   [
+    7942,
+    "burst"
+   ],
+   [
+    7962,
+    "react"
+   ],
+   [
+    7982,
+    "earnedParty"
+   ],
+   [
+    8011,
+    "stopParty"
+   ],
+   [
+    8025,
+    "cueFinale"
+   ],
+   [
+    8051,
+    "surpriseFinale"
+   ],
+   [
+    8058,
+    "track"
+   ],
+   [
+    8061,
+    "fade"
+   ],
+   [
+    8169,
+    "perfectFinale"
+   ],
+   [
+    8177,
+    "sequence"
+   ],
+   [
+    8184,
+    "part"
+   ],
+   [
+    8187,
+    "position"
+   ],
+   [
+    8310,
+    "souvenirLook"
+   ],
+   [
+    8313,
+    "souvenirPNG"
+   ],
+   [
+    8326,
+    "vector"
+   ],
+   [
+    8341,
+    "artwork"
+   ],
+   [
+    8349,
+    "portrait"
+   ],
+   [
+    8376,
+    "paint"
+   ],
+   [
+    8398,
+    "stops"
+   ],
+   [
+    8399,
+    "roundBox"
+   ],
+   [
+    8400,
+    "shadow"
+   ],
+   [
+    8428,
+    "lettering"
+   ],
+   [
+    8445,
+    "planet"
+   ],
+   [
+    8447,
+    "ring"
+   ],
+   [
+    8460,
+    "orbitCaption"
+   ],
+   [
+    8468,
+    "drawEncounter"
+   ],
+   [
+    8471,
+    "glow"
+   ],
+   [
+    8475,
+    "glint"
+   ],
+   [
+    8536,
+    "hoop"
+   ],
+   [
+    8594,
+    "forget"
+   ],
+   [
+    8605,
+    "filename"
+   ],
+   [
+    8610,
+    "develop"
+   ],
+   [
+    8633,
+    "open"
+   ],
+   [
+    8670,
+    "showParty"
+   ],
+   [
+    8748,
+    "accent"
+   ],
+   [
+    8795,
+    "clearTrail"
+   ],
+   [
+    8798,
+    "paintFlight"
+   ],
+   [
+    8819,
+    "dot"
+   ],
+   [
+    8827,
+    "trace"
+   ],
+   [
+    8872,
+    "launch"
+   ],
+   [
+    8925,
+    "play"
+   ],
+   [
+    8964,
+    "command"
+   ],
+   [
+    8968,
+    "openDialog"
+   ],
+   [
+    8974,
+    "closeDialog"
+   ],
+   [
+    8979,
+    "info"
+   ],
+   [
+    8987,
+    "showFinish"
+   ],
+   [
+    8995,
+    "showLog"
+   ],
+   [
+    9011,
+    "restart"
+   ],
+   [
+    9045,
+    "outfitFor"
+   ],
+   [
+    9051,
+    "dailyControl"
+   ],
+   [
+    9074,
+    "dailyFeatures"
+   ],
+   [
+    9090,
+    "features"
+   ],
+   [
+    9112,
+    "enterBoard"
+   ],
+   [
+    9119,
+    "dress"
+   ],
+   [
+    9152,
+    "resetCalendar"
+   ],
+   [
+    9153,
+    "localDayChange"
+   ],
+   [
+    9163,
+    "initWardrobe"
+   ],
+   [
+    9226,
+    "disk"
+   ],
+   [
+    9229,
+    "line"
+   ],
+   [
+    9232,
+    "halo"
+   ],
+   [
+    9236,
+    "lights"
+   ],
+   [
+    9253,
+    "snow"
+   ],
+   [
+    9262,
+    "firework"
+   ],
+   [
+    9292,
+    "fireworks"
+   ],
+   [
+    9328,
+    "drift"
+   ],
+   [
+    9384,
+    "paint"
+   ],
+   [
+    9407,
+    "active"
+   ],
+   [
+    9408,
+    "loop"
+   ],
+   [
+    9415,
+    "restart"
+   ],
+   [
+    9421,
+    "trigger"
+   ],
+   [
+    9481,
+    "rareById"
+   ],
+   [
+    9483,
+    "rarePrintPNG"
+   ],
+   [
+    9503,
+    "rareOutcomes"
+   ],
+   [
+    9522,
     "reset"
    ],
    [
-    10385,
-    "flush"
-   ],
-   [
-    10388,
-    "step"
-   ],
-   [
-    10398,
-    "down"
-   ],
-   [
-    10407,
-    "update"
-   ],
-   [
-    10420,
-    "change"
-   ],
-   [
-    10437,
-    "up"
-   ],
-   [
-    10451,
-    "cancel"
-   ],
-   [
-    10479,
-    "step"
-   ],
-   [
-    10480,
-    "choose"
-   ],
-   [
-    10486,
-    "show"
-   ],
-   [
-    10496,
-    "caption"
-   ],
-   [
-    10532,
-    "fillGuide"
-   ],
-   [
-    10587,
-    "message"
-   ],
-   [
-    10601,
-    "clear"
-   ],
-   [
-    10609,
-    "reset"
-   ],
-   [
-    10618,
-    "advance"
-   ],
-   [
-    10623,
-    "respond"
-   ],
-   [
-    10647,
-    "track"
-   ],
-   [
-    10659,
-    "cancel"
-   ],
-   [
-    10700,
-    "guidePage"
-   ],
-   [
-    10718,
-    "openGuide"
-   ],
-   [
-    10749,
-    "read"
-   ],
-   [
-    10759,
-    "record"
-   ],
-   [
-    10767,
-    "view"
-   ],
-   [
-    10780,
-    "all"
-   ],
-   [
-    10792,
-    "open"
-   ],
-   [
-    10850,
-    "text"
-   ],
-   [
-    10851,
-    "disconnect"
-   ],
-   [
-    10852,
-    "music"
-   ],
-   [
-    10858,
-    "cue"
-   ],
-   [
-    10879,
-    "draw"
-   ],
-   [
-    10950,
-    "show"
-   ],
-   [
-    10961,
-    "tick"
-   ],
-   [
-    10968,
-    "open"
-   ],
-   [
-    10974,
-    "updateSound"
-   ],
-   [
-    11018,
-    "shuffleHome"
-   ],
-   [
-    11027,
-    "scheduleHome"
-   ],
-   [
-    11034,
-    "finishScene"
-   ],
-   [
-    11042,
-    "resetIdle"
-   ],
-   [
-    11049,
-    "ask"
-   ],
-   [
-    11056,
-    "pose"
-   ],
-   [
-    11070,
-    "wave"
-   ],
-   [
-    11074,
-    "track"
-   ],
-   [
-    11081,
-    "arm"
-   ],
-   [
-    11096,
-    "peek"
-   ],
-   [
-    11103,
-    "sleepyFace"
-   ],
-   [
-    11139,
-    "yawn"
-   ],
-   [
-    11143,
-    "animate"
-   ],
-   [
-    11147,
-    "show"
-   ],
-   [
-    11165,
-    "climb"
-   ],
-   [
-    11169,
-    "path"
-   ],
-   [
-    11196,
-    "fish"
-   ],
-   [
-    11200,
-    "playFrames"
-   ],
-   [
-    11201,
-    "move"
-   ],
-   [
-    11244,
-    "vacation"
-   ],
-   [
-    11248,
-    "track"
-   ],
-   [
-    11253,
-    "actor"
-   ],
-   [
-    11268,
-    "signal"
-   ],
-   [
-    11272,
-    "track"
-   ],
-   [
-    11284,
-    "lunch"
-   ],
-   [
-    11288,
-    "track"
-   ],
-   [
-    11291,
-    "prop"
-   ],
-   [
-    11320,
-    "camp"
-   ],
-   [
-    11324,
-    "track"
-   ],
-   [
-    11327,
-    "prop"
-   ],
-   [
-    11345,
-    "village"
-   ],
-   [
-    11349,
-    "track"
-   ],
-   [
-    11352,
-    "prop"
-   ],
-   [
-    11376,
-    "census"
-   ],
-   [
-    11380,
-    "track"
-   ],
-   [
-    11383,
-    "prop"
-   ],
-   [
-    11403,
-    "insist"
-   ],
-   [
-    11407,
-    "track"
-   ],
-   [
-    11426,
-    "springSound"
-   ],
-   [
-    11443,
-    "trampoline"
-   ],
-   [
-    11465,
-    "compression"
-   ],
-   [
-    11520,
-    "pushTogether"
-   ],
-   [
-    11525,
-    "run"
-   ],
-   [
-    11551,
-    "polish"
-   ],
-   [
-    11557,
-    "move95"
-   ],
-   [
-    11589,
-    "spotlight"
-   ],
-   [
-    11597,
-    "track"
-   ],
-   [
-    11600,
-    "arrow"
-   ],
-   [
-    11613,
-    "gesture"
-   ],
-   [
-    11624,
-    "typo"
-   ],
-   [
-    11629,
-    "track"
-   ],
-   [
-    11632,
-    "tap"
-   ],
-   [
-    11654,
-    "transfer"
-   ],
-   [
-    11658,
-    "track"
-   ],
-   [
-    11661,
-    "pose"
-   ],
-   [
-    11709,
-    "watch"
-   ],
-   [
-    11722,
-    "backToList"
-   ],
-   [
-    11742,
-    "interrupt99"
-   ],
-   [
-    11750,
-    "finishCatch"
-   ],
-   [
-    11760,
-    "caught"
-   ],
-   [
-    11825,
-    "animate"
-   ],
-   [
-    11926,
-    "grip"
-   ],
-   [
-    12104,
-    "refresh"
-   ],
-   [
-    12112,
-    "open"
-   ],
-   [
-    12117,
-    "close"
-   ],
-   [
-    12118,
-    "crossWithBerry"
-   ],
-   [
-    12140,
+    9523,
     "begin"
    ],
    [
-    12142,
-    "wear"
+    9524,
+    "win"
    ],
    [
-    12186,
+    9532,
+    "seen"
+   ],
+   [
+    9567,
+    "goldLook"
+   ],
+   [
+    9570,
+    "goldOutcomes"
+   ],
+   [
+    9582,
+    "goldPNG"
+   ],
+   [
+    9587,
+    "grad"
+   ],
+   [
+    9593,
+    "rect"
+   ],
+   [
+    9615,
+    "revealGold"
+   ],
+   [
+    9635,
+    "mythPNG"
+   ],
+   [
+    9640,
+    "grad"
+   ],
+   [
+    9643,
+    "rect"
+   ],
+   [
+    9670,
+    "reset"
+   ],
+   [
+    9671,
+    "award"
+   ],
+   [
+    9681,
+    "seen"
+   ],
+   [
+    9686,
+    "duel"
+   ],
+   [
+    9729,
+    "read"
+   ],
+   [
+    9742,
+    "keep"
+   ],
+   [
+    9754,
+    "reload"
+   ],
+   [
+    9762,
+    "get"
+   ],
+   [
+    9770,
+    "markZero"
+   ],
+   [
+    9777,
+    "checkGold"
+   ],
+   [
+    9789,
+    "goldScore"
+   ],
+   [
+    9804,
+    "goldOffer"
+   ],
+   [
+    9810,
+    "seenGold"
+   ],
+   [
+    9816,
+    "dressPair"
+   ],
+   [
+    9834,
+    "count"
+   ],
+   [
+    9852,
+    "thumbnail"
+   ],
+   [
+    9865,
+    "miniature"
+   ],
+   [
+    9877,
+    "plate"
+   ],
+   [
+    9913,
+    "secretPage"
+   ],
+   [
+    9945,
+    "viewSecret"
+   ],
+   [
+    9955,
+    "pilot"
+   ],
+   [
+    9968,
+    "goldPage"
+   ],
+   [
+    9996,
+    "viewGold"
+   ],
+   [
+    10015,
+    "owned"
+   ],
+   [
+    10023,
+    "mark"
+   ],
+   [
+    10026,
+    "badge"
+   ],
+   [
+    10033,
+    "light"
+   ],
+   [
+    10036,
+    "message"
+   ],
+   [
+    10041,
+    "cancel"
+   ],
+   [
+    10048,
+    "clear"
+   ],
+   [
+    10056,
+    "select"
+   ],
+   [
+    10060,
+    "prepare"
+   ],
+   [
+    10070,
+    "showPhoto"
+   ],
+   [
+    10074,
+    "reveal"
+   ],
+   [
+    10103,
+    "render"
+   ],
+   [
+    10116,
+    "startHold"
+   ],
+   [
+    10121,
+    "step"
+   ],
+   [
+    10135,
+    "complete"
+   ],
+   [
+    10145,
+    "endHold"
+   ],
+   [
+    10177,
+    "classicHint"
+   ],
+   [
+    10183,
+    "section"
+   ],
+   [
+    10199,
+    "reveal"
+   ],
+   [
+    10205,
+    "rarePage"
+   ],
+   [
+    10229,
+    "viewRare"
+   ],
+   [
+    10244,
+    "drawSlots"
+   ],
+   [
+    10271,
+    "page"
+   ],
+   [
+    10299,
+    "locationInBook"
+   ],
+   [
+    10308,
     "visit"
    ],
    [
-    12203,
+    10316,
+    "localInk"
+   ],
+   [
+    10330,
+    "pattern"
+   ],
+   [
+    10341,
+    "proof"
+   ],
+   [
+    10353,
+    "build"
+   ],
+   [
+    10370,
+    "paint"
+   ],
+   [
+    10388,
+    "drop"
+   ],
+   [
+    10393,
+    "glide"
+   ],
+   [
+    10399,
+    "tick"
+   ],
+   [
+    10409,
+    "release"
+   ],
+   [
+    10416,
+    "reset"
+   ],
+   [
+    10419,
+    "flush"
+   ],
+   [
+    10422,
+    "step"
+   ],
+   [
+    10432,
+    "down"
+   ],
+   [
+    10441,
+    "update"
+   ],
+   [
+    10454,
+    "change"
+   ],
+   [
+    10471,
+    "up"
+   ],
+   [
+    10485,
+    "cancel"
+   ],
+   [
+    10513,
+    "step"
+   ],
+   [
+    10514,
+    "choose"
+   ],
+   [
+    10520,
+    "show"
+   ],
+   [
+    10530,
+    "caption"
+   ],
+   [
+    10566,
+    "fillGuide"
+   ],
+   [
+    10621,
+    "message"
+   ],
+   [
+    10635,
+    "clear"
+   ],
+   [
+    10643,
+    "reset"
+   ],
+   [
+    10652,
+    "advance"
+   ],
+   [
+    10657,
+    "respond"
+   ],
+   [
+    10681,
+    "track"
+   ],
+   [
+    10693,
+    "cancel"
+   ],
+   [
+    10734,
+    "guidePage"
+   ],
+   [
+    10752,
+    "openGuide"
+   ],
+   [
+    10783,
+    "read"
+   ],
+   [
+    10793,
+    "record"
+   ],
+   [
+    10801,
+    "view"
+   ],
+   [
+    10814,
+    "all"
+   ],
+   [
+    10826,
+    "open"
+   ],
+   [
+    10884,
+    "text"
+   ],
+   [
+    10885,
+    "disconnect"
+   ],
+   [
+    10886,
+    "music"
+   ],
+   [
+    10892,
+    "cue"
+   ],
+   [
+    10913,
+    "draw"
+   ],
+   [
+    10984,
+    "show"
+   ],
+   [
+    10995,
+    "tick"
+   ],
+   [
+    11002,
+    "open"
+   ],
+   [
+    11008,
+    "updateSound"
+   ],
+   [
+    11052,
+    "shuffleHome"
+   ],
+   [
+    11061,
+    "scheduleHome"
+   ],
+   [
+    11068,
+    "finishScene"
+   ],
+   [
+    11076,
+    "resetIdle"
+   ],
+   [
+    11083,
+    "ask"
+   ],
+   [
+    11090,
+    "pose"
+   ],
+   [
+    11104,
+    "wave"
+   ],
+   [
+    11108,
+    "track"
+   ],
+   [
+    11115,
+    "arm"
+   ],
+   [
+    11130,
+    "peek"
+   ],
+   [
+    11137,
+    "sleepyFace"
+   ],
+   [
+    11173,
+    "yawn"
+   ],
+   [
+    11177,
+    "animate"
+   ],
+   [
+    11181,
+    "show"
+   ],
+   [
+    11199,
+    "climb"
+   ],
+   [
+    11203,
+    "path"
+   ],
+   [
+    11230,
+    "fish"
+   ],
+   [
+    11234,
+    "playFrames"
+   ],
+   [
+    11235,
+    "move"
+   ],
+   [
+    11278,
+    "vacation"
+   ],
+   [
+    11282,
+    "track"
+   ],
+   [
+    11287,
+    "actor"
+   ],
+   [
+    11302,
+    "signal"
+   ],
+   [
+    11306,
+    "track"
+   ],
+   [
+    11318,
+    "lunch"
+   ],
+   [
+    11322,
+    "track"
+   ],
+   [
+    11325,
+    "prop"
+   ],
+   [
+    11354,
+    "camp"
+   ],
+   [
+    11358,
+    "track"
+   ],
+   [
+    11361,
+    "prop"
+   ],
+   [
+    11379,
+    "village"
+   ],
+   [
+    11383,
+    "track"
+   ],
+   [
+    11386,
+    "prop"
+   ],
+   [
+    11410,
+    "census"
+   ],
+   [
+    11414,
+    "track"
+   ],
+   [
+    11417,
+    "prop"
+   ],
+   [
+    11437,
+    "insist"
+   ],
+   [
+    11441,
+    "track"
+   ],
+   [
+    11460,
+    "springSound"
+   ],
+   [
+    11477,
+    "trampoline"
+   ],
+   [
+    11499,
+    "compression"
+   ],
+   [
+    11554,
+    "pushTogether"
+   ],
+   [
+    11559,
+    "run"
+   ],
+   [
+    11585,
+    "polish"
+   ],
+   [
+    11591,
+    "move95"
+   ],
+   [
+    11623,
+    "spotlight"
+   ],
+   [
+    11631,
+    "track"
+   ],
+   [
+    11634,
+    "arrow"
+   ],
+   [
+    11647,
+    "gesture"
+   ],
+   [
+    11658,
+    "typo"
+   ],
+   [
+    11663,
+    "track"
+   ],
+   [
+    11666,
+    "tap"
+   ],
+   [
+    11688,
+    "transfer"
+   ],
+   [
+    11692,
+    "track"
+   ],
+   [
+    11695,
+    "pose"
+   ],
+   [
+    11743,
+    "watch"
+   ],
+   [
+    11756,
+    "backToList"
+   ],
+   [
+    11776,
+    "interrupt99"
+   ],
+   [
+    11784,
+    "finishCatch"
+   ],
+   [
+    11794,
+    "caught"
+   ],
+   [
+    11859,
+    "animate"
+   ],
+   [
+    11960,
+    "grip"
+   ],
+   [
+    12138,
+    "refresh"
+   ],
+   [
+    12146,
+    "open"
+   ],
+   [
+    12151,
+    "close"
+   ],
+   [
+    12152,
+    "crossWithBerry"
+   ],
+   [
+    12174,
+    "begin"
+   ],
+   [
+    12176,
+    "wear"
+   ],
+   [
+    12220,
+    "visit"
+   ],
+   [
+    12237,
     "trial"
    ]
   ],
@@ -10940,4431 +10956,4455 @@
     "channels"
    ],
    [
-    6752,
+    6753,
     "node"
    ],
    [
-    6754,
+    6755,
     "t"
    ],
    [
-    6761,
+    6762,
     "key"
    ],
    [
-    6763,
+    6764,
     "gain"
-   ],
-   [
-    6771,
-    "old"
    ],
    [
     6772,
+    "old"
+   ],
+   [
+    6773,
     "now"
    ],
    [
-    6777,
+    6778,
     "pagePCM"
    ],
    [
-    6778,
+    6779,
     "shutterPCM"
    ],
    [
-    6779,
+    6780,
     "saucerPCM"
    ],
    [
-    6780,
+    6781,
     "clothPCM"
    ],
    [
-    6781,
+    6782,
     "guitarPCM"
    ],
    [
-    6782,
+    6783,
     "drumsPCM"
    ],
    [
-    6783,
+    6784,
     "pocPCM"
    ],
    [
-    6784,
+    6785,
     "effectsPCM"
    ],
    [
-    6785,
-    "effectBuffers"
+    6787,
+    "sampleBank"
    ],
    [
-    6788,
+    6791,
+    "slot"
+   ],
+   [
+    6800,
+    "controller"
+   ],
+   [
+    6801,
+    "timer"
+   ],
+   [
+    6815,
+    "slot"
+   ],
+   [
+    6817,
+    "notice"
+   ],
+   [
+    6822,
     "raw"
    ],
    [
-    6790,
-    "v"
-   ],
-   [
-    6798,
+    6831,
     "t"
    ],
    [
-    6806,
+    6839,
+    "buffer"
+   ],
+   [
+    6840,
     "source"
    ],
    [
-    6819,
+    6853,
+    "buffer"
+   ],
+   [
+    6854,
     "source"
    ],
    [
-    6827,
+    6861,
     "at"
-   ],
-   [
-    6836,
-    "at"
-   ],
-   [
-    6844,
-    "at"
-   ],
-   [
-    6851,
-    "at"
-   ],
-   [
-    6865,
-    "at"
-   ],
-   [
-    6866,
-    "buf"
-   ],
-   [
-    6867,
-    "samples"
-   ],
-   [
-    6869,
-    "band"
    ],
    [
     6870,
-    "gain"
-   ],
-   [
-    6872,
-    "src"
-   ],
-   [
-    6876,
-    "pitch"
-   ],
-   [
-    6883,
     "at"
    ],
    [
-    6890,
+    6878,
     "at"
    ],
    [
-    6897,
+    6885,
     "at"
+   ],
+   [
+    6899,
+    "at"
+   ],
+   [
+    6900,
+    "buf"
+   ],
+   [
+    6901,
+    "samples"
    ],
    [
     6903,
+    "band"
+   ],
+   [
+    6904,
+    "gain"
+   ],
+   [
+    6906,
+    "src"
+   ],
+   [
+    6910,
+    "pitch"
+   ],
+   [
+    6917,
     "at"
    ],
    [
-    6908,
+    6924,
     "at"
    ],
    [
-    6916,
+    6931,
     "at"
    ],
    [
-    6922,
+    6937,
     "at"
    ],
    [
-    6946,
-    "bus"
+    6942,
+    "at"
    ],
    [
-    6952,
-    "t"
+    6950,
+    "at"
    ],
    [
-    6953,
-    "osc"
-   ],
-   [
-    6963,
-    "kind"
-   ],
-   [
-    6964,
-    "playNote"
-   ],
-   [
-    6972,
+    6956,
     "at"
    ],
    [
     6980,
-    "at"
-   ],
-   [
-    6988,
-    "at"
-   ],
-   [
-    6998,
-    "old"
-   ],
-   [
-    7003,
     "bus"
    ],
    [
-    7010,
-    "sheet"
-   ],
-   [
-    7018,
-    "anim"
-   ],
-   [
-    7029,
-    "render"
-   ],
-   [
-    7033,
-    "dir"
-   ],
-   [
-    7034,
-    "tilt"
-   ],
-   [
-    7036,
-    "out"
-   ],
-   [
-    7040,
-    "back"
-   ],
-   [
-    7048,
-    "extent"
-   ],
-   [
-    7051,
-    "q"
-   ],
-   [
-    7052,
-    "corner"
-   ],
-   [
-    7053,
-    "skew"
-   ],
-   [
-    7054,
-    "kx"
-   ],
-   [
-    7055,
-    "crease"
-   ],
-   [
-    7059,
-    "axis"
-   ],
-   [
-    7062,
-    "u"
-   ],
-   [
-    7063,
-    "v"
-   ],
-   [
-    7066,
-    "edge"
-   ],
-   [
-    7077,
-    "grad"
-   ],
-   [
-    7078,
-    "palette"
-   ],
-   [
-    7085,
-    "center"
-   ],
-   [
-    7088,
-    "size"
-   ],
-   [
-    7091,
+    6986,
     "t"
    ],
    [
-    7110,
-    "dt"
+    6987,
+    "osc"
    ],
    [
-    7111,
-    "k"
+    6997,
+    "kind"
    ],
    [
-    7113,
-    "gap"
+    6998,
+    "playNote"
    ],
    [
-    7115,
-    "still"
-   ],
-   [
-    7125,
-    "f"
-   ],
-   [
-    7126,
-    "reach"
-   ],
-   [
-    7139,
-    "ctx"
-   ],
-   [
-    7143,
-    "label"
-   ],
-   [
-    7144,
-    "art"
-   ],
-   [
-    7145,
-    "night"
-   ],
-   [
-    7146,
-    "finish"
-   ],
-   [
-    7147,
-    "stockColors"
-   ],
-   [
-    7148,
-    "f"
-   ],
-   [
-    7166,
-    "toy"
-   ],
-   [
-    7167,
-    "mark"
-   ],
-   [
-    7173,
-    "a"
-   ],
-   [
-    7179,
-    "sign"
-   ],
-   [
-    7180,
-    "amount"
-   ],
-   [
-    7181,
-    "wait"
-   ],
-   [
-    7197,
-    "r"
-   ],
-   [
-    7199,
+    7006,
     "at"
    ],
    [
-    7209,
-    "rect"
+    7014,
+    "at"
    ],
    [
-    7211,
-    "px"
+    7022,
+    "at"
    ],
    [
-    7229,
-    "a"
-   ],
-   [
-    7236,
-    "delta"
-   ],
-   [
-    7239,
-    "gain"
-   ],
-   [
-    7248,
-    "step"
-   ],
-   [
-    7256,
-    "rx"
-   ],
-   [
-    7280,
-    "ms"
-   ],
-   [
-    7284,
-    "moves"
-   ],
-   [
-    7296,
-    "base"
-   ],
-   [
-    7298,
+    7032,
     "old"
    ],
    [
-    7303,
-    "toy"
+    7037,
+    "bus"
    ],
    [
-    7304,
-    "eyeData"
+    7044,
+    "sheet"
    ],
    [
-    7305,
-    "eyes"
+    7052,
+    "anim"
    ],
    [
-    7306,
-    "id"
+    7063,
+    "render"
    ],
    [
-    7316,
-    "spirals"
+    7067,
+    "dir"
    ],
    [
-    7318,
-    "mouth"
-   ],
-   [
-    7319,
-    "stage"
-   ],
-   [
-    7349,
-    "poses"
-   ],
-   [
-    7350,
-    "a"
-   ],
-   [
-    7355,
-    "friends"
-   ],
-   [
-    7369,
-    "lip"
-   ],
-   [
-    7385,
-    "matrix"
-   ],
-   [
-    7387,
-    "box"
-   ],
-   [
-    7388,
-    "unit"
-   ],
-   [
-    7389,
-    "x"
-   ],
-   [
-    7390,
-    "y"
-   ],
-   [
-    7391,
-    "margin"
-   ],
-   [
-    7392,
-    "travel"
-   ],
-   [
-    7394,
-    "node"
-   ],
-   [
-    7395,
-    "size"
-   ],
-   [
-    7402,
-    "t"
-   ],
-   [
-    7405,
-    "u"
-   ],
-   [
-    7412,
-    "p"
-   ],
-   [
-    7414,
-    "x"
-   ],
-   [
-    7415,
+    7068,
     "tilt"
    ],
    [
-    7416,
-    "scale"
+    7070,
+    "out"
    ],
    [
-    7424,
-    "flight"
+    7074,
+    "back"
    ],
    [
-    7427,
-    "run"
+    7082,
+    "extent"
    ],
    [
-    7428,
-    "start"
+    7085,
+    "q"
    ],
    [
-    7431,
-    "elapsed"
+    7086,
+    "corner"
    ],
    [
-    7453,
-    "suit"
+    7087,
+    "skew"
    ],
    [
-    7456,
-    "glare"
+    7088,
+    "kx"
    ],
    [
-    7457,
-    "run"
+    7089,
+    "crease"
    ],
    [
-    7460,
+    7093,
+    "axis"
+   ],
+   [
+    7096,
+    "u"
+   ],
+   [
+    7097,
+    "v"
+   ],
+   [
+    7100,
+    "edge"
+   ],
+   [
+    7111,
+    "grad"
+   ],
+   [
+    7112,
+    "palette"
+   ],
+   [
+    7119,
+    "center"
+   ],
+   [
+    7122,
+    "size"
+   ],
+   [
+    7125,
+    "t"
+   ],
+   [
+    7144,
+    "dt"
+   ],
+   [
+    7145,
+    "k"
+   ],
+   [
+    7147,
+    "gap"
+   ],
+   [
+    7149,
+    "still"
+   ],
+   [
+    7159,
+    "f"
+   ],
+   [
+    7160,
+    "reach"
+   ],
+   [
+    7173,
+    "ctx"
+   ],
+   [
+    7177,
+    "label"
+   ],
+   [
+    7178,
+    "art"
+   ],
+   [
+    7179,
+    "night"
+   ],
+   [
+    7180,
+    "finish"
+   ],
+   [
+    7181,
+    "stockColors"
+   ],
+   [
+    7182,
+    "f"
+   ],
+   [
+    7200,
+    "toy"
+   ],
+   [
+    7201,
+    "mark"
+   ],
+   [
+    7207,
+    "a"
+   ],
+   [
+    7213,
+    "sign"
+   ],
+   [
+    7214,
+    "amount"
+   ],
+   [
+    7215,
+    "wait"
+   ],
+   [
+    7231,
+    "r"
+   ],
+   [
+    7233,
+    "at"
+   ],
+   [
+    7243,
+    "rect"
+   ],
+   [
+    7245,
+    "px"
+   ],
+   [
+    7263,
+    "a"
+   ],
+   [
+    7270,
+    "delta"
+   ],
+   [
+    7273,
+    "gain"
+   ],
+   [
+    7282,
+    "step"
+   ],
+   [
+    7290,
+    "rx"
+   ],
+   [
+    7314,
+    "ms"
+   ],
+   [
+    7318,
+    "moves"
+   ],
+   [
+    7330,
+    "base"
+   ],
+   [
+    7332,
+    "old"
+   ],
+   [
+    7337,
+    "toy"
+   ],
+   [
+    7338,
+    "eyeData"
+   ],
+   [
+    7339,
+    "eyes"
+   ],
+   [
+    7340,
+    "id"
+   ],
+   [
+    7350,
+    "spirals"
+   ],
+   [
+    7352,
+    "mouth"
+   ],
+   [
+    7353,
     "stage"
    ],
    [
+    7383,
+    "poses"
+   ],
+   [
+    7384,
+    "a"
+   ],
+   [
+    7389,
+    "friends"
+   ],
+   [
+    7403,
+    "lip"
+   ],
+   [
+    7419,
+    "matrix"
+   ],
+   [
+    7421,
+    "box"
+   ],
+   [
+    7422,
+    "unit"
+   ],
+   [
+    7423,
+    "x"
+   ],
+   [
+    7424,
+    "y"
+   ],
+   [
+    7425,
+    "margin"
+   ],
+   [
+    7426,
+    "travel"
+   ],
+   [
+    7428,
+    "node"
+   ],
+   [
+    7429,
+    "size"
+   ],
+   [
+    7436,
+    "t"
+   ],
+   [
+    7439,
+    "u"
+   ],
+   [
+    7446,
+    "p"
+   ],
+   [
+    7448,
+    "x"
+   ],
+   [
+    7449,
+    "tilt"
+   ],
+   [
+    7450,
+    "scale"
+   ],
+   [
+    7458,
+    "flight"
+   ],
+   [
     7461,
-    "draw"
+    "run"
    ],
    [
     7462,
     "start"
    ],
    [
-    7467,
-    "t"
+    7465,
+    "elapsed"
    ],
    [
-    7486,
-    "body"
+    7487,
+    "suit"
+   ],
+   [
+    7490,
+    "glare"
    ],
    [
     7491,
-    "node"
-   ],
-   [
-    7498,
-    "part"
-   ],
-   [
-    7502,
-    "skin"
-   ],
-   [
-    7503,
-    "mask"
-   ],
-   [
-    7514,
-    "fraction"
-   ],
-   [
-    7515,
-    "p"
-   ],
-   [
-    7516,
-    "pop"
-   ],
-   [
-    7525,
-    "duo"
-   ],
-   [
-    7526,
-    "dir"
-   ],
-   [
-    7528,
-    "eyes"
-   ],
-   [
-    7529,
-    "key"
-   ],
-   [
-    7541,
-    "face"
-   ],
-   [
-    7548,
-    "aside"
-   ],
-   [
-    7557,
-    "left"
-   ],
-   [
-    7568,
-    "slice"
-   ],
-   [
-    7579,
-    "appleOutline"
-   ],
-   [
-    7580,
-    "appleHole"
-   ],
-   [
-    7583,
-    "bottom"
-   ],
-   [
-    7586,
-    "carry"
-   ],
-   [
-    7587,
-    "apple"
-   ],
-   [
-    7593,
-    "popMarks"
-   ],
-   [
-    7596,
-    "p"
-   ],
-   [
-    7599,
-    "a"
-   ],
-   [
-    7601,
-    "b"
-   ],
-   [
-    7604,
-    "up"
-   ],
-   [
-    7605,
-    "size"
-   ],
-   [
-    7613,
-    "rims"
-   ],
-   [
-    7614,
-    "specs"
-   ],
-   [
-    7616,
-    "book"
-   ],
-   [
-    7623,
-    "pages"
-   ],
-   [
-    7625,
-    "phones"
-   ],
-   [
-    7637,
-    "notes"
-   ],
-   [
-    7639,
-    "slip"
-   ],
-   [
-    7643,
-    "p"
-   ],
-   [
-    7648,
-    "p"
-   ],
-   [
-    7652,
-    "p"
-   ],
-   [
-    7662,
-    "mask"
-   ],
-   [
-    7663,
-    "bear"
-   ],
-   [
-    7667,
-    "blueCrown"
-   ],
-   [
-    7668,
-    "eyes"
-   ],
-   [
-    7669,
-    "pom"
-   ],
-   [
-    7670,
-    "blue"
-   ],
-   [
-    7680,
-    "streak"
-   ],
-   [
-    7681,
-    "sleepy"
-   ],
-   [
-    7683,
-    "fall"
-   ],
-   [
-    7686,
-    "awake"
-   ],
-   [
-    7690,
-    "spin"
-   ],
-   [
-    7694,
-    "p"
-   ],
-   [
-    7697,
-    "glow"
-   ],
-   [
-    7699,
-    "breath"
-   ],
-   [
-    7704,
-    "p"
-   ],
-   [
-    7715,
-    "level"
-   ],
-   [
-    7719,
-    "first"
-   ],
-   [
-    7722,
-    "x"
-   ],
-   [
-    7741,
-    "rest"
-   ],
-   [
-    7755,
-    "r"
-   ],
-   [
-    7756,
-    "origins"
-   ],
-   [
-    7757,
-    "level"
-   ],
-   [
-    7766,
-    "p"
-   ],
-   [
-    7777,
-    "p"
-   ],
-   [
-    7780,
-    "x"
-   ],
-   [
-    7781,
-    "u"
-   ],
-   [
-    7788,
-    "sideWeight"
-   ],
-   [
-    7789,
-    "near"
-   ],
-   [
-    7790,
-    "interest"
-   ],
-   [
-    7791,
-    "scale"
-   ],
-   [
-    7793,
-    "lift"
-   ],
-   [
-    7816,
-    "w"
-   ],
-   [
-    7818,
-    "rise"
-   ],
-   [
-    7819,
-    "full"
-   ],
-   [
-    7820,
-    "beats"
-   ],
-   [
-    7821,
     "run"
    ],
    [
-    7830,
-    "i"
+    7494,
+    "stage"
    ],
    [
-    7831,
-    "x"
+    7495,
+    "draw"
    ],
    [
-    7832,
-    "y"
+    7496,
+    "start"
    ],
    [
-    7844,
-    "d"
-   ],
-   [
-    7845,
-    "x"
-   ],
-   [
-    7848,
-    "inward"
-   ],
-   [
-    7858,
-    "sign"
-   ],
-   [
-    7859,
-    "sx"
-   ],
-   [
-    7868,
-    "d"
-   ],
-   [
-    7878,
-    "fast"
-   ],
-   [
-    7888,
-    "caught"
-   ],
-   [
-    7891,
-    "w"
-   ],
-   [
-    7909,
-    "box"
-   ],
-   [
-    7910,
-    "el"
-   ],
-   [
-    7913,
-    "sign"
-   ],
-   [
-    7915,
-    "pop"
-   ],
-   [
-    7929,
-    "b"
-   ],
-   [
-    7929,
-    "toy"
-   ],
-   [
-    7935,
-    "num"
-   ],
-   [
-    7941,
-    "milestones"
-   ],
-   [
-    7957,
-    "partyMarks"
-   ],
-   [
-    7965,
-    "b"
-   ],
-   [
-    7978,
-    "show"
-   ],
-   [
-    7987,
-    "craftArt"
-   ],
-   [
-    7993,
-    "ctx"
-   ],
-   [
-    7994,
-    "active"
-   ],
-   [
-    7999,
-    "left"
-   ],
-   [
-    8001,
-    "bus"
-   ],
-   [
-    8003,
-    "latency"
-   ],
-   [
-    8004,
-    "when"
-   ],
-   [
-    8005,
-    "fade"
-   ],
-   [
-    8007,
-    "source"
-   ],
-   [
-    8010,
-    "now"
-   ],
-   [
-    8018,
-    "w"
-   ],
-   [
-    8019,
-    "craft"
-   ],
-   [
-    8020,
-    "top"
-   ],
-   [
-    8021,
-    "dur"
-   ],
-   [
-    8022,
-    "hold"
-   ],
-   [
-    8023,
-    "ease"
-   ],
-   [
-    8031,
-    "lamps"
-   ],
-   [
-    8032,
-    "ship"
-   ],
-   [
-    8034,
-    "guest"
-   ],
-   [
-    8036,
-    "beams"
-   ],
-   [
-    8040,
-    "line"
-   ],
-   [
-    8043,
-    "query"
-   ],
-   [
-    8044,
-    "placeShip"
-   ],
-   [
-    8051,
-    "pilot"
-   ],
-   [
-    8063,
-    "beamOn"
-   ],
-   [
-    8064,
-    "beamClock"
-   ],
-   [
-    8067,
-    "lane"
-   ],
-   [
-    8068,
-    "startX"
-   ],
-   [
-    8069,
-    "dx"
-   ],
-   [
-    8070,
-    "landingY"
-   ],
-   [
-    8071,
-    "fall"
-   ],
-   [
-    8072,
-    "sky"
-   ],
-   [
-    8073,
-    "skyWidth"
-   ],
-   [
-    8075,
-    "x"
-   ],
-   [
-    8082,
-    "bottom"
-   ],
-   [
-    8083,
-    "origin"
-   ],
-   [
-    8084,
-    "cone"
-   ],
-   [
-    8088,
-    "hoop"
-   ],
-   [
-    8090,
-    "ring"
-   ],
-   [
-    8091,
-    "glide"
-   ],
-   [
-    8093,
-    "outward"
-   ],
-   [
-    8100,
-    "path"
-   ],
-   [
-    8112,
-    "arms"
-   ],
-   [
-    8115,
-    "blink"
-   ],
-   [
-    8117,
-    "daze"
-   ],
-   [
-    8122,
-    "star"
-   ],
-   [
-    8130,
-    "cameraArt"
-   ],
-   [
-    8131,
-    "photobombArt"
-   ],
-   [
-    8132,
-    "crownArt"
-   ],
-   [
-    8136,
-    "w"
-   ],
-   [
-    8137,
-    "room"
-   ],
-   [
-    8138,
-    "camW"
-   ],
-   [
-    8139,
-    "camY"
-   ],
-   [
-    8140,
-    "picW"
-   ],
-   [
-    8141,
-    "picY"
-   ],
-   [
-    8142,
-    "ease"
-   ],
-   [
-    8144,
-    "keys"
-   ],
-   [
-    8148,
-    "move"
-   ],
-   [
-    8149,
-    "fade"
-   ],
-   [
-    8151,
-    "n"
-   ],
-   [
-    8154,
-    "star"
-   ],
-   [
-    8157,
-    "cam"
-   ],
-   [
-    8159,
-    "picture"
-   ],
-   [
-    8161,
-    "photo"
-   ],
-   [
-    8166,
-    "pressedAt"
-   ],
-   [
-    8167,
-    "shutter"
-   ],
-   [
-    8171,
-    "halo"
-   ],
-   [
-    8172,
-    "spread"
-   ],
-   [
-    8178,
-    "lane"
-   ],
-   [
-    8179,
-    "x"
-   ],
-   [
-    8180,
-    "size"
-   ],
-   [
-    8181,
-    "home"
-   ],
-   [
-    8182,
-    "reach"
-   ],
-   [
-    8183,
-    "gather"
-   ],
-   [
-    8184,
-    "rise"
-   ],
-   [
-    8185,
-    "top"
-   ],
-   [
-    8186,
-    "backdrop"
-   ],
-   [
-    8190,
-    "rotation"
-   ],
-   [
-    8196,
-    "portrait"
-   ],
-   [
-    8199,
-    "copy"
-   ],
-   [
-    8203,
-    "tilt"
-   ],
-   [
-    8209,
-    "irises"
-   ],
-   [
-    8211,
-    "glance"
-   ],
-   [
-    8218,
-    "idle"
-   ],
-   [
-    8230,
-    "beats"
-   ],
-   [
-    8233,
-    "jewel"
-   ],
-   [
-    8237,
-    "seal"
-   ],
-   [
-    8245,
-    "gloss"
-   ],
-   [
-    8248,
-    "tip"
-   ],
-   [
-    8251,
-    "wink"
-   ],
-   [
-    8256,
-    "colors"
-   ],
-   [
-    8258,
-    "burst"
-   ],
-   [
-    8259,
-    "width"
-   ],
-   [
-    8260,
-    "piece"
-   ],
-   [
-    8263,
-    "baseX"
-   ],
-   [
-    8265,
-    "dist"
-   ],
-   [
-    8266,
-    "jump"
-   ],
-   [
-    8267,
-    "gravity"
-   ],
-   [
-    8269,
-    "u"
-   ],
-   [
-    8280,
-    "orbit"
-   ],
-   [
-    8281,
-    "width"
-   ],
-   [
-    8282,
-    "surface"
-   ],
-   [
-    8283,
-    "sheet"
-   ],
-   [
-    8284,
-    "scale"
-   ],
-   [
-    8285,
-    "rad"
-   ],
-   [
-    8286,
-    "load"
-   ],
-   [
-    8287,
-    "image"
-   ],
-   [
-    8293,
-    "host"
-   ],
-   [
-    8294,
-    "svg"
-   ],
-   [
-    8302,
-    "defs"
-   ],
-   [
-    8303,
-    "temp"
-   ],
-   [
-    8304,
-    "gold"
-   ],
-   [
-    8305,
-    "classic"
-   ],
-   [
-    8306,
-    "source"
-   ],
-   [
-    8308,
-    "value"
-   ],
-   [
-    8309,
-    "match"
-   ],
-   [
-    8313,
-    "pair"
-   ],
-   [
-    8316,
-    "dummy"
-   ],
-   [
-    8318,
-    "eyes"
-   ],
-   [
-    8322,
-    "x"
-   ],
-   [
-    8327,
-    "smiles"
-   ],
-   [
-    8331,
-    "hue"
-   ],
-   [
-    8332,
-    "shade"
-   ],
-   [
-    8333,
-    "filter"
-   ],
-   [
-    8339,
-    "tile"
-   ],
-   [
-    8341,
-    "pw"
-   ],
-   [
-    8345,
-    "mask"
-   ],
-   [
-    8347,
-    "p"
-   ],
-   [
-    8349,
-    "m"
-   ],
-   [
-    8370,
-    "w"
-   ],
-   [
-    8382,
-    "d"
-   ],
-   [
-    8388,
-    "v"
-   ],
-   [
-    8398,
-    "m"
-   ],
-   [
-    8435,
-    "cx"
-   ],
-   [
-    8436,
-    "gradient"
-   ],
-   [
-    8452,
-    "random"
-   ],
-   [
-    8454,
-    "x"
-   ],
-   [
-    8471,
-    "x"
-   ],
-   [
-    8474,
+    7501,
     "t"
    ],
    [
-    8479,
-    "gate"
+    7520,
+    "body"
    ],
    [
-    8480,
-    "people"
-   ],
-   [
-    8482,
-    "d"
-   ],
-   [
-    8483,
-    "dest"
-   ],
-   [
-    8490,
-    "x2"
-   ],
-   [
-    8497,
-    "tx"
-   ],
-   [
-    8510,
-    "d"
-   ],
-   [
-    8511,
-    "bands"
-   ],
-   [
-    8536,
-    "souvenirs"
-   ],
-   [
-    8537,
-    "album"
-   ],
-   [
-    8538,
-    "retry"
-   ],
-   [
-    8539,
-    "badge"
-   ],
-   [
-    8540,
-    "trial"
-   ],
-   [
-    8545,
-    "fiestaAlt"
-   ],
-   [
-    8546,
-    "orbitAlt"
-   ],
-   [
-    8548,
-    "pilotTap"
-   ],
-   [
-    8552,
-    "look"
-   ],
-   [
-    8557,
-    "look"
-   ],
-   [
-    8561,
-    "previous"
-   ],
-   [
-    8572,
-    "values"
-   ],
-   [
-    8573,
-    "tag"
-   ],
-   [
-    8580,
-    "ticket"
-   ],
-   [
-    8582,
-    "blob"
-   ],
-   [
-    8616,
-    "r"
-   ],
-   [
-    8631,
-    "b"
-   ],
-   [
-    8638,
-    "m"
-   ],
-   [
-    8639,
-    "duration"
-   ],
-   [
-    8640,
-    "show"
-   ],
-   [
-    8643,
-    "animate"
-   ],
-   [
-    8644,
-    "a"
-   ],
-   [
-    8648,
-    "banner"
-   ],
-   [
-    8656,
-    "playFinale"
-   ],
-   [
-    8669,
-    "width"
-   ],
-   [
-    8670,
-    "mid"
-   ],
-   [
-    8671,
-    "sprite"
-   ],
-   [
-    8672,
-    "leap"
-   ],
-   [
-    8673,
-    "arc"
-   ],
-   [
-    8674,
-    "span"
-   ],
-   [
-    8675,
-    "gap"
-   ],
-   [
-    8677,
-    "jump"
-   ],
-   [
-    8681,
-    "five"
-   ],
-   [
-    8686,
-    "steps"
-   ],
-   [
-    8691,
-    "track"
-   ],
-   [
-    8693,
+    7525,
     "node"
    ],
    [
-    8698,
-    "beat"
+    7532,
+    "part"
    ],
    [
-    8707,
-    "hor"
+    7536,
+    "skin"
    ],
    [
-    8713,
-    "palette"
+    7537,
+    "mask"
    ],
    [
-    8715,
-    "n"
+    7548,
+    "fraction"
    ],
    [
-    8719,
-    "flash"
-   ],
-   [
-    8720,
-    "music"
-   ],
-   [
-    8721,
-    "hitY"
-   ],
-   [
-    8723,
-    "delay"
-   ],
-   [
-    8724,
-    "seal"
-   ],
-   [
-    8727,
-    "ray"
-   ],
-   [
-    8729,
-    "out"
-   ],
-   [
-    8734,
-    "sign"
-   ],
-   [
-    8735,
-    "n"
-   ],
-   [
-    8739,
-    "count"
-   ],
-   [
-    8741,
-    "sign"
-   ],
-   [
-    8742,
-    "from"
-   ],
-   [
-    8743,
-    "top"
-   ],
-   [
-    8744,
-    "delay"
-   ],
-   [
-    8745,
-    "life"
-   ],
-   [
-    8746,
-    "dot"
-   ],
-   [
-    8748,
-    "dx"
-   ],
-   [
-    8749,
-    "gravity"
-   ],
-   [
-    8751,
-    "t"
-   ],
-   [
-    8759,
-    "trail"
-   ],
-   [
-    8766,
-    "ctx"
-   ],
-   [
-    8767,
-    "ratio"
-   ],
-   [
-    8772,
-    "color"
-   ],
-   [
-    8773,
-    "hot"
-   ],
-   [
-    8774,
-    "size"
-   ],
-   [
-    8775,
-    "cx"
-   ],
-   [
-    8776,
-    "specks"
-   ],
-   [
-    8778,
-    "origin"
-   ],
-   [
-    8780,
-    "u"
-   ],
-   [
-    8795,
+    7549,
     "p"
    ],
    [
-    8798,
-    "dest"
+    7550,
+    "pop"
    ],
    [
-    8800,
-    "s"
+    7559,
+    "duo"
    ],
    [
-    8801,
-    "spread"
+    7560,
+    "dir"
    ],
    [
-    8802,
-    "x"
+    7562,
+    "eyes"
    ],
    [
-    8803,
-    "y"
-   ],
-   [
-    8808,
-    "q"
-   ],
-   [
-    8809,
-    "a"
-   ],
-   [
-    8813,
-    "n"
-   ],
-   [
-    8823,
-    "rad"
-   ],
-   [
-    8828,
-    "b"
-   ],
-   [
-    8839,
-    "from"
-   ],
-   [
-    8840,
-    "tx"
-   ],
-   [
-    8841,
-    "x"
-   ],
-   [
-    8842,
-    "dx"
-   ],
-   [
-    8843,
-    "normal"
-   ],
-   [
-    8844,
-    "style"
-   ],
-   [
-    8845,
-    "duration"
-   ],
-   [
-    8846,
-    "end"
-   ],
-   [
-    8849,
-    "mid"
-   ],
-   [
-    8850,
-    "easing"
-   ],
-   [
-    8852,
-    "echo"
-   ],
-   [
-    8858,
+    7563,
     "key"
    ],
    [
-    8866,
-    "at"
+    7575,
+    "face"
    ],
    [
-    8867,
-    "t"
+    7582,
+    "aside"
    ],
    [
-    8872,
-    "radius"
+    7591,
+    "left"
    ],
    [
-    8883,
-    "frames"
+    7602,
+    "slice"
    ],
    [
-    8885,
+    7613,
+    "appleOutline"
+   ],
+   [
+    7614,
+    "appleHole"
+   ],
+   [
+    7617,
+    "bottom"
+   ],
+   [
+    7620,
+    "carry"
+   ],
+   [
+    7621,
+    "apple"
+   ],
+   [
+    7627,
+    "popMarks"
+   ],
+   [
+    7630,
+    "p"
+   ],
+   [
+    7633,
     "a"
    ],
    [
-    8887,
-    "flight"
-   ],
-   [
-    8899,
-    "submitted"
-   ],
-   [
-    8900,
-    "trial"
-   ],
-   [
-    8902,
-    "flight"
-   ],
-   [
-    8911,
-    "earned"
-   ],
-   [
-    8912,
-    "shot"
-   ],
-   [
-    8914,
-    "reward"
-   ],
-   [
-    8915,
-    "duration"
-   ],
-   [
-    8918,
-    "encore"
-   ],
-   [
-    8926,
-    "arrival"
-   ],
-   [
-    8931,
+    7635,
     "b"
    ],
    [
-    8949,
-    "head"
+    7638,
+    "up"
    ],
    [
-    8964,
-    "log"
+    7639,
+    "size"
    ],
    [
-    8967,
-    "b"
+    7647,
+    "rims"
    ],
    [
-    8972,
-    "restartBtn"
+    7648,
+    "specs"
    ],
    [
-    8995,
+    7650,
+    "book"
+   ],
+   [
+    7657,
+    "pages"
+   ],
+   [
+    7659,
+    "phones"
+   ],
+   [
+    7671,
+    "notes"
+   ],
+   [
+    7673,
+    "slip"
+   ],
+   [
+    7677,
+    "p"
+   ],
+   [
+    7682,
+    "p"
+   ],
+   [
+    7686,
+    "p"
+   ],
+   [
+    7696,
+    "mask"
+   ],
+   [
+    7697,
+    "bear"
+   ],
+   [
+    7701,
+    "blueCrown"
+   ],
+   [
+    7702,
+    "eyes"
+   ],
+   [
+    7703,
+    "pom"
+   ],
+   [
+    7704,
+    "blue"
+   ],
+   [
+    7714,
+    "streak"
+   ],
+   [
+    7715,
+    "sleepy"
+   ],
+   [
+    7717,
+    "fall"
+   ],
+   [
+    7720,
+    "awake"
+   ],
+   [
+    7724,
+    "spin"
+   ],
+   [
+    7728,
+    "p"
+   ],
+   [
+    7731,
+    "glow"
+   ],
+   [
+    7733,
+    "breath"
+   ],
+   [
+    7738,
+    "p"
+   ],
+   [
+    7749,
+    "level"
+   ],
+   [
+    7753,
+    "first"
+   ],
+   [
+    7756,
+    "x"
+   ],
+   [
+    7775,
+    "rest"
+   ],
+   [
+    7789,
     "r"
    ],
    [
-    9010,
-    "dayLooks"
+    7790,
+    "origins"
    ],
    [
-    9012,
-    "hourLook"
+    7791,
+    "level"
    ],
    [
-    9013,
-    "active"
+    7800,
+    "p"
    ],
    [
-    9016,
-    "dailyButton"
+    7811,
+    "p"
    ],
    [
-    9018,
-    "toggle"
+    7814,
+    "x"
    ],
    [
-    9019,
-    "note"
+    7815,
+    "u"
    ],
    [
-    9041,
-    "night"
+    7822,
+    "sideWeight"
    ],
    [
-    9042,
-    "eyes"
+    7823,
+    "near"
    ],
    [
-    9052,
-    "k"
+    7824,
+    "interest"
    ],
    [
-    9059,
-    "later"
+    7825,
+    "scale"
    ],
    [
-    9060,
-    "less"
+    7827,
+    "lift"
    ],
    [
-    9061,
-    "pts"
+    7850,
+    "w"
    ],
    [
-    9063,
-    "eyes"
+    7852,
+    "rise"
    ],
    [
-    9064,
-    "mouth"
+    7853,
+    "full"
    ],
    [
-    9070,
-    "soundFocus"
+    7854,
+    "beats"
    ],
    [
-    9071,
-    "mixLink"
+    7855,
+    "run"
    ],
    [
-    9072,
-    "labLink"
+    7864,
+    "i"
    ],
    [
-    9073,
-    "secretLink"
+    7865,
+    "x"
    ],
    [
-    9074,
-    "skitLink"
-   ],
-   [
-    9075,
-    "typeLink"
-   ],
-   [
-    9076,
-    "stockLink"
-   ],
-   [
-    9084,
-    "chooser"
-   ],
-   [
-    9086,
-    "mode"
-   ],
-   [
-    9087,
-    "date"
-   ],
-   [
-    9088,
-    "calendarId"
-   ],
-   [
-    9089,
-    "look"
-   ],
-   [
-    9090,
-    "id"
-   ],
-   [
-    9114,
-    "hidden"
-   ],
-   [
-    9121,
-    "now"
-   ],
-   [
-    9131,
-    "b"
-   ],
-   [
-    9159,
-    "resume"
-   ],
-   [
-    9170,
-    "scenery"
-   ],
-   [
-    9171,
-    "tau"
-   ],
-   [
-    9172,
-    "mod"
-   ],
-   [
-    9173,
-    "seed"
-   ],
-   [
-    9174,
-    "panes"
-   ],
-   [
-    9175,
-    "canvas"
-   ],
-   [
-    9176,
-    "motes"
-   ],
-   [
-    9177,
-    "n"
-   ],
-   [
-    9184,
-    "moments"
-   ],
-   [
-    9199,
-    "g"
-   ],
-   [
-    9203,
+    7866,
     "y"
    ],
    [
-    9210,
+    7878,
+    "d"
+   ],
+   [
+    7879,
+    "x"
+   ],
+   [
+    7882,
+    "inward"
+   ],
+   [
+    7892,
+    "sign"
+   ],
+   [
+    7893,
+    "sx"
+   ],
+   [
+    7902,
+    "d"
+   ],
+   [
+    7912,
+    "fast"
+   ],
+   [
+    7922,
+    "caught"
+   ],
+   [
+    7925,
+    "w"
+   ],
+   [
+    7943,
+    "box"
+   ],
+   [
+    7944,
+    "el"
+   ],
+   [
+    7947,
+    "sign"
+   ],
+   [
+    7949,
+    "pop"
+   ],
+   [
+    7963,
+    "b"
+   ],
+   [
+    7963,
+    "toy"
+   ],
+   [
+    7969,
+    "num"
+   ],
+   [
+    7975,
+    "milestones"
+   ],
+   [
+    7991,
+    "partyMarks"
+   ],
+   [
+    7999,
+    "b"
+   ],
+   [
+    8012,
+    "show"
+   ],
+   [
+    8021,
+    "craftArt"
+   ],
+   [
+    8027,
+    "ctx"
+   ],
+   [
+    8028,
+    "active"
+   ],
+   [
+    8033,
+    "left"
+   ],
+   [
+    8035,
+    "bus"
+   ],
+   [
+    8037,
+    "latency"
+   ],
+   [
+    8038,
+    "when"
+   ],
+   [
+    8039,
+    "fade"
+   ],
+   [
+    8041,
+    "source"
+   ],
+   [
+    8044,
+    "now"
+   ],
+   [
+    8052,
+    "w"
+   ],
+   [
+    8053,
+    "craft"
+   ],
+   [
+    8054,
+    "top"
+   ],
+   [
+    8055,
+    "dur"
+   ],
+   [
+    8056,
+    "hold"
+   ],
+   [
+    8057,
+    "ease"
+   ],
+   [
+    8065,
+    "lamps"
+   ],
+   [
+    8066,
+    "ship"
+   ],
+   [
+    8068,
+    "guest"
+   ],
+   [
+    8070,
+    "beams"
+   ],
+   [
+    8074,
+    "line"
+   ],
+   [
+    8077,
+    "query"
+   ],
+   [
+    8078,
+    "placeShip"
+   ],
+   [
+    8085,
+    "pilot"
+   ],
+   [
+    8097,
+    "beamOn"
+   ],
+   [
+    8098,
+    "beamClock"
+   ],
+   [
+    8101,
+    "lane"
+   ],
+   [
+    8102,
+    "startX"
+   ],
+   [
+    8103,
+    "dx"
+   ],
+   [
+    8104,
+    "landingY"
+   ],
+   [
+    8105,
+    "fall"
+   ],
+   [
+    8106,
+    "sky"
+   ],
+   [
+    8107,
+    "skyWidth"
+   ],
+   [
+    8109,
+    "x"
+   ],
+   [
+    8116,
+    "bottom"
+   ],
+   [
+    8117,
+    "origin"
+   ],
+   [
+    8118,
+    "cone"
+   ],
+   [
+    8122,
+    "hoop"
+   ],
+   [
+    8124,
+    "ring"
+   ],
+   [
+    8125,
+    "glide"
+   ],
+   [
+    8127,
+    "outward"
+   ],
+   [
+    8134,
+    "path"
+   ],
+   [
+    8146,
+    "arms"
+   ],
+   [
+    8149,
+    "blink"
+   ],
+   [
+    8151,
+    "daze"
+   ],
+   [
+    8156,
+    "star"
+   ],
+   [
+    8164,
+    "cameraArt"
+   ],
+   [
+    8165,
+    "photobombArt"
+   ],
+   [
+    8166,
+    "crownArt"
+   ],
+   [
+    8170,
+    "w"
+   ],
+   [
+    8171,
+    "room"
+   ],
+   [
+    8172,
+    "camW"
+   ],
+   [
+    8173,
+    "camY"
+   ],
+   [
+    8174,
+    "picW"
+   ],
+   [
+    8175,
+    "picY"
+   ],
+   [
+    8176,
+    "ease"
+   ],
+   [
+    8178,
+    "keys"
+   ],
+   [
+    8182,
+    "move"
+   ],
+   [
+    8183,
+    "fade"
+   ],
+   [
+    8185,
+    "n"
+   ],
+   [
+    8188,
+    "star"
+   ],
+   [
+    8191,
+    "cam"
+   ],
+   [
+    8193,
+    "picture"
+   ],
+   [
+    8195,
+    "photo"
+   ],
+   [
+    8200,
+    "pressedAt"
+   ],
+   [
+    8201,
+    "shutter"
+   ],
+   [
+    8205,
+    "halo"
+   ],
+   [
+    8206,
+    "spread"
+   ],
+   [
+    8212,
+    "lane"
+   ],
+   [
+    8213,
+    "x"
+   ],
+   [
+    8214,
+    "size"
+   ],
+   [
+    8215,
+    "home"
+   ],
+   [
+    8216,
+    "reach"
+   ],
+   [
+    8217,
+    "gather"
+   ],
+   [
+    8218,
+    "rise"
+   ],
+   [
+    8219,
+    "top"
+   ],
+   [
+    8220,
+    "backdrop"
+   ],
+   [
+    8224,
+    "rotation"
+   ],
+   [
+    8230,
+    "portrait"
+   ],
+   [
+    8233,
+    "copy"
+   ],
+   [
+    8237,
+    "tilt"
+   ],
+   [
+    8243,
+    "irises"
+   ],
+   [
+    8245,
+    "glance"
+   ],
+   [
+    8252,
+    "idle"
+   ],
+   [
+    8264,
+    "beats"
+   ],
+   [
+    8267,
+    "jewel"
+   ],
+   [
+    8271,
+    "seal"
+   ],
+   [
+    8279,
+    "gloss"
+   ],
+   [
+    8282,
+    "tip"
+   ],
+   [
+    8285,
+    "wink"
+   ],
+   [
+    8290,
+    "colors"
+   ],
+   [
+    8292,
+    "burst"
+   ],
+   [
+    8293,
+    "width"
+   ],
+   [
+    8294,
+    "piece"
+   ],
+   [
+    8297,
+    "baseX"
+   ],
+   [
+    8299,
+    "dist"
+   ],
+   [
+    8300,
+    "jump"
+   ],
+   [
+    8301,
+    "gravity"
+   ],
+   [
+    8303,
+    "u"
+   ],
+   [
+    8314,
+    "orbit"
+   ],
+   [
+    8315,
+    "width"
+   ],
+   [
+    8316,
+    "surface"
+   ],
+   [
+    8317,
+    "sheet"
+   ],
+   [
+    8318,
+    "scale"
+   ],
+   [
+    8319,
+    "rad"
+   ],
+   [
+    8320,
+    "load"
+   ],
+   [
+    8321,
+    "image"
+   ],
+   [
+    8327,
+    "host"
+   ],
+   [
+    8328,
+    "svg"
+   ],
+   [
+    8336,
+    "defs"
+   ],
+   [
+    8337,
+    "temp"
+   ],
+   [
+    8338,
+    "gold"
+   ],
+   [
+    8339,
+    "classic"
+   ],
+   [
+    8340,
+    "source"
+   ],
+   [
+    8342,
+    "value"
+   ],
+   [
+    8343,
+    "match"
+   ],
+   [
+    8347,
+    "pair"
+   ],
+   [
+    8350,
+    "dummy"
+   ],
+   [
+    8352,
+    "eyes"
+   ],
+   [
+    8356,
+    "x"
+   ],
+   [
+    8361,
+    "smiles"
+   ],
+   [
+    8365,
+    "hue"
+   ],
+   [
+    8366,
+    "shade"
+   ],
+   [
+    8367,
+    "filter"
+   ],
+   [
+    8373,
+    "tile"
+   ],
+   [
+    8375,
+    "pw"
+   ],
+   [
+    8379,
+    "mask"
+   ],
+   [
+    8381,
+    "p"
+   ],
+   [
+    8383,
+    "m"
+   ],
+   [
+    8404,
+    "w"
+   ],
+   [
+    8416,
+    "d"
+   ],
+   [
+    8422,
+    "v"
+   ],
+   [
+    8432,
+    "m"
+   ],
+   [
+    8469,
+    "cx"
+   ],
+   [
+    8470,
+    "gradient"
+   ],
+   [
+    8486,
+    "random"
+   ],
+   [
+    8488,
+    "x"
+   ],
+   [
+    8505,
+    "x"
+   ],
+   [
+    8508,
+    "t"
+   ],
+   [
+    8513,
+    "gate"
+   ],
+   [
+    8514,
+    "people"
+   ],
+   [
+    8516,
+    "d"
+   ],
+   [
+    8517,
+    "dest"
+   ],
+   [
+    8524,
+    "x2"
+   ],
+   [
+    8531,
+    "tx"
+   ],
+   [
+    8544,
+    "d"
+   ],
+   [
+    8545,
+    "bands"
+   ],
+   [
+    8570,
+    "souvenirs"
+   ],
+   [
+    8571,
+    "album"
+   ],
+   [
+    8572,
+    "retry"
+   ],
+   [
+    8573,
+    "badge"
+   ],
+   [
+    8574,
+    "trial"
+   ],
+   [
+    8579,
+    "fiestaAlt"
+   ],
+   [
+    8580,
+    "orbitAlt"
+   ],
+   [
+    8582,
+    "pilotTap"
+   ],
+   [
+    8586,
+    "look"
+   ],
+   [
+    8591,
+    "look"
+   ],
+   [
+    8595,
+    "previous"
+   ],
+   [
+    8606,
+    "values"
+   ],
+   [
+    8607,
+    "tag"
+   ],
+   [
+    8614,
+    "ticket"
+   ],
+   [
+    8616,
+    "blob"
+   ],
+   [
+    8650,
+    "r"
+   ],
+   [
+    8665,
+    "b"
+   ],
+   [
+    8672,
+    "m"
+   ],
+   [
+    8673,
+    "duration"
+   ],
+   [
+    8674,
+    "show"
+   ],
+   [
+    8677,
+    "animate"
+   ],
+   [
+    8678,
     "a"
    ],
    [
-    9213,
+    8682,
+    "banner"
+   ],
+   [
+    8690,
+    "playFinale"
+   ],
+   [
+    8703,
+    "width"
+   ],
+   [
+    8704,
+    "mid"
+   ],
+   [
+    8705,
+    "sprite"
+   ],
+   [
+    8706,
+    "leap"
+   ],
+   [
+    8707,
+    "arc"
+   ],
+   [
+    8708,
+    "span"
+   ],
+   [
+    8709,
+    "gap"
+   ],
+   [
+    8711,
+    "jump"
+   ],
+   [
+    8715,
+    "five"
+   ],
+   [
+    8720,
+    "steps"
+   ],
+   [
+    8725,
+    "track"
+   ],
+   [
+    8727,
+    "node"
+   ],
+   [
+    8732,
+    "beat"
+   ],
+   [
+    8741,
+    "hor"
+   ],
+   [
+    8747,
+    "palette"
+   ],
+   [
+    8749,
+    "n"
+   ],
+   [
+    8753,
+    "flash"
+   ],
+   [
+    8754,
+    "music"
+   ],
+   [
+    8755,
+    "hitY"
+   ],
+   [
+    8757,
+    "delay"
+   ],
+   [
+    8758,
+    "seal"
+   ],
+   [
+    8761,
+    "ray"
+   ],
+   [
+    8763,
+    "out"
+   ],
+   [
+    8768,
+    "sign"
+   ],
+   [
+    8769,
+    "n"
+   ],
+   [
+    8773,
+    "count"
+   ],
+   [
+    8775,
+    "sign"
+   ],
+   [
+    8776,
+    "from"
+   ],
+   [
+    8777,
+    "top"
+   ],
+   [
+    8778,
+    "delay"
+   ],
+   [
+    8779,
+    "life"
+   ],
+   [
+    8780,
+    "dot"
+   ],
+   [
+    8782,
+    "dx"
+   ],
+   [
+    8783,
+    "gravity"
+   ],
+   [
+    8785,
+    "t"
+   ],
+   [
+    8793,
+    "trail"
+   ],
+   [
+    8800,
+    "ctx"
+   ],
+   [
+    8801,
+    "ratio"
+   ],
+   [
+    8806,
     "color"
    ],
    [
-    9227,
-    "shells"
+    8807,
+    "hot"
    ],
    [
-    9231,
-    "f"
+    8808,
+    "size"
+   ],
+   [
+    8809,
+    "cx"
+   ],
+   [
+    8810,
+    "specks"
+   ],
+   [
+    8812,
+    "origin"
+   ],
+   [
+    8814,
+    "u"
+   ],
+   [
+    8829,
+    "p"
+   ],
+   [
+    8832,
+    "dest"
+   ],
+   [
+    8834,
+    "s"
+   ],
+   [
+    8835,
+    "spread"
+   ],
+   [
+    8836,
+    "x"
+   ],
+   [
+    8837,
+    "y"
+   ],
+   [
+    8842,
+    "q"
+   ],
+   [
+    8843,
+    "a"
+   ],
+   [
+    8847,
+    "n"
+   ],
+   [
+    8857,
+    "rad"
+   ],
+   [
+    8862,
+    "b"
+   ],
+   [
+    8873,
+    "from"
+   ],
+   [
+    8874,
+    "tx"
+   ],
+   [
+    8875,
+    "x"
+   ],
+   [
+    8876,
+    "dx"
+   ],
+   [
+    8877,
+    "normal"
+   ],
+   [
+    8878,
+    "style"
+   ],
+   [
+    8879,
+    "duration"
+   ],
+   [
+    8880,
+    "end"
+   ],
+   [
+    8883,
+    "mid"
+   ],
+   [
+    8884,
+    "easing"
+   ],
+   [
+    8886,
+    "echo"
+   ],
+   [
+    8892,
+    "key"
+   ],
+   [
+    8900,
+    "at"
+   ],
+   [
+    8901,
+    "t"
+   ],
+   [
+    8906,
+    "radius"
+   ],
+   [
+    8917,
+    "frames"
+   ],
+   [
+    8919,
+    "a"
+   ],
+   [
+    8921,
+    "flight"
+   ],
+   [
+    8933,
+    "submitted"
+   ],
+   [
+    8934,
+    "trial"
+   ],
+   [
+    8936,
+    "flight"
+   ],
+   [
+    8945,
+    "earned"
+   ],
+   [
+    8946,
+    "shot"
+   ],
+   [
+    8948,
+    "reward"
+   ],
+   [
+    8949,
+    "duration"
+   ],
+   [
+    8952,
+    "encore"
+   ],
+   [
+    8960,
+    "arrival"
+   ],
+   [
+    8965,
+    "b"
+   ],
+   [
+    8983,
+    "head"
+   ],
+   [
+    8998,
+    "log"
+   ],
+   [
+    9001,
+    "b"
+   ],
+   [
+    9006,
+    "restartBtn"
+   ],
+   [
+    9029,
+    "r"
+   ],
+   [
+    9044,
+    "dayLooks"
+   ],
+   [
+    9046,
+    "hourLook"
+   ],
+   [
+    9047,
+    "active"
+   ],
+   [
+    9050,
+    "dailyButton"
+   ],
+   [
+    9052,
+    "toggle"
+   ],
+   [
+    9053,
+    "note"
+   ],
+   [
+    9075,
+    "night"
+   ],
+   [
+    9076,
+    "eyes"
+   ],
+   [
+    9086,
+    "k"
+   ],
+   [
+    9093,
+    "later"
+   ],
+   [
+    9094,
+    "less"
+   ],
+   [
+    9095,
+    "pts"
+   ],
+   [
+    9097,
+    "eyes"
+   ],
+   [
+    9098,
+    "mouth"
+   ],
+   [
+    9104,
+    "soundFocus"
+   ],
+   [
+    9105,
+    "mixLink"
+   ],
+   [
+    9106,
+    "labLink"
+   ],
+   [
+    9107,
+    "secretLink"
+   ],
+   [
+    9108,
+    "skitLink"
+   ],
+   [
+    9109,
+    "typeLink"
+   ],
+   [
+    9110,
+    "stockLink"
+   ],
+   [
+    9118,
+    "chooser"
+   ],
+   [
+    9120,
+    "mode"
+   ],
+   [
+    9121,
+    "date"
+   ],
+   [
+    9122,
+    "calendarId"
+   ],
+   [
+    9123,
+    "look"
+   ],
+   [
+    9124,
+    "id"
+   ],
+   [
+    9148,
+    "hidden"
+   ],
+   [
+    9155,
+    "now"
+   ],
+   [
+    9165,
+    "b"
+   ],
+   [
+    9193,
+    "resume"
+   ],
+   [
+    9204,
+    "scenery"
+   ],
+   [
+    9205,
+    "tau"
+   ],
+   [
+    9206,
+    "mod"
+   ],
+   [
+    9207,
+    "seed"
+   ],
+   [
+    9208,
+    "panes"
+   ],
+   [
+    9209,
+    "canvas"
+   ],
+   [
+    9210,
+    "motes"
+   ],
+   [
+    9211,
+    "n"
+   ],
+   [
+    9218,
+    "moments"
    ],
    [
     9233,
     "g"
    ],
    [
-    9239,
-    "phase"
-   ],
-   [
-    9240,
-    "prev"
-   ],
-   [
-    9241,
-    "fade"
+    9237,
+    "y"
    ],
    [
     9244,
     "a"
    ],
    [
-    9245,
-    "vx"
-   ],
-   [
     9247,
     "color"
    ],
    [
-    9251,
-    "tip"
+    9261,
+    "shells"
    ],
    [
-    9259,
-    "span"
+    9265,
+    "f"
    ],
    [
-    9262,
-    "pop"
+    9267,
+    "g"
    ],
    [
-    9282,
-    "offset"
-   ],
-   [
-    9283,
+    9273,
     "phase"
    ],
    [
-    9284,
-    "x"
+    9274,
+    "prev"
    ],
    [
-    9290,
-    "leaf"
+    9275,
+    "fade"
    ],
    [
-    9291,
-    "petal"
-   ],
-   [
-    9292,
-    "wing"
-   ],
-   [
-    9293,
-    "bat"
-   ],
-   [
-    9296,
-    "white"
-   ],
-   [
-    9297,
-    "normal"
-   ],
-   [
-    9298,
-    "count"
-   ],
-   [
-    9299,
-    "gust"
-   ],
-   [
-    9300,
-    "progress"
-   ],
-   [
-    9307,
-    "start"
-   ],
-   [
-    9308,
-    "end"
-   ],
-   [
-    9311,
-    "r"
-   ],
-   [
-    9312,
-    "opacity"
-   ],
-   [
-    9319,
-    "autumn"
-   ],
-   [
-    9326,
-    "radius"
-   ],
-   [
-    9331,
-    "swing"
-   ],
-   [
-    9332,
-    "exit"
-   ],
-   [
-    9339,
-    "x0"
-   ],
-   [
-    9356,
-    "u"
-   ],
-   [
-    9360,
-    "t"
-   ],
-   [
-    9389,
-    "cue"
-   ],
-   [
-    9394,
-    "resize"
-   ],
-   [
-    9396,
-    "p"
-   ],
-   [
-    9398,
-    "dpr"
-   ],
-   [
-    9408,
-    "next"
-   ],
-   [
-    9409,
-    "style"
-   ],
-   [
-    9428,
-    "rareSet"
-   ],
-   [
-    9435,
-    "rareSymbols"
-   ],
-   [
-    9442,
-    "rareSvg"
-   ],
-   [
-    9444,
-    "rareArt"
-   ],
-   [
-    9445,
-    "rareNo"
-   ],
-   [
-    9446,
-    "rareIndex"
-   ],
-   [
-    9450,
-    "i"
-   ],
-   [
-    9452,
-    "sheet"
-   ],
-   [
-    9453,
-    "c"
-   ],
-   [
-    9454,
-    "foil"
-   ],
-   [
-    9470,
-    "ids"
-   ],
-   [
-    9472,
-    "side"
-   ],
-   [
-    9484,
-    "discoveries"
-   ],
-   [
-    9486,
-    "unlocked"
-   ],
-   [
-    9509,
-    "name"
-   ],
-   [
-    9510,
-    "b"
-   ],
-   [
-    9516,
-    "secretSet"
-   ],
-   [
-    9523,
-    "secretArt"
-   ],
-   [
-    9525,
-    "goldSet"
-   ],
-   [
-    9532,
-    "goldArt"
-   ],
-   [
-    9537,
-    "found"
-   ],
-   [
-    9539,
-    "hasPerfect"
-   ],
-   [
-    9541,
-    "summer"
-   ],
-   [
-    9549,
-    "i"
-   ],
-   [
-    9551,
-    "sheet"
-   ],
-   [
-    9552,
-    "c"
-   ],
-   [
-    9554,
-    "g"
-   ],
-   [
-    9556,
-    "foil"
-   ],
-   [
-    9557,
-    "edge"
-   ],
-   [
-    9558,
-    "dusk"
-   ],
-   [
-    9564,
-    "star"
-   ],
-   [
-    9583,
-    "frame"
-   ],
-   [
-    9589,
-    "flake"
-   ],
-   [
-    9590,
+    9278,
     "a"
    ],
    [
-    9594,
-    "veil"
+    9279,
+    "vx"
    ],
    [
-    9595,
-    "flash"
+    9281,
+    "color"
    ],
    [
-    9599,
-    "mythShot"
+    9285,
+    "tip"
    ],
    [
-    9600,
-    "mythArt"
+    9293,
+    "span"
    ],
    [
-    9602,
-    "im"
+    9296,
+    "pop"
    ],
    [
-    9604,
+    9316,
+    "offset"
+   ],
+   [
+    9317,
+    "phase"
+   ],
+   [
+    9318,
+    "x"
+   ],
+   [
+    9324,
+    "leaf"
+   ],
+   [
+    9325,
+    "petal"
+   ],
+   [
+    9326,
+    "wing"
+   ],
+   [
+    9327,
+    "bat"
+   ],
+   [
+    9330,
+    "white"
+   ],
+   [
+    9331,
+    "normal"
+   ],
+   [
+    9332,
+    "count"
+   ],
+   [
+    9333,
+    "gust"
+   ],
+   [
+    9334,
+    "progress"
+   ],
+   [
+    9341,
+    "start"
+   ],
+   [
+    9342,
+    "end"
+   ],
+   [
+    9345,
+    "r"
+   ],
+   [
+    9346,
+    "opacity"
+   ],
+   [
+    9353,
+    "autumn"
+   ],
+   [
+    9360,
+    "radius"
+   ],
+   [
+    9365,
+    "swing"
+   ],
+   [
+    9366,
+    "exit"
+   ],
+   [
+    9373,
+    "x0"
+   ],
+   [
+    9390,
+    "u"
+   ],
+   [
+    9394,
+    "t"
+   ],
+   [
+    9423,
+    "cue"
+   ],
+   [
+    9428,
+    "resize"
+   ],
+   [
+    9430,
+    "p"
+   ],
+   [
+    9432,
+    "dpr"
+   ],
+   [
+    9442,
+    "next"
+   ],
+   [
+    9443,
+    "style"
+   ],
+   [
+    9462,
+    "rareSet"
+   ],
+   [
+    9469,
+    "rareSymbols"
+   ],
+   [
+    9476,
+    "rareSvg"
+   ],
+   [
+    9478,
+    "rareArt"
+   ],
+   [
+    9479,
+    "rareNo"
+   ],
+   [
+    9480,
+    "rareIndex"
+   ],
+   [
+    9484,
+    "i"
+   ],
+   [
+    9486,
     "sheet"
    ],
    [
-    9605,
+    9487,
     "c"
    ],
    [
-    9607,
-    "g"
+    9488,
+    "foil"
    ],
    [
-    9610,
-    "metal"
+    9504,
+    "ids"
    ],
    [
-    9611,
-    "night"
+    9506,
+    "side"
    ],
    [
-    9612,
-    "gold"
+    9518,
+    "discoveries"
    ],
    [
-    9617,
-    "glow"
+    9520,
+    "unlocked"
    ],
    [
-    9628,
-    "specialLook"
-   ],
-   [
-    9629,
-    "specialSet"
-   ],
-   [
-    9630,
-    "specialData"
-   ],
-   [
-    9631,
-    "secretLook"
-   ],
-   [
-    9632,
-    "hiddenShots"
-   ],
-   [
-    9633,
-    "matchKey"
-   ],
-   [
-    9635,
-    "awarded"
-   ],
-   [
-    9655,
-    "stored"
-   ],
-   [
-    9678,
+    9543,
     "name"
    ],
    [
-    9679,
+    9544,
     "b"
    ],
    [
-    9684,
-    "scrapbook"
+    9550,
+    "secretSet"
    ],
    [
-    9685,
-    "book"
+    9557,
+    "secretArt"
    ],
    [
-    9686,
-    "names"
+    9559,
+    "goldSet"
    ],
    [
-    9687,
-    "endings"
+    9566,
+    "goldArt"
    ],
    [
-    9688,
-    "scores"
+    9571,
+    "found"
+   ],
+   [
+    9573,
+    "hasPerfect"
+   ],
+   [
+    9575,
+    "summer"
+   ],
+   [
+    9583,
+    "i"
+   ],
+   [
+    9585,
+    "sheet"
+   ],
+   [
+    9586,
+    "c"
+   ],
+   [
+    9588,
+    "g"
+   ],
+   [
+    9590,
+    "foil"
+   ],
+   [
+    9591,
+    "edge"
+   ],
+   [
+    9592,
+    "dusk"
+   ],
+   [
+    9598,
+    "star"
+   ],
+   [
+    9617,
+    "frame"
+   ],
+   [
+    9623,
+    "flake"
+   ],
+   [
+    9624,
+    "a"
+   ],
+   [
+    9628,
+    "veil"
+   ],
+   [
+    9629,
+    "flash"
+   ],
+   [
+    9633,
+    "mythShot"
+   ],
+   [
+    9634,
+    "mythArt"
+   ],
+   [
+    9636,
+    "im"
+   ],
+   [
+    9638,
+    "sheet"
+   ],
+   [
+    9639,
+    "c"
+   ],
+   [
+    9641,
+    "g"
+   ],
+   [
+    9644,
+    "metal"
+   ],
+   [
+    9645,
+    "night"
+   ],
+   [
+    9646,
+    "gold"
+   ],
+   [
+    9651,
+    "glow"
+   ],
+   [
+    9662,
+    "specialLook"
+   ],
+   [
+    9663,
+    "specialSet"
+   ],
+   [
+    9664,
+    "specialData"
+   ],
+   [
+    9665,
+    "secretLook"
+   ],
+   [
+    9666,
+    "hiddenShots"
+   ],
+   [
+    9667,
+    "matchKey"
+   ],
+   [
+    9669,
+    "awarded"
    ],
    [
     9689,
-    "prefix"
-   ],
-   [
-    9690,
-    "memory"
-   ],
-   [
-    9692,
-    "key"
-   ],
-   [
-    9693,
-    "notice"
-   ],
-   [
-    9698,
-    "raw"
-   ],
-   [
-    9702,
-    "value"
-   ],
-   [
-    9709,
-    "k"
+    "stored"
    ],
    [
     9712,
-    "data"
+    "name"
    ],
    [
-    9729,
-    "value"
-   ],
-   [
-    9734,
-    "flag"
-   ],
-   [
-    9744,
-    "has"
-   ],
-   [
-    9772,
-    "label"
-   ],
-   [
-    9773,
+    9713,
     "b"
    ],
    [
-    9784,
-    "classic"
+    9718,
+    "scrapbook"
    ],
    [
-    9790,
-    "buttons"
+    9719,
+    "book"
    ],
    [
-    9791,
-    "b"
+    9720,
+    "names"
    ],
    [
-    9798,
-    "crown"
+    9721,
+    "endings"
    ],
    [
-    9799,
-    "ship"
+    9722,
+    "scores"
    ],
    [
-    9803,
-    "outfit"
+    9723,
+    "prefix"
    ],
    [
-    9806,
-    "has"
+    9724,
+    "memory"
    ],
    [
-    9811,
-    "badge"
-   ],
-   [
-    9817,
-    "thumbnails"
-   ],
-   [
-    9819,
+    9726,
     "key"
    ],
    [
-    9821,
-    "pending"
+    9727,
+    "notice"
    ],
    [
-    9822,
-    "reader"
+    9732,
+    "raw"
    ],
    [
-    9833,
-    "src"
+    9736,
+    "value"
    ],
    [
-    9835,
-    "img"
+    9743,
+    "k"
    ],
    [
-    9844,
-    "node"
+    9746,
+    "data"
    ],
    [
-    9845,
-    "secret"
+    9763,
+    "value"
    ],
    [
-    9846,
-    "item"
+    9768,
+    "flag"
    ],
    [
-    9847,
-    "open"
-   ],
-   [
-    9848,
-    "title"
-   ],
-   [
-    9849,
-    "tag"
-   ],
-   [
-    9854,
-    "surface"
-   ],
-   [
-    9857,
-    "b"
-   ],
-   [
-    9866,
-    "rarePane"
-   ],
-   [
-    9868,
-    "rareButtons"
-   ],
-   [
-    9869,
-    "b"
-   ],
-   [
-    9876,
-    "secretRail"
-   ],
-   [
-    9878,
-    "visibleSecrets"
-   ],
-   [
-    9882,
-    "list"
-   ],
-   [
-    9885,
-    "demo"
-   ],
-   [
-    9888,
-    "sum"
-   ],
-   [
-    9892,
-    "refocus"
-   ],
-   [
-    9895,
-    "b"
-   ],
-   [
-    9899,
-    "im"
-   ],
-   [
-    9915,
-    "found"
-   ],
-   [
-    9922,
-    "group"
-   ],
-   [
-    9927,
-    "goldRail"
-   ],
-   [
-    9929,
-    "goldButtons"
-   ],
-   [
-    9930,
-    "b"
-   ],
-   [
-    9937,
-    "demo"
-   ],
-   [
-    9942,
-    "r"
-   ],
-   [
-    9949,
-    "im"
-   ],
-   [
-    9952,
-    "badge"
-   ],
-   [
-    9967,
-    "found"
-   ],
-   [
-    9971,
-    "latest"
-   ],
-   [
-    9975,
-    "cover"
-   ],
-   [
-    9976,
-    "tab"
-   ],
-   [
-    9978,
-    "required"
-   ],
-   [
-    9980,
-    "found"
-   ],
-   [
-    9993,
-    "b"
-   ],
-   [
-    10009,
-    "r"
-   ],
-   [
-    10028,
-    "id"
-   ],
-   [
-    10037,
-    "look"
-   ],
-   [
-    10041,
-    "id"
-   ],
-   [
-    10043,
-    "focus"
-   ],
-   [
-    10046,
-    "ok"
-   ],
-   [
-    10056,
-    "finish"
-   ],
-   [
-    10076,
-    "left"
-   ],
-   [
-    10084,
-    "r"
-   ],
-   [
-    10090,
-    "elapsed"
-   ],
-   [
-    10092,
-    "n"
-   ],
-   [
-    10123,
-    "box"
-   ],
-   [
-    10174,
-    "demo"
-   ],
-   [
-    10179,
+    9778,
     "has"
    ],
    [
-    10185,
-    "badge"
+    9806,
+    "label"
    ],
    [
-    10201,
-    "look"
-   ],
-   [
-    10207,
-    "latest"
-   ],
-   [
-    10211,
-    "demo"
-   ],
-   [
-    10214,
+    9807,
     "b"
    ],
    [
-    10216,
-    "text"
+    9818,
+    "classic"
    ],
    [
-    10217,
-    "hint"
+    9824,
+    "buttons"
    ],
    [
-    10240,
-    "stamp"
+    9825,
+    "b"
+   ],
+   [
+    9832,
+    "crown"
+   ],
+   [
+    9833,
+    "ship"
+   ],
+   [
+    9837,
+    "outfit"
+   ],
+   [
+    9840,
+    "has"
+   ],
+   [
+    9845,
+    "badge"
+   ],
+   [
+    9851,
+    "thumbnails"
+   ],
+   [
+    9853,
+    "key"
+   ],
+   [
+    9855,
+    "pending"
+   ],
+   [
+    9856,
+    "reader"
+   ],
+   [
+    9867,
+    "src"
+   ],
+   [
+    9869,
+    "img"
+   ],
+   [
+    9878,
+    "node"
+   ],
+   [
+    9879,
+    "secret"
+   ],
+   [
+    9880,
+    "item"
+   ],
+   [
+    9881,
+    "open"
+   ],
+   [
+    9882,
+    "title"
+   ],
+   [
+    9883,
+    "tag"
+   ],
+   [
+    9888,
+    "surface"
+   ],
+   [
+    9891,
+    "b"
+   ],
+   [
+    9900,
+    "rarePane"
+   ],
+   [
+    9902,
+    "rareButtons"
+   ],
+   [
+    9903,
+    "b"
+   ],
+   [
+    9910,
+    "secretRail"
+   ],
+   [
+    9912,
+    "visibleSecrets"
+   ],
+   [
+    9916,
+    "list"
+   ],
+   [
+    9919,
+    "demo"
+   ],
+   [
+    9922,
+    "sum"
+   ],
+   [
+    9926,
+    "refocus"
+   ],
+   [
+    9929,
+    "b"
+   ],
+   [
+    9933,
+    "im"
+   ],
+   [
+    9949,
+    "found"
+   ],
+   [
+    9956,
+    "group"
+   ],
+   [
+    9961,
+    "goldRail"
+   ],
+   [
+    9963,
+    "goldButtons"
+   ],
+   [
+    9964,
+    "b"
+   ],
+   [
+    9971,
+    "demo"
+   ],
+   [
+    9976,
+    "r"
+   ],
+   [
+    9983,
+    "im"
+   ],
+   [
+    9986,
+    "badge"
+   ],
+   [
+    10001,
+    "found"
+   ],
+   [
+    10005,
+    "latest"
+   ],
+   [
+    10009,
+    "cover"
+   ],
+   [
+    10010,
+    "tab"
+   ],
+   [
+    10012,
+    "required"
+   ],
+   [
+    10014,
+    "found"
+   ],
+   [
+    10027,
+    "b"
+   ],
+   [
+    10043,
+    "r"
+   ],
+   [
+    10062,
+    "id"
+   ],
+   [
+    10071,
+    "look"
+   ],
+   [
+    10075,
+    "id"
+   ],
+   [
+    10077,
+    "focus"
+   ],
+   [
+    10080,
+    "ok"
+   ],
+   [
+    10090,
+    "finish"
+   ],
+   [
+    10110,
+    "left"
+   ],
+   [
+    10118,
+    "r"
+   ],
+   [
+    10124,
+    "elapsed"
+   ],
+   [
+    10126,
+    "n"
+   ],
+   [
+    10157,
+    "box"
+   ],
+   [
+    10208,
+    "demo"
+   ],
+   [
+    10213,
+    "has"
+   ],
+   [
+    10219,
+    "badge"
+   ],
+   [
+    10235,
+    "look"
    ],
    [
     10241,
+    "latest"
+   ],
+   [
+    10245,
     "demo"
    ],
    [
     10248,
+    "b"
+   ],
+   [
+    10250,
+    "text"
+   ],
+   [
+    10251,
+    "hint"
+   ],
+   [
+    10274,
+    "stamp"
+   ],
+   [
+    10275,
+    "demo"
+   ],
+   [
+    10282,
     "n"
    ],
    [
-    10252,
+    10286,
     "both"
    ],
    [
-    10256,
+    10290,
     "x"
    ],
    [
-    10260,
+    10294,
     "leaves"
    ],
    [
-    10261,
+    10295,
     "regular"
    ],
    [
-    10262,
+    10296,
     "clamp"
    ],
    [
-    10263,
+    10297,
     "pending"
    ],
    [
-    10267,
+    10301,
     "kind"
    ],
    [
-    10268,
+    10302,
     "list"
    ],
    [
-    10270,
+    10304,
     "at"
    ],
    [
-    10271,
+    10305,
     "index"
    ],
    [
-    10283,
+    10317,
     "ids"
    ],
    [
-    10290,
+    10324,
     "ref"
    ],
    [
-    10297,
+    10331,
     "el"
-   ],
-   [
-    10306,
-    "classicBlank"
-   ],
-   [
-    10309,
-    "el"
-   ],
-   [
-    10312,
-    "el"
-   ],
-   [
-    10320,
-    "desk"
-   ],
-   [
-    10321,
-    "w"
-   ],
-   [
-    10322,
-    "layer"
-   ],
-   [
-    10329,
-    "copy"
-   ],
-   [
-    10339,
-    "tilt"
    ],
    [
     10340,
-    "top"
+    "classicBlank"
    ],
    [
-    10341,
-    "cut"
+    10343,
+    "el"
    ],
    [
-    10342,
-    "over"
+    10346,
+    "el"
    ],
    [
-    10345,
-    "norm"
-   ],
-   [
-    10347,
-    "base"
-   ],
-   [
-    10348,
-    "radius"
-   ],
-   [
-    10355,
-    "f"
-   ],
-   [
-    10360,
-    "f"
-   ],
-   [
-    10363,
-    "start"
-   ],
-   [
-    10364,
-    "duration"
-   ],
-   [
-    10367,
-    "t"
-   ],
-   [
-    10369,
-    "k"
-   ],
-   [
-    10376,
-    "g"
-   ],
-   [
-    10390,
-    "dest"
-   ],
-   [
-    10400,
+    10354,
     "desk"
    ],
    [
-    10402,
-    "pos"
+    10355,
+    "w"
    ],
    [
-    10403,
-    "rect"
+    10356,
+    "layer"
    ],
    [
-    10410,
-    "d"
+    10363,
+    "copy"
    ],
    [
-    10414,
-    "f"
-   ],
-   [
-    10416,
+    10373,
     "tilt"
    ],
    [
-    10417,
-    "maxTilt"
+    10374,
+    "top"
    ],
    [
-    10421,
+    10375,
+    "cut"
+   ],
+   [
+    10376,
+    "over"
+   ],
+   [
+    10379,
+    "norm"
+   ],
+   [
+    10381,
+    "base"
+   ],
+   [
+    10382,
+    "radius"
+   ],
+   [
+    10389,
+    "f"
+   ],
+   [
+    10394,
+    "f"
+   ],
+   [
+    10397,
+    "start"
+   ],
+   [
+    10398,
+    "duration"
+   ],
+   [
+    10401,
+    "t"
+   ],
+   [
+    10403,
+    "k"
+   ],
+   [
+    10410,
     "g"
    ],
    [
-    10423,
-    "dx"
+    10424,
+    "dest"
    ],
    [
-    10430,
-    "dt"
+    10434,
+    "desk"
    ],
    [
-    10438,
-    "g"
+    10436,
+    "pos"
+   ],
+   [
+    10437,
+    "rect"
    ],
    [
     10444,
     "d"
    ],
    [
-    10445,
-    "pass"
-   ],
-   [
-    10446,
-    "commit"
-   ],
-   [
-    10471,
-    "stop"
-   ],
-   [
-    10483,
-    "latest"
-   ],
-   [
-    10488,
-    "fromMixer"
-   ],
-   [
-    10497,
-    "fromBook"
-   ],
-   [
-    10499,
-    "date"
-   ],
-   [
-    10500,
-    "here"
-   ],
-   [
-    10502,
-    "title"
-   ],
-   [
-    10524,
-    "r"
-   ],
-   [
-    10538,
-    "scene"
-   ],
-   [
-    10542,
-    "lane"
-   ],
-   [
-    10544,
-    "tint"
-   ],
-   [
-    10547,
-    "list"
-   ],
-   [
-    10549,
-    "rows"
-   ],
-   [
-    10558,
-    "row"
-   ],
-   [
-    10566,
-    "box"
-   ],
-   [
-    10568,
-    "marker"
-   ],
-   [
-    10569,
-    "notices"
-   ],
-   [
-    10570,
-    "credits"
-   ],
-   [
-    10576,
-    "guidePractice"
-   ],
-   [
-    10577,
-    "wrap"
-   ],
-   [
-    10578,
-    "sides"
-   ],
-   [
-    10579,
-    "rest"
-   ],
-   [
-    10580,
-    "word"
-   ],
-   [
-    10581,
-    "examples"
-   ],
-   [
-    10586,
-    "visible"
-   ],
-   [
-    10588,
-    "ok"
-   ],
-   [
-    10589,
-    "text"
-   ],
-   [
-    10596,
-    "label"
-   ],
-   [
-    10603,
-    "held"
-   ],
-   [
-    10611,
-    "name"
-   ],
-   [
-    10626,
-    "ok"
-   ],
-   [
-    10632,
-    "sign"
-   ],
-   [
-    10633,
-    "pose"
-   ],
-   [
-    10641,
-    "friend"
-   ],
-   [
-    10648,
-    "d"
-   ],
-   [
-    10649,
-    "dx"
-   ],
-   [
-    10654,
-    "x"
-   ],
-   [
-    10655,
-    "y"
-   ],
-   [
-    10661,
-    "from"
-   ],
-   [
-    10669,
-    "factor"
-   ],
-   [
-    10676,
-    "d"
-   ],
-   [
-    10678,
-    "fast"
-   ],
-   [
-    10699,
-    "guideTabs"
-   ],
-   [
-    10703,
-    "show"
-   ],
-   [
-    10713,
-    "n"
-   ],
-   [
-    10714,
-    "j"
-   ],
-   [
-    10732,
-    "r"
-   ],
-   [
-    10743,
-    "absenceAlbum"
-   ],
-   [
-    10744,
-    "entries"
-   ],
-   [
-    10745,
-    "dialog"
-   ],
-   [
-    10746,
-    "key"
-   ],
-   [
-    10748,
-    "found"
-   ],
-   [
-    10752,
-    "stamp"
-   ],
-   [
-    10761,
-    "stamp"
-   ],
-   [
-    10770,
-    "e"
-   ],
-   [
-    10775,
-    "replay"
-   ],
-   [
-    10783,
-    "b"
-   ],
-   [
-    10790,
-    "selected"
-   ],
-   [
-    10800,
-    "lines"
-   ],
-   [
-    10811,
-    "dx"
-   ],
-   [
-    10817,
-    "trial"
-   ],
-   [
-    10840,
-    "welcomeTour"
-   ],
-   [
-    10841,
-    "box"
-   ],
-   [
-    10842,
-    "seen"
-   ],
-   [
-    10843,
-    "actors"
-   ],
-   [
-    10844,
-    "ant"
-   ],
-   [
-    10845,
-    "entry"
-   ],
-   [
-    10846,
-    "steps"
-   ],
-   [
-    10848,
-    "ease"
-   ],
-   [
-    10849,
-    "pulse"
-   ],
-   [
-    10857,
-    "at"
-   ],
-   [
-    10867,
-    "phrases"
-   ],
-   [
-    10869,
-    "ms"
-   ],
-   [
-    10871,
+    10448,
     "f"
    ],
    [
-    10873,
-    "bass"
+    10450,
+    "tilt"
    ],
    [
-    10880,
-    "story"
+    10451,
+    "maxTilt"
    ],
    [
-    10882,
-    "u"
+    10455,
+    "g"
    ],
    [
-    10884,
-    "attention"
-   ],
-   [
-    10887,
-    "pop"
-   ],
-   [
-    10888,
-    "insist"
-   ],
-   [
-    10889,
-    "bow"
-   ],
-   [
-    10891,
-    "change"
-   ],
-   [
-    10896,
-    "hit"
-   ],
-   [
-    10897,
-    "reach"
-   ],
-   [
-    10898,
-    "fall"
-   ],
-   [
-    10917,
-    "dir"
-   ],
-   [
-    10918,
-    "shove"
-   ],
-   [
-    10919,
-    "lunge"
-   ],
-   [
-    10920,
-    "glance"
-   ],
-   [
-    10921,
-    "settle"
-   ],
-   [
-    10924,
-    "from"
-   ],
-   [
-    10925,
-    "left"
-   ],
-   [
-    10931,
-    "speak"
-   ],
-   [
-    10937,
-    "wave"
-   ],
-   [
-    10940,
+    10457,
     "dx"
    ],
    [
-    10941,
-    "dy"
+    10464,
+    "dt"
    ],
    [
-    10944,
-    "requested"
+    10472,
+    "g"
    ],
    [
-    10980,
-    "next"
-   ],
-   [
-    11011,
-    "homeScreen"
-   ],
-   [
-    11012,
-    "home"
-   ],
-   [
-    11015,
-    "plume"
-   ],
-   [
-    11021,
-    "j"
-   ],
-   [
-    11029,
-    "delay"
-   ],
-   [
-    11051,
-    "a"
-   ],
-   [
-    11052,
-    "dx"
-   ],
-   [
-    11053,
-    "angle"
-   ],
-   [
-    11055,
-    "timing"
-   ],
-   [
-    11063,
-    "theta"
-   ],
-   [
-    11073,
-    "bulle"
-   ],
-   [
-    11088,
-    "gap"
-   ],
-   [
-    11089,
-    "contact"
-   ],
-   [
-    11102,
-    "bulle"
-   ],
-   [
-    11104,
-    "swirls"
-   ],
-   [
-    11105,
+    10478,
     "d"
    ],
    [
-    11109,
-    "lids"
+    10479,
+    "pass"
    ],
    [
-    11142,
-    "duration"
+    10480,
+    "commit"
    ],
    [
-    11144,
-    "el"
+    10505,
+    "stop"
    ],
    [
-    11160,
-    "shake"
+    10517,
+    "latest"
    ],
    [
-    11168,
-    "duration"
+    10522,
+    "fromMixer"
    ],
    [
-    11170,
-    "keys"
+    10531,
+    "fromBook"
    ],
    [
-    11199,
-    "duration"
+    10533,
+    "date"
    ],
    [
-    11207,
-    "rod"
+    10534,
+    "here"
    ],
    [
-    11213,
-    "a"
+    10536,
+    "title"
    ],
    [
-    11214,
-    "frame"
+    10558,
+    "r"
    ],
    [
-    11247,
-    "duration"
+    10572,
+    "scene"
    ],
    [
-    11271,
-    "duration"
+    10576,
+    "lane"
    ],
    [
-    11287,
-    "duration"
+    10578,
+    "tint"
    ],
    [
-    11298,
-    "trip"
-   ],
-   [
-    11304,
-    "lean"
-   ],
-   [
-    11310,
-    "face"
-   ],
-   [
-    11312,
-    "surprise"
-   ],
-   [
-    11323,
-    "duration"
-   ],
-   [
-    11338,
-    "tilt"
-   ],
-   [
-    11348,
-    "duration"
-   ],
-   [
-    11361,
-    "cart"
-   ],
-   [
-    11364,
-    "x"
-   ],
-   [
-    11369,
-    "tilt"
-   ],
-   [
-    11379,
-    "duration"
-   ],
-   [
-    11389,
-    "walk"
-   ],
-   [
-    11396,
-    "tilt"
-   ],
-   [
-    11406,
-    "duration"
-   ],
-   [
-    11410,
-    "a"
-   ],
-   [
-    11411,
-    "dx"
-   ],
-   [
-    11412,
-    "angle"
-   ],
-   [
-    11413,
-    "side"
-   ],
-   [
-    11416,
-    "beats"
-   ],
-   [
-    11418,
-    "taps"
-   ],
-   [
-    11421,
-    "start"
-   ],
-   [
-    11428,
-    "osc"
-   ],
-   [
-    11429,
-    "length"
-   ],
-   [
-    11430,
-    "curve"
-   ],
-   [
-    11431,
-    "u"
-   ],
-   [
-    11446,
-    "p"
-   ],
-   [
-    11447,
-    "w"
-   ],
-   [
-    11448,
-    "scale"
-   ],
-   [
-    11449,
-    "mid"
-   ],
-   [
-    11450,
-    "catchX"
-   ],
-   [
-    11451,
-    "ax"
-   ],
-   [
-    11453,
-    "path"
-   ],
-   [
-    11463,
-    "body"
-   ],
-   [
-    11464,
-    "impacts"
-   ],
-   [
-    11468,
-    "u"
-   ],
-   [
-    11470,
-    "strength"
-   ],
-   [
-    11477,
-    "offset"
-   ],
-   [
-    11478,
-    "d"
-   ],
-   [
-    11480,
-    "a"
-   ],
-   [
-    11481,
-    "mix"
-   ],
-   [
-    11482,
-    "q"
-   ],
-   [
-    11483,
-    "rotation"
-   ],
-   [
-    11484,
-    "squash"
-   ],
-   [
-    11485,
-    "size"
-   ],
-   [
-    11488,
-    "dx"
-   ],
-   [
-    11489,
-    "reach"
-   ],
-   [
-    11499,
-    "d"
-   ],
-   [
-    11504,
-    "offset"
-   ],
-   [
-    11505,
-    "tilt"
-   ],
-   [
-    11507,
-    "hx"
-   ],
-   [
-    11508,
-    "angle"
-   ],
-   [
-    11514,
-    "timer"
-   ],
-   [
-    11523,
-    "duration"
-   ],
-   [
-    11524,
-    "zoom"
-   ],
-   [
-    11529,
-    "effort"
-   ],
-   [
-    11533,
-    "sign"
-   ],
-   [
-    11534,
-    "side"
-   ],
-   [
-    11535,
-    "size"
-   ],
-   [
-    11536,
-    "cx"
-   ],
-   [
-    11537,
-    "pose"
-   ],
-   [
-    11538,
-    "steps"
-   ],
-   [
-    11554,
-    "duration"
-   ],
-   [
-    11555,
-    "w"
-   ],
-   [
-    11556,
-    "scale"
-   ],
-   [
-    11560,
-    "body"
-   ],
-   [
-    11562,
-    "rest"
-   ],
-   [
-    11563,
-    "X"
-   ],
-   [
-    11564,
-    "Y"
-   ],
-   [
-    11566,
-    "dx"
-   ],
-   [
-    11567,
-    "angle"
-   ],
-   [
-    11579,
-    "printScale"
-   ],
-   [
-    11592,
-    "duration"
-   ],
-   [
-    11593,
-    "island"
-   ],
-   [
-    11594,
-    "length"
-   ],
-   [
-    11595,
-    "tx"
-   ],
-   [
-    11596,
-    "bx"
-   ],
-   [
-    11603,
-    "start"
-   ],
-   [
-    11604,
-    "stickX"
-   ],
-   [
-    11616,
-    "angle"
-   ],
-   [
-    11627,
-    "duration"
-   ],
-   [
-    11633,
-    "blue"
-   ],
-   [
-    11634,
-    "idle"
-   ],
-   [
-    11635,
-    "reach"
-   ],
-   [
-    11648,
-    "packets"
-   ],
-   [
-    11657,
-    "duration"
-   ],
-   [
-    11673,
-    "bear"
-   ],
-   [
-    11674,
-    "ant"
-   ],
-   [
-    11676,
-    "t"
-   ],
-   [
-    11687,
-    "scenes"
-   ],
-   [
-    11697,
+    10581,
     "list"
    ],
    [
-    11698,
-    "controls"
+    10583,
+    "rows"
    ],
    [
-    11699,
-    "buttons"
+    10592,
+    "row"
    ],
    [
-    11700,
-    "heading"
+    10600,
+    "box"
    ],
    [
-    11702,
-    "h"
+    10602,
+    "marker"
    ],
    [
-    11704,
-    "button"
+    10603,
+    "notices"
    ],
    [
-    11725,
-    "last"
+    10604,
+    "credits"
    ],
    [
-    11749,
-    "catchButton"
+    10610,
+    "guidePractice"
    ],
    [
-    11756,
-    "souvenir"
+    10611,
+    "wrap"
    ],
    [
-    11762,
-    "hug"
+    10612,
+    "sides"
    ],
    [
-    11763,
-    "heldHug"
+    10613,
+    "rest"
    ],
    [
-    11764,
-    "bag"
+    10614,
+    "word"
    ],
    [
-    11765,
-    "puff"
+    10615,
+    "examples"
    ],
    [
-    11766,
-    "heldYawn"
+    10620,
+    "visible"
    ],
    [
-    11767,
-    "mouth"
+    10622,
+    "ok"
    ],
    [
-    11771,
-    "cardDrop"
+    10623,
+    "text"
    ],
    [
-    11772,
-    "heldCard"
+    10630,
+    "label"
    ],
    [
-    11773,
-    "tug"
-   ],
-   [
-    11774,
-    "heldWave"
-   ],
-   [
-    11775,
-    "style"
-   ],
-   [
-    11778,
-    "asking"
-   ],
-   [
-    11779,
-    "heldAsk"
-   ],
-   [
-    11780,
-    "applause"
-   ],
-   [
-    11781,
-    "heldClap"
-   ],
-   [
-    11782,
-    "pushing"
-   ],
-   [
-    11783,
-    "heldPush"
-   ],
-   [
-    11784,
-    "winding"
-   ],
-   [
-    11785,
-    "roll"
-   ],
-   [
-    11786,
-    "heldRoll"
-   ],
-   [
-    11787,
-    "villageClick"
-   ],
-   [
-    11788,
-    "villageParts"
-   ],
-   [
-    11789,
-    "villagePose"
-   ],
-   [
-    11790,
-    "picnic"
-   ],
-   [
-    11791,
-    "lunchProps"
-   ],
-   [
-    11792,
-    "heldLunch"
-   ],
-   [
-    11793,
-    "signaling"
-   ],
-   [
-    11794,
-    "heldSign"
-   ],
-   [
-    11795,
-    "folding"
-   ],
-   [
-    11796,
-    "deck"
-   ],
-   [
-    11797,
-    "beforeFold"
-   ],
-   [
-    11798,
-    "shine"
-   ],
-   [
-    11799,
-    "cloth"
-   ],
-   [
-    11800,
-    "heldShine"
-   ],
-   [
-    11801,
-    "armWidth"
-   ],
-   [
-    11802,
-    "night"
-   ],
-   [
-    11803,
-    "climbing"
-   ],
-   [
-    11804,
-    "heldClimb"
-   ],
-   [
-    11805,
-    "fishing"
-   ],
-   [
-    11806,
-    "heldFish"
-   ],
-   [
-    11807,
-    "berry"
-   ],
-   [
-    11808,
-    "fromAnt"
-   ],
-   [
-    11809,
-    "jump"
-   ],
-   [
-    11814,
-    "time"
-   ],
-   [
-    11815,
-    "kind"
-   ],
-   [
-    11816,
-    "airborne"
-   ],
-   [
-    11817,
-    "reach"
-   ],
-   [
-    11818,
+    10637,
     "held"
    ],
    [
-    11819,
-    "duration"
+    10645,
+    "name"
    ],
    [
-    11820,
-    "start"
+    10660,
+    "ok"
    ],
    [
-    11830,
-    "hit"
+    10666,
+    "sign"
    ],
    [
-    11832,
-    "bagStart"
+    10667,
+    "pose"
    ],
    [
-    11845,
-    "face"
+    10675,
+    "friend"
    ],
    [
-    11854,
-    "lag"
-   ],
-   [
-    11860,
-    "hit"
-   ],
-   [
-    11869,
-    "edge"
-   ],
-   [
-    11870,
-    "path"
-   ],
-   [
-    11875,
-    "arm"
-   ],
-   [
-    11876,
-    "grip"
-   ],
-   [
-    11888,
-    "point"
-   ],
-   [
-    11895,
-    "beats"
-   ],
-   [
-    11902,
-    "j"
-   ],
-   [
-    11905,
+    10682,
     "d"
    ],
    [
-    11906,
-    "size"
+    10683,
+    "dx"
    ],
    [
-    11907,
-    "cx"
-   ],
-   [
-    11908,
-    "pose"
-   ],
-   [
-    11909,
-    "delay"
-   ],
-   [
-    11910,
-    "arcX"
-   ],
-   [
-    11911,
-    "steps"
-   ],
-   [
-    11921,
-    "pose"
-   ],
-   [
-    11925,
-    "line"
-   ],
-   [
-    11933,
-    "u"
-   ],
-   [
-    11934,
+    10688,
     "x"
    ],
    [
-    11945,
-    "center"
+    10689,
+    "y"
    ],
    [
-    11946,
-    "full"
+    10695,
+    "from"
    ],
    [
-    11950,
+    10703,
+    "factor"
+   ],
+   [
+    10710,
+    "d"
+   ],
+   [
+    10712,
+    "fast"
+   ],
+   [
+    10733,
+    "guideTabs"
+   ],
+   [
+    10737,
+    "show"
+   ],
+   [
+    10747,
+    "n"
+   ],
+   [
+    10748,
+    "j"
+   ],
+   [
+    10766,
+    "r"
+   ],
+   [
+    10777,
+    "absenceAlbum"
+   ],
+   [
+    10778,
+    "entries"
+   ],
+   [
+    10779,
+    "dialog"
+   ],
+   [
+    10780,
+    "key"
+   ],
+   [
+    10782,
+    "found"
+   ],
+   [
+    10786,
+    "stamp"
+   ],
+   [
+    10795,
+    "stamp"
+   ],
+   [
+    10804,
+    "e"
+   ],
+   [
+    10809,
+    "replay"
+   ],
+   [
+    10817,
+    "b"
+   ],
+   [
+    10824,
+    "selected"
+   ],
+   [
+    10834,
+    "lines"
+   ],
+   [
+    10845,
+    "dx"
+   ],
+   [
+    10851,
+    "trial"
+   ],
+   [
+    10874,
+    "welcomeTour"
+   ],
+   [
+    10875,
+    "box"
+   ],
+   [
+    10876,
+    "seen"
+   ],
+   [
+    10877,
+    "actors"
+   ],
+   [
+    10878,
+    "ant"
+   ],
+   [
+    10879,
+    "entry"
+   ],
+   [
+    10880,
+    "steps"
+   ],
+   [
+    10882,
+    "ease"
+   ],
+   [
+    10883,
+    "pulse"
+   ],
+   [
+    10891,
     "at"
    ],
    [
-    11951,
-    "edge"
+    10901,
+    "phrases"
    ],
    [
-    11959,
+    10903,
+    "ms"
+   ],
+   [
+    10905,
+    "f"
+   ],
+   [
+    10907,
+    "bass"
+   ],
+   [
+    10914,
+    "story"
+   ],
+   [
+    10916,
+    "u"
+   ],
+   [
+    10918,
+    "attention"
+   ],
+   [
+    10921,
+    "pop"
+   ],
+   [
+    10922,
+    "insist"
+   ],
+   [
+    10923,
+    "bow"
+   ],
+   [
+    10925,
+    "change"
+   ],
+   [
+    10930,
+    "hit"
+   ],
+   [
+    10931,
+    "reach"
+   ],
+   [
+    10932,
+    "fall"
+   ],
+   [
+    10951,
+    "dir"
+   ],
+   [
+    10952,
+    "shove"
+   ],
+   [
+    10953,
+    "lunge"
+   ],
+   [
+    10954,
+    "glance"
+   ],
+   [
+    10955,
+    "settle"
+   ],
+   [
+    10958,
+    "from"
+   ],
+   [
+    10959,
+    "left"
+   ],
+   [
+    10965,
+    "speak"
+   ],
+   [
+    10971,
+    "wave"
+   ],
+   [
+    10974,
+    "dx"
+   ],
+   [
+    10975,
+    "dy"
+   ],
+   [
+    10978,
+    "requested"
+   ],
+   [
+    11014,
+    "next"
+   ],
+   [
+    11045,
+    "homeScreen"
+   ],
+   [
+    11046,
+    "home"
+   ],
+   [
+    11049,
+    "plume"
+   ],
+   [
+    11055,
+    "j"
+   ],
+   [
+    11063,
+    "delay"
+   ],
+   [
+    11085,
+    "a"
+   ],
+   [
+    11086,
+    "dx"
+   ],
+   [
+    11087,
+    "angle"
+   ],
+   [
+    11089,
+    "timing"
+   ],
+   [
+    11097,
+    "theta"
+   ],
+   [
+    11107,
+    "bulle"
+   ],
+   [
+    11122,
+    "gap"
+   ],
+   [
+    11123,
+    "contact"
+   ],
+   [
+    11136,
+    "bulle"
+   ],
+   [
+    11138,
+    "swirls"
+   ],
+   [
+    11139,
+    "d"
+   ],
+   [
+    11143,
+    "lids"
+   ],
+   [
+    11176,
+    "duration"
+   ],
+   [
+    11178,
+    "el"
+   ],
+   [
+    11194,
+    "shake"
+   ],
+   [
+    11202,
+    "duration"
+   ],
+   [
+    11204,
+    "keys"
+   ],
+   [
+    11233,
+    "duration"
+   ],
+   [
+    11241,
+    "rod"
+   ],
+   [
+    11247,
+    "a"
+   ],
+   [
+    11248,
+    "frame"
+   ],
+   [
+    11281,
+    "duration"
+   ],
+   [
+    11305,
+    "duration"
+   ],
+   [
+    11321,
+    "duration"
+   ],
+   [
+    11332,
+    "trip"
+   ],
+   [
+    11338,
+    "lean"
+   ],
+   [
+    11344,
+    "face"
+   ],
+   [
+    11346,
+    "surprise"
+   ],
+   [
+    11357,
+    "duration"
+   ],
+   [
+    11372,
+    "tilt"
+   ],
+   [
+    11382,
+    "duration"
+   ],
+   [
+    11395,
+    "cart"
+   ],
+   [
+    11398,
+    "x"
+   ],
+   [
+    11403,
+    "tilt"
+   ],
+   [
+    11413,
+    "duration"
+   ],
+   [
+    11423,
+    "walk"
+   ],
+   [
+    11430,
+    "tilt"
+   ],
+   [
+    11440,
+    "duration"
+   ],
+   [
+    11444,
+    "a"
+   ],
+   [
+    11445,
+    "dx"
+   ],
+   [
+    11446,
+    "angle"
+   ],
+   [
+    11447,
     "side"
    ],
    [
-    11964,
-    "at"
+    11450,
+    "beats"
    ],
    [
-    11967,
-    "close"
+    11452,
+    "taps"
    ],
    [
-    11971,
+    11455,
+    "start"
+   ],
+   [
+    11462,
+    "osc"
+   ],
+   [
+    11463,
+    "length"
+   ],
+   [
+    11464,
+    "curve"
+   ],
+   [
+    11465,
+    "u"
+   ],
+   [
+    11480,
+    "p"
+   ],
+   [
+    11481,
+    "w"
+   ],
+   [
+    11482,
+    "scale"
+   ],
+   [
+    11483,
+    "mid"
+   ],
+   [
+    11484,
+    "catchX"
+   ],
+   [
+    11485,
+    "ax"
+   ],
+   [
+    11487,
+    "path"
+   ],
+   [
+    11497,
+    "body"
+   ],
+   [
+    11498,
+    "impacts"
+   ],
+   [
+    11502,
+    "u"
+   ],
+   [
+    11504,
+    "strength"
+   ],
+   [
+    11511,
+    "offset"
+   ],
+   [
+    11512,
+    "d"
+   ],
+   [
+    11514,
+    "a"
+   ],
+   [
+    11515,
+    "mix"
+   ],
+   [
+    11516,
+    "q"
+   ],
+   [
+    11517,
+    "rotation"
+   ],
+   [
+    11518,
+    "squash"
+   ],
+   [
+    11519,
+    "size"
+   ],
+   [
+    11522,
+    "dx"
+   ],
+   [
+    11523,
+    "reach"
+   ],
+   [
+    11533,
+    "d"
+   ],
+   [
+    11538,
+    "offset"
+   ],
+   [
+    11539,
+    "tilt"
+   ],
+   [
+    11541,
+    "hx"
+   ],
+   [
+    11542,
+    "angle"
+   ],
+   [
+    11548,
+    "timer"
+   ],
+   [
+    11557,
+    "duration"
+   ],
+   [
+    11558,
+    "zoom"
+   ],
+   [
+    11563,
+    "effort"
+   ],
+   [
+    11567,
+    "sign"
+   ],
+   [
+    11568,
+    "side"
+   ],
+   [
+    11569,
+    "size"
+   ],
+   [
+    11570,
+    "cx"
+   ],
+   [
+    11571,
     "pose"
    ],
    [
-    11976,
+    11572,
+    "steps"
+   ],
+   [
+    11588,
+    "duration"
+   ],
+   [
+    11589,
+    "w"
+   ],
+   [
+    11590,
+    "scale"
+   ],
+   [
+    11594,
+    "body"
+   ],
+   [
+    11596,
+    "rest"
+   ],
+   [
+    11597,
+    "X"
+   ],
+   [
+    11598,
+    "Y"
+   ],
+   [
+    11600,
+    "dx"
+   ],
+   [
+    11601,
+    "angle"
+   ],
+   [
+    11613,
+    "printScale"
+   ],
+   [
+    11626,
+    "duration"
+   ],
+   [
+    11627,
+    "island"
+   ],
+   [
+    11628,
+    "length"
+   ],
+   [
+    11629,
+    "tx"
+   ],
+   [
+    11630,
+    "bx"
+   ],
+   [
+    11637,
+    "start"
+   ],
+   [
+    11638,
+    "stickX"
+   ],
+   [
+    11650,
+    "angle"
+   ],
+   [
+    11661,
+    "duration"
+   ],
+   [
+    11667,
+    "blue"
+   ],
+   [
+    11668,
+    "idle"
+   ],
+   [
+    11669,
+    "reach"
+   ],
+   [
+    11682,
+    "packets"
+   ],
+   [
+    11691,
+    "duration"
+   ],
+   [
+    11707,
+    "bear"
+   ],
+   [
+    11708,
+    "ant"
+   ],
+   [
+    11710,
     "t"
    ],
    [
-    11983,
+    11721,
+    "scenes"
+   ],
+   [
+    11731,
+    "list"
+   ],
+   [
+    11732,
+    "controls"
+   ],
+   [
+    11733,
+    "buttons"
+   ],
+   [
+    11734,
+    "heading"
+   ],
+   [
+    11736,
+    "h"
+   ],
+   [
+    11738,
+    "button"
+   ],
+   [
+    11759,
+    "last"
+   ],
+   [
+    11783,
+    "catchButton"
+   ],
+   [
+    11790,
+    "souvenir"
+   ],
+   [
+    11796,
+    "hug"
+   ],
+   [
+    11797,
+    "heldHug"
+   ],
+   [
+    11798,
+    "bag"
+   ],
+   [
+    11799,
+    "puff"
+   ],
+   [
+    11800,
+    "heldYawn"
+   ],
+   [
+    11801,
+    "mouth"
+   ],
+   [
+    11805,
+    "cardDrop"
+   ],
+   [
+    11806,
+    "heldCard"
+   ],
+   [
+    11807,
+    "tug"
+   ],
+   [
+    11808,
+    "heldWave"
+   ],
+   [
+    11809,
+    "style"
+   ],
+   [
+    11812,
+    "asking"
+   ],
+   [
+    11813,
+    "heldAsk"
+   ],
+   [
+    11814,
+    "applause"
+   ],
+   [
+    11815,
+    "heldClap"
+   ],
+   [
+    11816,
+    "pushing"
+   ],
+   [
+    11817,
+    "heldPush"
+   ],
+   [
+    11818,
+    "winding"
+   ],
+   [
+    11819,
+    "roll"
+   ],
+   [
+    11820,
+    "heldRoll"
+   ],
+   [
+    11821,
+    "villageClick"
+   ],
+   [
+    11822,
+    "villageParts"
+   ],
+   [
+    11823,
+    "villagePose"
+   ],
+   [
+    11824,
+    "picnic"
+   ],
+   [
+    11825,
+    "lunchProps"
+   ],
+   [
+    11826,
+    "heldLunch"
+   ],
+   [
+    11827,
+    "signaling"
+   ],
+   [
+    11828,
+    "heldSign"
+   ],
+   [
+    11829,
+    "folding"
+   ],
+   [
+    11830,
+    "deck"
+   ],
+   [
+    11831,
+    "beforeFold"
+   ],
+   [
+    11832,
+    "shine"
+   ],
+   [
+    11833,
+    "cloth"
+   ],
+   [
+    11834,
+    "heldShine"
+   ],
+   [
+    11835,
+    "armWidth"
+   ],
+   [
+    11836,
+    "night"
+   ],
+   [
+    11837,
+    "climbing"
+   ],
+   [
+    11838,
+    "heldClimb"
+   ],
+   [
+    11839,
+    "fishing"
+   ],
+   [
+    11840,
+    "heldFish"
+   ],
+   [
+    11841,
+    "berry"
+   ],
+   [
+    11842,
+    "fromAnt"
+   ],
+   [
+    11843,
+    "jump"
+   ],
+   [
+    11848,
+    "time"
+   ],
+   [
+    11849,
+    "kind"
+   ],
+   [
+    11850,
+    "airborne"
+   ],
+   [
+    11851,
+    "reach"
+   ],
+   [
+    11852,
+    "held"
+   ],
+   [
+    11853,
+    "duration"
+   ],
+   [
+    11854,
+    "start"
+   ],
+   [
+    11864,
+    "hit"
+   ],
+   [
+    11866,
+    "bagStart"
+   ],
+   [
+    11879,
+    "face"
+   ],
+   [
+    11888,
+    "lag"
+   ],
+   [
+    11894,
+    "hit"
+   ],
+   [
+    11903,
+    "edge"
+   ],
+   [
+    11904,
+    "path"
+   ],
+   [
+    11909,
+    "arm"
+   ],
+   [
+    11910,
+    "grip"
+   ],
+   [
+    11922,
+    "point"
+   ],
+   [
+    11929,
+    "beats"
+   ],
+   [
+    11936,
+    "j"
+   ],
+   [
+    11939,
+    "d"
+   ],
+   [
+    11940,
+    "size"
+   ],
+   [
+    11941,
+    "cx"
+   ],
+   [
+    11942,
+    "pose"
+   ],
+   [
+    11943,
+    "delay"
+   ],
+   [
+    11944,
+    "arcX"
+   ],
+   [
+    11945,
+    "steps"
+   ],
+   [
+    11955,
+    "pose"
+   ],
+   [
+    11959,
+    "line"
+   ],
+   [
+    11967,
+    "u"
+   ],
+   [
+    11968,
+    "x"
+   ],
+   [
+    11979,
+    "center"
+   ],
+   [
+    11980,
+    "full"
+   ],
+   [
+    11984,
+    "at"
+   ],
+   [
+    11985,
+    "edge"
+   ],
+   [
+    11993,
+    "side"
+   ],
+   [
+    11998,
     "at"
    ],
    [
     12001,
-    "edge"
+    "close"
    ],
    [
-    12002,
-    "frontEdge"
+    12005,
+    "pose"
    ],
    [
-    12008,
-    "lean"
+    12010,
+    "t"
    ],
    [
-    12016,
-    "seated"
-   ],
-   [
-    12059,
-    "w"
-   ],
-   [
-    12060,
-    "run"
-   ],
-   [
-    12061,
-    "move"
-   ],
-   [
-    12068,
-    "m"
-   ],
-   [
-    12069,
-    "s"
-   ],
-   [
-    12070,
-    "x"
-   ],
-   [
-    12071,
-    "y"
-   ],
-   [
-    12072,
+    12017,
     "at"
    ],
    [
-    12119,
-    "trail"
+    12035,
+    "edge"
    ],
    [
-    12132,
-    "ant"
+    12036,
+    "frontEdge"
    ],
    [
-    12145,
-    "night"
+    12042,
+    "lean"
    ],
    [
-    12147,
-    "face"
+    12050,
+    "seated"
    ],
    [
-    12152,
-    "word"
+    12093,
+    "w"
+   ],
+   [
+    12094,
+    "run"
+   ],
+   [
+    12095,
+    "move"
+   ],
+   [
+    12102,
+    "m"
+   ],
+   [
+    12103,
+    "s"
+   ],
+   [
+    12104,
+    "x"
+   ],
+   [
+    12105,
+    "y"
+   ],
+   [
+    12106,
+    "at"
    ],
    [
     12153,
-    "angle"
-   ],
-   [
-    12161,
-    "cap"
+    "trail"
    ],
    [
     12166,
+    "ant"
+   ],
+   [
+    12179,
+    "night"
+   ],
+   [
+    12181,
+    "face"
+   ],
+   [
+    12186,
+    "word"
+   ],
+   [
+    12187,
+    "angle"
+   ],
+   [
+    12195,
+    "cap"
+   ],
+   [
+    12200,
     "prop"
    ],
    [
-    12171,
+    12205,
     "gold"
    ],
    [
-    12189,
+    12223,
     "label"
    ],
    [
-    12816,
+    12850,
     "pixel"
    ]
   ],
@@ -15648,299 +15688,299 @@
     "close"
    ],
    [
-    7882,
+    7916,
     "pointerdown"
    ],
    [
-    7899,
+    7933,
     "pointermove"
    ],
    [
-    7900,
+    7934,
     "pointerup"
    ],
    [
-    7901,
+    7935,
     "pointercancel"
    ],
    [
-    7902,
+    7936,
     "lostpointercapture"
    ],
    [
-    7903,
+    7937,
     "contextmenu"
    ],
    [
-    7905,
+    7939,
     "blur"
    ],
    [
-    7906,
+    7940,
     "visibilitychange"
    ],
    [
-    8014,
+    8048,
     "ended"
    ],
    [
-    8613,
+    8647,
     "close"
    ],
    [
-    8614,
+    8648,
     "click"
    ],
    [
-    8992,
+    9026,
     "cancel"
    ],
    [
-    8993,
+    9027,
     "click"
    ],
    [
-    8998,
+    9032,
     "keydown"
    ],
    [
-    9143,
+    9177,
     "click"
    ],
    [
-    9146,
+    9180,
     "close"
    ],
    [
-    9147,
+    9181,
     "click"
    ],
    [
-    9148,
+    9182,
     "visibilitychange"
    ],
    [
-    9149,
+    9183,
     "pageshow"
    ],
    [
-    9150,
+    9184,
     "change"
    ],
    [
-    9160,
+    9194,
     "close"
    ],
    [
-    9405,
+    9439,
     "visibilitychange"
    ],
    [
-    9425,
+    9459,
     "loadingdone"
    ],
    [
-    10135,
+    10169,
     "blur"
    ],
    [
-    10136,
+    10170,
     "pagehide"
    ],
    [
-    10137,
+    10171,
     "visibilitychange"
    ],
    [
-    10138,
+    10172,
     "cancel"
    ],
    [
-    10139,
+    10173,
     "close"
    ],
    [
-    10453,
+    10487,
     "pointerdown"
    ],
    [
-    10454,
+    10488,
     "lostpointercapture"
    ],
    [
-    10455,
+    10489,
     "dragstart"
    ],
    [
-    10456,
+    10490,
     "contextmenu"
    ],
    [
-    10457,
+    10491,
     "click"
    ],
    [
-    10463,
+    10497,
     "pointerdown"
    ],
    [
-    10468,
+    10502,
     "pointermove"
    ],
    [
-    10469,
+    10503,
     "pointerup"
    ],
    [
-    10470,
+    10504,
     "pointercancel"
    ],
    [
-    10472,
+    10506,
     "blur"
    ],
    [
-    10472,
+    10506,
     "pagehide"
    ],
    [
-    10473,
+    10507,
     "resize"
    ],
    [
-    10474,
+    10508,
     "visibilitychange"
    ],
    [
-    10475,
+    10509,
     "change"
    ],
    [
-    10476,
+    10510,
     "cancel"
    ],
    [
-    10476,
+    10510,
     "close"
    ],
    [
-    10515,
+    10549,
     "keydown"
    ],
    [
-    10522,
+    10556,
     "click"
    ],
    [
-    10527,
+    10561,
     "close"
    ],
    [
-    10528,
+    10562,
     "storage"
    ],
    [
-    10565,
+    10599,
     "toggle"
    ],
    [
-    10665,
+    10699,
     "pointerdown"
    ],
    [
-    10674,
+    10708,
     "pointermove"
    ],
    [
-    10675,
+    10709,
     "pointerup"
    ],
    [
-    10687,
+    10721,
     "keydown"
    ],
    [
-    10692,
+    10726,
     "cancel"
    ],
    [
-    10693,
+    10727,
     "close"
    ],
    [
-    10695,
+    10729,
     "visibilitychange"
    ],
    [
-    10696,
+    10730,
     "change"
    ],
    [
-    10735,
+    10769,
     "keydown"
    ],
    [
-    10804,
+    10838,
     "keydown"
    ],
    [
-    10808,
+    10842,
     "touchstart"
    ],
    [
-    10809,
+    10843,
     "touchend"
    ],
    [
-    10989,
+    11023,
     "close"
    ],
    [
-    10994,
+    11028,
     "keydown"
    ],
    [
-    10995,
+    11029,
     "change"
    ],
    [
-    11001,
+    11035,
     "visibilitychange"
    ],
    [
-    11736,
+    11770,
     "keydown"
    ],
    [
-    12094,
+    12128,
     "pointerdown"
    ],
    [
-    12102,
+    12136,
     "visibilitychange"
    ],
    [
-    12103,
+    12137,
     "change"
    ],
    [
-    12180,
+    12214,
     "close"
    ],
    [
-    12191,
+    12225,
     "close"
    ],
    [
-    12227,
+    12261,
     "keydown"
    ],
    [
-    12237,
+    12271,
     "change"
    ],
    [
-    12815,
+    12849,
     "load"
    ]
   ],
@@ -16106,243 +16146,231 @@
     "click"
    ],
    [
-    6808,
+    6842,
     "ended"
    ],
    [
-    6822,
+    6856,
     "ended"
    ],
    [
-    6957,
+    6991,
     "ended"
    ],
    [
-    7037,
+    7071,
     "finish"
    ],
    [
-    7041,
+    7075,
     "finish"
    ],
    [
-    7176,
+    7210,
     "finish"
    ],
    [
-    7809,
+    7843,
     "click"
    ],
    [
-    7907,
+    7941,
     "click"
    ],
    [
-    7916,
+    7950,
     "finish"
    ],
    [
-    7925,
+    7959,
     "finish"
    ],
    [
-    7968,
+    8002,
     "click"
    ],
    [
-    7976,
+    8010,
     "click"
    ],
    [
-    8549,
+    8583,
     "click"
    ],
    [
-    8555,
+    8589,
     "click"
    ],
    [
-    8605,
+    8639,
     "click"
    ],
    [
-    8610,
+    8644,
     "click"
    ],
    [
-    8611,
+    8645,
     "click"
    ],
    [
-    8612,
+    8646,
     "click"
    ],
    [
-    8853,
+    8887,
     "finish"
    ],
    [
-    8931,
+    8965,
     "click"
    ],
    [
-    8968,
+    9002,
     "click"
    ],
    [
-    8983,
+    9017,
     "click"
    ],
    [
-    8984,
+    9018,
     "click"
    ],
    [
-    8984,
+    9018,
     "click"
    ],
    [
-    8984,
+    9018,
     "click"
    ],
    [
-    8986,
+    9020,
     "click"
    ],
    [
-    8987,
+    9021,
     "click"
    ],
    [
-    8988,
+    9022,
     "click"
    ],
    [
-    9033,
+    9067,
     "click"
    ],
    [
-    9135,
+    9169,
     "click"
    ],
    [
-    9138,
+    9172,
     "change"
    ],
    [
-    9142,
+    9176,
     "click"
    ],
    [
-    9144,
+    9178,
     "click"
    ],
    [
-    9145,
+    9179,
     "click"
    ],
    [
-    9592,
+    9626,
     "finish"
    ],
    [
-    9596,
+    9630,
     "finish"
    ],
    [
-    9795,
+    9829,
     "click"
    ],
    [
-    9822,
+    9856,
     "load"
    ],
    [
-    9823,
+    9857,
     "error"
    ],
    [
-    9873,
+    9907,
     "click"
    ],
    [
-    9901,
+    9935,
     "click"
    ],
    [
-    9917,
+    9951,
     "click"
    ],
    [
-    9931,
+    9965,
     "click"
    ],
    [
-    9969,
+    10003,
     "click"
    ],
    [
-    10115,
+    10149,
     "pointerdown"
    ],
    [
-    10121,
+    10155,
     "pointermove"
    ],
    [
-    10126,
+    10160,
     "pointerup"
    ],
    [
-    10127,
+    10161,
     "lostpointercapture"
    ],
    [
-    10127,
+    10161,
     "pointercancel"
    ],
    [
-    10128,
+    10162,
     "contextmenu"
    ],
    [
-    10129,
+    10163,
     "keydown"
    ],
    [
-    10133,
+    10167,
     "keyup"
    ],
    [
-    10134,
+    10168,
     "blur"
    ],
    [
-    10140,
+    10174,
     "click"
    ],
    [
-    10140,
+    10174,
     "click"
    ],
    [
-    10141,
+    10175,
     "click"
    ],
    [
-    10142,
-    "click"
-   ],
-   [
-    10170,
-    "click"
-   ],
-   [
-    10203,
-    "click"
-   ],
-   [
-    10203,
+    10176,
     "click"
    ],
    [
@@ -16350,151 +16378,139 @@
     "click"
    ],
    [
-    10205,
+    10237,
     "click"
    ],
    [
-    10227,
+    10237,
     "click"
    ],
    [
-    10507,
+    10238,
     "click"
    ],
    [
-    10511,
+    10239,
     "click"
    ],
    [
-    10511,
+    10261,
     "click"
    ],
    [
-    10512,
+    10541,
     "click"
    ],
    [
-    10513,
+    10545,
     "click"
    ],
    [
-    10514,
+    10545,
     "click"
    ],
    [
-    10514,
+    10546,
     "click"
    ],
    [
-    10685,
+    10547,
+    "click"
+   ],
+   [
+    10548,
+    "click"
+   ],
+   [
+    10548,
+    "click"
+   ],
+   [
+    10719,
     "contextmenu"
    ],
    [
-    10686,
+    10720,
     "click"
    ],
    [
-    10711,
+    10745,
     "click"
    ],
    [
-    10712,
+    10746,
     "keydown"
    ],
    [
-    10728,
+    10762,
     "click"
    ],
    [
-    10728,
+    10762,
     "click"
    ],
    [
-    10729,
+    10763,
     "click"
    ],
    [
-    10729,
+    10763,
     "click"
    ],
    [
-    10730,
+    10764,
     "click"
    ],
    [
-    10787,
+    10821,
     "click"
    ],
    [
-    10795,
+    10829,
     "click"
    ],
    [
-    10796,
+    10830,
     "click"
    ],
    [
-    10797,
+    10831,
     "click"
    ],
    [
-    10798,
+    10832,
     "click"
    ],
    [
-    10799,
+    10833,
     "click"
    ],
    [
-    10803,
+    10837,
     "click"
    ],
    [
-    10815,
+    10849,
     "click"
    ],
    [
-    10975,
+    11009,
     "click"
    ],
    [
-    10976,
+    11010,
     "click"
    ],
    [
-    10984,
+    11018,
     "submit"
    ],
    [
-    10988,
+    11022,
     "click"
    ],
    [
-    11006,
-    "click"
-   ],
-   [
-    11706,
-    "click"
-   ],
-   [
-    11730,
-    "click"
-   ],
-   [
-    11735,
-    "click"
-   ],
-   [
-    11737,
-    "close"
-   ],
-   [
-    11738,
-    "click"
-   ],
-   [
-    11739,
+    11040,
     "click"
    ],
    [
@@ -16502,67 +16518,91 @@
     "click"
    ],
    [
-    11741,
+    11764,
     "click"
    ],
    [
-    12092,
+    11769,
     "click"
    ],
    [
-    12196,
+    11771,
+    "close"
+   ],
+   [
+    11772,
     "click"
    ],
    [
-    12197,
+    11773,
     "click"
    ],
    [
-    12198,
+    11774,
     "click"
    ],
    [
-    12199,
+    11775,
     "click"
    ],
    [
-    12200,
+    12126,
     "click"
    ],
    [
-    12201,
+    12230,
     "click"
    ],
    [
-    12201,
+    12231,
     "click"
    ],
    [
-    12202,
+    12232,
     "click"
    ],
    [
-    12210,
+    12233,
     "click"
    ],
    [
-    12211,
+    12234,
     "click"
    ],
    [
-    12212,
+    12235,
     "click"
    ],
    [
-    12216,
+    12235,
     "click"
    ],
    [
-    12221,
+    12236,
     "click"
    ],
    [
-    12226,
+    12244,
+    "click"
+   ],
+   [
+    12245,
+    "click"
+   ],
+   [
+    12246,
+    "click"
+   ],
+   [
+    12250,
+    "click"
+   ],
+   [
+    12255,
+    "click"
+   ],
+   [
+    12260,
     "cancel"
    ]
   ],
@@ -16572,23 +16612,23 @@
     "tquelgenre.swipe.labo.prefs.v1"
    ],
    [
-    9633,
+    9667,
     "tquelgenre.swipe.labo.chifoumi.v1"
    ],
    [
-    9689,
+    9723,
     "tquelgenre.swipe.labo.album.v1."
    ],
    [
-    9734,
+    9768,
     "tquelgenre.swipe.labo.afterZero.v1"
    ],
    [
-    10746,
+    10780,
     "tquelgenre.swipe.labo.absences.v1."
    ],
    [
-    10842,
+    10876,
     "tquelgenre.swipe.labo.bienvenue.v1"
    ]
   ]

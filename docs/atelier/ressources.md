@@ -2,6 +2,8 @@
 
 [Labo 0.1.1.121](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#accueil) · [Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=006#bureau) · [Inventaire](inventaire.json) · [Missions](missions.md)
 
+Cette fiche décrit la version 0.1.1.121. Depuis [FRONT-007](sons.md), le dossier assets contient aussi les sept sons.
+
 ## Ce qui change
 
 Le jeu reste en HTML, CSS et JavaScript natifs. Déployer ensemble index.html et [assets](../../swipe/labo/assets/). Les chemins partent du document et fonctionnent sous le préfixe GitHub Pages du projet. Les options, clés de progression, 24 fragments et le pixel sont conservés.

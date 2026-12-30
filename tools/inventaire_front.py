@@ -42,13 +42,13 @@ def block(key):
 # Une ligne de registre par occurrence, y compris les ressources identiques.
 assets = []
 pattern = r'(?:data:([\w+./-]+);base64,|const (\w+PCM)=\x27)([A-Za-z0-9+/=]+)'
-pattern += r'|(assets/(?:[a-z]+/)+[a-z0-9-]+-[a-f0-9]{10}\.(?:webp|ttf|woff))'
+pattern += r'|(assets/(?:[a-z]+/)+[a-z0-9-]+-[a-f0-9]{10}\.(?:webp|ttf|woff|pcm))'
 for n, line in enumerate(lines, 1):
     for k, m in enumerate(re.finditer(pattern, line), 1):
         mime, pcm, payload, path = m.groups()
         if path:
             data = (root/'swipe/labo'/path).read_bytes()
-            mime = 'image/webp' if path.endswith('.webp') else 'font/'+path.split('.')[-1]
+            mime = 'audio/pcm' if path.endswith('.pcm') else 'image/webp' if path.endswith('.webp') else 'font/'+path.split('.')[-1]
             if not path.endswith('-'+hashlib.sha256(data).hexdigest()[:10]+'.'+path.split('.')[-1]):
                 raise ValueError('Empreinte incorrecte : '+path)
         else:
@@ -154,7 +154,7 @@ print(Counter(x[1] for x in page.items).most_common(10),{k:len(v) for k,v in sym
 print(hashes,{k:len(v) for k,v in objects.items()})
 
 md = ['# Catalogue de la référence '+version,'',
-      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.121#surprises).','',
+      'Généré par [inventaire_front.py](../../tools/inventaire_front.py). [Retour au dossier](README.md) · [Données et index](inventaire.json). Durées nominales en millisecondes. [Île](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#hesitation) · [Duo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#complices) · [Surprises](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.122#surprises).','',
       '## Île et interruptions','',
       '| N° | Scène et source | Durée | Repères de recherche | Réaction et durée | En partie |',
       '|---|---|---:|---|---|---|']
