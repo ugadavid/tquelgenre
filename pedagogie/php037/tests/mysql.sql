@@ -1,0 +1,10 @@
+CREATE TABLE controles037(n INT NOT NULL CHECK(n=1));
+START TRANSACTION;
+INSERT INTO irl37_fiche VALUES(37,'{}',X'FFD8',NULL,1);
+UPDATE irl37_fiche SET version_fiche=version_fiche+1 WHERE sens_id=37;
+INSERT INTO controles037 SELECT COUNT(*)=1 FROM irl37_fiche WHERE sens_id=37 AND version_fiche=2;
+INSERT INTO controles037 SELECT COUNT(*)=4 FROM irl32_usage WHERE sens_id=37;
+INSERT INTO controles037 SELECT COUNT(*)=6 FROM irl32_sens_noeud WHERE sens_id=37;
+ROLLBACK;
+INSERT INTO controles037 SELECT COUNT(*)=0 FROM irl37_fiche;
+CREATE TABLE preuve037(id INT);

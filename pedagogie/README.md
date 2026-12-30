@@ -136,3 +136,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-036 · [Recherche et fiche latérale](maquette036/README.md)**
+
+
+**TQG-PED-037 · [Accueil des Coulisses, recherche et fiche MySQL](php037/README.md)**
