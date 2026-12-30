@@ -1,0 +1,12 @@
+CREATE TABLE controles038(n INT NOT NULL CHECK(n=1));
+INSERT INTO irl37_fiche VALUES(37,'{"pin":true}',NULL,NULL,1);
+START TRANSACTION;
+INSERT INTO irl38_media VALUES(REPEAT('a',24),37,'mot-normal',REPEAT('b',64),'audio/wav',X'52494646','Essai','','',1,UTC_TIMESTAMP());
+INSERT INTO irl38_media VALUES(REPEAT('c',24),37,'mot-normal',REPEAT('d',64),'audio/wav',X'52494646','Autre','','',NULL,UTC_TIMESTAMP());
+UPDATE irl38_media SET retenu=NULL WHERE sens_id=37 AND cible='mot-normal';
+UPDATE irl38_media SET retenu=1 WHERE id=REPEAT('c',24);
+INSERT INTO controles038 SELECT COUNT(*)=1 FROM irl38_media WHERE sens_id=37 AND retenu=1;
+INSERT INTO controles038 SELECT COUNT(*)=4 FROM irl32_usage WHERE sens_id=37;
+COMMIT;
+INSERT INTO controles038 SELECT COUNT(*)=1 FROM irl37_fiche WHERE JSON_EXTRACT(meta,'$.pin')=true;
+CREATE TABLE preuve038(id INT);
