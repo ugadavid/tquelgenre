@@ -1,5 +1,10 @@
 # TQG-PED-029 · Une bibliothèque pour les 300 situations
 
+> [!IMPORTANT]
+> **V1 · À REPRENDRE EN PRIORITÉ — Le tribunal du genre**
+>
+> Écarter du jeu les usages dont la correction reste ambiguë. Revoir [les dix cas, d’après-midi à ciseaux](../decisions.md#à-reprendre-en-priorité--le-tribunal-du-genre) avant d’automatiser leur sélection. Ne jamais sanctionner une réponse valable.
+
 [Explorateur HTML à télécharger](TQG-PED-029.html) · [Dessin](modele.svg) · [Catalogue CSV](catalogue.csv) · [Modèle SQL](01_modele.sql) · [Données](02_catalogue.sql)
 
 ![Relations du cœur pédagogique](modele.svg)

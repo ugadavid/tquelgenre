@@ -55,3 +55,30 @@ David confirme la priorité aux exemples et la définition à la demande. Les si
 ## 29 décembre 2026 · TQG-PED-006
 
 David souhaite constituer sa propre bibliothèque sonore du français pour l’ensemble de ses applications. [Le catalogue autonome](patrimoine/README.md) distingue les énoncés, les sens, les voix, les prises et leurs droits. Conserver les maîtres en privé. Prévoir des lectures naturelles complètes et plusieurs locuteurs. La sélection des prises relève d’une écoute humaine. L’administration et le studio graphique restent à concevoir.
+
+## À reprendre en priorité — Le tribunal du genre
+
+**30 décembre 2026 · Suite de TQG-PED-029 · Décision de périmètre pour la V1**
+
+Pour la première version, privilégier les usages où le joueur peut identifier une réponse juste à partir du sens illustré. Si plusieurs réponses se défendent ou si la correction exige une règle que le jeu ne sait pas traiter, laisser cet usage hors des parties, y compris « Surprends-moi ! ». Conserver les pistes dans le corpus de travail. Cette consigne éditoriale reste à appliquer lors de la sélection des cartes.
+
+**Rouvrir ce dossier dès la prochaine revue du modèle de genre, avant d’automatiser la sélection des cas ambigus.** Commencer par comparer *voile* et *après-midi*. Pour *voile*, l’image peut distinguer deux sens de genres différents. Pour *après-midi*, une même scène convient aux deux genres. Une réponse valable ne doit jamais être comptée comme une erreur.
+
+### Dix cas à instruire
+
+- [ ] **Après-midi** — Comment accepter les deux genres pour un même sens et choisir l’exemple après la réponse ?
+- [ ] **Amour** — Quels emplois retenir selon le nombre et le registre ?
+- [ ] **Délice** — Quels exemples au singulier et au pluriel donnent une réponse claire ?
+- [ ] **Orgue** — Comment distinguer les sens et les emplois au pluriel ?
+- [ ] **Gens** — Comment éviter de confondre le genre du nom et l’accord des mots voisins ?
+- [ ] **Élève** — Quel contexte suffit pour choisir l’article ?
+- [ ] **Artiste** — Comment lever l’ambiguïté sans déduire le genre d’une personne de son apparence ?
+- [ ] **Victime** — Comment montrer que le genre grammatical reste le même quelle que soit la personne ?
+- [ ] **Vacances** — Comment associer le bon sens à la forme présentée ?
+- [ ] **Ciseaux** — Comment distinguer l’outil et les emplois du singulier ?
+
+Pour chaque cas, essayer une illustration, une phrase et les deux réponses du joueur. Décider ensuite quels usages admettre, lesquels écarter et si le modèle doit évoluer. Le report concerne les difficultés de correction, sans liste noire automatique de graphies.
+
+### Pistes ouvertes
+
+La 029 stocke un seul genre par sens et par besoin. Étudier les genres admis par sens, le genre illustré par l’exemple et, seulement si nécessaire, le nombre et le contexte. Distinguer les futures sélections dynamiques « Même mot, autre genre » et « Les deux genres sont admis ». Aucune nouvelle table ni règle de score n’est validée ici.

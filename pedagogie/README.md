@@ -1,5 +1,10 @@
 # TQuel Genre ? · Méthode de construction du corpus
 
+> [!IMPORTANT]
+> **V1 · À REPRENDRE EN PRIORITÉ — Le tribunal du genre**
+>
+> Écarter du jeu les usages dont la correction reste ambiguë. Revoir [les dix cas, d’après-midi à ciseaux](decisions.md#à-reprendre-en-priorité--le-tribunal-du-genre) avant d’automatiser leur sélection. Ne jamais sanctionner une réponse valable.
+
 **TQG-PED-021 · [Les dimensions du Jardin](jardin/README.md)** · Monde, langue, personne et suivi éditorial. [Cas de vérification](jardin/cas.md).
 
 **TQG-PED-022 · [Le Jardin interactif](jardin/022/README.md)** · [Cartographie des 27 familles](jardin/022/TQG-PED-022-Cartographie.md) et premier classement des 144 cartes.
