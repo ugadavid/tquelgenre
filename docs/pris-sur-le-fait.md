@@ -1,6 +1,6 @@
 # Pris sur le fait !
 
-[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.119#hesitation)
+[Le carnet de l’île](pendant-ton-hesitation.md) · [Les 19 scènes chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.120#hesitation)
 
 « Oups ! Il nous a vus ! » Le clic du joueur fait partie de la scène. Garder la position et les accessoires de l’instant où il intervient. Plusieurs réactions peuvent correspondre à la même bêtise.
 
@@ -9,7 +9,7 @@
 - Un seul appui sur Jouer ou Reprendre suffit. La réaction dure entre 0,5 et 1,2 seconde. Hors bêtise, la partie démarre immédiatement.
 - Respecter le silence, les volumes et les mouvements réduits. Interrompre les effets et les sons de la scène surprise.
 - Chez MBolo, proposer « Pris sur le fait ! » pendant la scène pour choisir le moment du clic. Rejouer doit permettre d’essayer un autre moment, sans score ni effet sur la série.
-- Les lignes suivantes constituent le carnet de création. Les 18 réactions des scènes 1 à 18 sont jouables.
+- Les lignes suivantes constituent le carnet de création. Les 19 réactions sont jouables.
 
 ## Les 19 réactions
 

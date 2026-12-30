@@ -76,7 +76,7 @@ En partie réelle, déplacer la carte d’un côté à l’autre avant de répon
 
 ## Album et son
 
-Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.119#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
+Ouvrir [Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.120#absence). Vérifier les 26 images, les deux variantes des numéros 7 et 19, le passage de 26 à 1 et le retour à la même page après replay. Vérifier la première date après un retour en partie, un doublon et un rechargement. Contrôler que les essais, le score, les anciennes collections et les réglages de mouvement restent indépendants.
 
 
 1. Dans [Fêtes](https://ugadavid.github.io/tquelgenre/swipe/labo/#surprise), essayer **Fiesta** puis **Surprise**. Vérifier les deux photos dans **Essais MBolo**. Le nombre de cases remplies dans **Mes parties** doit rester identique.
@@ -93,7 +93,7 @@ Les écrans **M. et Mme Erreur** dans [Personnaliser → Labo](https://ugadavid.
 
 ## Première rencontre
 
-Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.119#bienvenue). Vérifier la pancarte « ET MOI ?! », le prénom Miette, la réplique « Vous habitez chez moi. », la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
+Ouvrir le Labo sans fragment avec un profil vierge. Sur l’île, choisir Jouer. Passer la scène, recharger, choisir Jouer et vérifier qu’elle ne revient pas. Rejouer depuis Duo puis avec [Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.120#bienvenue). Vérifier la pancarte « ET MOI ?! », le prénom Miette, la réplique « Vous habitez chez moi. », la révélation « UNE bulle », la pancarte de mutation, la banderole avec et sans prénom, le son coupé, le mouvement réduit, le retour au score inchangé et l’absence du prénom dans le stockage.
 
 
 Depuis la deuxième carte, toucher le logo, ouvrir MBolo, revenir à l’accueil puis reprendre. Vérifier la carte et le score.
@@ -249,3 +249,7 @@ Exécuter `python tests/labo-carte.py`. En portrait et en paysage, vérifier le 
 ## Le bâillement contagieux
 
 Exécuter `python tests/labo-baillement.py`. En portrait et en paysage, vérifier les deux bouches fermées, le gonflement décalé des joues et le regard de Bulle vers Plume. Relancer la scène et vérifier le retour du bâillement normal.
+
+## Mutation interrompue
+
+Exécuter `python tests/labo-mutation.py`. En portrait et en paysage, vérifier le câlin autour du doudou et le tampon de Miette. Avec le son actif, écouter le POC. Rejouer sans intervenir pour retrouver la suspension.
