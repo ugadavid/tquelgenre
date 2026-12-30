@@ -1,0 +1,204 @@
+<!doctype html><meta charset="utf-8"><title>TQuel Genre ? · La mutation</title>
+<style>@font-face{font-family:Nu;src:url(../swipe/labo/assets/fonts/nu-ad443e4799.ttf)}body{margin:0;background:#201536;display:grid;place-items:center;height:100dvh}canvas{width:min(100vw,177.7778vh);cursor:pointer}button{position:absolute;background:#432071;color:white;font:900 20px Nu;border:3px solid white;padding:12px 24px;border-radius:32px;top:78%;left:50%;transform:translateX(-50%);cursor:pointer;white-space:nowrap}button:hover{background:#a92662}</style>
+<canvas width="1280" height="720" aria-label="La mutation · cliquer pour lire ou suspendre"></canvas><audio src="mutation.m4a" preload="none"></audio><button>▶ Voir le film</button>
+<script>
+const cv=document.querySelector('canvas'),c=cv.getContext('2d'),duo=new Image();
+duo.src='../swipe/labo/assets/characters/duo-b31eb4f90e.webp';
+const ink='#33244f',rose='#e53981',blue='#257ae0',pi=Math.PI;
+let t;
+function S(a,b,x=t){let v=Math.min(1,Math.max(0,(x-a)/(b-a)));return v*v*(3-2*v)}
+function pulse(a,d){return Math.sin(pi*Math.min(1,Math.max(0,(t-a)/d)))}
+function group(x,y,s,r,fn){c.save();c.translate(x,y);c.rotate(r);c.scale(s,s);fn();c.restore()}
+function path(d,f,l,w=2){const p=new Path2D(d);if(f){c.fillStyle=f;c.fill(p)}if(l){c.lineWidth=w;c.strokeStyle=l;c.stroke(p)}}
+function oval(x,y,w,h,col,rot=0){c.beginPath();c.ellipse(x,y,w,h,rot,0,2*pi);c.fillStyle=col;c.fill()}
+function box(x,y,w,h,r,col){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=col;c.fill()}
+function label(txt,x,y,size,color,edge=0){c.font='1000 '+size+'px Nu';c.textAlign='center';c.textBaseline='middle';if(edge){c.lineWidth=edge;c.strokeStyle='white';c.strokeText(txt,x,y)}c.fillStyle=color;c.fillText(txt,x,y)}
+function grad(x,y,r,...colors){let g=c.createRadialGradient(x,y,0,x,y,r);colors.forEach((v,i)=>g.addColorStop(i/(colors.length-1),v));return g}
+function star(x,y,r,col){group(x,y,r,0,()=>path('M0-1Q.09-.1.77 0Q.09.1 0 1Q-.09.1-.77 0Q-.09-.1 0-1',col))}
+function heart(x,y,s){group(x,y,s,0,()=>path('M0 16C-35-5-10-24 0-9C10-24 35-5 0 16',rose,'white',2))}
+function berry(x,y,s,r=0){group(x,y,s,r,()=>{
+ path('M0 34C-13 30-49-16-22-29Q0-38 22-29C49-16 13 30 0 34',grad(-13,-12,50,'#ff977f','#fc274a','#a70647'),'#ac173d',1.8);
+ path('M-25-10Q-28-2-19 6Q-23-4-20-11Z','#ffd8bd99');
+ path('M0-29Q-10-44-28-35L-16-27-33-19Q-15-16-6-22L0-10 8-22Q23-15 32-19L17-28 25-35Q10-40 0-29',grad(-10,-36,37,'#ccff67','#64d443','#189758'),'#277947',1.8);
+ for(const [a,b] of [[-13,-8],[0,-3],[17,-10],[-9,7],[10,7],[0,20]]){oval(a,b,2.4,3.8,'#be1f42',-.21);oval(a,b-.9,1.9,3.1,'#ffea9d',-.21)}
+})}
+// Miette conserve la silhouette du pique-nique. Les coordonnées sont articulées autour du thorax.
+function ant(x,y,s,anger=0,kiss=0,walk=0,look=0){
+ const bob=Math.sin(t*5)*.24+walk*Math.abs(Math.sin(t*25))*1.6;
+ group(x,y,s,0,()=>{
+ const shell=grad(-16,-6,16,'#97556d','#54273f','#2b162d'),edge='#29152b';
+ for(let i=-1;i<=1;i++){let dx=i*13+walk*Math.sin(t*29+i*2)*4;
+ path('M'+i*6+' 0L'+dx+' 10l'+(i>0?5:-5)+' 0',null,edge,2.8)}
+ group(0,-bob,1,0,()=>{
+ oval(-13,-1,11,8,edge);oval(-13,-1,10,7,shell);oval(-16,-4,3,1,'#ffdae969',-.3);
+ oval(0,0,7,7,edge);oval(-1,-1,5,5,'#5c2e45');
+ const angry=anger>.5;
+ group(12,-5+anger*1.6,1,anger*.12-kiss*.14,()=>{
+ for(let i of [-1,1]){
+ const j=i*11+Math.sin(4*t+i)*1.3+(i===1?Math.sin(62*t)*anger*1.65:0);
+ path('M'+i*3+' -7Q'+i*6+' -20 '+j+' -15',null,edge,1.65);oval(j,-15,1.75,1.75,edge)}
+ oval(0,0,11.6,11.6,edge);oval(0,0,10.6,10.6,grad(-4,-6,18,'#8e4a66','#4b2239','#34152e'));
+ oval(-4,4.6,2.4,1.1,'#fa6284aa',-.25);
+ const blink=Math.max(kiss,pulse(4.65,.18),pulse(13.45,.2),pulse(16.1,.14),pulse(26.76,.18));
+ group(3,-1.7,1,0,()=>{
+ if(blink>.85)path('M-4 0Q0-4 5 0',null,edge,1.5);
+ else{
+ c.scale(1,1-blink);
+ c.beginPath();c.ellipse(0,0,6,6.7,0,0,pi*2);c.fillStyle='#fff9f3';c.fill();c.clip();
+ const px=1.5+look*1.1-anger*.25,py=-.25-2*look+3.45*anger;
+ oval(px,py,4-anger,4.7-anger,ink);oval(px+.1,py+.2,2.9-anger,3.6-anger,'#190e25');
+ oval(px+1,py-1.6,1,1,'white');oval(px-1.6,py+1,.49,.49,'white');
+ group(0,-8+anger*5.1+anger*.32*Math.sin(75*t),1,anger*.27,()=>box(-10,-11,20,12,1,'#52213b'));
+ }});
+ if(anger>.05)group(3,-8+anger*5.1,1,anger*.27,()=>path('M-6 0Q0 1 6 0',null,edge,1.4));
+ if(kiss>.45)path('M7 4q4-1 2 1q2 2-2 1',null,'#ff7896',1.1);
+ else path('M2 6Q5 '+(9-4*anger)+' 7 5.5',null,'#210f25',1.1);
+ });
+ group(-3,-2,1,-.38+kiss*.9+walk*.35*Math.sin(28*t),()=>{path('M0 0L-3-9',null,edge,2.8);oval(-3,-9,2,2,edge)});
+ group(1,1,1,-.13+anger*.39-kiss*.35,()=>{path('M0 0Q7 6 12 4',null,edge,3);oval(12,4,2,2,edge)});
+ });
+ });
+}
+function logo(scale){
+ group(640,308,scale,0,()=>{
+ for(let [txt,x,col] of [['TQuel',-207,rose],['Genre',160,blue],['?',386,'#ff9b22']]){
+ label(txt,x,10,125,'#655394',15);label(txt,x,0,125,col,15)}
+ })
+}
+function face(b,x,y,r,s,f,up){
+ group(x,y,s,r,()=>{
+ c.drawImage(duo,b?700:0,0,700,700,-150,-150,300,300)
+ if(f<=0)return
+ c.globalAlpha*=f
+ const mx=b?-12:40,my=b?2:1
+ oval(mx,my,30,31,b?'#32b6ff':'#ff77ac')
+ oval(mx,my+6,10,7+11*up,ink)
+ for(let [a,h] of b?[[-48,-40],[43,-24]]:[[-12,-19],[69,-37]]){
+ oval(a,h,32,35,ink);oval(a,h,29,32,'#fffefa')
+ let X=a+13*track-Math.sign(a)*11*up,Y=h-15*up+12*low
+ oval(X,Y,10,12,ink);oval(X+3,Y-4,3,4,'white')
+ oval(a,h-44-5*up,17,4,ink,a>10?.35:-.35)
+ }
+ group(b?100:-85,-61,up,.1,()=>path('M0-22Q-27 12 0 16Q27 12 0-22','#69e2ff','white',3))
+ })
+}
+let track,low
+const bear=new Image();bear.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="300" height="348" viewBox="0 0 100 116">
+ <defs><radialGradient id="fur98" cx=".35" cy=".2" r=".8"><stop stop-color="#ffdc99"/><stop offset="1" stop-color="#ce753d"/></radialGradient></defs>
+ <g fill="url(#fur98)" stroke="#934828" stroke-width="3">
+ <ellipse cx="50" cy="79" rx="28" ry="31"/><circle cx="19" cy="73" r="13"/><circle cx="81" cy="73" r="13"/>
+ <circle cx="26" cy="98" r="15"/><circle cx="74" cy="98" r="15"/>
+ <circle cx="19" cy="21" r="16"/><circle cx="81" cy="21" r="16"/>
+ <ellipse cx="50" cy="39" rx="39" ry="32"/></g>
+ <ellipse cx="50" cy="52" rx="20" ry="14" fill="#ffedc8"/>
+ <g fill="#4a2534"><circle cx="34" cy="36" r="5"/><circle cx="66" cy="36" r="5"/><ellipse cx="50" cy="47" rx="7" ry="5"/></g>
+ <path d="M42 54Q50 64 58 54" stroke="#542537" stroke-width="3" fill="none"/>
+ <path d="M50 95Q25 76 41 73Q47 72 50 78Q57 67 65 78Q68 83 50 95" fill="#f34173"/>
+ </svg>`)
+function teddy(x,y,r,s=1){group(x,y,s,r,()=>c.drawImage(bear,-65,-75,130,150))}
+function island(){
+ box(0,0,1280,720,0,grad(610,660,850,'#ffdea4','#ffc6b2','#9894ec','#5a69c9'))
+ oval(940,230,106,106,'#ffedb5')
+ for(let j=0;j<20;j++)star((j*301+30)%1280,j*131%288,4+3*Math.sin(t+j),'#fffad3')
+ for(let i=0;i<7;i++){
+ let x=i*282-280-t*6,y=329+44*Math.cos(i*5)
+ for(let j=-1;j<2;j++)oval(x+j*69,y+38*j*j,91,93,'#fff3e990')}
+ box(0,389,1280,331,0,'#69c9d5')
+ for(let i=0;i<75;i++)oval((i*179+25*Math.sin(t+i))%1280,398+i*61%302,20+14*Math.sin(i+t),3,'#fffddd70')
+ oval(620,674,583,214,'#c16b51');oval(620,627,581,158,'#efaa64')
+ oval(620,580,581,149,'#fff2b0');oval(620,565,563,130,'#ffdf89')
+ for(let i=0;i<27;i++)oval(160+i*36,602+38*Math.sin(i*17),7,3,'#ce763940')
+}
+function suitcase(x,y,r){group(x,y,1,r,()=>{
+ box(-31,-69,62,34,10,ink);box(-21,-60,42,19,6,'#ffe7a4')
+ box(-78,-48,156,99,15,'#70342a');box(-72,-42,144,86,11,'#cc6439')
+ for(let k of [-51,51]){box(k-7,-43,14,87,3,'#7c382d');box(k-10,-12,20,19,3,'#ffce58')}
+ group(0,0,1,-.2,()=>{box(-24,-29,48,58,4,'#fff8df');berry(0,0,.54)})
+})}
+function stamp(x,y,at,txt,col){
+ let land=S(at-.33,at),leave=S(at+.13,at+.55),a=pulse(at,.26)
+ if(t>=at)group(x,y,1+.07*a,-.09,()=>{
+ box(-269,-50,538,100,12,col);box(-262,-43,524,86,8,'#fff7dd')
+ label(txt,0,2,43,col)})
+ if(t>at-.4&&t<at+.6)group(x,y-780*(1-land+leave)-51,1,0,()=>{
+ box(-264,-18,528,36,9,ink);box(-255,-65,510,50,12,'#bc532b')
+ box(-252,-62,504,13,6,'#ffb355');box(-38,-131,76,68,16,'#7f302b')
+ oval(0,-153,79,51,grad(-30,-176,97,'#ffbc67','#c23536','#68233e'))
+ ant(0,-246,4.7,.8,0,0,-1)})
+ if(t>at&&t<at+.84)group(x-267,y-167,1+.2*a,-.23,()=>label('POC !',0,0,61,rose,9))
+}
+function desk(){
+ box(0,0,1280,720,0,grad(640,490,814,'#ffe194','#fbab85','#b85879'))
+ for(let i=0;i<9;i++)box(0,i*96,1280,4,0,'#91336c22')
+ box(295,94,695,587,18,'#8e3e3a55');box(283,79,695,587,18,'#894535')
+ box(304,98,653,547,9,'#fffae7');box(532,58,202,61,14,'#635875');box(539,62,188,23,10,'#b8b2cd')
+ label('DEMANDE DE MUTATION',630,184,43,ink)
+ for(let y of [286,381,476,571])box(351,y,553,3,1,'#c0c6d5')
+ label('Nom',402,257,31,ink);label('Motif',403,350,31,ink)
+ let p=S(24.65,26.06),m=S(26.25,27.98),q=t<26.2
+ let x=q?473+p*158:477+m*130,y=(q?264:359)+7*Math.sin(t*37)-30*pulse(26.04,.24)
+ c.save();c.beginPath();c.rect(470,208,160*p,84);c.rect(470,300,130*m,80);c.clip()
+ label('Bulle',553,258,54,blue);label('Je dem',565,351,46,blue);c.restore()
+ face(0,1081,348,.07,1.15,S(27.9,28.1),.6)
+ group(x,y,1,.97+.04*Math.sin(t*29),()=>{
+ box(-16,-296,32,260,5,'#ffac21');box(-12,-284,8,248,3,'#ffda56');box(-16,-311,32,27,6,rose)
+ path('M-16-37L0 0L16-37','#e8ac72');path('M-6-14L0 0L6-14',ink)
+ oval(0,-213,31,36,grad(-10,-230,50,'#ffd3ec','#ff5eab'))})
+ if(t>28.55){
+ let v=S(28.55,29.3)
+ track=1;low=0;face(1,-180+348*v,413,-.07,1.19,1,.55)
+ ant(1102,585,4.7,0,0,0,-1)}
+ stamp(647,456,27.98,'DEMANDE ANNULÉE','#c62849')
+ if(t>29.55){
+ box(43,27,875,103,34,'white');path('M126 123L168 209L225 120','white')
+ label('Mais… elle n’avait même pas fini !',482,80,43,ink)}
+}
+function paint(time){
+ t=time;c.lineCap=c.lineJoin='round';track=-1;low=.35
+ if(t>=24.5){desk();return}
+ if(t>=21.6){
+ box(0,0,1280,720,0,grad(640,380,820,'#fffcf2','#ffda94'))
+ logo(.96+.09*pulse(21.6,.4));label('Vous allez finir par les aimer.',640,451,51,ink);return}
+ let depart=S(2.6,6),back=S(11.9,13.62),hug=S(15.7,17.4),walk=depart-back
+ let z=.55*pulse(6.6,5.6)+.18*pulse(14.1,5.36)
+ group(640,360-z*104,1+z,0,()=>group(-640,-360,1,0,()=>{
+ island()
+ let bx=383-650*walk+146*hug,px=898-147*hug,hop=Math.abs(Math.sin(t*10))*(pulse(2.6,3.4)+pulse(11.9,1.72))
+ let by=404-42*hop+5*Math.sin(3*t),py=395+32*(S(4,6)-S(12,13))+6*Math.sin(3*t+1)
+ low=S(5,7)-S(13.9,15)
+ for(let x of [bx,px])oval(x,551,136,23,'#a85a493b')
+ face(1,px,py,.19*hug-.14*low,1.23,1-S(15.5,16.3),.52*low)
+ track=1;face(0,bx,by,-.23*hug+.15*hop,1.23,1-S(14,15.2),.2)
+ if(t<6.1){
+ suitcase(bx-124,by+88+148*(1-S(.1,1.42)),.18*Math.sin(t*10)*hop-.14)
+ if(t>1.3&&t<3.68){label('Au revoir…',393,133,57,ink,8)
+ oval(bx+118+21*Math.sin(t*17),by-48,28,30,'#ff79ae')}
+ if(t<1.38)label('Je demande une mutation.',637,106,55,ink,9)}
+ let lift=S(8.43,9.34),carry=S(9.37,12.42),bounce=Math.abs(Math.sin(t*13))*pulse(9.37,3.05)
+ let ax=647+816*(1-S(6.2,8.5))-185*carry+1020*S(14,16.3)
+ if(t<18)group(ax,562-bounce*11,1,0,()=>{if(t<14)c.scale(-1,1);ant(0,0,3.88,.75*(lift-S(12.4,13)),0,pulse(6.2,2.3)+pulse(9.37,3.05)+pulse(14,1.36),1)})
+ let take=S(13.25,14.18)
+ teddy(637-185*carry+188*hug,519-84*lift-10*bounce+28*take,.66*(1-lift)+.1*bounce-.17*take)
+ if(t>13.7)oval(bx+31+31*hug,466,27,23,'#ff84b4')
+ if(t>16.6)heart(640,196,3.1*S(16.6,17.21)+.16*Math.sin(6*t))
+ }))
+ if(t>18.35)stamp(640,610,19.12,'MUTATION SUSPENDUE','#14775e')
+}
+const ready=Promise.all([document.fonts.load('1000 60px Nu'),duo.decode(),bear.decode()]).then(()=>paint(2));
+const sound=document.querySelector('audio'),btn=document.querySelector('button');
+let raf;
+function update(){
+ paint(sound.currentTime);
+ if(!sound.paused)raf=requestAnimationFrame(update);
+}
+async function toggle(){
+ await ready;
+ if(!sound.paused)return sound.pause();
+ try{await sound.play()}catch{btn.textContent='Réessayer'}
+}
+sound.onplay=()=>{btn.hidden=true;cancelAnimationFrame(raf);update()};
+sound.onpause=()=>{cancelAnimationFrame(raf);btn.hidden=false;btn.textContent='▶ Continuer'};
+sound.onended=()=>{paint(32);btn.hidden=false;btn.textContent='↻ Revoir'};
+btn.onclick=cv.onclick=toggle;
+window.onkeydown=e=>{if(e.code==='Space'){e.preventDefault();toggle()}};
+</script>

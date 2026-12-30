@@ -168,6 +168,20 @@ ffmpeg -i sieste.mp4 -i cinema/sieste.m4a -c copy -movflags +faststart TQG-CINE-
 
 Le mixage est fourni. Pour le reconstruire avec la prise originale privée, lancer `python cinema/mix9.py musique22.wav` puis encoder mix9.wav en AAC à 128 kbit/s.
 
+### TQG-CINE-010 · La mutation
+
+[Voir le film](https://ugadavid.github.io/tquelgenre/cinema/mutation.html) · 33 s · 1280 × 720 · 30 images/s
+
+Bulle part avec sa valise et oublie son doudou. Miette le soulève et le porte jusqu'au retour de Bulle. Après les retrouvailles, Miette suspend la mutation à 19,12 s. Après le logo, elle annule la nouvelle demande à 27,98 s, en pleine rédaction du motif. Plume proteste.
+
+```sh
+SPOT=mutation python cinema/test.py
+SPOT=mutation python cinema/render.py
+ffmpeg -i mutation.mp4 -i cinema/mutation.m4a -c copy -movflags +faststart TQG-CINE-010-La-mutation.mp4
+```
+
+Le lecteur utilise la piste AAC fournie. Pour refaire le mixage avec la prise Sound privée, lancer `python cinema/mix10.py musique33.wav` puis encoder mix10.wav en AAC à 128 kbit/s. Le doudou vient de la scène de l’île du Labo (bear98).
+
 ### Programme de la campagne
 
 1. **Le concert**. Au retour du joueur, dissimulation des instruments et dernier POC sur la tête.
