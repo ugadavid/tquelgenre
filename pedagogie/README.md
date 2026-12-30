@@ -130,3 +130,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-034 · [Édition des collections et des étapes](php034/README.md)** · Duplication, ordre, regroupements, usages et règles dynamiques.
+
+
+**TQG-PED-035 · [Dictionnaire et conversion des besoins](php035/README.md)** · 77 propositions, édition par sens et grille adaptative.

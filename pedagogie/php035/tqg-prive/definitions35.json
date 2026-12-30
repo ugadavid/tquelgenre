@@ -1,0 +1,387 @@
+{
+ "1": {
+  "forme": "plan",
+  "genres": "M",
+  "definition": "Dessin qui montre la disposition des pièces ou des équipements."
+ },
+ "2": {
+  "forme": "mètre ruban",
+  "genres": "M",
+  "definition": "Ruban gradué qui sert à prendre des mesures."
+ },
+ "3": {
+  "forme": "largeur",
+  "genres": "F",
+  "definition": "Distance d’un côté à l’autre."
+ },
+ "4": {
+  "forme": "profondeur",
+  "genres": "F",
+  "definition": "Distance entre le devant et le fond."
+ },
+ "5": {
+  "forme": "hauteur",
+  "genres": "F",
+  "definition": "Distance entre le bas et le haut."
+ },
+ "6": {
+  "forme": "angle",
+  "genres": "M",
+  "definition": "Coin formé par la rencontre de deux côtés."
+ },
+ "7": {
+  "forme": "budget",
+  "genres": "M",
+  "definition": "Somme prévue pour une dépense ou un projet."
+ },
+ "8": {
+  "forme": "commande",
+  "genres": "F",
+  "definition": "Ensemble de produits demandés à un vendeur."
+ },
+ "9": {
+  "forme": "livraison",
+  "genres": "F",
+  "definition": "Transport d’une commande jusqu’à son destinataire."
+ },
+ "10": {
+  "forme": "matériau",
+  "genres": "M",
+  "definition": "Matière utilisée pour fabriquer ou construire quelque chose."
+ },
+ "11": {
+  "forme": "tournevis",
+  "genres": "M",
+  "definition": "Outil qui sert à serrer ou à desserrer une vis."
+ },
+ "12": {
+  "forme": "pince",
+  "genres": "F",
+  "definition": "Outil à deux branches qui sert à saisir ou à retirer un objet."
+ },
+ "13": {
+  "forme": "bâche",
+  "genres": "F",
+  "definition": "Grande toile qui protège une surface pendant les travaux."
+ },
+ "14": {
+  "forme": "escabeau",
+  "genres": "M",
+  "definition": "Petit escalier pliant qui permet de travailler en hauteur."
+ },
+ "15": {
+  "forme": "prise",
+  "genres": "F",
+  "definition": "Dispositif sur lequel on branche un appareil électrique."
+ },
+ "16": {
+  "forme": "interrupteur",
+  "genres": "M",
+  "definition": "Bouton qui permet d’allumer ou d’éteindre la lumière."
+ },
+ "17": {
+  "forme": "câble",
+  "genres": "M",
+  "definition": "Fil ou ensemble de fils protégés qui transportent le courant."
+ },
+ "18": {
+  "forme": "disjoncteur",
+  "genres": "M",
+  "definition": "Appareil qui coupe le courant en cas de problème électrique."
+ },
+ "19": {
+  "forme": "hotte",
+  "genres": "F",
+  "definition": "Appareil qui aspire les vapeurs au-dessus de la zone de cuisson."
+ },
+ "20": {
+  "forme": "éclairage",
+  "genres": "M",
+  "definition": "Ensemble des sources de lumière d’un lieu."
+ },
+ "21": {
+  "forme": "plan de travail",
+  "genres": "M",
+  "definition": "Surface sur laquelle on prépare les aliments."
+ },
+ "22": {
+  "forme": "charnière",
+  "genres": "F",
+  "definition": "Pièce articulée qui permet à une porte de pivoter."
+ },
+ "23": {
+  "forme": "vis",
+  "genres": "F",
+  "definition": "Petite pièce filetée qui permet de fixer des éléments ensemble."
+ },
+ "24": {
+  "forme": "perceuse",
+  "genres": "F",
+  "definition": "Outil qui sert à faire des trous."
+ },
+ "25": {
+  "forme": "niveau à bulle",
+  "genres": "M",
+  "definition": "Outil qui utilise une bulle pour vérifier si une surface est droite."
+ },
+ "26": {
+  "forme": "carrelage",
+  "genres": "M",
+  "definition": "Revêtement composé de carreaux."
+ },
+ "27": {
+  "forme": "crédence",
+  "genres": "F",
+  "definition": "Revêtement qui protège le mur au-dessus du plan de travail."
+ },
+ "28": {
+  "forme": "étagère",
+  "genres": "F",
+  "definition": "Planche horizontale sur laquelle on range des objets."
+ },
+ "29": {
+  "forme": "peinture",
+  "genres": "F",
+  "definition": "Produit coloré qu’on applique sur une surface."
+ },
+ "30": {
+  "forme": "diamètre",
+  "genres": "M",
+  "definition": "Distance entre deux points opposés d’un cercle en passant par son centre."
+ },
+ "31": {
+  "forme": "bonde",
+  "genres": "F",
+  "definition": "Pièce qui permet d’évacuer ou de retenir l’eau dans un évier."
+ },
+ "32": {
+  "forme": "mitigeur",
+  "genres": "M",
+  "definition": "Robinet qui mélange l’eau chaude et l’eau froide."
+ },
+ "33": {
+  "forme": "finition",
+  "genres": "F",
+  "definition": "Aspect final d’un travail après les dernières retouches."
+ },
+ "34": {
+  "forme": "poignée",
+  "genres": "F",
+  "definition": "Partie qu’on saisit pour ouvrir une porte ou un tiroir."
+ },
+ "35": {
+  "forme": "tiroir",
+  "genres": "M",
+  "definition": "Compartiment qui coulisse dans un meuble."
+ },
+ "36": {
+  "forme": "appartement",
+  "genres": "M",
+  "definition": "Logement situé dans un immeuble."
+ },
+ "37": {
+  "forme": "loyer",
+  "genres": "M",
+  "definition": "Somme versée régulièrement pour occuper un logement."
+ },
+ "38": {
+  "forme": "charge",
+  "genres": "F",
+  "definition": "Dépense liée au logement qui peut s’ajouter au loyer."
+ },
+ "39": {
+  "forme": "garant",
+  "genres": "M",
+  "definition": "Personne qui s’engage à payer si le locataire ne le fait pas."
+ },
+ "40": {
+  "forme": "bail",
+  "genres": "M",
+  "definition": "Contrat de location d’un logement."
+ },
+ "41": {
+  "forme": "dépôt de garantie",
+  "genres": "M",
+  "definition": "Somme versée au début d’une location pour couvrir d’éventuels frais à la fin."
+ },
+ "42": {
+  "forme": "clé",
+  "genres": "F",
+  "definition": "Petit objet qui sert à ouvrir ou à fermer la serrure du logement."
+ },
+ "43": {
+  "forme": "état des lieux",
+  "genres": "M",
+  "definition": "Document qui décrit l’état du logement à l’arrivée ou au départ."
+ },
+ "44": {
+  "forme": "carton",
+  "genres": "M",
+  "definition": "Boîte en carton utilisée pour transporter des affaires."
+ },
+ "45": {
+  "forme": "camion",
+  "genres": "M",
+  "definition": "Grand véhicule qui transporte les meubles et les cartons."
+ },
+ "46": {
+  "forme": "ascenseur",
+  "genres": "M",
+  "definition": "Cabine qui permet de passer d’un étage à un autre."
+ },
+ "47": {
+  "forme": "abonnement",
+  "genres": "M",
+  "definition": "Contrat qui donne accès à un service pour une durée donnée."
+ },
+ "48": {
+  "forme": "matelas",
+  "genres": "M",
+  "definition": "Partie souple du lit sur laquelle on dort."
+ },
+ "49": {
+  "forme": "voisin",
+  "genres": "M",
+  "definition": "Personne qui habite à proximité."
+ },
+ "50": {
+  "forme": "restaurant",
+  "genres": "M",
+  "definition": "Établissement où l’on sert des repas."
+ },
+ "51": {
+  "forme": "local",
+  "genres": "M",
+  "definition": "Espace destiné à accueillir une activité professionnelle."
+ },
+ "52": {
+  "forme": "plonge",
+  "genres": "F",
+  "definition": "Espace de la cuisine où l’on lave la vaisselle."
+ },
+ "53": {
+  "forme": "fournisseur",
+  "genres": "M",
+  "definition": "Personne ou entreprise qui livre des produits au restaurant."
+ },
+ "54": {
+  "forme": "chambre froide",
+  "genres": "F",
+  "definition": "Pièce réfrigérée où l’on conserve les aliments."
+ },
+ "55": {
+  "forme": "stock",
+  "genres": "M",
+  "definition": "Quantité de produits disponibles en réserve."
+ },
+ "56": {
+  "forme": "carte",
+  "genres": "F",
+  "definition": "Liste des plats et des boissons proposés par le restaurant."
+ },
+ "57": {
+  "forme": "menu",
+  "genres": "M",
+  "definition": "Formule qui réunit plusieurs plats pour un prix fixé."
+ },
+ "58": {
+  "forme": "entrée",
+  "genres": "F",
+  "definition": "Premier plat servi avant le plat principal."
+ },
+ "59": {
+  "forme": "plat",
+  "genres": "M",
+  "definition": "Préparation culinaire servie au cours du repas."
+ },
+ "60": {
+  "forme": "dessert",
+  "genres": "M",
+  "definition": "Préparation généralement sucrée servie à la fin du repas."
+ },
+ "61": {
+  "forme": "allergène",
+  "genres": "M",
+  "definition": "Substance susceptible de provoquer une réaction allergique."
+ },
+ "62": {
+  "forme": "prix",
+  "genres": "M",
+  "definition": "Somme à payer pour un produit ou un repas."
+ },
+ "63": {
+  "forme": "équipe",
+  "genres": "F",
+  "definition": "Groupe de personnes qui travaillent ensemble."
+ },
+ "64": {
+  "forme": "cuisinier",
+  "genres": "M",
+  "definition": "Personne qui prépare les plats en cuisine."
+ },
+ "65": {
+  "forme": "serveuse",
+  "genres": "F",
+  "definition": "Personne qui prend les commandes et sert les clients à table."
+ },
+ "66": {
+  "forme": "service",
+  "genres": "M",
+  "definition": "Période pendant laquelle le restaurant accueille et sert ses clients."
+ },
+ "67": {
+  "forme": "tablier",
+  "genres": "M",
+  "definition": "Vêtement qui protège les habits pendant le travail."
+ },
+ "68": {
+  "forme": "planning",
+  "genres": "M",
+  "definition": "Tableau qui répartit les horaires de travail."
+ },
+ "69": {
+  "forme": "pause",
+  "genres": "F",
+  "definition": "Moment où l’on interrompt le travail pour se reposer."
+ },
+ "70": {
+  "forme": "salle",
+  "genres": "F",
+  "definition": "Pièce du restaurant où les clients prennent leur repas."
+ },
+ "71": {
+  "forme": "réservation",
+  "genres": "F",
+  "definition": "Demande faite à l’avance pour qu’une table soit gardée."
+ },
+ "72": {
+  "forme": "table",
+  "genres": "F",
+  "definition": "Meuble sur lequel on sert le repas."
+ },
+ "73": {
+  "forme": "chaise",
+  "genres": "F",
+  "definition": "Siège à dossier pour une personne."
+ },
+ "74": {
+  "forme": "client",
+  "genres": "M",
+  "definition": "Personne qui vient prendre un repas au restaurant."
+ },
+ "75": {
+  "forme": "terrasse",
+  "genres": "F",
+  "definition": "Espace extérieur où le restaurant installe des tables."
+ },
+ "76": {
+  "forme": "addition",
+  "genres": "F",
+  "definition": "Note qui indique le montant du repas à régler."
+ },
+ "77": {
+  "forme": "caisse",
+  "genres": "F",
+  "definition": "Poste où sont enregistrés les paiements des clients."
+ }
+}
