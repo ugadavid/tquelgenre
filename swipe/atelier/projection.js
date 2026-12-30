@@ -60,7 +60,9 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
    const syncClock=horlogeStudio(e.data.studio);
    if(!friendship.canMove())return signalStudio('réduit');
    try{
-     if(family==='ile'){
+     if(family==='arch'){
+       cameraStudio(home,e.data.studio.flat);
+     }else if(family==='ile'){
        const index=scenes.findIndex(([,fn])=>fn.name===key);
        if(index<0)throw Error('Scène inconnue');
        if(mode==='souvenir'){
@@ -140,6 +142,7 @@ async function ressourcesStudio(html,base){
     !modules.at(-1)[1].startsWith('js/26-demarrage.js?'))throw Error('Modules incompatibles');
  const scripts=await Promise.all(modules.map(async ([,path],i)=>{
    if(!i)return `${horlogeStudio.toString()}
+${cameraStudio.toString()}
 ${commandeStudio.toString()}
 const laboHost=Object.freeze({
  configure(options){options.sound=false},

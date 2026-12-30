@@ -69,6 +69,7 @@ function home(){
  <div class="eyebrow">Studio de production</div><h1>Le bureau de Miette</h1>
  <p>Directrice générale de la production, des grandes idées et de l’approvisionnement en fraises.</p>
  <button class="portrait">Portrait officiel ${icon(13)}</button></div></section>
+ <button class="benchLink" style="width:100%;color:#214864;background:#def6fc;border-color:#a6e2ef" data-play="arch.camera" data-mode="scene"><span>☁</span> Au-delà des nuages <small>Archipel · Essai caméra · 4,8 s</small> ▶</button>
  <a class="benchLink" href="#simulations"><span>✦</span> Simulations <small>Calendrier, absences, fêtes et souvenirs</small> →</a>
  <div class="heading"><h2>Accès rapides</h2><a href="#catalogue">Tout le catalogue ${icon(13)}</a></div>
  <div class="tiles">${[[1,'L’île','19 scènes d’hésitation','<img src="ile.webp" alt="">'],[2,'Les surprises','26 retours du joueur','<img src="concert.webp" alt="">'],[4,'Le dressing','13 tenues','<img src="hiver0.webp" alt=""><img src="hiver1.webp" alt="">'],[3,'Les personnages','Plume, Bulle et Miette','<img src="bubble.webp" alt="">']].map(([i,n,s,p])=>'<a href="#'+(i===2?'surprises':ids[i])+'"><div class="art">'+p+'</div><div class="foot"><strong>'+n+'</strong><small>'+s+'</small>'+icon(13)+'</div></a>').join('')}</div>

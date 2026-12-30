@@ -80,7 +80,7 @@ function configure(){
  <div class="keys"><button id="prev">← Préc.</button><button id="queue">Projection · ${player.list.length}</button><button id="next">Suiv. →</button></div>
  ${mode==='reaction'?'<label>Interrompre à <output id="atLabel">'+stampMs(t)+'</output><input id="at" aria-label="Instant du gag" type="range" min="1" max="'+(c.ms-1)+'" value="'+t+'"></label>':''}
  ${mode==='scene'&&c.variants?'<button id="catchNow">Pris sur le fait ici !</button>':''}
- <label>Comparer <select id="compare">${opt('','Une vue')+opt('format','Portrait / paysage')+opt('device','Téléphone / ordinateur')+opt('offset','Avant / après (+ 0,5 s)')+(phase?opt('phase','Deux phases du trampoline'):'')+(['ile.typo','ile.transfer','ile.climb','ile.fish','ile.polish','ile.camp'].includes(c.id)?opt('clean','Masquer les accessoires repérés en B'):'')}</select></label>
+ <label>Comparer <select id="compare">${opt('','Une vue')+(c.id==='arch.camera'?opt('depth','A · Profondeur / B · Ciel fixe'):'')+opt('format','Portrait / paysage')+opt('device','Téléphone / ordinateur')+opt('offset','Avant / après (+ 0,5 s)')+(phase?opt('phase','Deux phases du trampoline'):'')+(['ile.typo','ile.transfer','ile.climb','ile.fish','ile.polish','ile.camp'].includes(c.id)?opt('clean','Masquer les accessoires repérés en B'):'')}</select></label>
  ${phase?'<select id="otherPhase" aria-label="Phase B">'+variants.map(v=>opt(v[2],v[1])).join('')+'</select>':''}
  <small>1 pas = 1/60 s · Retour par relecture · Son sur A · activer relance à 1×. ${c.number?'Animations web':'Dessin et minuteries · rendu approximatif'} · SVG expérimental (vue A).</small>
  </section>`);
@@ -176,7 +176,7 @@ window.addEventListener('message',e=>{
    if(!player.items.every(x=>x.loaded))return;
    const [family,key]=c.id.split('.');
    for(const x of player.items)post(x,{studio:{family,key,mode,instant:mode==='souvenir'?Object.keys(c.variants)[0]:x.at,
-     sound:player.run&&!x.i&&player.sound&&player.speed===1&&player.pos===0,clean:x.i&&player.compare==='clean'}});
+     flat:x.i&&player.compare==='depth',sound:player.run&&!x.i&&player.sound&&player.speed===1&&player.pos===0,clean:x.i&&player.compare==='clean'}});
    break
  }
  case 'lecture':
