@@ -61,7 +61,7 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
    if(!friendship.canMove())return signalStudio('réduit');
    try{
      if(family==='arch'){
-       if(key==='depart')departStudio(home);
+       if(key==='depart')departStudio(home,e.data.studio.original);
        else cameraStudio(home,e.data.studio.flat);
      }else if(family==='ile'){
        const index=scenes.findIndex(([,fn])=>fn.name===key);

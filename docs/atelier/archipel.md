@@ -2,14 +2,14 @@
 
 **Décision du 30 décembre 2026** · L’île de Plume, Bulle et Miette devient leur moyen de transport. Les deux mouvements ont des rôles distincts. La caméra révèle le monde autour de l’île. L’île elle-même prendra son élan et voyagera à partir de la troisième mission. La destination reste ouverte pendant les travaux de l’Atlas et du Jardin.
 
-[Tous à bord !](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=012&scene=arch.depart#bureau) · [Rejouer la caméra](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=012&scene=arch.camera#bureau) · [Comparer les deux vues](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=012&scene=arch.camera&compare=depth#bureau) · [Guide du lecteur](lecteur.md)
+[Tous à bord !](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=013&scene=arch.depart#bureau) · [Rejouer la caméra](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=013&scene=arch.camera#bureau) · [Comparer les deux vues](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=013&scene=arch.camera&compare=depth#bureau) · [Guide du lecteur](lecteur.md)
 
 ## Huit missions
 
 | Mission | Plan | Ce que l’on doit pouvoir observer | État |
 |---|---|---|---|
 | TQG-ARCH-001 | Caméra et profondeur de champ | Recul continu, horizon, nuages à différentes distances, netteté et comparaison avec le ciel fixe | Essai dans l’Atelier 011 |
-| TQG-ARCH-002 | Disparition de l’interface | Au clic, Jouer s’enfonce. Le titre et les commandes quittent la scène sans déplacer les personnages | Essai dans l’Atelier 012 |
+| TQG-ARCH-002 | Disparition de l’interface | Au clic, Jouer s’enfonce. Le titre et les commandes quittent la scène sans déplacer les personnages | Deux montages dans l’Atelier 013 |
 | TQG-ARCH-003 | Décollage de l’île | Léger tremblement, herbe et feuilles au vent, prise d’élan vers le bas puis montée. Distinguer la poussée du recul de caméra | À faire |
 | TQG-ARCH-004 | L’équipage | Plume et Bulle lèvent les yeux. Bulle s’agrippe à Plume. Miette accourt avec sa valise | À faire |
 | TQG-ARCH-005 | La traversée | Oiseaux, défilement à plusieurs vitesses, entrée dans le grand nuage blanc. Tester la coupe masquée par le nuage | À faire |
@@ -23,7 +23,7 @@ Gags à essayer dans la quatrième mission · Plume sort un gouvernail d’une t
 
 ## Essayer ARCH-001
 
-Dans [le bureau de Miette](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=012#bureau), choisir **Au-delà des nuages**. Le plan commence une fois les commandes hors champ. Le bouton Jouer du Jeu conserve son comportement actuel.
+Dans [le bureau de Miette](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=013#bureau), choisir **Au-delà des nuages**. Le plan commence une fois les commandes hors champ. Le bouton Jouer du Jeu conserve son comportement actuel.
 
 - En 4,8 secondes la largeur apparente de l’île passe de 100 % à 42 %. Ce minutage sert à examiner le mouvement.
 - Choisir **Comparer → A · Profondeur / B · Ciel fixe**. La trajectoire de l’île est identique. En A, observer les bords du cadre, les nuages proches deviennent nets et l’horizon varie peu. En B, le ciel garde son cadrage initial.
@@ -32,16 +32,22 @@ Dans [le bureau de Miette](https://ugadavid.github.io/tquelgenre/swipe/atelier/?
 
 ## Essayer ARCH-002
 
-Depuis le bureau, choisir **Tous à bord !**. Attendre la fin de la préparation puis appuyer sur **Jouer** dans la vue de l’île ou sur **Lire** au clavier dans le lecteur. Ce départ de 1,8 s reste indépendant du recul de caméra. Le Jeu public ne change pas.
+Depuis le bureau, choisir **Tous à bord !**. Attendre la fin de la préparation puis appuyer sur **Jouer** dans la vue de l’île ou sur **Lire** au clavier dans le lecteur. Ce départ de 4,5 s reste indépendant du recul de caméra. Le Jeu public ne change pas.
 
 1. Jouer s’enfonce, rebondit et éclate en douze étincelles. L’album glisse vers le bas et les commandes du haut s’envolent en cascade.
-2. Les deux mots du titre se séparent. La carte pivote et disparaît entre les personnages. [À 1,03 s](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=012&scene=arch.depart&pause=1030#bureau), le point d’interrogation orange est encore seul. Cliquer sur **Lire** pour le voir repartir.
+2. Les deux mots du titre se séparent. La carte pivote et disparaît entre les personnages. [À 3,2 s](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=013&scene=arch.depart&pause=3200#bureau), le point d’interrogation orange est encore seul. Cliquer sur **Lire** pour le voir repartir.
 3. À la fin, les deux mascottes et leur île gardent exactement leur emplacement. Choisir **Début** pour refaire le clic, ou **Lire** pour revoir le plan. Les autres boutons du décor sont volontairement inactifs.
-4. En [portrait et paysage](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=012&scene=arch.depart&compare=format#bureau), cliquer dans l’une des deux vues. Vérifier la synchronisation, y compris au ralenti. En cas de blocage, vérifier le réglage de mouvements réduits et la disponibilité du Labo par HTTP.
+4. En [portrait et paysage](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=013&scene=arch.depart&compare=format#bureau), cliquer dans l’une des deux vues. Vérifier la synchronisation, y compris au ralenti. En cas de blocage, vérifier le réglage de mouvements réduits et la disponibilité du Labo par HTTP.
+
+### Comparer les rythmes
+
+[Comparer les deux montages](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=013&scene=arch.depart&compare=cuts#bureau) ou choisir **Comparer → A · 4,5 s / B · 1,8 s**. Un clic sur Jouer dans une des vues lance les deux montages ensemble. B conserve le montage original et reste sur sa dernière image à partir de 1,8 s. En A, observer les étincelles à 0,6 s, les commandes à 1 s, le titre à 1,6 s et la carte à 2,2 s. De 2,9 à 3,5 s, le point d’interrogation reste seul et immobile. Il regarde autour de lui puis file de 4,2 à 4,5 s.
+
+Le curseur, la vitesse, la pause et le retour au début commandent les deux vues. Le lien partagé conserve le comparateur et, en pause, la position du curseur. L’essai ne modifie aucune partie.
 
 ## Maintenance et contrôle
 
-[Départ](../../swipe/atelier/depart.js) anime les commandes de la copie isolée avec l’horloge commune. Les éléments conservent leurs dimensions dans la grille. Le lecteur accepte le clic uniquement pour ce plan, depuis un cadre actif, à l’arrêt au temps zéro. Il ne commence aucune série et le cadre n’a pas accès au compteur. Pour revenir à l’Atelier 011, inverser le commit ARCH-002 en préservant les travaux indépendants.
+[Départ](../../swipe/atelier/depart.js) anime les commandes de la copie isolée avec l’horloge commune. Les éléments conservent leurs dimensions dans la grille. Le lecteur accepte le clic uniquement pour ce plan, depuis un cadre actif, à l’arrêt au temps zéro. Il ne commence aucune série et le cadre n’a pas accès au compteur. Pour revenir à l’Atelier 012, inverser le commit de comparaison des montages en préservant les travaux indépendants.
 
 
 [Caméra](../../swipe/atelier/camera.js) utilise les éléments originaux de l’accueil dans le cadre isolé du [projecteur](../../swipe/atelier/projection.js). Le lecteur pilote les animations par son horloge commune. La fiche de l’Atelier est ajoutée au chargement, en dehors du catalogue généré du Jeu. Aucun asset ni script supplémentaire dans le Jeu.

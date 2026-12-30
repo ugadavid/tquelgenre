@@ -44,3 +44,5 @@
 @media(max-width:850px) and (orientation:portrait),(max-width:850px) and (min-height:501px){
  #projection #leave{position:absolute;margin:0}
 }
+.dual #screen[data-compare="cuts"]:before{content:"A · 4,5 s";pointer-events:none}
+.dual #screen[data-compare="cuts"]:after{content:"B · 1,8 s";pointer-events:none}

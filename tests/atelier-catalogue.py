@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
-url = 'https://atelier.test/swipe/atelier/index.html?v=012'
+url = 'https://atelier.test/swipe/atelier/index.html?v=013'
 errors = []
 def serve(route):
     req = urlsplit(route.request.url)

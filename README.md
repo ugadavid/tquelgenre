@@ -40,7 +40,7 @@ Le Labo et le prototype se jouent sans compte, sur téléphone ou ordinateur. Le
 
 [FRONT-011 · Qualification du Jeu et de l’Atelier](docs/atelier/qualification.md)
 
-[Atelier de Miette](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=012#bureau) · [Jeu, démo et accès](docs/atelier/interfaces.md) · [Essais MBolo](docs/atelier/demo.md)
+[Atelier de Miette](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=013#bureau) · [Jeu, démo et accès](docs/atelier/interfaces.md) · [Essais MBolo](docs/atelier/demo.md)
 
 Les anciennes adresses d’essai ouvrent une démo séparée. Ses réglages et ses photos restent dans la session de l’onglet. Pour régler ta partie, ouvre **Personnaliser → Carte, gestes et duo** dans le Jeu.
 
