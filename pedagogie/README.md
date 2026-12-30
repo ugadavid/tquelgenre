@@ -12,6 +12,8 @@
 
 **TQG-PED-026 · [Les collections éditoriales](php026/README.md)** · Deux parcours, comparaison et besoins du corpus.
 
+**TQG-PED-027 · [Appartement et restaurant](php027/README.md)** · [Réemploi des 35 besoins](php027/REEMPLOI.md).
+
 **TQG-PED-020 · [Coulisses par situation](php020/README.md)** · Les sept espaces et le jeu utilisent la situation active.
 
 **TQG-PED-019 · [Import intelligent et garage](php019/README.md)** · Création des fiches et jeu privé 17.09.
