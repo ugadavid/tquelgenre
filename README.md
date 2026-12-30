@@ -36,11 +36,11 @@ Le Labo et le prototype se jouent sans compte, sur téléphone ou ordinateur. Le
 
 ## Faire un tour en coulisses
 
-[ARCH-003 · Décollage ! et carnet de vol](docs/atelier/archipel.md)
+[ARCH-004 · Capitaine Miette et carnet de vol](docs/atelier/archipel.md)
 
 [FRONT-011 · Qualification du Jeu et de l’Atelier](docs/atelier/qualification.md)
 
-[Atelier de Miette](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=014#bureau) · [Jeu, démo et accès](docs/atelier/interfaces.md) · [Essais MBolo](docs/atelier/demo.md)
+[Atelier de Miette](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=015#bureau) · [Jeu, démo et accès](docs/atelier/interfaces.md) · [Essais MBolo](docs/atelier/demo.md)
 
 Les anciennes adresses d’essai ouvrent une démo séparée. Ses réglages et ses photos restent dans la session de l’onglet. Pour régler ta partie, ouvre **Personnaliser → Carte, gestes et duo** dans le Jeu.
 

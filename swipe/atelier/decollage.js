@@ -4,13 +4,18 @@ catalogue.push({
  note:'Sans moteur, Bulle tente le démarrage au pied. Deuxième essai à 2 s. Surveille la dernière feuille !'
 });
 
-function envolStudio(home){
+function envolStudio(home,arrivee=false){
  const {find}=pontStudio(home);
  // Même boîte de mise en page que la dernière image de Tous à bord !
  for(const s of ['.hBar','.hActions','#homeTitle','.hLine','#hDemo'])find(s).style.visibility='hidden';
  const island=find('.hIsland'),bulle=find('#hBulle'),plume=find('#hPlume');
  const land=find('.hLand');
  const move=(el,frames)=>{
+   if(arrivee){
+     const [,transform,,opacity=1]=frames.at(-1);
+     Object.assign(el.style,{transform,opacity});
+     return;
+   }
    // Tenir la dernière pose du geste, même si le plan continue.
    if(frames.at(-1)[0]<6600)frames.push([6600,...frames.at(-1).slice(1)]);
    el.animate(frames.map(([t,transform,easing='ease-in-out',opacity=1])=>
