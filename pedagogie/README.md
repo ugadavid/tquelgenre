@@ -104,3 +104,6 @@ L’ébauche de l’Atlas compte 30 univers et 300 situations proposées. Ce son
 Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le Labo et sa documentation existante. Pour cette étape, aucune modification du jeu, de ses données embarquées ou de la publication Pages. Lors d’une future intégration, convenir ensemble des fichiers partagés, vérifier les changements depuis la séparation des branches et mettre à jour les guides concernés dans la même livraison.
 
 **À arbitrer** — Les noms et les limites des univers, les critères de priorité et les modalités d’évaluation restent ouverts. Le moteur de production et le format d’échange restent ouverts.
+
+
+**TQG-PED-028 · [Bibliothèque et observatoire des besoins lexicaux](php028/README.md)**
