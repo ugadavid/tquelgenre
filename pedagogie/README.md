@@ -127,3 +127,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-033 · [Les Coulisses sur irl32_](php033/README.md)** · Bibliothèque, dictionnaire, Jardin, besoins, essais et correction ciblée.
+
+
+**TQG-PED-034 · [Édition des collections et des étapes](php034/README.md)** · Duplication, ordre, regroupements, usages et règles dynamiques.
