@@ -16,7 +16,7 @@ with sync_playwright() as pw:
         for i,t in enumerate(map(float,sys.argv[1:])):
             Path('/tmp/cine%02d.jpg'%i).write_bytes(frame(t))
     else:
-        enc=subprocess.Popen('ffmpeg -loglevel error -y -f image2pipe -framerate 30 -vcodec mjpeg -i - -pix_fmt yuv420p -c:v libx264 -threads 4 -preset veryfast -crf 16 film.mp4'.replace('film.mp4',{'cinema':'cinema.mp4','lecture':'lecture.mp4','concert':'concert.mp4','apres-midi':'apres-midi.mp4','canape':'canape.mp4','fourmi':'fourmi.mp4'}.get(os.getenv('SPOT'),'film.mp4')).split(),stdin=subprocess.PIPE)
+        enc=subprocess.Popen('ffmpeg -loglevel error -y -f image2pipe -framerate 30 -vcodec mjpeg -i - -pix_fmt yuv420p -c:v libx264 -threads 4 -preset veryfast -crf 16 film.mp4'.replace('film.mp4',{'triche':'triche.mp4','cinema':'cinema.mp4','lecture':'lecture.mp4','concert':'concert.mp4','apres-midi':'apres-midi.mp4','canape':'canape.mp4','fourmi':'fourmi.mp4'}.get(os.getenv('SPOT'),'film.mp4')).split(),stdin=subprocess.PIPE)
         for i in range(888):enc.stdin.write(frame(i/30))
         enc.stdin.close()
         assert enc.wait()==0

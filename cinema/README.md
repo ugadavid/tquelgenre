@@ -140,6 +140,20 @@ ffmpeg -i cinema.mp4 -i cinema/cinema.m4a -c copy -movflags +faststart TQG-CINE-
 
 Contrôler le seau au premier plan, la chute après disparition de l’écran, la prise à 20,1 s et le croquement à 20,24 s. Le mixage AAC est fourni. Pour le reconstruire depuis les prises Sound privées, lancer `python cinema/mix7.py musique21.wav popcorn7.wav effets7.wav` puis encoder mix7.wav en AAC à 128 kbit/s.
 
+### TQG-CINE-008 · La triche
+
+[Voir le film](https://ugadavid.github.io/tquelgenre/cinema/triche.html) · 29,6 s · 1280 × 720 · 30 images/s
+
+Miette donne l’alerte. Plume et Bulle cachent leur jeu, mais l’as de cœur se colle sur le front de Bulle à 8,48 s. Elle louche. À 13,42 s, passage en vue de dessus. Les six manches de Miette révèlent successivement quatre as, un deuxième as de cœur et une fraise. Garder la dernière carte pour le plan après le logo.
+
+```sh
+SPOT=triche python cinema/test.py
+SPOT=triche python cinema/render.py
+ffmpeg -i triche.mp4 -i cinema/triche.m4a -c copy -movflags +faststart TQG-CINE-008-La-triche.mp4
+```
+
+Contrôler la trajectoire, les deux yeux sous la carte, le décompte des six manches et le retournement après le logo. Pour reconstruire le mixage AAC fourni depuis les prises Sound privées, lancer `python cinema/mix8.py musique22.wav papier9.wav effets7.wav` puis encoder mix8.wav à 128 kbit/s.
+
 ### Programme de la campagne
 
 1. **Le concert**. Au retour du joueur, dissimulation des instruments et dernier POC sur la tête.
