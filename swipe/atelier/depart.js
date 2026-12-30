@@ -4,7 +4,7 @@ catalogue.push({
  note:'Appuie sur Jouer dans le décor ou sur Lire. Début réactive Jouer. Compare les montages de 4,5 s et 1,8 s.'
 });
 
-function departStudio(home,original){
+function pontStudio(home){
  const find=s=>home.querySelector(s);
  const play=find('#hPlay');
  document.documentElement.dataset.interface='jeu';
@@ -28,6 +28,11 @@ function departStudio(home,original){
  };
  home.showModal();
  home.scrollTop=0;
+ return {find,play};
+}
+
+function departStudio(home,original){
+ const {find,play}=pontStudio(home);
  const fly=(el,delay,duration,frames)=>el.animate(frames,{delay,duration,fill:'both',easing:'ease-in-out'});
  const still={transform:'none',opacity:1};
  // Les boîtes conservent leur place dans la grille jusqu’au dernier instant.

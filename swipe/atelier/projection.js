@@ -62,6 +62,7 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
    try{
      if(family==='arch'){
        if(key==='depart')departStudio(home,e.data.studio.original);
+       else if(key==="envol")envolStudio(home);
        else cameraStudio(home,e.data.studio.flat);
      }else if(family==='ile'){
        const index=scenes.findIndex(([,fn])=>fn.name===key);
@@ -144,6 +145,8 @@ async function ressourcesStudio(html,base){
  const scripts=await Promise.all(modules.map(async ([,path],i)=>{
    if(!i)return `${horlogeStudio.toString()}
 ${cameraStudio.toString()}
+${pontStudio.toString()}
+${envolStudio.toString()}
 ${departStudio.toString()}
 ${commandeStudio.toString()}
 const laboHost=Object.freeze({
