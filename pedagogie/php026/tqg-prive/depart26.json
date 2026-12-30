@@ -1,0 +1,785 @@
+{
+ "cols": [
+  {
+   "title": "Le français du plombier",
+   "items": [
+    {
+     "id": "13.06-05A",
+     "stage": "Organiser ma visite",
+     "ex": "Je vous confirme le rendez-vous pour demain."
+    },
+    {
+     "id": "13.06-05B",
+     "stage": "Organiser ma visite",
+     "ex": "Pouvez-vous me rappeler votre adresse ?"
+    },
+    {
+     "id": "13.06-05C",
+     "stage": "Organiser ma visite",
+     "ex": "Il me reste un créneau jeudi matin."
+    },
+    {
+     "id": "13.06-05D",
+     "stage": "Organiser ma visite",
+     "ex": "Je prévois une heure pour cette intervention."
+    },
+    {
+     "id": "13.06-05E",
+     "stage": "Organiser ma visite",
+     "ex": "Quel est le code du digicode ?"
+    },
+    {
+     "id": "13.06-05F",
+     "stage": "Organiser ma visite",
+     "ex": "Pour une urgence, je peux passer ce soir."
+    },
+    {
+     "id": "13.06-01A",
+     "stage": "Faire préciser la fuite",
+     "ex": "Une goutte se forme au niveau du joint."
+    },
+    {
+     "id": "13.06-01B",
+     "stage": "Faire préciser la fuite",
+     "ex": "J’ai localisé la fuite."
+    },
+    {
+     "id": "13.06-01C",
+     "stage": "Faire préciser la fuite",
+     "ex": "La fuite se trouve sous l’évier."
+    },
+    {
+     "id": "13.06-01D",
+     "stage": "Faire préciser la fuite",
+     "ex": "La flaque s’est formée pendant la nuit ?"
+    },
+    {
+     "id": "13.06-01E",
+     "stage": "Faire préciser la fuite",
+     "ex": "Je dois accéder au fond du placard sous l’évier."
+    },
+    {
+     "id": "13.06-01F",
+     "stage": "Faire préciser la fuite",
+     "ex": "Vous avez remarqué de l’eau sur le sol ?"
+    },
+    {
+     "id": "13.06-03A",
+     "stage": "Repérer les dégâts",
+     "ex": "Cette tache indique peut-être une ancienne fuite."
+    },
+    {
+     "id": "13.06-03B",
+     "stage": "Repérer les dégâts",
+     "ex": "La tache au plafond est-elle récente ?"
+    },
+    {
+     "id": "13.06-03C",
+     "stage": "Repérer les dégâts",
+     "ex": "Cette auréole est récente ?"
+    },
+    {
+     "id": "13.06-03D",
+     "stage": "Repérer les dégâts",
+     "ex": "Le mur est humide derrière l’évier."
+    },
+    {
+     "id": "13.06-03E",
+     "stage": "Repérer les dégâts",
+     "ex": "Je soupçonne une infiltration derrière la cloison."
+    },
+    {
+     "id": "13.06-03F",
+     "stage": "Repérer les dégâts",
+     "ex": "Vous habitez à quel étage ?"
+    },
+    {
+     "id": "13.06-10B",
+     "stage": "Repérer les dégâts",
+     "ex": "Vous pouvez m’envoyer une photo du raccord ?"
+    },
+    {
+     "id": "13.06-02A",
+     "stage": "Isoler le circuit",
+     "ex": "Le robinet ferme mal."
+    },
+    {
+     "id": "13.06-02B",
+     "stage": "Isoler le circuit",
+     "ex": "Je vais couper l’arrivée d’eau."
+    },
+    {
+     "id": "13.06-02C",
+     "stage": "Isoler le circuit",
+     "ex": "Le tuyau est fendu."
+    },
+    {
+     "id": "13.06-02D",
+     "stage": "Isoler le circuit",
+     "ex": "Je vérifie que la vanne ferme bien."
+    },
+    {
+     "id": "13.06-02E",
+     "stage": "Isoler le circuit",
+     "ex": "Il faut déboucher la canalisation."
+    },
+    {
+     "id": "13.06-02F",
+     "stage": "Isoler le circuit",
+     "ex": "Le compteur tourne encore alors que tous les robinets sont fermés."
+    },
+    {
+     "id": "13.06-07A",
+     "stage": "Expliquer le diagnostic",
+     "ex": "C’est encore ce foutu siphon qui fuit !"
+    },
+    {
+     "id": "13.06-07B",
+     "stage": "Expliquer le diagnostic",
+     "ex": "L’évacuation est bouchée."
+    },
+    {
+     "id": "13.06-07C",
+     "stage": "Expliquer le diagnostic",
+     "ex": "Le joint est usé."
+    },
+    {
+     "id": "13.06-07D",
+     "stage": "Expliquer le diagnostic",
+     "ex": "Le raccord est desserré."
+    },
+    {
+     "id": "13.06-07E",
+     "stage": "Expliquer le diagnostic",
+     "ex": "La fissure se trouve sur le raccord."
+    },
+    {
+     "id": "13.06-07F",
+     "stage": "Expliquer le diagnostic",
+     "ex": "Je vous conseille de remplacer le flexible."
+    },
+    {
+     "id": "13.06-06A",
+     "stage": "Annoncer le prix",
+     "ex": "Je vous prépare un devis avant de commencer."
+    },
+    {
+     "id": "13.06-06B",
+     "stage": "Annoncer le prix",
+     "ex": "Une majoration est prévue le dimanche."
+    },
+    {
+     "id": "13.06-06C",
+     "stage": "Annoncer le prix",
+     "ex": "Le déplacement est compris dans le prix."
+    },
+    {
+     "id": "13.06-06D",
+     "stage": "Annoncer le prix",
+     "ex": "La main-d’œuvre est détaillée sur la deuxième ligne."
+    },
+    {
+     "id": "13.06-06E",
+     "stage": "Annoncer le prix",
+     "ex": "Je vous indique mon tarif horaire."
+    },
+    {
+     "id": "13.06-06F",
+     "stage": "Annoncer le prix",
+     "ex": "Je dois commander la pièce avant de revenir."
+    },
+    {
+     "id": "13.06-08A",
+     "stage": "Contrôler la réparation",
+     "ex": "La réparation est terminée."
+    },
+    {
+     "id": "13.06-08B",
+     "stage": "Contrôler la réparation",
+     "ex": "Je préconise le remplacement du flexible."
+    },
+    {
+     "id": "13.06-08C",
+     "stage": "Contrôler la réparation",
+     "ex": "Je reste sur place pendant la remise en eau."
+    },
+    {
+     "id": "13.06-08D",
+     "stage": "Contrôler la réparation",
+     "ex": "L’essai est concluant."
+    },
+    {
+     "id": "13.06-08E",
+     "stage": "Contrôler la réparation",
+     "ex": "Je vais mesurer la pression."
+    },
+    {
+     "id": "13.06-08F",
+     "stage": "Contrôler la réparation",
+     "ex": "Je contrôle l’écoulement dans les deux bacs."
+    },
+    {
+     "id": "17.09-02I",
+     "stage": "Contrôler la réparation",
+     "ex": "Je vérifie la pression avec un manomètre."
+    },
+    {
+     "id": "13.06-09A",
+     "stage": "Terminer la visite",
+     "ex": "Je vous envoie la facture par mail."
+    },
+    {
+     "id": "13.06-09B",
+     "stage": "Terminer la visite",
+     "ex": "Ce montant comprend le déplacement."
+    },
+    {
+     "id": "13.06-09C",
+     "stage": "Terminer la visite",
+     "ex": "Cette ligne correspond aux fournitures."
+    },
+    {
+     "id": "13.06-09D",
+     "stage": "Terminer la visite",
+     "ex": "Je vais vérifier cet écart avec le devis."
+    },
+    {
+     "id": "13.06-09E",
+     "stage": "Terminer la visite",
+     "ex": "Je vous envoie la facture après correction."
+    },
+    {
+     "id": "13.06-09F",
+     "stage": "Terminer la visite",
+     "ex": "Je vous laisse un reçu pour l’acompte."
+    },
+    {
+     "id": "13.06-11C",
+     "stage": "Terminer la visite",
+     "ex": "Cette réparation est couverte par la garantie."
+    }
+   ],
+   "rules": [],
+   "exclude": []
+  },
+  {
+   "title": "Je refais ma cuisine moi-même",
+   "items": [
+    {
+     "id": "13.06-01F",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "Je vais garder le sol existant."
+    },
+    {
+     "id": "13.06-03B",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "Je mesure la hauteur sous plafond."
+    },
+    {
+     "id": "13.06-03D",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "Je voudrais installer les placards sur le mur du fond."
+    },
+    {
+     "id": "13.06-10B",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "J’ai pris une photo avant de démonter les meubles."
+    },
+    {
+     "id": "N1",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "J’ai dessiné un plan à l’échelle."
+    },
+    {
+     "id": "N2",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "Où est passé mon mètre ruban ?"
+    },
+    {
+     "id": "N3",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "J’ai oublié de mesurer la largeur de la porte."
+    },
+    {
+     "id": "N4",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "Cette profondeur me laisse assez de place pour circuler."
+    },
+    {
+     "id": "N5",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "La hauteur du plan de travail me convient."
+    },
+    {
+     "id": "N6",
+     "stage": "Imaginer la nouvelle cuisine",
+     "ex": "Il faut tenir compte de cet angle."
+    },
+    {
+     "id": "13.06-06F",
+     "stage": "Acheter les fournitures",
+     "ex": "Il me manque une pièce pour assembler les deux éléments."
+    },
+    {
+     "id": "13.06-09A",
+     "stage": "Acheter les fournitures",
+     "ex": "Je garde la facture du magasin pour la garantie."
+    },
+    {
+     "id": "13.06-09B",
+     "stage": "Acheter les fournitures",
+     "ex": "Le montant dépasse ce que j’avais prévu."
+    },
+    {
+     "id": "13.06-09F",
+     "stage": "Acheter les fournitures",
+     "ex": "J’ai retrouvé le reçu dans le sac de vis."
+    },
+    {
+     "id": "13.06-11C",
+     "stage": "Acheter les fournitures",
+     "ex": "Quelle est la durée de la garantie sur ce robinet ?"
+    },
+    {
+     "id": "N7",
+     "stage": "Acheter les fournitures",
+     "ex": "J’ai prévu un budget pour les imprévus."
+    },
+    {
+     "id": "N8",
+     "stage": "Acheter les fournitures",
+     "ex": "Je viens récupérer ma commande."
+    },
+    {
+     "id": "N9",
+     "stage": "Acheter les fournitures",
+     "ex": "La livraison est prévue pour jeudi."
+    },
+    {
+     "id": "N10",
+     "stage": "Acheter les fournitures",
+     "ex": "Je cherche un matériau qui résiste à l’eau."
+    },
+    {
+     "id": "13.06-03A",
+     "stage": "Démonter et préparer",
+     "ex": "Je vais recouvrir cette tache avant de repeindre."
+    },
+    {
+     "id": "13.06-07E",
+     "stage": "Démonter et préparer",
+     "ex": "J’ai découvert une fissure derrière le placard."
+    },
+    {
+     "id": "13.06-11D",
+     "stage": "Démonter et préparer",
+     "ex": "Ce meuble est trop large pour passer la porte."
+    },
+    {
+     "id": "17.09-07H",
+     "stage": "Démonter et préparer",
+     "ex": "J’ai laissé la boîte à outils dans l’entrée."
+    },
+    {
+     "id": "N11",
+     "stage": "Démonter et préparer",
+     "ex": "Tu me passes le tournevis cruciforme ?"
+    },
+    {
+     "id": "N12",
+     "stage": "Démonter et préparer",
+     "ex": "J’ai besoin d’une pince pour retirer ce clou."
+    },
+    {
+     "id": "N13",
+     "stage": "Démonter et préparer",
+     "ex": "J’ai protégé le sol avec une bâche."
+    },
+    {
+     "id": "N14",
+     "stage": "Démonter et préparer",
+     "ex": "J’ai rangé l’escabeau dans le couloir."
+    },
+    {
+     "id": "N15",
+     "stage": "Prévoir les prises et la lumière",
+     "ex": "Il me faudrait une prise près du plan de travail."
+    },
+    {
+     "id": "N16",
+     "stage": "Prévoir les prises et la lumière",
+     "ex": "L’interrupteur sera à gauche de la porte."
+    },
+    {
+     "id": "N17",
+     "stage": "Prévoir les prises et la lumière",
+     "ex": "Ce câble est trop court."
+    },
+    {
+     "id": "N18",
+     "stage": "Prévoir les prises et la lumière",
+     "ex": "Quel disjoncteur correspond à la cuisine ?"
+    },
+    {
+     "id": "N19",
+     "stage": "Prévoir les prises et la lumière",
+     "ex": "La hotte sera au-dessus de la plaque."
+    },
+    {
+     "id": "N20",
+     "stage": "Prévoir les prises et la lumière",
+     "ex": "Je préfère un éclairage sous les meubles hauts."
+    },
+    {
+     "id": "13.06-01E",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "La porte du placard touche le réfrigérateur."
+    },
+    {
+     "id": "N21",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "Le plan de travail dépasse de deux centimètres."
+    },
+    {
+     "id": "N22",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "Cette charnière est réglable."
+    },
+    {
+     "id": "N23",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "Il manque une vis sur la poignée."
+    },
+    {
+     "id": "N24",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "Ma perceuse est déchargée."
+    },
+    {
+     "id": "N25",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "J’ai vérifié l’horizontalité avec un niveau à bulle."
+    },
+    {
+     "id": "N26",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "J’ai choisi un carrelage clair."
+    },
+    {
+     "id": "N27",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "La crédence protège le mur."
+    },
+    {
+     "id": "N28",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "Je vais ajouter une étagère."
+    },
+    {
+     "id": "N29",
+     "stage": "Poser les meubles et les revêtements",
+     "ex": "Il me reste un peu de peinture."
+    },
+    {
+     "id": "13.06-01C",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "J’ai choisi un évier à deux bacs."
+    },
+    {
+     "id": "13.06-02A",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "Je veux un robinet assez haut pour mes casseroles."
+    },
+    {
+     "id": "13.06-02B",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "L’arrivée d’eau tombe juste derrière le tiroir."
+    },
+    {
+     "id": "13.06-02C",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "Ce tuyau est trop court pour mon nouvel évier."
+    },
+    {
+     "id": "13.06-02D",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "Je veux garder la vanne accessible."
+    },
+    {
+     "id": "13.06-02E",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "La canalisation longe le mur du fond."
+    },
+    {
+     "id": "13.06-07A",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "Le siphon prend trop de place dans mon meuble."
+    },
+    {
+     "id": "13.06-07B",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "J’ai déplacé l’évier près de l’évacuation."
+    },
+    {
+     "id": "13.06-07C",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "Il me reste un joint dans le sachet."
+    },
+    {
+     "id": "13.06-07D",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "Ce raccord ne correspond pas au diamètre du tuyau."
+    },
+    {
+     "id": "13.06-07F",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "Je cherche un flexible un peu plus long."
+    },
+    {
+     "id": "N30",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "Vous avez le même modèle dans un diamètre inférieur ?"
+    },
+    {
+     "id": "N31",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "La bonde est vendue avec l’évier."
+    },
+    {
+     "id": "N32",
+     "stage": "Installer l’évier et les raccordements",
+     "ex": "J’ai choisi un mitigeur avec douchette."
+    },
+    {
+     "id": "13.06-01A",
+     "stage": "Vérifier et finir",
+     "ex": "Pas une goutte sous mon évier !"
+    },
+    {
+     "id": "13.06-01B",
+     "stage": "Vérifier et finir",
+     "ex": "Trois jours plus tard, toujours aucune fuite !"
+    },
+    {
+     "id": "13.06-01D",
+     "stage": "Vérifier et finir",
+     "ex": "Pourquoi il y a une flaque sous le meuble ?"
+    },
+    {
+     "id": "13.06-08C",
+     "stage": "Vérifier et finir",
+     "ex": "J’ai attendu la remise en eau pour ranger mes outils."
+    },
+    {
+     "id": "13.06-08D",
+     "stage": "Vérifier et finir",
+     "ex": "Je fais un dernier essai avant de tout ranger."
+    },
+    {
+     "id": "13.06-08E",
+     "stage": "Vérifier et finir",
+     "ex": "La pression me paraît plus faible qu’avant."
+    },
+    {
+     "id": "13.06-08F",
+     "stage": "Vérifier et finir",
+     "ex": "L’écoulement est plus rapide qu’avant."
+    },
+    {
+     "id": "N33",
+     "stage": "Vérifier et finir",
+     "ex": "Je suis content de la finition."
+    },
+    {
+     "id": "N34",
+     "stage": "Vérifier et finir",
+     "ex": "J’ai enfin posé la dernière poignée."
+    },
+    {
+     "id": "N35",
+     "stage": "Vérifier et finir",
+     "ex": "Le tiroir coulisse sans accrocher."
+    }
+   ],
+   "rules": [],
+   "exclude": []
+  }
+ ],
+ "needs": [
+  {
+   "id": "N1",
+   "w": "plan",
+   "g": "M"
+  },
+  {
+   "id": "N2",
+   "w": "mètre ruban",
+   "g": "M"
+  },
+  {
+   "id": "N3",
+   "w": "largeur",
+   "g": "F"
+  },
+  {
+   "id": "N4",
+   "w": "profondeur",
+   "g": "F"
+  },
+  {
+   "id": "N5",
+   "w": "hauteur",
+   "g": "F"
+  },
+  {
+   "id": "N6",
+   "w": "angle",
+   "g": "M"
+  },
+  {
+   "id": "N7",
+   "w": "budget",
+   "g": "M"
+  },
+  {
+   "id": "N8",
+   "w": "commande",
+   "g": "F"
+  },
+  {
+   "id": "N9",
+   "w": "livraison",
+   "g": "F"
+  },
+  {
+   "id": "N10",
+   "w": "matériau",
+   "g": "M"
+  },
+  {
+   "id": "N11",
+   "w": "tournevis",
+   "g": "M"
+  },
+  {
+   "id": "N12",
+   "w": "pince",
+   "g": "F"
+  },
+  {
+   "id": "N13",
+   "w": "bâche",
+   "g": "F"
+  },
+  {
+   "id": "N14",
+   "w": "escabeau",
+   "g": "M"
+  },
+  {
+   "id": "N15",
+   "w": "prise",
+   "g": "F"
+  },
+  {
+   "id": "N16",
+   "w": "interrupteur",
+   "g": "M"
+  },
+  {
+   "id": "N17",
+   "w": "câble",
+   "g": "M"
+  },
+  {
+   "id": "N18",
+   "w": "disjoncteur",
+   "g": "M"
+  },
+  {
+   "id": "N19",
+   "w": "hotte",
+   "g": "F"
+  },
+  {
+   "id": "N20",
+   "w": "éclairage",
+   "g": "M"
+  },
+  {
+   "id": "N21",
+   "w": "plan de travail",
+   "g": "M"
+  },
+  {
+   "id": "N22",
+   "w": "charnière",
+   "g": "F"
+  },
+  {
+   "id": "N23",
+   "w": "vis",
+   "g": "F"
+  },
+  {
+   "id": "N24",
+   "w": "perceuse",
+   "g": "F"
+  },
+  {
+   "id": "N25",
+   "w": "niveau à bulle",
+   "g": "M"
+  },
+  {
+   "id": "N26",
+   "w": "carrelage",
+   "g": "M"
+  },
+  {
+   "id": "N27",
+   "w": "crédence",
+   "g": "F"
+  },
+  {
+   "id": "N28",
+   "w": "étagère",
+   "g": "F"
+  },
+  {
+   "id": "N29",
+   "w": "peinture",
+   "g": "F"
+  },
+  {
+   "id": "N30",
+   "w": "diamètre",
+   "g": "M"
+  },
+  {
+   "id": "N31",
+   "w": "bonde",
+   "g": "F"
+  },
+  {
+   "id": "N32",
+   "w": "mitigeur",
+   "g": "M"
+  },
+  {
+   "id": "N33",
+   "w": "finition",
+   "g": "F"
+  },
+  {
+   "id": "N34",
+   "w": "poignée",
+   "g": "F"
+  },
+  {
+   "id": "N35",
+   "w": "tiroir",
+   "g": "M"
+  }
+ ]
+}

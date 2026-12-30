@@ -25,7 +25,7 @@ Une **dimension** pose une question. Une **valeur** apporte une réponse. Une **
 | M01 · Nature | De quelle sorte de chose parle-t-on ? | Concept désigné | Être vivant, objet, matière, lieu, phénomène, action, processus, état, sensation, émotion, relation, document, institution, idée, mesure, œuvre |
 | M02 · Domaine | De quoi traite-t-on ? | Concept ou sens, avec contexte si nécessaire | Habitat, mécanique, santé, musique, droit, astrophysique |
 | M03 · Lieu | Où le rencontre-t-on ? | Relation à un lieu, habituelle ou propre à la scène | Un placard dans une cuisine, une fuite dans un garage |
-| M04 · Métier et activité | Qui emploie ce terme dans son activité ? | Usage et activité | La pression chez le mécanicien, le médecin ou le météorologue |
+| M04 · Métier et activité (en sommeil) | Qui emploie ce terme dans son activité ? | Usage et activité | La pression chez le mécanicien, le médecin ou le météorologue |
 | M05 · Fonction | À quoi cela sert-il ? | Relation entre concept et fonction | Contenir, couper, protéger, mesurer, prouver, transporter |
 | M06 · Perception | Que peut-on percevoir ? | Concept si caractéristique, exemplaire si circonstanciel | Forme, texture, goût, son, odeur, poids, température, mouvement, fragilité |
 | M07 · Relations | Quel lien existe entre deux choses ? | Relation typée et orientée | Une roue fait partie d’une voiture. Une fuite peut provoquer une inondation. |
@@ -111,3 +111,5 @@ La [022](022/README.md) détaille M02 et ses frontières avec les autres dimensi
 [M03 · Premier essai sur les lieux](lieux.md) · [Principes de classement](../charte.md#classement-dans-le-jardin--30-décembre-2026)
 
 [025 · M03 Lieux et croisements à trois dimensions](../php025/README.md)
+
+[026 · Collections éditoriales](../php026/README.md) · M04 reste en sommeil pendant l’expérimentation des parcours par métier et activité.

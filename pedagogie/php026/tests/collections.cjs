@@ -1,0 +1,30 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
+const read=p=>fs.readFileSync(__dirname+'/'+p,'utf8'),json=p=>JSON.parse(read(p))
+const seed=json('../tqg-prive/depart26.json')
+const fixture=[...read('../../php024/ONTOLOGIE.md').matchAll(/^\| (\d\d\.\d\d-\d\d[A-Z]) \| (.*?) \|/gm)].map(([,id,w])=>({id,w,s:'Test',g:'M',a:w,x:[w]}))
+const axesTest={M01:json('../../php024/tqg-prive/nature24.json'),M02:json('../../php023/tqg-prive/depart23.json'),M03:json('../../php025/tqg-prive/lieux25.json')}
+const dom={},node=id=>dom[id]??={value:'',showModal(){this.open=true},close(){this.open=false}}
+const env={assert,console,structuredClone,document:{getElementById:node},window:{addEventListener(){}},confirm:()=>true,clearTimeout(){},setTimeout(){},seed,fixture,axesTest}
+vm.runInNewContext(read('../public/admin/collections26.js').replace(/start\(\)\s*$/,'')+`
+;(async()=>{
+db=seed;cards=fixture;axes=axesTest;revision=1;render()
+assert.equal(cards.length,144);assert.equal(sets[0].size,51);assert.equal(sets[1].size,67)
+assert.equal(stats(sets[1]).ready,32);assert.equal(db.needs.length,35)
+view(1);assert.equal(rows.length,88);filter='both';render();assert.equal(rows.length,30)
+for(let i of rows)assert.notEqual(sets[0].get(i.id).ex,sets[1].get(i.id).ex)
+filter='a';render();assert.equal(rows.length,21);filter='b';render();assert.equal(rows.length,37)
+view(2);assert.equal(rows.length,35)
+titleBox(null);$('title').value='Test';$('ok').onclick();assert.equal(current,2)
+view(3);$('axis').value='situation';$('key').value='13.06';ruleAdd();assert.equal(sets[2].size,72)
+removeItem(0);assert.equal(sets[2].size,71);render();assert.equal(sets[2].size,71)
+undo();assert.equal(sets[2].size,72)
+change(d=>{d.cols[2].rules=[{axis:'M02',key:'F07.09'}]});assert.equal(sets[2].size,19)
+change(d=>attach(d.cols[2],d.cols[1].items.find(i=>i.id==='N1')))
+view(2);assert.equal(rows[0].uses.length,2)
+let n=catalog.get('N1');cards.push({id:'18.01-01A',w:n.w,g:n.g,a:n.w,x:[n.w]});render()
+linkNeed(0);$('choices').onchange({target:{checked:true,value:'18.01-01A'}});$('ok').onclick()
+assert.equal(db.needs.length,34);assert.equal(stats(sets[1]).ready,33);assert(sets[2].has('18.01-01A'));undo();assert.equal(db.needs.length,35)
+api=async v=>({...v,revision:2,ref:'demo'});await save();assert(!dirty)
+removeItem(0);api=async()=>{throw Error('Conflit')};await save();assert(dirty);assert($('status').textContent.includes('Conflit'))
+console.log('OK · 51 / 67 / 30 / 35 · règles, exclusion, partage, liaison, annulation et conflit')
+})()`,env)
