@@ -112,6 +112,20 @@ ffmpeg -i concert.mp4 -i cinema/concert.m4a -c copy -movflags +faststart TQG-CIN
 
 Le lecteur utilise la piste AAC fournie. Pour refaire le mix depuis les prises Sound privées, lancer `python cinema/mix5.py musique22.wav effets7.wav` puis encoder mix5.wav en AAC à 128 kbit/s. Contrôler la coupure du groupe, la trajectoire, le POC isolé et le rappel.
 
+### TQG-CINE-006 · La lecture clandestine
+
+[Voir le film](https://ugadavid.github.io/tquelgenre/cinema/lecture.html) · 29,6 s · 1280 × 720 · 30 images/s
+
+Plume et Bulle dévorent Miette Superstar. Miette donne l’alerte. La revue disparaît, remplacée par LA LUNE et LE SOLEIL. Plume regarde le livre de Bulle. Le titre, les chiffres et le marque-page de Bulle restent à l’envers jusqu’à 19,65 s. Le demi-tour se termine à 20,06 s, juste avant le logo à 20,65 s. Miette propose sa propre méthode après le logo.
+
+```sh
+SPOT=lecture python cinema/test.py
+SPOT=lecture python cinema/render.py
+ffmpeg -i lecture.mp4 -i cinema/lecture.m4a -c copy -movflags +faststart TQG-CINE-006-La-lecture-clandestine.mp4
+```
+
+Contrôler le sens du livre à 19,6 s et à 20,2 s, le bruit du papier pendant le demi-tour et la réplique de Miette. Le mixage AAC est fourni. Pour le reconstruire depuis les prises Sound privées, lancer `python cinema/mix6.py musique23.wav livres9.wav effets7.wav` puis encoder mix6.wav en AAC à 128 kbit/s.
+
 ### Programme de la campagne
 
 1. **Le concert**. Au retour du joueur, dissimulation des instruments et dernier POC sur la tête.
