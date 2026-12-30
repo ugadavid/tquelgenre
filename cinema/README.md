@@ -2,13 +2,23 @@
 
 [Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le voyage interactif de l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
 
-## TQG-SOC-002 · Les onze films sur quatre écrans
+## TQG-SOC-003 · Recomposition des onze films
+
+[Comparer les six manches](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#triche) · [Voir le tampon de Miette](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#mutation) · [Survoler les îles](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#voyage)
+
+Le bouton **Recomposé** adapte chaque scène aux proportions de la zone utile en 16:9, 9:16, 1:1 et 4:5. Les cartes et les personnages du Canapé, de La fourmi et d’Après-midi ont des trajectoires distinctes. Les trois scènes clandestines séparent instruments et alerte, livres et regards, écran et spectateurs. La triche rapproche les joueurs puis espace les cinq as et la fraise. La sieste maintient le coussin sous les dormeurs. La mutation déplace le formulaire, les réactions et la bulle finale.
+
+Le grand voyage conserve le son du montage de 60 secondes. Les plans de 14 à 38 secondes sont redessinés depuis le moteur de jeu des personnages et de vol. Les six escales de 38 à 50 secondes reprennent les dessins animés des îles avec leur propre disposition. Les plans d’ouverture, de retour et de générique utilisent le montage vidéo, des cadrages animés, des prolongements de ciel et un espacement variable entre le logo et la valise. Les repères des escales visent le milieu de chaque visite.
+
+Il s’agit d’un comparateur interactif. Les dimensions affichées indiquent les cibles de diffusion. Les films d’origine sont inchangés.
+
+## TQG-SOC-002 · Utilisation du comparateur
 
 [Ouvrir l’atelier](https://ugadavid.github.io/tquelgenre/cinema/atelier.html) · [La triche](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#triche) · [Le grand voyage](https://ugadavid.github.io/tquelgenre/cinema/atelier.html#voyage)
 
 Choisir un film dans la bande de vignettes ou le menu. Les quatre vues partagent la même horloge et une seule bande-son. La première lecture démarre au début, sauf si un repère ou le curseur a déjà été utilisé.
 
-Le recadrage brut remplit chaque cadre. La fraise conserve sa recomposition scène par scène. Pour les dix autres films, Plan entier place le plan original dans la zone utile. En mode Manuel, choisir le format et ajuster le zoom et la position. Chaque couple film et format garde ses réglages jusqu’au rechargement. Les interfaces et les zones masquées sont des simulations indicatives.
+Le recadrage brut remplit chaque cadre. Le mode Recomposé de la version 003 remplace le mode Plan entier de la version 002. En mode Manuel, choisir le format et ajuster le zoom et la position. Chaque couple film et format garde ses réglages jusqu’au rechargement. Les interfaces et les zones masquées sont des simulations indicatives.
 
 ## TQG-SOC-001 · La fraise sur quatre écrans
 

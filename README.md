@@ -2,7 +2,7 @@
 
 **[🎬 Le grand voyage · Le film de l’archipel](https://ugadavid.github.io/tquelgenre/cinema/voyage.html)** · 1 min · Version musicale avec guide de narration facultatif
 
-[Comparer les onze films dans quatre formats](https://ugadavid.github.io/tquelgenre/cinema/atelier.html)
+[Atelier · Comparer les onze films recomposés dans quatre formats](https://ugadavid.github.io/tquelgenre/cinema/atelier.html)
 
 [Atelier des formats · La fraise sur quatre écrans](https://ugadavid.github.io/tquelgenre/cinema/formats.html)
 
