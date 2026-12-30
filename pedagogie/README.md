@@ -115,3 +115,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-029 · [Modèle relationnel et 300 premières collections](modele029/README.md)**
+
+
+**TQG-PED-030 · [Collections dynamiques et double genre](modele030/README.md)**

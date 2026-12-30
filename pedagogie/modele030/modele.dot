@@ -1,0 +1,16 @@
+digraph modele {
+graph [rankdir=LR,bgcolor="#f9f8ff",pad=.28,nodesep=.26,ranksep=.46]
+node [fontname="DejaVu Sans",fontsize=12,style="filled,rounded",shape=box,margin=".16,.13",color="#c5bafa",fillcolor="#ece6ff",fontcolor="#242044"]
+edge [fontname="DejaVu Sans",fontsize=10,color="#8479b8",fontcolor="#54468b",arrowsize=.65]
+c[label="Collection"];l[label="Composition"];e[label="Étape"];u[label="Usage",fillcolor="#633ed3",fontcolor=white];x[label="Exemple\ngenre illustré ?"]
+c->l[label=" 2 rôles "];c->e;e->u;u->x
+node[fillcolor="#ffdfef",color="#f4a8cc"]
+g[label="Graphie"];p[label="Prononciation"];s[label="Sens"];b[label="Besoin"]
+g->p;g->s;p->s[style=dashed];s->u;b->u
+node[fillcolor="#c7f7eb",color="#83d8c6"]
+n[label="Nœud"];a[label="Arête"];cs[label="Sens × nœud"];cc[label="Collection × nœud"]
+n->a[label=" 2 rôles "];n->cs;s->cs;n->cc;c->cc
+node[fillcolor="#fff0bd",color="#eaaa37"]
+sg[label="Genres admis\nsens × M ou F"];bg[label="Genres proposés\nbesoin × M ou F"];r[label="Règle d’étape\ngroupe · critère"];z[label="Exclusion\nétape × sens"]
+s->sg;b->bg;e->r;n->r[style=dashed];e->z;s->z
+}
