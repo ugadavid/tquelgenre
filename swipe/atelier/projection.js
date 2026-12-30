@@ -65,6 +65,7 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
        else if(key==="envol")envolStudio(home);
        else if(key==="equipage")equipageStudio(home);
        else if(key==="traversee")traverseeStudio(home);
+       else if(key==="revelation")revelationStudio(home);
        else cameraStudio(home,e.data.studio.flat);
      }else if(family==='ile'){
        const index=scenes.findIndex(([,fn])=>fn.name===key);
@@ -151,6 +152,7 @@ ${pontStudio.toString()}
 ${envolStudio.toString()}
 ${equipageStudio.toString()}
 ${traverseeStudio.toString()}
+${revelationStudio.toString()}
 ${departStudio.toString()}
 ${commandeStudio.toString()}
 const laboHost=Object.freeze({

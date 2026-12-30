@@ -1,6 +1,8 @@
 # TQG-FRONT-004 · Lecteur et comparateur
 
-[Bureau](bureau.md) · [Catalogue](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=016#catalogue) · [Missions](missions.md)
+[Bureau](bureau.md) · [Catalogue](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=017#catalogue) · [Missions](missions.md)
+
+[ARCH-006 · La révélation](archipel.md#essayer-arch-006) · Lecture automatique de 12 s. La brume découvre le phare et le moulin. Repérer le changement de cap à 8,65 s.
 
 [ARCH-005 · La traversée des nuages](archipel.md#essayer-arch-005) · Lecture automatique de 10 s. Observer la fraise vers 4,5 s et la coupe à 9 s.
 
@@ -8,13 +10,13 @@
 
 [ARCH-003 · Décollage !](archipel.md#essayer-arch-003) · Lecture automatique de 6,6 s. Observer la poussée à 3,78 s et la feuille dorée à 5,55 s.
 
-[ARCH-002 · Tous à bord !](archipel.md#essayer-arch-002) attend un clic sur **Jouer** dans le cadre ou sur **Lire** dans le lecteur. En comparaison, un seul clic lance les deux vues. La projection enchaînée démarre automatiquement. [Comparer les deux montages](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=016&scene=arch.depart&compare=cuts#bureau) pour voir le départ en 4,5 s à gauche et le montage original de 1,8 s à droite. La vue B attend sur son image finale.
+[ARCH-002 · Tous à bord !](archipel.md#essayer-arch-002) attend un clic sur **Jouer** dans le cadre ou sur **Lire** dans le lecteur. En comparaison, un seul clic lance les deux vues. La projection enchaînée démarre automatiquement. [Comparer les deux montages](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=017&scene=arch.depart&compare=cuts#bureau) pour voir le départ en 4,5 s à gauche et le montage original de 1,8 s à droite. La vue B attend sur son image finale.
 
 [ARCH-001 · Comparer le recul avec et sans parallaxe](archipel.md)
 
 ## Étudier la marche arrière de Miette
 
-[Ouvrir le souvenir à 0,25×](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=016&scene=ile.typo&mode=souvenir&speed=0.25#catalogue). Cinq secondes de scène durent environ vingt secondes. [S’arrêter à 2,450 s](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=016&scene=ile.typo&mode=souvenir&speed=0.25&pause=2450#catalogue) puis avancer avec **+ 1**. Le papier repart avec Miette. **− 1** revient au pas précédent.
+[Ouvrir le souvenir à 0,25×](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=017&scene=ile.typo&mode=souvenir&speed=0.25#catalogue). Cinq secondes de scène durent environ vingt secondes. [S’arrêter à 2,450 s](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=017&scene=ile.typo&mode=souvenir&speed=0.25&pause=2450#catalogue) puis avancer avec **+ 1**. Le papier repart avec Miette. **− 1** revient au pas précédent.
 
 - Un pas représente 1/60 s du temps de la scène, quelle que soit la vitesse ou la fréquence de l’écran. Déplacer le curseur puis le relâcher pour examiner une pose. **Arrêt** revient au début en pause. **Rejouer** relance.
 - Dans une scène de l’île, cliquer sur **Pris sur le fait ici !** ou choisir **Réaction** puis déplacer **Interrompre à**. Le lecteur montre 320 ms de préparation avant la réaction. Miette conserve son tampon 1,5 s de plus. **Souvenir** montre le premier mot lorsque la fiche le permet.
@@ -25,7 +27,7 @@
 
 ## Deux vues
 
-[Comparer le vol et le rattrapage à 580 ms](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=016&scene=ile.trampoline&mode=reaction&t=3400&compare=phase&b=7200&pause=580#catalogue). Les quatre repères sont 300, 3 400, 7 200 et 9 600 ms. La vue la plus courte reste sur sa dernière pose.
+[Comparer le vol et le rattrapage à 580 ms](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=017&scene=ile.trampoline&mode=reaction&t=3400&compare=phase&b=7200&pause=580#catalogue). Les quatre repères sont 300, 3 400, 7 200 et 9 600 ms. La vue la plus courte reste sur sa dernière pose.
 
 Les formats comparent deux tailles de fenêtre simulées. Le mode avant / après avance B de 500 ms. Le masquage en B concerne uniquement les éléments repérés dans horloge.js, par exemple le cortège de Miette ou la chaussette. Les éléments fusionnés avec le dessin restent visibles.
 
@@ -37,4 +39,4 @@ Le lecteur pilote deux copies isolées au maximum, issues du même chargement du
 - Les minuteries et les dessins par requestAnimationFrame progressent par intervalles de 1/30 s au maximum. Les échéances intermédiaires sont respectées. Les effets liés au rafraîchissement, au son ou à une promesse native restent approximatifs. Les gestes sans durée enregistrée ont une fenêtre de lecture estimée. Le dernier instant précède le nettoyage de 0,1 ms.
 - Depuis la racine, lancer avec Playwright et Chromium les scripts Python tests/atelier-bureau.py, tests/atelier-catalogue.py et tests/atelier-lecteur.py. Le dernier vérifie la vitesse, la pose à l’aller et au retour, le SVG rouvert, les phases synchronisées, le concert, la boucle, le tampon en accès direct, la projection filtrée et la fermeture. Contrôler à l’oreille le son sur le navigateur cible.
 
-À la fermeture du lecteur, la fiche affichée retrouve le focus sur le bouton du mode utilisé si elle figure dans la liste. Cela vaut aussi pour un [lien direct vers le tampon](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=016&scene=ile.transfer&mode=reaction&pause=1100#catalogue).
+À la fermeture du lecteur, la fiche affichée retrouve le focus sur le bouton du mode utilisé si elle figure dans la liste. Cela vaut aussi pour un [lien direct vers le tampon](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=017&scene=ile.transfer&mode=reaction&pause=1100#catalogue).
