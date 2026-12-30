@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
-url = 'https://atelier.test/swipe/atelier/index.html?v=017'
+url = 'https://atelier.test/swipe/atelier/index.html?v=018'
 errors = []
 def serve(route):
     req = urlsplit(route.request.url)
@@ -22,7 +22,7 @@ with sync_playwright() as pw:
     p.on('pageerror', lambda e: errors.append(str(e)))
     p.set_default_timeout(45000)
     p.goto(url+'#catalogue')
-    assert p.locator('.entry').count()==70
+    assert p.locator('.entry').count()==71
     p.evaluate("localStorage.setItem('tquelgenre.swipe.labo.prefs.v1','témoin')")
     p.fill('input','valise')
     p.click('[data-fav="ile.transfer"]')
@@ -65,7 +65,7 @@ with sync_playwright() as pw:
     cases=p.evaluate("""catalogue.flatMap(c=>[[c.id,'scene',c.cue,null],
         ...(c.variants?(c.id==='ile.trampoline'?variants.map(v=>[v[2],v[0]]):[[c.cue,Object.keys(c.variants)[0]]]).map(([t,k])=>[c.id,'reaction',t,k]):[]),
         ...(c.carry?[[c.id,'souvenir',0,null]]:[])])""")
-    assert len(cases)==97
+    assert len(cases)==98
     for key,mode,t,kind in reversed(cases):
         print(key,mode,t,flush=True)
         p.evaluate("([id,m,t])=>{openScene(byId(id),m,t);pause();player.pos=m==='reaction'?800:Math.min(350,player.end/2)}",[key,mode,t])
@@ -79,6 +79,8 @@ with sync_playwright() as pw:
             assert f.locator('#partyPads .playing').count()==1
         elif key.startswith(('absence.','duo.')):
             assert f.evaluate("document.querySelector('#field').dataset.scene")==key.split('.')[1]
+        elif key=='arch.retour':
+            assert f.locator('#gouter').count()==1 and not f.is_visible('#hPlay')
         elif key=='arch.revelation':
             assert f.locator('#fraise').count()==1 and f.locator('.chute').count()==2
         elif key=='arch.traversee':

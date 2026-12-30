@@ -93,7 +93,7 @@ function openScene(c,requested='scene',at=c.cue){
  $('#redo').onclick=()=>openScene(c,mode,current.t);
  $('#share').onclick=async()=>{
    const url=new URL(location.href);
-   url.search='?v=017';url.hash='catalogue';
+   url.search='?v=018';url.hash='catalogue';
    url.searchParams.set('scene',c.id);url.searchParams.set('mode',mode);
    url.searchParams.set('speed',player.speed);
    if(player.compare)url.searchParams.set('compare',player.compare);
@@ -136,5 +136,5 @@ if(linked){
  if(variants.some(v=>v[2]===+params.get('b')))player.phase=+params.get('b');
  openScene(linked,params.get('mode'),Number(params.get('t')));
  if(params.has('pause'))project(Math.max(0,Number(params.get('pause'))||0),false);
- history.replaceState(null,'',location.pathname+'?v=017'+location.hash)
+ history.replaceState(null,'',location.pathname+'?v=018'+location.hash)
 }

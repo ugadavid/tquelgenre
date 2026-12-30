@@ -2,7 +2,7 @@
 catalogue.push({id:'arch.revelation',group:'Archipel',title:'La révélation',ms:12000,cue:0,
  note:'La brume se lève… Cherche le phare, le moulin et la montgolfière que Miette voudra suivre.'});
 
-function revelationStudio(home){
+function revelationStudio(home,retour=false){
  equipageStudio(home,true);
  const get=s=>home.querySelector(s);
  const island=get('.hIsland'),cover=get('.hCover'),sky=get('.hSky');
@@ -13,6 +13,11 @@ function revelationStudio(home){
  cover.style.cssText='position:absolute;width:100vmin;left:calc(50% - 50vmin);top:calc(50% - 24vmin);z-index:5';
  island.style.margin='0';
  function motion(el,frames){
+   if(retour){
+     const [,transform,opacity=1]=frames.at(-1);
+     Object.assign(el.style,{transform,opacity});
+     return;
+   }
    const keys=frames.map(([t,transform,opacity=1,easing='ease-in-out'])=>({offset:t/12000,transform,opacity,easing}));
    if(keys.at(-1).offset<1)keys.push({...keys.at(-1),offset:1});
    el.animate(keys,{duration:12000,fill:'both'});

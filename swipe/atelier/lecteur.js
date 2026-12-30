@@ -43,6 +43,7 @@ function draw(t){
  for(const v of player.items){
    // Les deux montages du départ ont une pose finale explicite, sans minuterie de sortie.
    const last=current.c.id==='arch.depart'?v.max:v.max-0.1;
+   if(current.c.id==='arch.retour')v.beforeReturn=document.activeElement;
    v.done=false;v.target=Math.min(t+(v.i&&player.compare==='offset'?500:0),last);post(v,{tick:v.target})
  }
 }
@@ -170,6 +171,11 @@ window.addEventListener('message',e=>{
  }
  if(Number.isFinite(e.data?.drawn)){
    if(e.data.drawn!==v.target)return;
+   // L’aperçu montre le focus de l’accueil sans détourner les touches du lecteur.
+   if(c.id==='arch.retour'&&document.activeElement===v.el){
+     v.beforeReturn?.focus({preventScroll:true});
+     if(document.activeElement===v.el)$('#redo').focus({preventScroll:true});
+   }
    v.done=true;
    if(player.items.every(x=>x.done))finished();
    return
@@ -183,7 +189,7 @@ window.addEventListener('message',e=>{
    if(!player.items.every(x=>x.loaded))return;
    const [family,key]=c.id.split('.');
    for(const x of player.items)post(x,{studio:{family,key,mode,instant:mode==='souvenir'?Object.keys(c.variants)[0]:x.at,
-     original:x.original,flat:x.i&&player.compare==='depth',sound:player.run&&!x.i&&player.sound&&player.speed===1&&player.pos===0,clean:x.i&&player.compare==='clean'}});
+     comparison:player.items.length>1,original:x.original,flat:x.i&&player.compare==='depth',sound:player.run&&!x.i&&player.sound&&player.speed===1&&player.pos===0,clean:x.i&&player.compare==='clean'}});
    break
  }
  case 'lecture':

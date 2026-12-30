@@ -66,6 +66,11 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
        else if(key==="equipage")equipageStudio(home);
        else if(key==="traversee")traverseeStudio(home);
        else if(key==="revelation")revelationStudio(home);
+       else if(key==="retour"){
+         // Série témoin de l’Atelier, sans modifier la série du joueur.
+         ui.idx=Math.min(3,ui.items.length-1);
+         retourStudio(home,e.data.studio.comparison);
+       }
        else cameraStudio(home,e.data.studio.flat);
      }else if(family==='ile'){
        const index=scenes.findIndex(([,fn])=>fn.name===key);
@@ -153,6 +158,7 @@ ${envolStudio.toString()}
 ${equipageStudio.toString()}
 ${traverseeStudio.toString()}
 ${revelationStudio.toString()}
+${retourStudio.toString()}
 ${departStudio.toString()}
 ${commandeStudio.toString()}
 const laboHost=Object.freeze({
