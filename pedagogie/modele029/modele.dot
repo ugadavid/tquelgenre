@@ -1,0 +1,17 @@
+digraph jardin {
+graph [rankdir=LR,bgcolor="#f9f8ff",pad=.28,nodesep=.33,ranksep=.52,splines=polyline]
+node [fontname="DejaVu Sans",fontsize=12,style="filled,rounded",shape=box,margin=".16,.13",color="#c5bafa",fillcolor="#ece6ff",fontcolor="#242044"]
+edge [fontname="DejaVu Sans",fontsize=10,color="#8479b8",fontcolor="#54468b",arrowsize=.65]
+c[label="Collection\nid · nature · titre"]
+l[label="Composition\ngroupe · parcours · rang"]
+e[label="Étape\nparcours · rang"]
+u[label="Usage\nétape · rang · cible",fillcolor="#633ed3",fontcolor=white]
+x[label="Exemple\nusage · rang · phrase"]
+c->l[label="  2 rôles  "];c->e[label="  P  "];e->u;u->x
+node[fillcolor="#ffdfef",color="#f4a8cc"]
+g[label="Graphie\nid · forme"];p[label="Prononciation\nAPI · audio"];s[label="Sens\ngenre · image"];b[label="Besoin\nforme · genre · sens visé"]
+g->p;g->s;p->s[style=dashed];s->u[label="  résolu  "];b->u[label="  en attente  "]
+node[fillcolor="#c7f7eb",color="#83d8c6"]
+n[label="Nœud\naxe · code · titre"];a[label="Arête\nparent · enfant"];cs[label="Sens × nœud"];cc[label="Collection × nœud"]
+n->a[label="  2 rôles  "];n->cs;s->cs;n->cc;c->cc
+}

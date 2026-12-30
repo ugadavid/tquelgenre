@@ -107,3 +107,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-028 · [Bibliothèque et observatoire des besoins lexicaux](php028/README.md)**
+
+
+**TQG-PED-029 · [Modèle relationnel et 300 premières collections](modele029/README.md)**
