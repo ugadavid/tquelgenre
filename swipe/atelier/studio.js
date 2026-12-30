@@ -69,6 +69,7 @@ function home(){
  <div class="eyebrow">Studio de production</div><h1>Le bureau de Miette</h1>
  <p>Directrice générale de la production, des grandes idées et de l’approvisionnement en fraises.</p>
  <button class="portrait">Portrait officiel ${icon(13)}</button></div></section>
+ <a class="benchLink" style="text-decoration:none;background:#d6fbf3;color:#144d63" href="archipel.html?v=020"><span>🧭</span> Explorer l’archipel <small>Six escales et un secret</small> →</a>
  <button class="benchLink" style="width:100%;color:#163d76;background:#e3f2ff;border-color:#aecfff" data-play="arch.equipage" data-mode="scene"><span>⚓</span> Capitaine Miette <small>Archipel · La casquette et la valise</small> ▶</button>
  <button class="benchLink" style="width:100%;color:#163d76;background:#e3f2ff;border-color:#aecfff" data-play="arch.traversee" data-mode="scene"><span>☁️</span> La traversée des nuages <small>Archipel · Le retardataire</small> ▶</button>
  <button class="benchLink" style="width:100%;color:#163d76;background:#e3f2ff;border-color:#aecfff" data-play="arch.revelation" data-mode="scene"><span>🎈</span> La révélation <small>Archipel · Les îles dans le ciel</small> ▶</button>

@@ -131,13 +131,13 @@ function commandeStudio({scenes,menu,home,watch,caught,begin}){
 }
 
 let sourceStudio;
-async function moteurStudio(){
+async function moteurStudio(init=commandeStudio){
  const response=await fetch('../labo/index.html?v=0.1.1.125',{credentials:'omit',referrerPolicy:'no-referrer'});
  if(!response.ok)throw Error('Labo indisponible');
  const source=await response.text();
  const limit=source.indexOf('<template id="gustave">');
  if(limit<0||!source.includes('content="alpha-0.1.1.125"'))throw Error('Version incompatible');
- const frame=await ressourcesStudio(source.slice(0,limit)+'</body></html>',response.url);
+ const frame=await ressourcesStudio(source.slice(0,limit)+'</body></html>',response.url,init);
  if(frame.includes('passage.skys.fr'))throw Error('Source non isolée');
  return frame.replaceAll(' autofocus','').replace('<head>',`<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src data: blob:; connect-src 'none'">
  <style>#home.replay99 :is(.hLinks,.hBar,#hSub,#catch101),#trialSheet,#trialHint,#trialHead,#trialStorage,#volatile{display:none!important}#app.trying{display:flex!important;flex-direction:column!important;height:100dvh!important;min-height:0!important;padding-bottom:18px!important}#app.trying #field{flex:1!important}</style>`);
@@ -145,7 +145,7 @@ async function moteurStudio(){
 
 // Le cadre sans origine ne peut ni charger les fichiers du jeu ni les exporter
 // depuis un canvas distant. Le parent prépare une copie autonome pour la session.
-async function ressourcesStudio(html,base){
+async function ressourcesStudio(html,base,init=commandeStudio){
  // Conserver l’ordre du document indépendamment de l’ordre des réponses.
  const tags=/<script defer src="(js\/[a-z0-9-]+\.js\?v=[0-9.]+)"><\/script>/g;
  const modules=[...html.matchAll(tags)];
@@ -162,12 +162,12 @@ ${revelationStudio.toString()}
 ${retourStudio.toString()}
 ${voyageStudio.toString()}
 ${departStudio.toString()}
-${commandeStudio.toString()}
+${init.toString()}
 const laboHost=Object.freeze({
  configure(options){options.sound=false},
  date:()=>window.studioDate,
  bindReturn(away,show){window.studioAway=away;window.studioReturn=show},
- stampHold:1500,ready:commandeStudio
+ stampHold:1500,ready:${init.name}
 });`;
    const url=new URL(path,base);
    if(url.origin!==location.origin)throw Error('Origine inattendue');

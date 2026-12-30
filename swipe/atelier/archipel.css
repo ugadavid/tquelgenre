@@ -1,0 +1,63 @@
+#home.carteCiel{touch-action:none;user-select:none;cursor:grab;font-family:Nu,system-ui,sans-serif}
+.carteCiel [hidden]{display:none!important}
+#archMap,#archHud{position:absolute;inset:0;pointer-events:none}
+#archMap{z-index:10;transition:transform .8s cubic-bezier(.27,.75,.22,1)}
+#archHud{z-index:20;color:#382668;font-size:16px}
+#archHud header,#archHud button,#archHud #route,#escale,#archMap>button{pointer-events:auto}
+#home.carteCiel :where(#archHud button,#archMap>button){font:800 16px Nu,system-ui;cursor:pointer;min-height:42px;padding:8px 16px;border:0;border-radius:22px;color:#413075;background:#fffdf8;box-shadow:0 4px 0 #59429238,0 6px 18px #3a438220}
+#home.carteCiel :where(#archHud button,#archMap>button):focus-visible{outline:3px solid #6638eb;outline-offset:3px}
+#archMap .hCover{position:absolute;width:calc(var(--u)*.275);translate:-50% -50%;transition:left 1s,top 1s;z-index:6;animation:vol 4s ease-in-out infinite alternate}
+@keyframes vol{to{transform:translateY(-7px) rotate(2deg)}}
+#home #archMap>button{position:absolute;display:grid;place-items:center;translate:-50% -50%;padding:0;background:none;box-shadow:none;width:calc(var(--u)*.26);aspect-ratio:1;z-index:3;overflow:visible}
+#home #archMap>button>svg{width:100%!important;height:auto!important;position:static!important;translate:none!important;transform:none!important;opacity:1!important;transition:scale .25s;overflow:visible;stroke:none;pointer-events:none;filter:drop-shadow(0 6px 5px #3a237325)}
+#home #archMap>button:hover>svg,#home #archMap>[aria-current]>svg{scale:1.09}
+#home #archMap>button>span{position:absolute;top:88%;white-space:nowrap;border-radius:20px;padding:4px 12px;background:#fffdf6f5;box-shadow:0 3px 0 #52389b26;font-size:clamp(12px,1.3vw,16px)}
+#archMap .vu span:before{content:'✓ ';color:#118456}
+#home #archMap>button[aria-current]>span{background:#46268b;color:white}
+#home #archMap .aeronef{width:calc(var(--u)*.135);animation:vol 2.8s ease-in-out infinite alternate}
+#home.carteCiel>svg{pointer-events:none}
+#home.carteCiel #rayures{left:31%!important;top:20%!important;width:9vmin!important}
+#ailes{animation:vent 7s linear infinite}
+@keyframes vent{to{transform:rotate(720deg)}}
+#archHud header{display:flex;align-items:center;justify-content:space-between;margin:16px;pointer-events:none}
+#archHud header strong{font:1000 clamp(16px,3vw,32px) Nu,system-ui;letter-spacing:-.04em;color:white;text-shadow:0 3px #4e5e9d}
+#home #archHud button:hover{background:#fcf1bf}
+#outils{display:grid;position:absolute;right:14px;bottom:15px;gap:8px}
+#home #outils button{font-size:23px;width:44px;padding:0}
+#outils button:disabled{opacity:.5}
+#indice,#escale,#route{position:absolute;left:50%;bottom:16px;translate:-50%;text-align:center;padding:11px 20px;background:#fffdf7f5;border-radius:26px;box-shadow:0 6px 20px #593a8530;font-weight:800;max-width:calc(100% - 135px)}
+#escale,#route{box-sizing:border-box;cursor:auto;touch-action:pan-y;overflow:auto;max-height:42dvh}
+#escale{width:400px;border:3px solid white;padding:16px 21px}
+#escale h2,#escale p{margin:4px auto 10px;font:900 25px Nu,system-ui;color:#382668}
+#escale p{font-size:16px;font-weight:600}
+#escale small{letter-spacing:.09em;color:#8e4780}
+#home #escale #ferme{position:absolute;top:5px;right:6px;box-shadow:none;font-size:24px;padding:0;width:38px}
+#home #escale :is(#jouons,#choix button){background:#673ecb;color:white;min-width:80px}
+#home #escale #choix button+button{background:#c12369}
+#route{bottom:auto;left:auto;top:70px;right:14px;translate:none;max-height:70dvh;padding:10px;display:grid;gap:6px;z-index:8}
+#home #route button{box-shadow:none;text-align:left;background:#f3f0ff}
+#home.glisse{cursor:grabbing}
+.glisse #archMap,.resizeMap #archMap,.resizeMap #archMap .hCover{transition:none}
+@media(max-width:600px){
+ #archHud header{margin:10px}
+ #archHud header strong{font-size:15px;text-align:center;line-height:1.1}
+ #home #archHud header button{padding:7px 10px;font-size:14px;white-space:nowrap}
+ #home #archMap .escaleBtn{width:29vmin}
+ #archMap .hCover{width:33vmin}
+ #indice{width:65vw;font-size:13px;padding:9px}
+ #escale{max-width:calc(100% - 24px);bottom:10px}
+ #home #archMap>button>span{padding:4px 7px}
+}
+@media(max-height:520px){
+ #archHud header{margin:4px 12px}
+ #archHud header strong,#indice{display:none}
+ #escale{bottom:4px;padding:5px;max-height:40dvh}
+ #escale h2,#escale p{margin:0 auto;font-size:16px}
+ #escale small{display:none}
+ #outils{right:6px;bottom:6px}
+}
+@media(prefers-reduced-motion:reduce){#home.carteCiel *{animation:none!important;transition:none!important}}
+#archMap .hCover,#archMap .hCover *{pointer-events:none!important}
+#home.carteCiel #hDemo{display:none}
+#home.carteCiel #archMap .escaleBtn[aria-current] span{z-index:7}
+#home #archMap button[aria-current] span{visibility:hidden}
