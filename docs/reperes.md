@@ -113,5 +113,6 @@ Les numéros ci-dessous indiquent les révisions de la série **alpha-0.1.1**. L
 | 114 | [Un petit coup de pousse](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.114#hesitation) · Scène 15, les quatre pieds en l’air et un rebond de plus pour Bulle. |
 | 115 | [Suivez la flèche !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.115#hesitation) · Scène 17, Plume applaudit le joueur sous les yeux de Bulle. |
 | 116 | [Alors ?](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.116#hesitation) · Scène 1, Plume sursaute et affiche un sourire en deux temps. |
+| 117 | [Coucou !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.117#hesitation) · Scène 2, la main de Bulle salue encore après la sortie du duo. |
 
 [Consulter tout l’historique du fichier sur GitHub](https://github.com/ugadavid/tquelgenre/commits/main/swipe/labo/index.html)
