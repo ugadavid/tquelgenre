@@ -145,3 +145,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-038a · [Stockage privé sur disque, reprise vérifiée et aide F1](php038a/README.md)** · Remplace les écritures média 037 et 038.
+
+
+**TQG-PED-039 · [Studio, calibration et archives ZI](php039/README.md)** · [Inventaire permanent et contrôles](INVENTAIRE-COULISSES.md).

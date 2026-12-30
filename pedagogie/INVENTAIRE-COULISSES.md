@@ -1,0 +1,32 @@
+# Inventaire permanent des Coulisses
+
+Référence initiale du 30 décembre 2026 · TQG-PED-039. Mettre à jour à chaque version. Aucun retrait sans décision explicite de David. Un contrôle simulé ne valide pas le périphérique physique.
+
+## Contrôles automatisés
+
+Depuis php039, utiliser le JSON de recette privé généré par php038a/tests/service.php, puis exécuter les commandes suivantes.
+
+    python tests/zip.py /tmp/test39.zip
+    node tests/interface.cjs /tmp/sample38a /tmp/test39.zip
+
+Le test rejoue la recherche du siphon sur le jeu initial, les changements de fiche avec relecture et conflit, l’aide, les deux espaces et le décodage du ZIP. Il simule le DOM, le réseau et le dossier ZI. Les tests de données et de reprise sont conservés dans php038a/tests.
+
+| Fonction à préserver | Résultat attendu | Recette 039 |
+|---|---|---|
+| Recherche universelle, codes et accents | MOT-0037, quatre collections du jeu initial, douze exemples, six branches | Node |
+| Fiche, favori, notes, relecture | Modification relue, conflit préservant le brouillon | Node et service 038a, favori à vérifier sur OVH |
+| Aide F1, présentation, raccourcis, version, outils | Quatre rubriques accessibles | Node, clavier à essayer |
+| Studio et Galerie depuis une fiche | Même sens actif, ZIP avec destination | Node |
+| Mesures, bruit, saturation et test rapide | Trois étapes, validation explicite, référence mémorisée | Node sur signal synthétique |
+| Gain manuel ou automatique, silences, profil par micro | Comparer, mémoriser, recharger, oublier | Node partiel, changer de micro sur ZI |
+| Capturer et importer un WAV, retravailler une version | Original intact, optimisé mono, deux graphiques et deux écoutes | Node sur tampons, matériel à essayer |
+| Quatre politiques de conservation | Sélection des données originales ou traitées, choix mémorisable | Node sur brouillon, envois à essayer |
+| ZI avant retrait OVH | Pas de retrait en cas de corruption ou de refus, autre prise retenue intacte | Node avec fichiers et API simulés |
+| Gestion des versions par sens, cible et débit | Déposer, retenir, retirer, modifier, effacer, télécharger | Service 038a, contrôle OVH à refaire |
+| Médias sur disque privé | Référence et empreinte en base, aucun binaire en base | Service 038a |
+| Archives 028 et ZI | Copier depuis les anciens espaces, écouter les WAV et retrouver les archives 039 | Recette manuelle |
+| Retour, favoris, parcours, filtres, jeu, Jardin, exemples | Préserver le contexte et les choix après retour et rechargement | Recette manuelle complémentaire |
+
+## Écarts connus à conserver au suivi
+
+L’édition complète des parcours et la conversion des besoins passent encore par la 035. La création automatique de fiches à l’import, l’administration complète du Jardin et les lots, la relecture avancée, l’Observatoire et la Diffusion restent à consolider. Les archives 014/015 demeurent accessibles dans les anciens espaces. Les fichiers ZI antérieurs à la 039 sont lisibles manuellement. Aucun abandon de ces fonctions n’est acté.
