@@ -1,0 +1,26 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict')
+const els={},get=k=>els[k]??={value:'',querySelectorAll:()=>[],scrollIntoView(){},showModal(){this.open=true}}
+const ctx={raw:JSON.parse(fs.readFileSync(process.argv[2])),document:{querySelector:get},window:{},location:{hash:'#sense/37'},localStorage:{getItem(){},setItem(k,v){ctx.saved=JSON.parse(v)}},setTimeout(){},clearTimeout(){},assert}
+vm.runInNewContext(fs.readFileSync('app.js','utf8')+`
+let [w,b,e,x]=search('siphon')
+assert.equal(w.map(s=>s.id).join(), '37')
+assert.equal(b.map(a=>a.id).sort().join(),'1306,6001,6002,6004')
+assert.equal(e.length,4)
+assert.equal(uses(37).flatMap(examples).length,12)
+assert.equal(data(37).tags.length,6)
+assert.ok(img(37).startsWith('data:image/webp'))
+assert.equal(search('MOT-0037')[0][0].id,37)
+assert.ok(search('evier')[0].some(s=>s.forme=='évier'))
+assert.ok(search('COL-1306')[1].some(b=>b.id==1306))
+assert.ok(panel.innerHTML.includes('foutu siphon'))
+let old=examples(uses(37)[0])[0]
+editPhrase(170,0,'Test')
+assert.equal(examples(uses(37)[0])[0],old)
+assert.equal(examples(uses(37)[1])[0],'Test')
+save('name','<test>')
+show()
+assert.ok(panel.innerHTML.includes('&lt;test&gt;'))
+play();answer('M');assert.ok($('#result b').textContent.includes('Bravo'))
+`,ctx)
+assert.equal(ctx.saved[37].name,'<test>')
+console.log('OK')

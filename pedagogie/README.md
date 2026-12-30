@@ -133,3 +133,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-035 · [Dictionnaire et conversion des besoins](php035/README.md)** · 77 propositions, édition par sens et grille adaptative.
+
+
+**TQG-PED-036 · [Recherche et fiche latérale](maquette036/README.md)**
