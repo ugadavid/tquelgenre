@@ -2,6 +2,16 @@
 
 [Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le voyage interactif de l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
 
+## TQG-SOC-001 · La fraise sur quatre écrans
+
+[Ouvrir la maquette](https://ugadavid.github.io/tquelgenre/cinema/formats.html) · [Retrouver le film original](fraise.html)
+
+Le fichier autonome formats.html intègre le dessin, les personnages, la police et la bande-son de La fraise. Un seul lecteur audio pilote les quatre canevas pendant 29,6 secondes. La première lecture part de zéro. Les repères et le curseur permettent de choisir un autre départ.
+
+Comparer les modes Recomposé et Recadrage brut au même instant. Le second centre le plan original dans chaque cadre. Dans le premier, les personnages, les cartes, le texte et les accessoires sont repositionnés dans la zone utile. Les entrées et sorties traversent volontairement les bords. Agrandir une vue avec son bouton et appuyer sur Échap pour revenir aux quatre cadres.
+
+Les valeurs 1920 × 1080, 1080 × 1920, 1080 × 1080 et 1080 × 1350 indiquent les dimensions cibles. Les zones de risque et les commandes sociales sont des simulations réglables, sans garantie de correspondance aux interfaces réelles. Les marges sociales sont communes aux trois formats de téléphone. L’atelier ne publie rien sur les réseaux.
+
 ## TQG-CINE-011G · Le grand voyage
 
 [Regarder le film](https://ugadavid.github.io/tquelgenre/cinema/voyage.html) · 1 min · 1 800 images · 1280 × 720 · 30 images/s
