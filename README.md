@@ -6,23 +6,23 @@
 
 **Un mot, un geste.** Glisse la carte à gauche pour le féminin, à droite pour le masculin. Tu hésites sur « éclair » ? Touche la carte pour voir son image ou ouvre sa fiche pour retrouver l’article et un exemple.
 
-**[Jouer au Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/)** · [Essayer avec MBolo, sans score](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.115#complices) · [Lire le mode d’emploi](docs/jouer.md)
+**[Jouer au Labo](https://ugadavid.github.io/tquelgenre/swipe/labo/)** · [Essayer avec MBolo, sans score](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.116#complices) · [Lire le mode d’emploi](docs/jouer.md)
 
-[Accueil](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.115#accueil) · Les 18 premières scènes changent d’ordre à chaque ouverture. La demande de mutation clôt le spectacle. Jouer, explorer MBolo ou revenir à sa série en touchant le logo puis **Reprendre**.
+[Accueil](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.116#accueil) · Les 18 premières scènes changent d’ordre à chaque ouverture. La demande de mutation clôt le spectacle. Jouer, explorer MBolo ou revenir à sa série en touchant le logo puis **Reprendre**.
 
-[Pendant ton hésitation…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.115#hesitation) · Rejouer les 19 scènes de l’île chez MBolo sans attendre.
+[Pendant ton hésitation…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.116#hesitation) · Rejouer les 19 scènes de l’île chez MBolo sans attendre.
 
-[Pris sur le fait !](docs/pris-sur-le-fait.md) · Chez MBolo, interromps les scènes 5 à 18 pour découvrir les 14 réactions disponibles. Dans la scène 17, regarde à qui vont les applaudissements de Plume.
+[Pris sur le fait !](docs/pris-sur-le-fait.md) · Chez MBolo, interromps la scène 1 ou les scènes 5 à 18 pour découvrir les 15 réactions disponibles. Dans « Alors ? », surveille le sourire de Plume.
 
-[Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.115#bienvenue) · Plume et Bulle te présentent les deux côtés du jeu. Miette, la fourmi de l’île, tient à se présenter aussi ! Retrouve la scène chez MBolo dans **Duo**.
+[Bienvenue chez nous !](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.116#bienvenue) · Plume et Bulle te présentent les deux côtés du jeu. Miette, la fourmi de l’île, tient à se présenter aussi ! Retrouve la scène chez MBolo dans **Duo**.
 
 Une série compte **16 mots**. À la fin, tu peux rejouer uniquement tes erreurs. Les explications restent à portée de main et tu choisis quand les lire.
 
 **Besoin d’un coup de main ?** Touche le **?** en bas à droite du jeu ou en haut chez MBolo. Au clavier, utilise **F1** ou **?**. L’[aide intégrée](https://ugadavid.github.io/tquelgenre/swipe/labo/#aide) s’adapte aux deux modes. Dans **Présentation**, entraîne-toi à glisser des deux côtés avec « lune » et « soleil », sans toucher à ton score. Chez MBolo, la miniature simule un KO ou un OK.
 
-[Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.115#absence) · Feuilleter les 26 photos et rejouer leur scène. Les rencontres en partie sont datées sur cet appareil.
+[Pendant ton absence…](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.116#absence) · Feuilleter les 26 photos et rejouer leur scène. Les rencontres en partie sont datées sur cet appareil.
 
-[Surprises chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.115#surprises) · Rejoue les retrouvailles, l’attente, la consolation, le cadeau, le câlin, la confidence, le remplacement, la tentative d’évasion, le portrait du joueur, la dispute, l’espionnage, le dessin interdit, le sabotage, l’échange de places, les bulles de savon, le concert sonorisé, le yoga, la lecture, la séance de maquillage, le goûter, la partie de cartes, le cinéma, le selfie, la sieste, la discothèque ou le chifoumi sans quitter l’onglet.
+[Surprises chez MBolo](https://ugadavid.github.io/tquelgenre/swipe/labo/?v=0.1.1.116#surprises) · Rejoue les retrouvailles, l’attente, la consolation, le cadeau, le câlin, la confidence, le remplacement, la tentative d’évasion, le portrait du joueur, la dispute, l’espionnage, le dessin interdit, le sabotage, l’échange de places, les bulles de savon, le concert sonorisé, le yoga, la lecture, la séance de maquillage, le goûter, la partie de cartes, le cinéma, le selfie, la sieste, la discothèque ou le chifoumi sans quitter l’onglet.
 
 ## Trois portes d’entrée
 

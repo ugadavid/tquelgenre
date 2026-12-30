@@ -94,7 +94,7 @@ Relire le diff, vérifier la balise `application-version` du Labo et suivre les 
 
 Dans `friendship.boot`, `suspend` mémorise le premier départ. `resume` consomme cet instant une seule fois après cinq secondes ou plus hors du jeu, si le plateau est libre et les scènes automatiques actives. `cast` réutilise les signes de Chifoumi sous l’identifiant `caught` pour préserver le compteur de duels et les photos. La liste `surprises` alimente le tirage hors `lastReturn` et le filtre `category` de MBolo. Le lien `#surprises` ouvre ce filtre. Les aperçus laissent le tirage intact. Dans `cast`, `nap` rapproche les deux mascottes selon la largeur réelle du plateau pendant une scène de 3,05 s. Chaque scène respecte les réglages de mouvement et se termine au premier geste.
 
-Pour partager un essai, utiliser `?v=0.1.1.115#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
+Pour partager un essai, utiliser `?v=0.1.1.116#surprises` avec le numéro de la version publiée. Le fragment choisit la rubrique. Le paramètre distingue les versions dans le cache sans figer le contenu de la page. `returnDecor` gère les lumières, la boule et la coupe. `cast` attache le groupe `cuddle` à la dormeuse. `run.dispose` libère les accessoires à la fin ou à l’interruption.
 
 Dans `cast`, `selfie` place le téléphone derrière le corps de la mascotte. Il est masqué à 1 390 ms. Le flash local commence à 500 ms. La même boucle déclenche une seule fois `effect('shutter')` pendant la pose avec les niveaux Général et Déclencheur. Aucun accès à la caméra, aucun minuteur indépendant.
 
@@ -221,3 +221,5 @@ Pour Par ici ! (scène 13), la spirale de deux tours, le déplacement de la main
 Pour la poussée (scène 15), seule la face du bouton se dérobe. Le clic reste sur la cible habituelle. Les animations repartent des positions au clic et tiennent compte de la rotation en cours. Les étoiles suivent les deux réceptions décalées, puis Bulle rebondit une dernière fois.
 
 Pour la flèche (scène 17), la réaction clap conserve la position de la flèche et des mascottes au clic. La pointe du SVG rejoint « TOI ! » au centre de l’île. Les mains de Plume suivent le rythme des éclats jaunes. Bulle regarde la flèche puis le joueur.
+
+Pour « Alors ? » (scène 1), la réaction grin reprend la position de Plume et de ses deux pupilles avant resetIdle(). Le sourire, le reflet et l’auréole suivent le visage dans le même SVG. La réaction dure 1,2 seconde.
