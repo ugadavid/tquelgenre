@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TQuel Genre ? · Recette 031</title>
+<style>
+*{box-sizing:border-box}body{max-width:1180px;margin:auto;padding:3%;background:#f8f6ff;color:#302954;font:16px/1.5 system-ui}header,article,details{padding:20px;border-radius:22px;background:white;box-shadow:0 4px #e8e5f7;margin-bottom:14px}header{background:linear-gradient(120deg,#c7faf2,#eae5ff,#ffe0ef)}h1{margin:8px 0}b{color:#6843c6}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #d5cef2;padding:10px;border-radius:14px;max-width:100%}button,summary{cursor:pointer;font-weight:bold}button:hover{background:#e2fbf6}nav{display:flex;flex-wrap:wrap;gap:8px}input{flex:1;min-width:180px}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px}article{overflow-wrap:anywhere}img{width:84px;float:right;margin-left:10px;border-radius:18px}article p{clear:both;background:#e5fbf4;border-radius:10px;padding:10px;margin:6px 0}small{color:#686184}h3{margin:5px 0}#stats{font-weight:bold}
+</style>
+<header><b>TQuel Genre ?　·　LES COULISSES　/　031</b><h1>Les six parcours à la loupe 🔎</h1>144 cartes d’origine · 135 sens proposés · 77 besoins · 541 exemples en contexte</header>
+<details open><summary>🪠 Une fuite sous l’évier… au garage ?</summary><p>Le classement du sens « fuite » dans l’atelier automobile ouvre six exemples. Un seul provient de la carte du garage. Compare les contextes ci-dessous. Essaie aussi « facture » dans les six parcours et les deux sens de « compteur ».</p><nav id="short"></nav></details>
+<nav><select id="book" aria-label="Collection"><option value="">Tous les parcours</option></select><select id="kind" aria-label="État"><option value="">Tous les usages</option><option value="yes">Jouables</option><option value="no">À créer</option></select><input id="term" type="search" placeholder="Nom, phrase, étape, code…" aria-label="Recherche"></nav>
+<p id="stats"></p><main id="cards"></main>
+<script>
+const [rows,pics]=/*DATA*/null
+const el=k=>document.getElementById(k),norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+for(const [id,title] of new Map(rows.map(r=>[r[0],r[1]])))el('book').add(new Option(title,id))
+let word=''
+function draw(){
+ const rs=rows.filter(([pid,title,t,k,w,g,s,x])=>(!word||w===word)&&(!el('book').value||pid==el('book').value)&&(!el('kind').value||(s?'yes':'no')===el('kind').value)&&norm([t,k,w,...x].join(' ')).includes(norm(el('term').value.trim())))
+ el('stats').textContent=rs.length+' usages · '+new Set(rs.map(r=>r[6]).filter(Boolean)).size+' sens · '+rs.reduce((n,r)=>n+r[7].length,0)+' exemples'
+ el('cards').innerHTML=rs.map(([pid,title,t,k,w,g,s,x])=>'<article>'+(pics[k]?'<img loading="lazy" alt="" src="data:image/webp;base64,'+pics[k]+'">':'')+'<small>'+esc(k)+' · '+(s?'Sens '+s:'🌱 À créer')+'</small><h3>'+esc(w)+' · '+esc(g)+'</h3><b>'+esc(title)+'</b><br>'+esc(t)+x.map(y=>'<p>'+esc(y)+'</p>').join('')+'</article>').join('')||'Aucun résultat.'
+}
+for(const v of ['fuite','facture','compteur','siphon','clé','']){let btn=document.createElement('button');btn.textContent=v||'Tout voir';btn.onclick=()=>{word=v;el('term').value=v;el('kind').value=el('book').value='';draw()};el('short').append(btn)}
+el('term').oninput=()=>{word='';draw()};el('book').onchange=el('kind').onchange=draw;draw()
+</script></html>

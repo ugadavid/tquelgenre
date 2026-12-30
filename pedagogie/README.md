@@ -118,3 +118,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-030 · [Collections dynamiques et double genre](modele030/README.md)**
+
+
+**TQG-PED-031 · [Épreuve du modèle avec les 144 cartes et les quatre collections](modele031/README.md)**
