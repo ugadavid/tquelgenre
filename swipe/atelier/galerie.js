@@ -11,7 +11,7 @@ function saveList(key,values){
  try{localStorage.setItem(storeKey+key,JSON.stringify(values))}catch{/* Session en mémoire */}
 }
 const favorites=new Set(readList('favoris'));
-let recent=readList('recents'),actor='',type='',lengthFilter='',matches=[],current=null,frame,watchdog;
+let recent=readList('recents'),actor='',type='',lengthFilter='',matches=[],current=null,watchdog;
 const variants=[['stretch','Élan',300],['flight','Pieds dans le vide',3400],['foot','Par le pied',7200],['relief','Sous surveillance',9600]];
 const secs=n=>(n/1000).toLocaleString('fr-FR')+' s';
 function resetFilters(){actor=type=lengthFilter=''}
@@ -76,49 +76,11 @@ function gallery(id,find,query,title){
  if($('#forget'))$('#forget').onclick=()=>{recent=[];saveList('recents',recent);render()};
 }
 function setStatus(s){$('#playStatus').textContent=s}
-function stopFrame(){clearTimeout(watchdog);frame?.remove();frame=null}
-async function project(){
- stopFrame();
- const view=current;
- if(matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('still')){
-   setStatus('Mouvements réduits · lecture désactivée.');return
- }
- setStatus('Préparation…');
- try{
-   sourceStudio??=moteurStudio().then(html=>URL.createObjectURL(new Blob([html],{type:'text/html'})));
-   const src=await sourceStudio;
-   if(view!==current||!projector.open)return;
-   frame=document.createElement('iframe');
-   frame.setAttribute('sandbox','allow-scripts');
-   frame.setAttribute('allow','autoplay');
-   frame.setAttribute('title',view.c.title);
-   frame.setAttribute('tabindex','-1');
-   frame.src=src;screenBox.append(frame);
-   watchdog=setTimeout(()=>{stopFrame();setStatus('Lecture indisponible. Réessaie.')},12000);
- }catch{sourceStudio=null;setStatus('Labo indisponible. Ouvre l’Atelier par HTTP, puis réessaie.')}
-}
-window.addEventListener('message',e=>{
- if(!frame||e.source!==frame.contentWindow||!current)return;
- const {c,mode,t}=current;
- switch(e.data?.studio){
- case 'prêt':{
-   const [family,key]=c.id.split('.');
-   frame.contentWindow.postMessage({studio:{family,key,mode,instant:mode==='souvenir'?Object.keys(c.variants)[0]:t}},'*');
-   break;
- }
- case 'lecture':
-   clearTimeout(watchdog);
-   setStatus('Aperçu sans score');
-   recent=[c.id,...recent.filter(id=>id!==c.id)].slice(0,20);saveList('recents',recent);
-   break;
- case 'réduit':case 'erreur':stopFrame();setStatus('Lecture indisponible. Vérifie les réglages de mouvement.');break;
- case 'fermer':projector.close();break;
- }
-});
 function openScene(c,requested='scene',at=c.cue){
  const mode=requested==='reaction'&&c.variants?'reaction':requested==='souvenir'&&c.carry?'souvenir':'scene';
- const choice=c.id==='ile.trampoline'?variants.find(v=>v[2]===at)||variants[1]:null;
- current={c,mode,t:choice?.[2]??c.cue};
+ if(!at)at=c.cue;
+ const choice=c.id==='ile.trampoline'?variants[at<680?0:at<6568?1:at<8300?2:3]:null;
+ current={c,mode,t:at>0&&at<c.ms?at:c.cue};
  if(!projector.open)projector.showModal();
  const duration=mode==='reaction'?c.variants[choice?.[0]||Object.keys(c.variants)[0]]:mode==='scene'?c.ms:null;
  notes.innerHTML='<small>'+c.group+(duration?' · '+secs(duration):'')+(mode==='reaction'&&c.release?' · v'+c.release:'')+'</small><h2 id="movieTitle">'+text(c.title)+'</h2>'+
@@ -130,13 +92,17 @@ function openScene(c,requested='scene',at=c.cue){
  $('#redo').onclick=()=>openScene(c,mode,current.t);
  $('#share').onclick=async()=>{
    const url=new URL(location.href);
-   url.search='?v=003';url.hash='catalogue';
+   url.search='?v=004';url.hash='catalogue';
    url.searchParams.set('scene',c.id);url.searchParams.set('mode',mode);
-   if(choice&&mode==='reaction')url.searchParams.set('t',current.t);
+   url.searchParams.set('speed',player.speed);
+   if(player.compare)url.searchParams.set('compare',player.compare);
+   if(player.compare==='phase')url.searchParams.set('b',player.phase);
+   if(!player.run)url.searchParams.set('pause',Math.round(player.pos));
+   if(mode==='reaction')url.searchParams.set('t',current.t);
    try{await navigator.clipboard.writeText(url.href);setStatus('Lien copié !')}
    catch{prompt('Copier ce lien',url.href)}
  };
- $('#redo').focus({preventScroll:true});project();
+ configure();$('#redo').focus({preventScroll:true});project();
 }
 document.addEventListener('click',e=>{
  const button=e.target.closest('[data-play],[data-fav]');
@@ -152,12 +118,17 @@ document.addEventListener('click',e=>{
 });
 $('#leave').onclick=()=>projector.close();
 projector.onclose=()=>{
- stopFrame();current=null;
+ disposeViews();player.queue=false;player.compare='';current=null;
  if(['#favoris','#recents'].includes(location.hash))render()
 };
 render();
 const params=new URLSearchParams(location.search),linked=byId(params.get('scene'));
+new ResizeObserver(sizeViews).observe(screenBox);
 if(linked){
+ if([.25,.5,1,1.5,2].includes(+params.get('speed')))player.speed=+params.get('speed');
+ player.compare=params.get('compare')||'';
+ if(variants.some(v=>v[2]===+params.get('b')))player.phase=+params.get('b');
  openScene(linked,params.get('mode'),Number(params.get('t')));
- history.replaceState(null,'',location.pathname+'?v=003'+location.hash)
+ if(params.has('pause'))project(Math.max(0,Number(params.get('pause'))||0),false);
+ history.replaceState(null,'',location.pathname+'?v=004'+location.hash)
 }

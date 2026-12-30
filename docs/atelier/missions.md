@@ -2,7 +2,7 @@
 
 [Inventaire de référence](README.md) · [Conception fonctionnelle](conception.md) · [Contrôles](recette.md)
 
-Les missions **TQG-FRONT-001, 002 et 003** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
+Les missions **TQG-FRONT-001, 002, 003 et 004** sont réalisées. Les autres missions décrivent le travail envisagé et leurs critères de sortie. Chaque étape conserve un Labo jouable et met à jour son guide, sa recette et ses repères dans la même livraison.
 
 ## Chantier A · Accéder à notre travail
 
@@ -22,7 +22,9 @@ Dessiner le studio de Miette, le tableau de bord, les douze destinations et les 
 
 Brancher les fiches sur les fonctions existantes via des commandes partagées. Commencer par mutation, pêche, trampoline et les deux Coucou, puis couvrir les registres et les animations hors registre. Ajouter métadonnées, miniatures, filtres, favoris, historique local, tirage aléatoire et liens partageables. Depuis le résultat « valise », une action montre le tampon, sans traverser les menus ni attendre le final. Une scène ajoutée au registre apparaît automatiquement. Préserver les anciens fragments.
 
-### TQG-FRONT-004 · Lecteur et comparaison
+### TQG-FRONT-004 · Lecteur et comparaison — réalisée
+
+[Guide et recette](lecteur.md) · [Miette au ralenti](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=004&scene=ile.typo&mode=souvenir&speed=0.25#catalogue)
 
 Unifier progressivement l’horloge des moteurs. Réaliser les commandes de [lecture et inspection](conception.md), la projection privée et le comparateur. Vérifier pause et reprise, pas dans les deux sens, boucle sans fuite, sélection de l’instant du gag et arrêt des sons. Comparer les quatre phases du trampoline puis les moteurs à dessin continu. Afficher les limites de chaque moteur.
 

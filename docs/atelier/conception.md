@@ -67,7 +67,7 @@ Chaque fiche porte un identifiant stable indépendant du titre et du rang, le no
 - Lecture, pause, arrêt, début, fin, scène précédente ou suivante, déplacement dans le temps, pas avant et arrière, ralenti à 25 % et 50 %, vitesse normale et accélérée, boucle, son, capture d’image et plein écran.
 - **Mes favoris** et **Récemment consulté** restent locaux à l’Atelier. **Surprends-moi !** respecte les filtres. **Projection privée** enchaîne une collection et permet de quitter sans perdre la sélection.
 - **Comparateur** synchronisé sur deux vues. Portrait et paysage, ordinateur et téléphone, avant et après, avec et sans accessoires. Un seul son à la fois. Ne pas charger deux pages publiques instrumentées.
-- **Lien de travail proposé** · `?v=0.1.1.120&scene=ile.transfer&mode=reaction&t=2300#atelier`. Format à valider en FRONT-003, inactif aujourd’hui. Les anciens liens restent opérationnels.
+- **Lien de travail** · Voir les paramètres du [lecteur FRONT-004](lecteur.md). Les anciens liens restent opérationnels.
 - Pour chaque moteur, indiquer les commandes réellement possibles. Les animations Web, les minuteries, le dessin par image et Web Audio doivent partager une horloge ou pouvoir être rejoués depuis un état initial déterministe. Une recherche temporelle ne doit ni doubler un son, ni comptabiliser un geste, ni produire une découverte. Rendre explicite le pas temporel retenu pour les animations sans images fixes.
 
 ## Séparation et limites

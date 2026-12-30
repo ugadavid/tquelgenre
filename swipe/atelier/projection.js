@@ -10,6 +10,7 @@ function commandeStudio(){
    if(e.source!==parent||!e.data?.studio)return;
    window.removeEventListener('message',launch);
    const {family,key,mode,instant}=e.data.studio;
+   const syncClock=horlogeStudio(e.data.studio);
    if(!friendship.canMove())return signalStudio('réduit');
    try{
      if(family==='ile'){
@@ -62,6 +63,7 @@ function commandeStudio(){
          $('#skitGrid').querySelector('[data-scene="'+key+'"]').click();
        }
      }
+     syncClock();
      signalStudio('lecture');
    }catch(error){console.error(error);signalStudio('erreur')}
  });
@@ -78,7 +80,7 @@ async function moteurStudio(){
  const limit=html.indexOf('</script>',end);
  // Ne jamais monter une page entière si les repères ont changé.
  if(start<0||end<0||limit<0||!html.includes('content="alpha-0.1.1.120"'))throw Error('Version incompatible');
- const frame=html.slice(0,start).replace('async function play(g,d=null)', 'const studioThrow=play; async function play(g,d=null)')+'('+commandeStudio.toString()+')();\n'+html.slice(end,limit)
+ const frame=html.slice(0,start).replace('async function play(g,d=null)', 'const studioThrow=play; async function play(g,d=null)')+'\n'+horlogeStudio.toString()+'\n('+commandeStudio.toString()+')();\n'+html.slice(end,limit)
    +'</script></body></html>';
  if(frame.includes('passage.skys.fr'))throw Error('Source non isolée');
  return frame.replaceAll(' autofocus','').replace('setTimeout(finishCatch,duration)', 'setTimeout(finishCatch,duration+(hug?1500:0))').replace('<head>',`<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src data: blob:; connect-src 'none'">
