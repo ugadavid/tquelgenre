@@ -44,3 +44,14 @@ David doit pouvoir retrouver une carte par mot, sens ou situation, consulter ses
 Le même jour, une personne peut discuter de philosophie et chercher comment nommer une pièce de plomberie. Laisser accessibles les deux univers dès le départ. Prévoir des exemples adultes pour les questions d’argent, d’intimité, de conflits et de deuil, sans en faire des passages obligés ni des accroches sensationnalistes.
 
 Laisser les explications à portée de main. Un besoin immédiat peut appeler trois groupes nominaux utiles. La même personne pourra revenir plus tard pour comprendre une régularité. Le jeu reste centré sur le genre même lorsque le contexte ouvre sur d’autres apprentissages.
+
+## Classement dans le Jardin · 30 décembre 2026
+
+1. **Un mot peut appartenir à autant de catégories pertinentes que nécessaire.**
+2. **La simple possibilité d’une association ne suffit pas à justifier un classement.**
+
+On examine le sens du mot dans l’usage proposé. La pluie se retrouve par les phénomènes météorologiques et par les liquides. Un siphon se retrouve par la cuisine ou la salle de bains. Une dispute peut survenir dans ces deux pièces sans caractériser l’une ou l’autre.
+
+**Décision sur la fuite.** Pour les cartes 13.06-01B et 17.09-04G, on conserve les deux accès « Écoulement » et « Incident ». On n’étend pas cette décision à tous les sens de *fuite*. Le joueur peut emprunter l’un ou l’autre chemin pour retrouver **une fuite**.
+
+Voir [le premier essai sur les lieux](jardin/lieux.md).

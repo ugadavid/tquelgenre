@@ -107,3 +107,5 @@ La [022](022/README.md) détaille M02 et ses frontières avec les autres dimensi
 [023 · Jardin intégré aux Coulisses](../php023/README.md)
 
 [024 · Nature des choses et croisements](../php024/README.md)
+
+[M03 · Premier essai sur les lieux](lieux.md) · [Principes de classement](../charte.md#classement-dans-le-jardin--30-décembre-2026)
