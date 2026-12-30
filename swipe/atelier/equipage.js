@@ -4,11 +4,12 @@ catalogue.push({
  note:'Plume à la barre, Bulle à la voile… et qui arrive avec sa valise ? Surveille la visière !'
 });
 
-function equipageStudio(home){
+function equipageStudio(home,arrivee=false){
  envolStudio(home,true);
  const island=home.querySelector('.hIsland'),blue=home.querySelector('#hBulle'),pink=home.querySelector('#hPlume');
  const leaf=island.querySelector('.envolLeaf:last-child');
  function act(el,points){
+   if(arrivee){const [,transform,opacity=1]=points.at(-1);Object.assign(el.style,{transform,opacity});return}
    const frames=points.map(([t,transform,opacity=1,easing='ease-in-out'])=>({offset:t/9800,transform,opacity,easing}));
    // Sans pose à zéro le navigateur interpolerait depuis le dessin visible.
    if(frames[0].offset>0)frames.unshift({...frames[0],offset:0});
