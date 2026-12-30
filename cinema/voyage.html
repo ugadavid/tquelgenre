@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le grand voyage · TQuel Genre ?</title>
+<meta name="description" content="Une minute à bord de l’île de Plume, Bulle et Miette. Direction l’archipel !">
+<style>
+@font-face{font-family:Nu;src:url(../swipe/labo/assets/fonts/nu-ad443e4799.ttf);font-display:swap}
+*{box-sizing:border-box}body{margin:0;color:#fff8ee;background:radial-gradient(ellipse at 70% 0,#493b80,transparent 65%),#15112e;min-height:100vh;display:grid;place-items:center;font:700 16px Nu,system-ui,sans-serif}
+main{width:min(94vw,1120px,137vh);padding:22px 0}header,nav,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);margin:0;line-height:1.2}small{color:#ffd385;letter-spacing:.14em;font-size:12px}
+a,button{font:inherit;color:inherit;text-underline-offset:4px}button{border:0;cursor:pointer;background:#ffffff16;border-radius:20px;padding:8px 15px}
+button:hover,a:hover{color:#ffdc91}button:focus-visible,a:focus-visible{outline:3px solid #ffc45f;outline-offset:3px}
+figure{margin:16px 0 12px;position:relative;background:#0e0921;overflow:hidden;border-radius:20px;box-shadow:0 12px 38px #10082177}
+video{display:block;width:100%;aspect-ratio:16/9}#start{position:absolute;bottom:8%;left:50%;transform:translateX(-50%);background:#372060;border:3px solid white;padding:11px 22px;white-space:nowrap;box-shadow:0 4px 16px #28132f66}
+nav{justify-content:center;gap:8px}nav button{font-size:14px}footer{margin-top:16px;color:#ddd5f9;font-size:14px}details{margin-top:14px;color:#dfd7f6;font-size:14px}summary{cursor:pointer}p{line-height:1.45}#status{color:#ffdc91}details button{margin-right:12px}
+@media(max-width:600px){main{width:94vw}figure{border-radius:12px}nav button{font-size:13px;padding:7px 10px}#start{font-size:14px;padding:7px 12px}header{font-size:13px}}
+</style></head>
+<body><main>
+<header><div><small>TQUEL GENRE ?　 /　 CINÉMA</small><h1>Le grand voyage</h1></div><span>1 min · Musique et bruitages</span></header>
+<figure><video playsinline preload="metadata" poster="grand-voyage/affiche.jpg" aria-label="Le grand voyage"><track src="grand-voyage/guide.vtt" kind="subtitles" srclang="fr" label="Guide voix off"></video><button id="start">▶ Voir le film</button></figure>
+<nav aria-label="Chapitres"><button data-t="0">Tous à bord</button><button data-t="14">Le décollage</button><button data-t="30">Les nuages</button><button data-t="35">L’archipel</button><button data-t="50">Le retour</button></nav>
+<footer><label><input id="guide" type="checkbox"> Afficher le texte de la future voix off</label><button id="download">Télécharger le film · 22,5 Mo</button></footer>
+<details><summary>Studio de narration</summary><p>Le film est sans voix off. Pour répéter, coche le guide et lance la lecture. Le kit contient les repères, la musique, les bruitages et le mixage stéréo à 48 kHz.</p>
+<button id="studio">Kit studio · ZIP</button><a download href="grand-voyage/Voix-off.srt">Texte minuté · SRT</a></details>
+<p id="status" role="status"></p></main>
+<script>
+const $=s=>document.querySelector(s), video=$('video'), start=$('#start'), statusLine=$('#status')
+const media={
+ film:['video/mp4','TQG-CINE-011F-Le-grand-voyage.mp4','10c824d26c1e89ce6cc32cb22b2b97adb07b88005dbe943a1e069127f633bb1a'],
+ studio:['application/zip','TQG-CINE-011F-Studio.zip','1954a851d8c348499c5b55bd000b5082935fc71c65714674da780c5ab4bf4390']}
+const cache={}
+async function assemble(key){
+ let n=0
+ const pieces=await Promise.all(Array.from({length:8},async(_,i)=>{
+ const r=await fetch('grand-voyage/'+key+'.0'+i)
+ if(!r.ok)throw Error(r.status)
+ const data=await r.arrayBuffer()
+ statusLine.textContent='Chargement du '+(key==='film'?'film':'kit')+'… '+(++n)+'/8'
+ return data}))
+ const blob=new Blob(pieces,{type:media[key][0]})
+ if(crypto.subtle){
+ const digest=await crypto.subtle.digest('SHA-256',await blob.arrayBuffer())
+ if(Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')!==media[key][2])throw Error('Fichier incomplet')
+ }
+ statusLine.textContent=''
+ return URL.createObjectURL(blob)
+}
+function source(key){
+ return cache[key]??=assemble(key).catch(e=>{delete cache[key];statusLine.textContent='Chargement interrompu. Réessaie dans un instant.';throw e})
+}
+let choice=0
+async function play(at){
+ const id=++choice
+ try{
+ if(!video.src){start.textContent='Chargement…';const url=await source('film');if(id!==choice)return;video.src=url;video.controls=true}
+ if(at!==undefined)video.currentTime=at
+ start.hidden=true
+ await video.play()
+ }catch(e){if(id===choice){start.hidden=false;start.textContent='▶ Reprendre'}}
+}
+start.onclick=()=>play(video.ended?0:undefined)
+video.onended=()=>{start.hidden=false;start.textContent='↻ Revoir'}
+video.onplay=()=>start.hidden=true
+video.onerror=()=>{statusLine.textContent='Lecture indisponible. Tu peux télécharger le MP4.'}
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>play(+b.dataset.t))
+$('#guide').onchange=e=>video.textTracks[0].mode=e.target.checked?'showing':'disabled'
+video.textTracks.onchange=()=>$('#guide').checked=video.textTracks[0].mode==='showing'
+document.onkeydown=e=>{if(e.code==='Space'&&e.target===document.body){e.preventDefault();video.paused?play():video.pause()}}
+for(const [id,key] of [['download','film'],['studio','studio']])$('#'+id).onclick=async()=>{
+ try{const a=document.createElement('a');a.href=await source(key);a.download=media[key][1];a.click()}catch{}}
+</script></body></html>

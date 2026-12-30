@@ -1,6 +1,21 @@
 # Les films de TQuel Genre ?
 
-[Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le grand voyage](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
+[Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le voyage interactif de l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
+
+## TQG-CINE-011G · Le grand voyage
+
+[Regarder le film](https://ugadavid.github.io/tquelgenre/cinema/voyage.html) · 1 min · 1 800 images · 1280 × 720 · 30 images/s
+
+Le lecteur présente le montage 011F approuvé, avec musique et bruitages. La voix off reste à enregistrer. Le texte facultatif se trouve dans le lecteur et dans le [fichier SRT](grand-voyage/Voix-off.srt). Le volet Studio fournit le kit ZIP avec les pistes WAV séparées et les consignes de prise.
+
+La pancarte arrive à 9 s, le départ à 14 s et la découverte de l’archipel à 35 s. Après les six escales, attendre la fin du logo pour retrouver Miette.
+
+Le navigateur réunit les huit parties de chaque fichier à la demande et vérifie leur empreinte sur HTTPS avant lecture ou téléchargement. Pour reconstituer les originaux depuis la racine du dépôt sous Bash, utiliser les commandes suivantes.
+
+```sh
+cat cinema/grand-voyage/film.0[0-7] > TQG-CINE-011F-Le-grand-voyage.mp4
+cat cinema/grand-voyage/studio.0[0-7] > TQG-CINE-011F-Studio.zip
+```
 
 ## TQG-CINE-001 · La fraise
 
