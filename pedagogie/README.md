@@ -225,3 +225,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 [045 · Graphie et besoin 40, transcription API 64 partagée](php045/README.md). Après 044. La 043 reste suspendue après son 02.
+
+
+[046 · Galerie par carte](php046/README.md) après 045. Catalogue irl32_image partagé par les cartes, Studio conservé. Ne pas reprendre la 043.

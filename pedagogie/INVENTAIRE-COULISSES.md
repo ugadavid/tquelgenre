@@ -39,3 +39,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [045 · Graphie et besoin 40, transcription API 64 partagée](php045/README.md). Après 044. La 043 reste suspendue après son 02.
+
+
+[046 · Galerie par carte](php046/README.md) après 045. Catalogue irl32_image partagé par les cartes, Studio conservé. Ne pas reprendre la 043.
