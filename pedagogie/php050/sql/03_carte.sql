@@ -32,8 +32,11 @@ JOIN irl32_graphie g ON g.forme=p.forme
 JOIN irl32_sens s ON s.graphie_id=g.id AND s.definition=p.defi
 JOIN irl32_sens_genre sg ON sg.sens_id=s.id AND CAST(sg.genre AS BINARY)=CAST(p.genre AS BINARY) AND s.relecture=1 JOIN irl32_usage u ON u.sens_id=s.id)=77);
 SET @ok=(@ok AND (SELECT COUNT(*) FROM irl32_v_carte)=282 AND (SELECT COUNT(*) FROM irl32_v_selection)=282 AND (SELECT COUNT(besoin_id) FROM irl32_usage)=0);
+SET @ancien50=@@SESSION.sql_mode;
+SET SESSION sql_mode=CONCAT_WS(',',NULLIF(@ancien50,''),'STRICT_ALL_TABLES');
 SET @cmd=IF(@ok,CONCAT('ALTER TABLE irl32_usage DROP FOREIGN KEY `',REPLACE(@fk,'`','``'),'`, DROP COLUMN besoin_id, MODIFY sens_id INT NOT NULL, RENAME TO irl32_carte'),'SELECT 0 AS operation_bloquee');
 PREPARE stmt FROM @cmd;
 EXECUTE stmt;
 DEALLOCATE PREPARE stmt;
-SELECT @ok renommage;
+SET SESSION sql_mode=@ancien50;
+SELECT (@ok AND EXISTS(SELECT 1 FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='irl32_carte' AND COLUMN_NAME='sens_id' AND IS_NULLABLE='NO') AND EXISTS(SELECT 1 FROM information_schema.KEY_COLUMN_USAGE WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='irl32_carte' AND COLUMN_NAME='sens_id' AND REFERENCED_TABLE_NAME='irl32_sens' AND REFERENCED_COLUMN_NAME='id')) renommage;
