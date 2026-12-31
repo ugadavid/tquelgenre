@@ -148,3 +148,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-039 · [Studio, calibration et archives ZI](php039/README.md)** · [Inventaire permanent et contrôles](INVENTAIRE-COULISSES.md).
+
+
+**BAZAR-001 · [Compteurs MySQL](outils/bazar001/README.md)**
