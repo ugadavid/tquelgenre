@@ -60,3 +60,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [053 · Étape et collection](php053/README.md) après 052. irl32_etape.collection_id et uq_collection_rang, PHP et écrans 035 et 039.
+
+
+[054 · Titres de 64 caractères](php054/README.md) après 053. Contrôle MySQL, PHP et compteur pour les neuf formulaires de la 035.

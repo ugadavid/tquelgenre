@@ -1,0 +1,18 @@
+SET @ok54=0;
+SELECT COUNT(*),MAX(CHAR_LENGTH(titre)) INTO @g,@mg FROM `BASE_TQG`.irl32_groupe;
+SELECT COUNT(*),MAX(CHAR_LENGTH(titre)) INTO @c,@mc FROM `BASE_TQG`.irl32_collection;
+SELECT COUNT(*),MAX(CHAR_LENGTH(titre)) INTO @e,@me FROM `BASE_TQG`.irl32_etape;
+SET @exces=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_groupe WHERE CHAR_LENGTH(titre)>64)+(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection WHERE CHAR_LENGTH(titre)>64)+(SELECT COUNT(*) FROM `BASE_TQG`.irl32_etape WHERE CHAR_LENGTH(titre)>64);
+SET @ok54=(@@SESSION.foreign_key_checks=1 AND @g=1 AND @c=305 AND @e=59 AND @exces=0);
+SET @mode54=@@SESSION.sql_mode;
+SET SESSION sql_mode=CONCAT_WS(',',NULLIF(@mode54,''),'STRICT_ALL_TABLES');
+SET @sql54=IF(@ok54,'ALTER TABLE `BASE_TQG`.irl32_collection MODIFY COLUMN titre VARCHAR(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL','SELECT 0 AS operation_bloquee');
+PREPARE stmt FROM @sql54;
+EXECUTE stmt;
+DEALLOCATE PREPARE stmt;
+SET @sql54=IF(@ok54,'ALTER TABLE `BASE_TQG`.irl32_etape MODIFY COLUMN titre VARCHAR(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL','SELECT 0 AS operation_bloquee');
+PREPARE stmt FROM @sql54;
+EXECUTE stmt;
+DEALLOCATE PREPARE stmt;
+SET SESSION sql_mode=@mode54;
+SELECT @ok54 pret,@g groupes,@mg max_groupe,@c collections,@mc max_collection,@e etapes,@me max_etape,@exces trop_longs;
