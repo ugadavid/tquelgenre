@@ -36,3 +36,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 **043 SUSPENDUE après 02. Ne pas copier les images, basculer ou retirer les références.** Conserver les illustrations contextuelles. [044 · Retrait du pluriel](php044/README.md) se déploie sur 042 avec préparation 043. La modélisation audio reste ouverte.
+
+
+[045 · Graphie et besoin 40, transcription API 64 partagée](php045/README.md). Après 044. La 043 reste suspendue après son 02.

@@ -1,0 +1,11 @@
+SELECT DATABASE() base_active,
+ (SELECT COUNT(*) FROM irl32_graphie) graphies,
+ (SELECT MAX(CHAR_LENGTH(forme)) FROM irl32_graphie) max_graphie,
+ (SELECT COALESCE(MAX(CHAR_LENGTH(forme)),0) FROM irl32_besoin) max_besoin,
+ (SELECT COUNT(*) FROM irl32_prononciation) prononciations,
+ (SELECT COALESCE(MAX(CHAR_LENGTH(api)),0) FROM irl32_prononciation) max_api,
+ (SELECT COUNT(*) FROM (SELECT graphie_id FROM irl32_prononciation GROUP BY graphie_id HAVING COUNT(DISTINCT CAST(api AS BINARY))>1) d) conflits,
+ (SELECT COUNT(audio_ref) FROM irl32_prononciation) sons,
+ (SELECT COUNT(*) FROM information_schema.columns WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='irl32_sens' AND COLUMN_NAME='pluriel') pluriel_restant,
+ (SELECT COUNT(*) FROM irl32_v_carte) cartes,
+ (SELECT COUNT(*) FROM irl32_v_selection) selections;

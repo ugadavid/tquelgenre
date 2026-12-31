@@ -1,0 +1,10 @@
+SET @ok45=(SELECT COUNT(*) FROM irl32_prononciation p LEFT JOIN irl32_graphie g ON g.id=p.graphie_id WHERE NOT(CAST(g.api AS BINARY)<=>CAST(p.api AS BINARY)) OR p.audio_ref IS NOT NULL)=0;
+SET @q45=IF(@ok45,'ALTER TABLE irl32_sens DROP FOREIGN KEY irl32_sens_ibfk_2, DROP COLUMN prononciation_id','SELECT 0 AS retrait_bloque');
+PREPARE stmt45 FROM @q45;
+EXECUTE stmt45;
+DEALLOCATE PREPARE stmt45;
+SET @q45=IF(@ok45 AND NOT EXISTS(SELECT 1 FROM information_schema.columns WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='irl32_sens' AND COLUMN_NAME='prononciation_id'),'DROP TABLE irl32_prononciation','SELECT 0 AS retrait_bloque');
+PREPARE stmt45 FROM @q45;
+EXECUTE stmt45;
+DEALLOCATE PREPARE stmt45;
+SELECT COUNT(*) cartes FROM irl32_v_carte;
