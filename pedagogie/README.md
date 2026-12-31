@@ -243,3 +243,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 [052 · Groupes de la Bibliothèque](php052/README.md) après 051a. Une collection appartient à zéro ou un groupe. Classement transversal dans le Jardin. 16 tables et 7 vues.
+
+
+[053 · Étape et collection](php053/README.md) après 052. irl32_etape.collection_id et uq_collection_rang, PHP et écrans 035 et 039.

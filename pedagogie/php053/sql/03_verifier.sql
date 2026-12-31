@@ -1,0 +1,12 @@
+SET @ok53=0;
+SELECT COUNT(*),COUNT(*)-COUNT(c.id) INTO @etapes,@orp FROM `BASE_TQG`.irl32_etape e LEFT JOIN `BASE_TQG`.irl32_collection c ON c.id=e.collection_id;
+SET @cols=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection);
+SET @art=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection c JOIN `BASE_TQG`.irl32_groupe g ON g.id=c.groupe_id WHERE g.titre='Les artisans');
+SET @cartes=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_carte);
+SET @phrases=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_exemple);
+SET @jeu=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_carte);
+SET @sel=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_selection);
+SET @ok53=(@@SESSION.foreign_key_checks=1 AND @cols=305 AND @etapes=59 AND @orp=0 AND @art=3 AND @cartes=430 AND @phrases=597 AND @jeu=282 AND @sel=282);
+SHOW CREATE TABLE `BASE_TQG`.irl32_etape;
+SELECT c.rang,c.id,c.titre FROM `BASE_TQG`.irl32_collection c JOIN `BASE_TQG`.irl32_groupe g ON g.id=c.groupe_id WHERE g.titre='Les artisans' ORDER BY c.rang;
+SELECT @ok53 valide,@cols collections,@etapes etapes,@orp orphelines,@art artisans,@cartes cartes,@phrases exemples,@jeu jouables,@sel selections;
