@@ -160,3 +160,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-003a · [Cartes compactes](outils/bazar003a/README.md)**
+
+
+**BAZAR-004 · [Liserés et compteurs par objet](outils/bazar004/README.md)**
