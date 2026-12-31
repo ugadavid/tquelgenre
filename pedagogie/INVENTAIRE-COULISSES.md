@@ -51,3 +51,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [050 · Les 77 fiches à relire](php050/README.md) après 049. Conversion des 148 cartes, renommage en irl32_carte et retrait des besoins. Socle de 16 tables et 7 vues.
+
+
+[051 · Une carte, ses exemples](php051/README.md) après 050. carte_id dans les exemples, les vues, le PHP et les interfaces 035 et 039.
