@@ -2,6 +2,8 @@
 
 **[🎬 Le grand voyage · Le film de l’archipel](https://ugadavid.github.io/tquelgenre/cinema/voyage.html)** · 1 min · Version musicale avec guide de narration facultatif
 
+[🎟️ Collection · 11 films en 44 affiches](https://ugadavid.github.io/tquelgenre/cinema/collection/)
+
 [🎨 Galerie · Les neuf affiches de La fraise, La triche et Le grand voyage](https://ugadavid.github.io/tquelgenre/cinema/affiches/)
 
 [🎞️ Lecteur comparatif · 11 films et 44 MP4 à télécharger](https://ugadavid.github.io/tquelgenre/cinema/exports/)

@@ -1,0 +1,53 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Les 44 affiches · TQuel Genre ?</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:26px 4%;max-width:1450px;background:radial-gradient(ellipse at top left,#3b2856,transparent 65%),#151122;color:#fff4db;font:600 16px system-ui;min-height:100vh}
+header,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}b{color:#ff95c3;font-size:23px}span{color:#8ed8ff}a{color:inherit;text-underline-offset:4px}
+h1{font-size:clamp(34px,5vw,68px);letter-spacing:-.05em;margin:28px 0 16px}small{color:#ddcfe9;font-weight:500}
+button,select,footer a{color:inherit;background:#322944;font:inherit;border:1px solid #ffffff24;border-radius:22px;padding:10px 15px;cursor:pointer;text-decoration:none}
+button:hover,a:hover{color:#ffaacb}button[aria-pressed=true],footer a:first-child{background:#ffcf74;color:#2d1837}select{max-width:100%;margin-right:12px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:22px 16px;margin:26px 0}
+article{min-width:0}article:only-child button{max-height:70vh}article:only-child img{max-height:69vh}article button{padding:0;width:100%;border-radius:16px;overflow:hidden;background:#0f0c1a;display:grid;place-items:center}
+img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+article img{width:100%;height:100%;transition:transform .2s}article button:hover img{transform:scale(1.025)}
+h3{margin:10px 0 4px;font-size:17px}dialog{border:none;border-radius:20px;background:#231b33;color:inherit;padding:15px;max-width:96vw;max-height:97dvh}dialog::backdrop{background:#080413eb}
+dialog img{max-height:65dvh;margin:12px auto}footer{justify-content:center}footer a{font-size:14px}
+</style>
+<header><b>TQuel <span>Genre ?</span></b><a href="https://ugadavid.github.io/tquelgenre/cinema/affiches/">Les neuf premières esquisses ↗</a></header>
+<h1>À l’affiche</h1>
+<nav><select aria-label="Film" id="film"><option value="">Les 11 films</option></select></nav>
+<p><small id="info"></small></p><main></main>
+<dialog><header><strong></strong><button onclick="box.close()">Fermer ×</button></header><img id="big"><footer><a download>JPEG ↓</a><a id="watch">Voir le film</a><button aria-label="Précédente" onclick="show(pos-1)">←</button><button aria-label="Suivante" onclick="show(pos+1)">→</button></footer></dialog>
+<script>
+const films=[["fraise", "La fraise"], ["canape", "Le canapé"], ["fourmi", "La fourmi"], ["apres-midi", "Après-midi"], ["concert", "Le concert clandestin"], ["lecture", "La lecture clandestine"], ["cinema", "Le cinéma clandestin"], ["triche", "La triche"], ["sieste", "La sieste"], ["mutation", "La mutation"], ["voyage", "Le grand voyage"]], formats={'4x5':'1080 × 1350','9x16':'1080 × 1920','1x1':'1080 × 1080','16x9':'1920 × 1080'}
+const q=s=>document.querySelector(s),box=q('dialog'),film=q('select')
+let pos,items,ratio=''
+for(let [s,n] of films)film.add(new Option(n,s))
+for(let r of ['',...Object.keys(formats)]){
+ let b=document.createElement('button');b.textContent=r?r.replace('x',':'):'Tous les formats';b.dataset.r=r;b.onclick=()=>{ratio=r;update()};q('nav').append(b)
+}
+function update(){location.hash=film.value+'/'+ratio;}
+film.onchange=update
+function render(){
+ let [s,r]=location.hash.slice(1).split('/')
+ film.value=films.some(f=>f[0]==s)?s:'';ratio=Object.hasOwn(formats,r)?r:''
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==ratio))
+ items=[];q('main').replaceChildren()
+ for(let [slug,title] of films)for(let f in formats){
+ if(film.value&&slug!=film.value||ratio&&ratio!=f)continue
+ let src=slug+'-'+f+'.jpg',name=title+' · '+f.replace('x',':'),i=items.push({src,name,slug,f})-1
+ let a=document.createElement('article')
+ a.innerHTML='<button style="aspect-ratio:'+(ratio?f.replace('x','/'):'4/5')+'"><img loading="lazy" src="'+src+'" alt="'+name+'"></button><h3>'+name+'</h3><small>'+formats[f]+' px　 ·　 <a download href="'+src+'">JPEG ↓</a></small>'
+ a.firstChild.onclick=()=>show(i);q('main').append(a)
+ }
+ q('#info').textContent=items.length+(items.length>1?' affiches':' affiche')+'　·　Clique sur une affiche pour l’agrandir.'
+}
+function show(i){
+ pos=(i+items.length)%items.length
+ let {src,name,slug,f}=items[pos];q('strong').textContent=name;q('#big').src=q('[download]').href=src;q('#big').alt=name
+ q('#watch').href='https://ugadavid.github.io/tquelgenre/cinema/exports/#'+slug+'/'+f
+ if(!box.open)box.showModal()
+}
+box.onkeydown=e=>{if(e.key=='ArrowLeft')show(pos-1);if(e.key=='ArrowRight')show(pos+1)}
+let start;box.ontouchstart=e=>start=e.touches[0].clientX;box.ontouchend=e=>{let dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>55)show(pos-Math.sign(dx))}
+onhashchange=()=>{box.close();render()};render()
+</script></html>

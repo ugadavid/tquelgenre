@@ -2,6 +2,12 @@
 
 [Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le voyage interactif de l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
 
+## TQG-SOC-007 · Les 44 affiches
+
+[Collection](https://ugadavid.github.io/tquelgenre/cinema/collection/) · [La triche](https://ugadavid.github.io/tquelgenre/cinema/collection/#triche)
+
+Onze illustrations en quatre mises en page JPEG. Les dessins de 640 × 800 ou 793 × 992 sont agrandis pour les exports. Les onze originaux en 4:5 gardent le cadrage complet. Le billet horizontal, le talon carré et le bandeau vertical préservent les visages et les accroches.
+
 ## TQG-SOC-006 · La galerie des affiches
 
 [Voir les neuf propositions](https://ugadavid.github.io/tquelgenre/cinema/affiches/) · [Voir « Moi ? »](https://ugadavid.github.io/tquelgenre/cinema/affiches/#triche-complicite)
