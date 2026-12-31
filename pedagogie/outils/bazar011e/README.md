@@ -1,0 +1,1 @@
+Correctif de diagnostic 011e sur 040 à 045. Remplacer uniquement tqg-prive/diagnostic011.php. Les écarts du catalogue restent bloquants et les fichiers concernés figurent dans Copier le bilan. Test PHP CLI dans un dossier temporaire vide avec diagnostic011.php, archives011.php, socle011.php et test.php. Ne jamais transférer le test.
