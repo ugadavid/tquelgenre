@@ -205,3 +205,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-041 · [Identifiants numériques du socle](php041/README.md)**
+
+
+**TQG-PED-041a · [Renumérotation avant AUTO_INCREMENT](php041a/README.md)**

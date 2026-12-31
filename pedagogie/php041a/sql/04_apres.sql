@@ -1,0 +1,2 @@
+SELECT TABLE_NAME, COLUMN_TYPE, COLUMN_KEY, EXTRA FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND COLUMN_NAME='id' AND TABLE_NAME IN ('irl32_besoin','irl32_collection','irl32_etape','irl32_graphie','irl32_prononciation','irl32_regle_etape','irl32_sens','irl32_usage') ORDER BY TABLE_NAME;
+SELECT @@SESSION.foreign_key_checks AS fk_actives, COUNT(*) AS contraintes_fk FROM information_schema.REFERENTIAL_CONSTRAINTS WHERE CONSTRAINT_SCHEMA=DATABASE() AND (LEFT(TABLE_NAME,6)='irl32_' OR TABLE_NAME='irl38a_media');
