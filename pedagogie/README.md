@@ -211,3 +211,8 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-041b · [Correction de collation du 02](php041b/README.md)**
+
+
+**TQG-PED-042 · [Exemples écrits et vocabulaire permanent](php042/README.md)**
+
+**Bibliothèque > Groupe > Collection > Étape > Carte**. Cette hiérarchie fait référence pour toutes les missions suivantes.
