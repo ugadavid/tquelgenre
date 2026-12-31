@@ -16,14 +16,14 @@ Le test rejoue la recherche du siphon sur le jeu initial, les changements de fic
 | Recherche universelle, codes et accents | MOT-0037, quatre collections du jeu initial, douze exemples, six branches | Node |
 | Fiche, favori, notes, relecture | Modification relue, conflit préservant le brouillon | Node et service 038a, favori à vérifier sur OVH |
 | Aide F1, présentation, raccourcis, version, outils | Quatre rubriques accessibles | Node, clavier à essayer |
-| Studio et Galerie depuis une fiche | Même sens actif, ZIP avec destination | Node |
+| Studio et Galerie depuis une fiche | Studio par sens et Galerie par carte, ZIP sans affectation automatique | 046 et 047 |
 | Mesures, bruit, saturation et test rapide | Trois étapes, validation explicite, référence mémorisée | Node sur signal synthétique |
 | Gain manuel ou automatique, silences, profil par micro | Comparer, mémoriser, recharger, oublier | Node partiel, changer de micro sur ZI |
 | Capturer et importer un WAV, retravailler une version | Original intact, optimisé mono, deux graphiques et deux écoutes | Node sur tampons, matériel à essayer |
 | Quatre politiques de conservation | Sélection des données originales ou traitées, choix mémorisable | Node sur brouillon, envois à essayer |
-| ZI avant retrait OVH | Pas de retrait en cas de corruption ou de refus, autre prise retenue intacte | Node avec fichiers et API simulés |
-| Gestion des versions par sens, cible et débit | Déposer, retenir, retirer, modifier, effacer, télécharger | Service 038a, contrôle OVH à refaire |
-| Médias sur disque privé | Référence et empreinte en base, aucun binaire en base | Service 038a |
+| ZI | Copie vérifiée du brut avant dépôt en mode ZI, sauvegarde manuelle avant retrait | Dossier simulé |
+| Studio 047 | Un fichier par sens, partage, remplacement confirmé, retrait, archivage ZI | PHP et Node, matériel à vérifier |
+| Médias sur disque privé | Catalogue image par carte et audio par sens, aucun binaire en base | 046 et 047 |
 | Archives 028 et ZI | Copier depuis les anciens espaces, écouter les WAV et retrouver les archives 039 | Recette manuelle |
 | Retour, favoris, parcours, filtres, jeu, Jardin, exemples | Préserver le contexte et les choix après retour et rechargement | Recette manuelle complémentaire |
 
@@ -42,3 +42,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [046 · Galerie par carte](php046/README.md) après 045. Catalogue irl32_image partagé par les cartes, Studio conservé. Ne pas reprendre la 043.
+
+
+[047 · Studio et son par sens](php047/README.md) après 046. Catalogue irl32_audio, retrait protégé de la table 038a. Ne pas reprendre la 043.

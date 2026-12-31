@@ -228,3 +228,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 [046 · Galerie par carte](php046/README.md) après 045. Catalogue irl32_image partagé par les cartes, Studio conservé. Ne pas reprendre la 043.
+
+
+[047 · Studio et son par sens](php047/README.md) après 046. Catalogue irl32_audio, retrait protégé de la table 038a. Ne pas reprendre la 043.
