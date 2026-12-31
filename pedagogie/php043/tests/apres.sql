@@ -1,0 +1,3 @@
+INSERT INTO tests SELECT COUNT(*)=1 FROM irl32_v_carte WHERE image_ref='a/p/r/apres-midi-001.webp' AND accepte_m=1 AND accepte_f=1;
+INSERT INTO tests SELECT COUNT(*)=1 FROM irl32_v_selection;
+INSERT INTO tests SELECT COUNT(*)=4 FROM information_schema.columns WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='irl32_sens' AND ((COLUMN_NAME IN ('audio','image') AND CHARACTER_MAXIMUM_LENGTH=64) OR (COLUMN_NAME='credit' AND CHARACTER_MAXIMUM_LENGTH=126) OR (COLUMN_NAME='texte_alt' AND CHARACTER_MAXIMUM_LENGTH=100));

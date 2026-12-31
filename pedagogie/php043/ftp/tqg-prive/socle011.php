@@ -1,0 +1,30 @@
+<?php
+return [
+ 'irl32_arete'=>'BASE TABLE',
+ 'irl32_besoin'=>'BASE TABLE',
+ 'irl32_besoin_genre'=>'BASE TABLE',
+ 'irl32_collection'=>'BASE TABLE',
+ 'irl32_collection_noeud'=>'BASE TABLE',
+ 'irl32_composition'=>'BASE TABLE',
+ 'irl32_etape'=>'BASE TABLE',
+ 'irl32_exclusion_etape'=>'BASE TABLE',
+ 'irl32_exemple'=>'BASE TABLE',
+ 'irl32_graphie'=>'BASE TABLE',
+ 'irl32_noeud'=>'BASE TABLE',
+ 'irl32_prononciation'=>'BASE TABLE',
+ 'irl32_regle_etape'=>'BASE TABLE',
+ 'irl32_sens'=>'BASE TABLE',
+ 'irl32_sens_genre'=>'BASE TABLE',
+ 'irl32_sens_noeud'=>'BASE TABLE',
+ 'irl32_usage'=>'BASE TABLE',
+ 'irl32_v_branche'=>'VIEW',
+ 'irl32_v_carte'=>'VIEW',
+ 'irl32_v_dynamique'=>'VIEW',
+ 'irl32_v_exemple'=>'VIEW',
+ 'irl32_v_genres'=>'VIEW',
+ 'irl32_v_jouable'=>'VIEW',
+ 'irl32_v_priorite'=>'VIEW',
+ 'irl32_v_selection'=>'VIEW',
+
+];
+

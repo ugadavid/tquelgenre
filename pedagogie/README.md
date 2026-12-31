@@ -216,3 +216,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 **TQG-PED-042 · [Exemples écrits et vocabulaire permanent](php042/README.md)**
 
 **Bibliothèque > Groupe > Collection > Étape > Carte**. Cette hiérarchie fait référence pour toutes les missions suivantes.
+
+
+**TQG-PED-043 · [Médias du sens](php043/README.md)** · Une image et un WAV au maximum par sens. Article et nom dans une prise, y compris les deux formes du double genre. Le joueur lit les exemples. Filtres de présence, remplacement confirmé, calibration, optimisation et copie ZI. Cette décision remplace les anciennes options de versions multiples sur OVH.

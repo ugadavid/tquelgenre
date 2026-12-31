@@ -30,3 +30,6 @@ Le test rejoue la recherche du siphon sur le jeu initial, les changements de fic
 ## Écarts connus à conserver au suivi
 
 L’édition complète des parcours et la conversion des besoins passent encore par la 035. La création automatique de fiches à l’import, l’administration complète du Jardin et les lots, la relecture avancée, l’Observatoire et la Diffusion restent à consolider. Les archives 014/015 demeurent accessibles dans les anciens espaces. Les fichiers ZI antérieurs à la 039 sont lisibles manuellement. Aucun abandon de ces fonctions n’est acté.
+
+
+**TQG-PED-043 · [Médias du sens](php043/README.md)** · Une image et un WAV au maximum par sens. Article et nom dans une prise, y compris les deux formes du double genre. Le joueur lit les exemples. Filtres de présence, remplacement confirmé, calibration, optimisation et copie ZI. Cette décision remplace les anciennes options de versions multiples sur OVH.

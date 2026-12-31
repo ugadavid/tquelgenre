@@ -1,0 +1,40 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TQuel Genre · Reprise 043</title>
+<style>body{max-width:950px;margin:auto;padding:2rem;font:17px/1.5 system-ui;background:#f6f6ff;color:#28234a}header,section{padding:1rem 2rem;border-radius:20px;margin:12px auto;background:white}header{background:linear-gradient(115deg,#ccfaf0,#ebe6ff,#ffe5ef)}button{background:#6542cd;color:white;border:0;border-radius:12px;padding:14px;font:bold 16px system-ui}button:disabled{opacity:.5}img{width:105px;border-radius:15px;display:block}input[type=text]{width:95%;padding:10px;font:inherit}label{display:inline-block;margin:8px}label:has(:checked){outline:3px solid #6745da;border-radius:14px;padding:6px}p{overflow-wrap:anywhere;white-space:pre-line}</style>
+<header>TQuel Genre ?　 /　 Les Coulisses　 /　 043<h1>Une image par sens</h1><p id="status43">Vérification des fichiers privés…</p></header>
+<form><main></main><button disabled>Copier les images et vérifier</button></form>
+<script>
+const url='../api/v1/reprise43.php',status43=document.querySelector('p'),form=document.querySelector('form'),btn=document.querySelector('button'),main=document.querySelector('main')
+const error=e=>{status43.textContent=e.message;scrollTo(0,0)}
+async function call(body){
+ const res=await fetch(url,body?{method:'POST',headers:{'X-TQG':'038a','Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'})
+ const r=await res.json();if(!res.ok)throw Error(r.erreur||'Erreur de reprise');return r
+}
+call().then(p=>{
+ let n=0,c=0;const alts={},choices={}
+ for(const [id,it] of Object.entries(p.items)){
+  const refs=Object.keys(it.choices),first=refs[0],alt=it.choices[first]||it.alt
+  if(first)n++
+  if(refs.length===1)choices[id]=first
+  if(refs.length<2&&[...alt].length<=100)continue
+  if(refs.length>1)c++
+  const box=document.createElement('section'),a=document.createElement('input')
+  box.textContent=it.word+' · '+id;box.append(document.createElement('br'));main.append(box)
+  a.type='text';a.value=alt;a.placeholder='Texte alternatif · 100 caractères maximum'
+  a.oninput=()=>{alts[id]=a.value;a.setCustomValidity([...a.value].length>100?'Raccourcis le texte à 100 caractères.':'')};a.oninput()
+  for(const ref of refs){
+   const l=document.createElement('label'),im=document.createElement('img'),r=document.createElement('input')
+   im.src=url+'?preview='+encodeURIComponent(ref);r.type='radio';r.name=id;r.required=true;r.checked=refs.length===1
+   r.onchange=()=>{choices[id]=ref;a.value=it.choices[ref]||it.alt;a.oninput()}
+   l.append(im,r,ref.slice(7));box.append(l)
+  }
+  box.append(a)
+ }
+ status43.textContent=n+' sens illustrés · '+c+' choix à faire · '+p.old.length+' anciens WAV exclus. Les sources restent intactes.'
+ btn.disabled=false
+ form.onsubmit=async e=>{
+  e.preventDefault();if(!confirm('Sauvegarde faite et éditions suspendues ? Copier les images sans reprendre les sons ?'))return
+  btn.disabled=true
+  try{const r=await call({confirm:true,revision:p.revision,alts,choices});form.hidden=true;status43.textContent=r.images+' images vérifiées. Passe au 03. Après validation finale, anciens fichiers à sortir de medias38a/ si encore présents :\n'+r.old.join('\n');scrollTo(0,0)}catch(e){error(e)}
+ }
+}).catch(error)
+</script></html>
