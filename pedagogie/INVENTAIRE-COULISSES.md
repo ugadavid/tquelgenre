@@ -45,3 +45,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [047 · Studio et son par sens](php047/README.md) après 046. Catalogue irl32_audio, retrait protégé de la table 038a. Ne pas reprendre la 043.
+
+
+[049 · Fiche et relecture](php049/README.md) après 048. Définition unique de 150 caractères maximum, filtre À relire et note indépendante de 64 caractères. Tests locaux MySQL, PHP et DOM simulé.
