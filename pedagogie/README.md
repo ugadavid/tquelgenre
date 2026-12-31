@@ -157,3 +157,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-003 · [Types de colonnes par préfixe](outils/bazar003/README.md)**
+
+
+**BAZAR-003a · [Cartes compactes](outils/bazar003a/README.md)**

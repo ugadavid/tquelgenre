@@ -1,0 +1,33 @@
+# BAZAR-003a · 0.3.1 · Dans la base
+
+Déposer uniquement le répertoire passage/admin/bazar/ complet dans admin/ du site de Gustave. Garder colonnes.sql, objets.sql et comptage.sql dans bazar/ avec api.php. Aucun script à exécuter dans phpMyAdmin. Aucun changement de la page du cockpit. Pour désinstaller, retirer uniquement ce nouveau dossier bazar/.
+
+Ouvrir /admin/ en HTTPS, se connecter chez Gustave, puis ouvrir /admin/bazar/ dans le même navigateur. Actualiser relance la mesure en conservant la vue. Aide avec ? ou F1.
+
+## Conditions
+
+PHP 8.2+ avec PDO MySQL. Le site passage/ et tqg-prive/ sont voisins. Le processus PHP de Gustave doit déjà pouvoir lire le fichier privé tqg-prive/config.php renvoyant host, base, user et password. Port 3306. Si les dossiers diffèrent, adapter le chemin côté serveur sans publier le fichier privé. La session gustave partage le stockage du cockpit et doit avoir csrf et last valides dans les 30 dernières minutes. Tout administrateur connecté à ce cockpit peut consulter les totaux.
+
+## Périmètre
+
+Des requêtes SELECT sur les métadonnées du schéma courant, tous préfixes confondus. Six compteurs visibles par le compte configuré, selon ses droits. Un zéro peut refléter une visibilité limitée. Pas de lecture du contenu des tables, aucune écriture SQL. La page utilise gustave.png du cockpit ou le hibou SVG intégré. Pas de relevé des fichiers.
+
+## Tests hors production
+
+Dans le dépôt, tests/recette.py prépare le scénario SQL à partir de tests/base.sql et de la requête livrée. Réserver ce test à une instance jetable. Sur MySQL 8.4.13, vérifier les six catégories, une vue ajoutée puis le changement de base. Avec Playwright et Chromium, lancer node tests/ecran.cjs avec CHROME pointant sur le navigateur. Les réponses API de ce test graphique sont simulées. Vérifier également php -l passage/admin/bazar/api.php et le refus sans session. Sur hébergement, valider la session, les chemins privés et les totaux avant toute interprétation.
+
+## Navigation 002
+
+Remplacer le contenu de admin/bazar/ puis recharger. Les six compteurs ouvrent les préfixes de la catégorie. Le premier souligné sépare le préfixe du reste du nom. La casse est conservée. Sans séparateur ou sans partie de chaque côté, le nom apparaît dans Sans préfixe. Cette convention suggère des modèles sans analyser les relations. Le détail rassemble toutes les catégories du groupe. Retour revient au niveau supérieur. Le navigateur conserve son historique.
+
+Le client 002 reçoit les noms et catégories en une lecture de métadonnées. Le client 001 reste compatible avec l’API mise à jour. La recette vérifie aussi l’inventaire et l’isolement des bases. Le scénario Chromium teste le passage de deux tables à trois objets, les noms sans préfixe, une catégorie vide et le retour.
+
+## 003 · Colonnes par préfixe
+
+Le client 003 ajoute une lecture groupée de information_schema.COLUMNS. Chaque carte Tables ou Vues totalise séparément ses colonnes visibles BIGINT (y compris UNSIGNED), CHAR (total toutes longueurs), TEXT et MEDIUMBLOB. Les autres types sont exclus. Les vues comptent leurs colonnes exposées même si plusieurs vues reprennent une même source. Aucun contenu de ligne ni volume en octets. Un objet sans métadonnées disponibles entraîne une indication d’indisponibilité pour sa carte. Une visibilité partielle peut réduire les totaux.
+
+Tests complémentaires dans tests/recette.py et tests/ecran.cjs pour la distinction des types, les longueurs et la séparation des catégories. Installer le dossier complet puis actualiser avec Ctrl + F5.
+
+## 003a · Affichage compact
+
+Sur 003, remplacer uniquement les trois fichiers du ZIP dans admin/bazar/ puis actualiser. Aucun changement API ou SQL. Les cartes de préfixes masquent les compteurs nuls et le détail des longueurs. Les données indisponibles restent signalées.
