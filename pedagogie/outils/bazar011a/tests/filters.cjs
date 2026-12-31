@@ -1,0 +1,35 @@
+const {chromium}=require('playwright'),fs=require('fs'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({executablePath:process.env.CHROME,args:['--no-sandbox']})
+ try{
+ const p=await b.newPage()
+ p.on('pageerror',e=>console.log(e.message))
+ const dir=__dirname+'/../ftp/tqgirl/admin/039/'
+ await p.addInitScript(()=>{});await p.evaluate(()=>window.start=()=>{});await p.setContent(fs.readFileSync(dir+'index.html','utf8').replace(/<script.*?<\/script>/g,'').replace(/<link[^>]+>/g,''))
+ await p.addScriptTag({content:`
+ const $=s=>document.querySelector(s),dirty={},id=1,busy=false,wizard39=false,url='x',norm=s=>s.toLowerCase(),uses=i=>[],code=(k,i)=>k+i,pic=i=>'',img=i=>'miniature',esc=s=>s,clearLinks39=()=>{},data=i=>({name:['','roue','siphon','sol'][i],pin:i===2}),D={senses:[{id:1},{id:2},{id:3}]},raw={library:[{sens_id:2,cible:'mot-lent'},{sens_id:2,cible:'article-normal'},{sens_id:3,cible:'image'}]}
+ `})
+ await p.addScriptTag({path:dir+'media.js'})
+ await p.evaluate(()=>{controls38=()=>'';card38=()=>'';work38(false)})
+ const buttons=p.locator('#presence011 button')
+ assert.deepEqual(await buttons.locator('b').allTextContents(),['3','1','2'])
+ await buttons.nth(1).click()
+ assert.equal(await p.locator('#words38 button').count(),1)
+ assert.equal(await p.evaluate(()=>slot38),'mot-lent')
+ await buttons.nth(2).click()
+ assert.equal(await p.locator('#words38 button').count(),2)
+ await p.evaluate(()=>work38(true))
+ await buttons.nth(1).click()
+ assert.equal(await p.evaluate(()=>target38),3)
+ await p.locator('#find38').fill('siphon')
+ assert.equal(await p.locator('#words38 button').count(),0)
+ await buttons.nth(2).click()
+ assert.equal(await p.locator('#words38 button').count(),1)
+ await p.evaluate(()=>work38(false))
+ assert.equal(await buttons.nth(2).getAttribute('aria-pressed'),'true')
+ await p.evaluate(()=>{local38={};window.mediaDirty=true})
+ await buttons.nth(1).click()
+ assert.equal(await p.evaluate(()=>!!local38),true)
+ console.log('OK')
+ }finally{await b.close()}
+})()

@@ -184,3 +184,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-011 · [Coulisses 039 et retrait contrôlé](outils/bazar011/README.md)**
+
+
+**BAZAR-011a · [Filtres Studio et Galerie, correction SQL](outils/bazar011a/README.md)**
