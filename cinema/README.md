@@ -2,6 +2,14 @@
 
 [Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le voyage interactif de l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
 
+## TQG-SOC-006 · La galerie des affiches
+
+[Voir les neuf propositions](https://ugadavid.github.io/tquelgenre/cinema/affiches/) · [Voir « Moi ? »](https://ugadavid.github.io/tquelgenre/cinema/affiches/#triche-complicite)
+
+La fraise, La triche et Le grand voyage ont chacun trois affiches d’essai au format 4:5 (PNG, 640 × 800). Cinéma présente le film, Complicité privilégie une expression et Curiosité pose une question. Les illustrations ont été générées à partir des dessins des films. Aucune direction artistique n’est encore validée.
+
+Cliquer sur une affiche pour l’agrandir et la télécharger. Les flèches du clavier ou un glissement sur l’image font défiler les affiches visibles. Échap ferme la vue. Le cœur retient une proposition par film dans le navigateur. Mes choix les regroupe et Copier mes choix prépare le texte de la sélection. Aucun vote n’est envoyé au serveur.
+
 ## TQG-SOC-005 · Les 44 MP4
 
 [Ouvrir le lecteur](https://ugadavid.github.io/tquelgenre/cinema/exports/) · [La triche en vertical](https://ugadavid.github.io/tquelgenre/cinema/exports/#triche/9x16) · [Le grand voyage en paysage](https://ugadavid.github.io/tquelgenre/cinema/exports/#voyage/16x9)

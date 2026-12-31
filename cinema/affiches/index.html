@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La galerie des affiches · TQuel Genre ?</title>
+<style>
+@font-face{font-family:Nu;src:url(../../swipe/labo/assets/fonts/nu-ad443e4799.ttf);font-display:swap}
+*{box-sizing:border-box}body{margin:0;--gold:#ffda8b;--muted:#c0b9da;--ink:#19152a;background:radial-gradient(ellipse at 70% -200px,#40244a,transparent 750px),var(--ink);color:#fff7e7;font:700 16px Nu,system-ui,sans-serif;min-height:100vh}
+header,main{width:min(94%,1120px);margin:auto}header,.bar,.actions,.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:18px 0;border-bottom:1px solid #ffffff24}header b{font-size:22px;color:#ff94c3}header span{color:#8ed8ff}
+a,button{color:inherit;font:inherit;cursor:pointer;text-decoration:none}
+button,.btn{border-radius:100px;border:1px solid #ffffff2e;background:#ffffff09;padding:9px 16px;font-size:14px}
+button:hover,.btn:hover{background:#ffffff19;border-color:#fff8df}
+button:focus-visible,a:focus-visible{outline:3px solid #89e2fa;outline-offset:3px}
+h1,h2,p{margin:0}h1{font-size:clamp(34px,4.7vw,60px);letter-spacing:-.045em;line-height:1.04}
+h1 em{font-style:normal;color:var(--gold)}
+p{color:var(--muted);line-height:1.55}.hero{padding:32px 0 23px}.hero p{margin-top:9px}
+nav,.actions{display:flex;gap:7px;flex-wrap:wrap}
+[aria-pressed=true]:not(.heart),.gold,.gold:hover{color:#2e1b34;background:var(--gold);border-color:var(--gold)}
+#wall{--pic:1fr;--side:185px;--gap:23px;margin:18px auto 0}
+.row{display:grid;grid-template-columns:var(--side) repeat(3,minmax(0,var(--pic)));gap:var(--gap);align-items:center;padding:24px 0;border-top:1px solid #ffffff22;justify-content:center}
+#wall.tiny{--pic:128px;--gap:16px}
+.heading{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+small{font:800 11px Nu,system-ui;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+h2{font-size:clamp(22px,2.3vw,32px);line-height:1.1;letter-spacing:-.03em}
+.heading a,footer a{color:var(--muted);font-size:14px;padding:6px 0}.heading a:hover,footer a:hover{text-decoration:underline;color:white}
+.meta{margin-top:10px;font-size:15px;flex-wrap:nowrap;gap:2px}
+figure{margin:0;min-width:0}.art{width:100%;display:block;position:relative;padding:0;border:0;border-radius:14px;box-shadow:0 10px 24px #07031465;transition:transform .18s}
+.art:hover{transform:translateY(-4px)}img{display:block;width:100%;aspect-ratio:4/5;border-radius:inherit}.chosen .art{outline:3px solid var(--gold);outline-offset:3px}
+.heart{font:23px/1 system-ui;padding:0;width:36px;height:36px;flex-shrink:0;color:#e8d9f9}
+.heart[aria-pressed=true]{color:#ff95b1;border-color:#ff95b1;background:#ff739920}
+.tiny .meta{font-size:12px}.tiny .heart{width:30px;height:30px;font-size:19px}
+footer{padding:22px 0 40px;border-top:1px solid #ffffff24}footer p{font-size:14px}
+dialog{background:#241d39;color:inherit;color:#fff7e7;border:1px solid #ffffff38;border-radius:21px;padding:16px;width:min(94vw,calc(64vh + 32px),672px);max-height:96dvh}
+dialog::backdrop{background:#090610ed}body:has(dialog[open]){overflow:hidden}
+dialog img{max-height:calc(95dvh - 170px);object-fit:contain;aspect-ratio:4/5;border-radius:10px;margin:10px auto;touch-action:pan-y}
+dialog .bar{flex-wrap:nowrap}dialog h2{font-size:20px}dialog button,dialog a.btn{padding:8px 13px}
+#pick[aria-pressed=true]{color:#ffb5ce;background:#50243d;border-color:#ff95b1}
+#summary{padding:8px 0 14px;white-space:pre-line}#fallback{width:100%;padding:10px;font:inherit}#message{font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:850px){.row{grid-template-columns:repeat(3,minmax(0,var(--pic)));gap:14px}.heading{grid-column:1/-1;flex-direction:row;align-items:center;flex-wrap:wrap}.heading a{margin-left:auto}.hero{padding:21px 0}#wall{margin-top:13px}}
+@media(max-width:560px){body{font-size:14px}header b{font-size:17px}header{padding:12px 0}button,.btn{padding:8px 10px;font-size:13px}nav{gap:4px}nav button{padding:8px;font-size:12px}.row{gap:8px;padding:17px 0}.art{border-radius:8px}.meta,.tiny .meta{font-size:11px;flex-direction:column;gap:6px}.heart,.tiny .heart{width:33px;height:33px}.heading{gap:6px}.heading small{font-size:9px}.heading a{font-size:12px}h2{font-size:19px}#wall.tiny{--pic:82px}.heading{grid-column:1/-1}.tiny .heading small{display:none}.tiny .heading h2{font-size:16px}dialog{padding:12px}dialog button,dialog a.btn{padding:7px 9px;font-size:13px}dialog img{max-height:calc(95dvh - 185px)}}
+@media(prefers-reduced-motion:reduce){.art{transition:none}}
+</style></head>
+<body><header><b>TQuel <span>Genre ?</span></b><a class="btn" href="https://ugadavid.github.io/tquelgenre/cinema/exports/">▶ Les 11 films</a></header>
+<main><div class="hero"><h1>La galerie <em>des affiches</em></h1>
+<p>Trois films, trois styles. Agrandis une affiche ou choisis un coup de cœur par film.</p></div>
+<div class="bar"><nav aria-label="Filtrer par film"></nav><div class="actions"><button id="mini" aria-pressed="false">Miniatures</button><button id="faves" aria-pressed="false">♥ Mes choix <span id="count"></span></button></div></div>
+<div id="wall"></div>
+<footer><div class="bar"><p id="note">Tes coups de cœur restent dans ce navigateur.</p><button id="copy">Copier mes choix</button></div>
+<p id="summary"></p><textarea id="fallback" hidden readonly aria-label="Choix à copier"></textarea><p id="message" role="status"></p></footer></main>
+<dialog aria-labelledby="name"><div class="bar"><div><small id="line"></small><h2 id="name"></h2></div><button id="close" aria-label="Fermer">✕</button></div>
+<img id="big" alt=""><div class="bar"><div class="actions"><button id="prev" aria-label="Précédente">←</button><button id="next" aria-label="Suivante">→</button></div><button id="pick">♡ Choisir</button><a class="btn gold" id="png" download>PNG ↓</a></div></dialog>
+<script>
+const files={}
+const titles=['La fraise','La triche','Le grand voyage'],slugs=['fraise','triche','voyage'],styles=['Cinéma','Complicité','Curiosité'],labels=['cinema','complicite','curiosite']
+const names=['La fraise','LE fraise ?!','Un coup de foudre ?','La triche','Moi ?','Tu as vu ?','Le grand voyage','On remonte ?','Et là-haut ?']
+const descriptions=['Miette gravit une colline face à une fraise géante.','Miette foudroie la fraise du regard.','Une fraise en forme de cœur illumine la nuit.','Les cartes volent autour de Bulle, Plume et Miette.','Miette joint les mains et lève les yeux au ciel, un as de cœur dépasse derrière elle.','Deux yeux dépassent d’une carte sous la pleine lune.','Les trois amis découvrent les îles au soleil levant.','Plume tombe, terrifié, pendant que Bulle éclate de rire.','Une île et son phare au milieu des nuages.']
+const $=s=>document.querySelector(s),wall=$('#wall'),dlg=$('dialog'),key='tqg.affiches.006'
+const file=i=>slugs[Math.floor(i/3)]+'-'+labels[i%3]+'.png',src=i=>files[file(i)]||file(i),alt=i=>names[i]+' — '+descriptions[i]
+let votes=[-1,-1,-1],filter=-1,only=false,current=-1,items=[]
+try{let v=JSON.parse(localStorage.getItem(key));if(Array.isArray(v)&&v.length===3&&v.every((i,j)=>Number.isInteger(i)&&(i===-1||i>=0&&Math.floor(i/3)===j)))votes=v}catch{}
+function button(label,fn){let b=document.createElement('button');b.textContent=label;b.onclick=fn;return b}
+function pressed(el,value){el.setAttribute('aria-pressed',String(value))}
+;['Tout voir',...titles].forEach((title,i)=>$('nav').append(button(title,()=>{filter=i-1;only=false;render()})))
+function summary(){return votes.filter(i=>i>=0).map(i=>titles[Math.floor(i/3)]+' · '+styles[i%3]+' · « '+names[i]+' »').join('\n')}
+function update(){
+ let count=votes.filter(i=>i>=0).length
+ $('#count').textContent=count+'/3';$('#copy').hidden=!count;$('#summary').textContent=summary()
+ $('#faves').disabled=!count
+ pressed($('#faves'),only)
+ document.querySelectorAll('figure').forEach(el=>{
+ const i=+el.dataset.id,p=votes.includes(i),b=el.querySelector('.heart')
+ el.classList.toggle('chosen',p);b.textContent=p?'♥':'♡';pressed(b,p)
+ b.setAttribute('aria-label',(p?'Retirer ':'Choisir ')+names[i])
+ })
+ if(dlg.open){let p=votes.includes(current);pressed($('#pick'),p);$('#pick').textContent=p?'♥ Retirer':'♡ Choisir'}
+}
+function choose(i){
+ let j=Math.floor(i/3);votes[j]=votes[j]===i?-1:i
+ try{localStorage.setItem(key,JSON.stringify(votes))}catch{$('#note').textContent='Choix conservés pour cette session seulement.'}
+ $('#message').textContent='';$('#fallback').hidden=true
+ if(only){if(dlg.open)dlg.close();if(!summary())only=false;render()}else update()
+}
+function render(){
+ wall.replaceChildren();items=[]
+ Array.from($('nav').children).forEach((b,k)=>pressed(b,!only&&filter===k-1))
+ titles.forEach((title,j)=>{
+ if(only?votes[j]===-1:filter>=0&&filter!==j)return
+ let row=document.createElement('section');row.className='row'
+ row.innerHTML='<div class="heading"><small>FILM '+['01','08','11'][j]+'</small><h2>'+title+'</h2><a href="https://ugadavid.github.io/tquelgenre/cinema/exports/#'+slugs[j]+'/16x9">▶ Voir le film</a></div>'
+ for(let k=0;k<3;k++){
+ const i=j*3+k;if(only&&!votes.includes(i))continue
+ items.push(i)
+ let f=document.createElement('figure');f.dataset.id=i
+ let b=button('',()=>show(i)),im=new Image();im.src=src(i);im.alt=alt(i);b.className='art';b.append(im)
+ let cap=document.createElement('figcaption'),heart=button('',()=>choose(i));heart.className='heart';cap.className='meta';cap.append(styles[k],heart);f.append(b,cap);row.append(f)
+ }
+ wall.append(row)
+ })
+ update()
+}
+function show(i){
+ current=i;$('#name').textContent=names[i];$('#line').textContent=titles[Math.floor(i/3)]+' · '+styles[i%3]
+ $('#big').src=src(i);$('#big').alt=alt(i);$('#png').href=src(i);$('#png').download=file(i)
+ $('#prev').disabled=$('#next').disabled=items.length===1
+ if(!dlg.open)dlg.showModal()
+ update()
+}
+function step(n){show(items[(items.indexOf(current)+n+items.length)%items.length])}
+$('#next').onclick=()=>step(1);$('#prev').onclick=()=>step(-1);$('#close').onclick=()=>dlg.close();$('#pick').onclick=()=>choose(current)
+dlg.onclick=e=>{if(e.target===dlg) {let r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}}
+dlg.onkeydown=e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)}
+let start
+$('#big').ontouchstart=e=>start=e.touches[0].clientX
+$('#big').ontouchend=e=>{let dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>50)step(dx<0?1:-1)}
+$('#mini').onclick=()=>pressed($('#mini'),wall.classList.toggle('tiny'))
+$('#faves').onclick=()=>{only=!only;filter=-1;render()}
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(summary());$('#message').textContent='Sélection copiée !'}catch{let el=$('#fallback');el.hidden=false;el.value=summary();el.select();$('#message').textContent='Sélection prête à copier.'}}
+render()
+const initial=names.findIndex((_,i)=>'#'+file(i).slice(0,-4)===location.hash)
+if(initial>=0)show(initial)
+</script></body></html>
