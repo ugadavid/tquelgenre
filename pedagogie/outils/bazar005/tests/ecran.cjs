@@ -1,0 +1,93 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('fs')
+;(async()=>{
+ const b=await chromium.launch({executablePath:process.env.CHROME||undefined,args:['--no-sandbox']})
+ try{
+ let page=await b.newPage({viewport:{width:1280,height:875}}),state=401
+ page.on('pageerror',err=>console.error(err))
+ await page.route('**/*',route=>{
+ let f=new URL(route.request().url()).pathname.split('/').pop()||'index.html'
+ if(f==='api.php'){
+ if(route.request().headers()['x-bazar']==='005'){
+ const obj=new URL(route.request().url()).searchParams.get('object')
+ assert.ok(['irl32_a','irl32_vue','exemple'].includes(obj))
+ return route.fulfill({json:{fields:['bigint unsigned','varchar(80)','char(32)','text','mediumblob','mediumtext'].map((declaration,i)=>({declaration,field_name:['identifiant','nom','code','description','image','note'][i],family:declaration.match(/^[a-z]+/)[0],chars_max:i===1?80:32,bytes_max:i===3?65535:16777215}))}})
+ }
+ assert.equal(route.request().headers()['x-bazar'],'003')
+ return route.fulfill({status:state,json:state===200?{time:'2026-12-31T08:30:00Z',items:['tables irl32_a','tables irl32_b','tables irl37_fiche','tables irl38_media','tables exemple','views irl32_vue','functions irl_graphie','procedures irl_test','events irl_event'].map(v=>{const [kind,object_name]=v.split(' ');return {kind,object_name,cols:object_name==='exemple'?null:object_name==='irl37_fiche'?{bigint:0,char:0,text:0,mediumblob:0,sizes:[]}:{bigint:1,char:2,text:0,mediumblob:1,sizes:[[8,1],[32,1]]}}})}:{error:'Connexion requise'}})}
+ const p=__dirname+'/../passage/admin/bazar/'+f
+ return fs.existsSync(p)?route.fulfill({path:p}):route.fulfill({status:404})
+ })
+ await page.goto('https://exemple.test/admin/bazar/')
+ await page.waitForSelector('#status a')
+ state=200; await page.click('#refresh');await page.waitForSelector('#summary b')
+ assert.equal(await page.textContent('#summary b'),'9')
+ await page.evaluate(()=>document.querySelector('#stamp').textContent='Aperçu · Base de test MySQL')
+ await page.screenshot({path:'apercu.png',fullPage:true})
+ await page.keyboard.press('F1');await page.waitForSelector('dialog[open]')
+ assert.equal(await page.locator('nav button').count(),4)
+ await page.keyboard.press('Escape')
+ for(let w of [390,320,768,1024]){
+ await page.setViewportSize({width:w,height:850})
+ assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
+ if(w===390)await page.screenshot({path:'mobile.png',fullPage:true})
+ }
+ await page.click('article a')
+ assert.equal(await page.textContent('.groups a[href="#tables/irl32"] b'),'2')
+ assert.equal(await page.locator('.groups a').count(),4)
+ const group=page.locator('.groups a[href="#tables/irl32"]')
+ assert.deepEqual(await group.locator('strong').allTextContents(),['2','4','2'])
+ assert.doesNotMatch(await group.textContent(),/CHAR\(|TEXT|×/)
+ assert.equal(await page.locator('.groups a[href="#tables/irl37"] .metrics').isVisible(),false)
+ assert.equal(await page.locator('.groups a[href="#tables/irl37"]').getAttribute('data-level'),'ok')
+ assert.equal(await page.locator('.groups a[href="#tables/"]').getAttribute('data-level'),'unknown')
+ assert.doesNotMatch(await page.textContent('.groups'),/Voir les objets/)
+ assert.deepEqual(await page.evaluate(()=>[0,1,15,16].map(n=>{
+ const el=document.createElement('a')
+ stats(el,[{cols:{bigint:n?1:0,char:n?n-1:0,text:0,mediumblob:0}}])
+ return el.dataset.level
+ })),['ok','watch','watch','high'])
+ await page.setViewportSize({width:320,height:900})
+ assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
+ await page.setViewportSize({width:1280,height:910})
+ await page.evaluate(()=>document.querySelector('#stamp').textContent='Aperçu · Données simulées')
+ await page.screenshot({path:'cartes.png',fullPage:true})
+ assert.equal(await group.evaluate(el=>getComputedStyle(el).borderLeftWidth),'2px')
+ assert.equal(await page.locator('.legend').count(),0)
+ await group.click()
+ await page.waitForSelector('#browse li code')
+ assert.deepEqual(await page.locator('#browse li code').allTextContents(),['irl32_a','irl32_b','irl32_vue'])
+ assert.equal(await page.locator('#browse li[data-level=watch]').count(),3)
+ assert.deepEqual(await page.locator('#browse li').first().locator('strong').allTextContents(),['1','2','1'])
+ for(const obj of ['irl32_a','irl32_vue']){
+ await page.getByText(obj,{exact:true}).click()
+ await page.waitForSelector('.fields')
+ assert.equal(await page.locator('.suspect').count(),4)
+ assert.equal(await page.locator('tbody tr').count(),6)
+ assert.equal(await page.textContent('tbody tr td:last-child'),'8 octets')
+ await page.click('#refresh')
+ await page.waitForSelector('.fields')
+ await page.setViewportSize({width:320,height:820})
+ assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
+ await page.setViewportSize({width:1280,height:950})
+ await page.screenshot({path:'fields.png',fullPage:true})
+ await page.click('.trail a')
+ await page.waitForSelector('#browse li code')
+ }
+ await page.click('.trail a')
+ await page.click('.groups a[href="#tables/"]')
+ assert.equal(await page.textContent('#browse li code'),'exemple')
+ await page.goBack();await page.waitForSelector('.groups')
+ await page.click('.trail a')
+ await page.click('article a[href="#views"]')
+ await page.waitForSelector('.metrics strong')
+ assert.deepEqual(await page.locator('.metrics strong').allTextContents(),['1','2','1'])
+ await page.click('.trail a')
+ await page.click('article a[href="#triggers"]')
+ await page.waitForSelector('#browse p')
+ assert.match(await page.textContent('#browse p'),/Aucun/)
+ await page.click('.trail a')
+ state=503;await page.click('#refresh');await page.waitForSelector('#status')
+ assert.equal(await page.textContent('article b'),'—')
+ console.log('OK interface')
+ }finally{await b.close()}
+})()

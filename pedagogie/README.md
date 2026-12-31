@@ -163,3 +163,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-004 · [Liserés et compteurs par objet](outils/bazar004/README.md)**
+
+
+**BAZAR-005 · [Colonnes des tables et vues](outils/bazar005/README.md)**
