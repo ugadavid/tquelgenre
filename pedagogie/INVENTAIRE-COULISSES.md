@@ -63,3 +63,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [054 · Titres de 64 caractères](php054/README.md) après 053. Contrôle MySQL, PHP et compteur pour les neuf formulaires de la 035.
+
+
+[055 · Identifiant unique des collections](php055/README.md) après 054. Retrait de code_atlas et de son index. Recherche par COL-1306 ou 13.06, médias inchangés.

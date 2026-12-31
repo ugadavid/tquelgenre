@@ -1,0 +1,10 @@
+SHOW COLUMNS FROM `BASE_TQG`.irl32_collection LIKE 'code_atlas';
+SHOW INDEX FROM `BASE_TQG`.irl32_collection WHERE Key_name='code_atlas';
+SET @ok55=0;
+SET @c=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection);
+SET @im=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_image);
+SELECT COUNT(*),COUNT(image_id) INTO @cartes,@ill FROM `BASE_TQG`.irl32_carte;
+SET @jeu=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_carte);
+SET @sel=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_selection);
+SET @ok55=(@@SESSION.foreign_key_checks=1 AND @c=305 AND @im=144 AND @cartes=430 AND @ill=282 AND @jeu=282 AND @sel=282);
+SELECT @ok55 effectifs_ok,@c collections,@im images,@cartes cartes,@ill illustrees,@jeu jouables,@sel selections;

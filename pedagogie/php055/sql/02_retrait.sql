@@ -1,0 +1,14 @@
+SET @ok55=0;
+SET @c=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection);
+SET @im=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_image);
+SELECT COUNT(*),COUNT(image_id) INTO @cartes,@ill FROM `BASE_TQG`.irl32_carte;
+SET @jeu=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_carte);
+SET @sel=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_selection);
+SET @ok55=(@@SESSION.foreign_key_checks=1 AND @c=305 AND @im=144 AND @cartes=430 AND @ill=282 AND @jeu=282 AND @sel=282);
+SELECT COUNT(code_atlas),COUNT(*)-COUNT(code_atlas),COUNT(CASE WHEN code_atlas IS NOT NULL AND (id NOT BETWEEN 1 AND 9999 OR CAST(code_atlas AS BINARY)<>CAST(INSERT(LPAD(id,4,'0'),3,0,'.') AS BINARY)) THEN 1 END) INTO @avec,@sans,@diff FROM `BASE_TQG`.irl32_collection;
+SET @ok55=(@ok55 AND @avec=300 AND @sans=5 AND @diff=0);
+SET @cmd55=IF(@ok55,'ALTER TABLE `BASE_TQG`.irl32_collection DROP INDEX code_atlas, DROP COLUMN code_atlas','SELECT 0 AS operation_bloquee');
+PREPARE stmt FROM @cmd55;
+EXECUTE stmt;
+DEALLOCATE PREPARE stmt;
+SHOW CREATE TABLE `BASE_TQG`.irl32_collection;
