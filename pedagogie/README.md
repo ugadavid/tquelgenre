@@ -172,3 +172,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-007 · [Vue d’ensemble des dossiers](outils/bazar007/README.md)**
+
+
+**BAZAR-008 · [Navigation dans les dossiers](outils/bazar008/README.md)**
