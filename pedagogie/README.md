@@ -199,3 +199,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-012 · [Cartographie des fichiers](outils/bazar012/README.md)**
+
+
+**TQG-PED-040 · [Favori par sens et retrait de la table 037](php040/README.md)**
