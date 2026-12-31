@@ -1,0 +1,12 @@
+SELECT DATABASE() AS base_active, @@collation_connection AS connexion,
+ (SELECT COUNT(*) FROM irl32_collection) AS collections,
+ (SELECT COUNT(*) FROM irl32_etape) AS etapes,
+ (SELECT COUNT(*) FROM irl32_usage) AS usages,
+ (SELECT COUNT(*) FROM irl32_collection WHERE id>=10000000) AS anciennes_collections,
+ (SELECT COUNT(*) FROM irl32_etape WHERE id>=10000000) AS anciennes_etapes,
+ (SELECT COUNT(*) FROM irl32_usage WHERE id>=10000000) AS anciens_usages,
+ (SELECT COUNT(*) FROM irl32_etape WHERE rang<=0) AS rangs_etape_invalides,
+ (SELECT COUNT(*) FROM irl32_usage WHERE rang<=0) AS rangs_usage_invalides,
+ (SELECT COUNT(*) FROM irl38a_media) AS medias,
+ (SELECT COUNT(*) FROM irl38a_media WHERE cible LIKE 'phrase-%') AS sons_phrases,
+ (SELECT COUNT(*) FROM irl32_v_selection) AS selections;

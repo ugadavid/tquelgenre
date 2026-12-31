@@ -208,3 +208,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-041a · [Renumérotation avant AUTO_INCREMENT](php041a/README.md)**
+
+
+**TQG-PED-041b · [Correction de collation du 02](php041b/README.md)**
