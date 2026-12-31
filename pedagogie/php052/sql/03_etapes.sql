@@ -1,0 +1,18 @@
+SET @collections=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection);
+SET @etapes=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_etape);
+SET @orphelines=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_etape e LEFT JOIN `BASE_TQG`.irl32_collection c ON c.id=e.parcours_id WHERE c.id IS NULL);
+SET @cartes=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_carte);
+SET @exemples=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_exemple);
+SET @jeu=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_carte);
+SET @sel=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_selection);
+SET @ok=(@@SESSION.foreign_key_checks=1 AND @collections=305 AND @etapes=59 AND @orphelines=0 AND @cartes=430 AND @exemples=597 AND @jeu=282 AND @sel=282);
+SET @liens=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_composition);
+SET @autres=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection WHERE CAST(nature AS BINARY)<>'P');
+SET @ok=(@ok AND @liens=0 AND @autres=0 AND NOT EXISTS(SELECT 1 FROM `BASE_TQG`.irl32_etape WHERE CAST(p AS BINARY)<>'P'));
+SET @ok=(@ok AND (SELECT COUNT(*) FROM `BASE_TQG`.irl32_groupe)=0 AND (SELECT COUNT(groupe_id) FROM `BASE_TQG`.irl32_collection)=0);
+SET @cmd=IF(@ok,'ALTER TABLE `BASE_TQG`.irl32_etape DROP FOREIGN KEY irl32_etape_ibfk_1, DROP INDEX parcours_id_2, DROP COLUMN p, ADD CONSTRAINT fk_etape_collection FOREIGN KEY(parcours_id) REFERENCES `BASE_TQG`.irl32_collection(id)','SELECT 0 AS operation_bloquee');
+PREPARE stmt FROM @cmd;
+EXECUTE stmt;
+DEALLOCATE PREPARE stmt;
+SHOW CREATE TABLE `BASE_TQG`.irl32_etape;
+SELECT @ok migration,@etapes etapes,@orphelines orphelines;

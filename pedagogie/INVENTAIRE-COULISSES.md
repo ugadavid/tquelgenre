@@ -54,3 +54,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [051 · Une carte, ses exemples](php051/README.md) après 050. carte_id dans les exemples, les vues, le PHP et les interfaces 035 et 039.
+
+
+[052 · Groupes de la Bibliothèque](php052/README.md) après 051a. Une collection appartient à zéro ou un groupe. Classement transversal dans le Jardin. 16 tables et 7 vues.

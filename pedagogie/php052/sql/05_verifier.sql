@@ -1,0 +1,10 @@
+SET @collections=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection);
+SET @etapes=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_etape);
+SET @orphelines=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_etape e LEFT JOIN `BASE_TQG`.irl32_collection c ON c.id=e.parcours_id WHERE c.id IS NULL);
+SET @cartes=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_carte);
+SET @exemples=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_exemple);
+SET @jeu=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_carte);
+SET @sel=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_selection);
+SET @ok=(@@SESSION.foreign_key_checks=1 AND @collections=305 AND @etapes=59 AND @orphelines=0 AND @cartes=430 AND @exemples=597 AND @jeu=282 AND @sel=282);
+SET @invalides=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection c LEFT JOIN `BASE_TQG`.irl32_groupe g ON g.id=c.groupe_id WHERE (c.groupe_id IS NOT NULL AND (g.id IS NULL OR c.rang IS NULL OR c.rang<1)) OR (c.groupe_id IS NULL AND c.rang IS NOT NULL));
+SELECT @ok AND @invalides=0 valide,(SELECT COUNT(*) FROM `BASE_TQG`.irl32_groupe) groupes,@collections collections,(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection WHERE groupe_id IS NULL) sans_groupe,@invalides invalides,@etapes etapes,@cartes cartes,@exemples exemples,@jeu jouables,@sel selections;

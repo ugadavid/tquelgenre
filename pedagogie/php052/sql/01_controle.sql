@@ -1,0 +1,15 @@
+SHOW CREATE TABLE `BASE_TQG`.irl32_collection;
+SHOW CREATE TABLE `BASE_TQG`.irl32_etape;
+SHOW TABLES FROM `BASE_TQG` LIKE 'irl32%groupe';
+SET @collections=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection);
+SET @etapes=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_etape);
+SET @orphelines=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_etape e LEFT JOIN `BASE_TQG`.irl32_collection c ON c.id=e.parcours_id WHERE c.id IS NULL);
+SET @cartes=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_carte);
+SET @exemples=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_exemple);
+SET @jeu=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_carte);
+SET @sel=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_v_selection);
+SET @ok=(@@SESSION.foreign_key_checks=1 AND @collections=305 AND @etapes=59 AND @orphelines=0 AND @cartes=430 AND @exemples=597 AND @jeu=282 AND @sel=282);
+SET @liens=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_composition);
+SET @autres=(SELECT COUNT(*) FROM `BASE_TQG`.irl32_collection WHERE CAST(nature AS BINARY)<>'P');
+SET @ok=(@ok AND @liens=0 AND @autres=0 AND NOT EXISTS(SELECT 1 FROM `BASE_TQG`.irl32_etape WHERE CAST(p AS BINARY)<>'P'));
+SELECT @ok pret,@collections collections,@autres autres,@liens liens,@etapes etapes,@orphelines orphelines,@cartes cartes,@exemples exemples,@jeu jouables,@sel selections;
