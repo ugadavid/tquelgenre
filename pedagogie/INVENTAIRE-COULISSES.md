@@ -48,3 +48,6 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [049 · Fiche et relecture](php049/README.md) après 048. Définition unique de 150 caractères maximum, filtre À relire et note indépendante de 64 caractères. Tests locaux MySQL, PHP et DOM simulé.
+
+
+[050 · Les 77 fiches à relire](php050/README.md) après 049. Conversion des 148 cartes, renommage en irl32_carte et retrait des besoins. Socle de 16 tables et 7 vues.
