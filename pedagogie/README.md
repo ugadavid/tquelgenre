@@ -196,3 +196,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-011d · [Retrait direct après contrôle 011c](outils/bazar011d/README.md)**
+
+
+**BAZAR-012 · [Cartographie des fichiers](outils/bazar012/README.md)**
