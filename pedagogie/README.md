@@ -193,3 +193,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-011c · [Retrait des 78 tables après suppression des vues historiques](outils/bazar011c/README.md)**
+
+
+**BAZAR-011d · [Retrait direct après contrôle 011c](outils/bazar011d/README.md)**
