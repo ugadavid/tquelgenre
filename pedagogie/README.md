@@ -181,3 +181,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-010 · [Retrait à blanc de la génération historique](outils/bazar010/README.md)**
+
+
+**BAZAR-011 · [Coulisses 039 et retrait contrôlé](outils/bazar011/README.md)**
