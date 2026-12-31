@@ -1,3 +1,5 @@
+**Utiliser désormais [051a](correctif051a/README.md) pour les quatre scripts SQL.** FTP inchangé. Les instructions ci-dessous concernent la version initiale.
+
 # TQG-PED-051 · Une carte, ses exemples
 
 Après 050 terminée, irl32_exemple.carte_id référence irl32_carte.id. Les vues irl32_v_exemple et irl32_v_carte ainsi que les réponses PHP utilisent carte_id. La clé primaire reste composée de carte_id et rang. Les consommateurs externes éventuels doivent lire carte_id. Les anciennes livraisons restent des archives.
