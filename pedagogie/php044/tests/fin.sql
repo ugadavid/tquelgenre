@@ -1,0 +1,2 @@
+INSERT INTO tests SELECT COUNT(*)=0 FROM information_schema.columns WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='irl32_sens' AND COLUMN_NAME='pluriel';
+INSERT INTO tests SELECT COUNT(*)=1 FROM irl32_v_carte;

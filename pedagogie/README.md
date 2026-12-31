@@ -219,3 +219,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-043 · [Médias du sens](php043/README.md)** · Une image et un WAV au maximum par sens. Article et nom dans une prise, y compris les deux formes du double genre. Le joueur lit les exemples. Filtres de présence, remplacement confirmé, calibration, optimisation et copie ZI. Cette décision remplace les anciennes options de versions multiples sur OVH.
+
+
+**043 SUSPENDUE après 02. Ne pas copier les images, basculer ou retirer les références.** Conserver les illustrations contextuelles. [044 · Retrait du pluriel](php044/README.md) se déploie sur 042 avec préparation 043. La modélisation audio reste ouverte.
