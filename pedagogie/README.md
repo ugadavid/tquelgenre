@@ -202,3 +202,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **TQG-PED-040 · [Favori par sens et retrait de la table 037](php040/README.md)**
+
+
+**TQG-PED-041 · [Identifiants numériques du socle](php041/README.md)**
