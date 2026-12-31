@@ -66,3 +66,14 @@ L’édition complète des parcours et la conversion des besoins passent encore 
 
 
 [055 · Identifiant unique des collections](php055/README.md) après 054. Retrait de code_atlas et de son index. Recherche par COL-1306 ou 13.06, médias inchangés.
+
+## 1er janvier 2027 · Reprise après TQG-PED-055
+
+David confirme sur OVH la migration SQL, le transfert FTP et le diagnostic **13/13**. Ne pas rejouer les scripts. La 035 reste utilisée pour l’édition et la 039 pour la recherche, le Studio et la Galerie.
+
+- **Bibliothèque > Groupe > Collection > Étape > Carte**. Une collection peut rester hors groupe. Vérifier après rechargement les trois collections ordonnées de « Les artisans ». Le Jardin reste un classement transversal interne.
+- Les titres des groupes, collections et étapes sont limités à 64 caractères. Vérifier le refus à 70/64 sans troncature.
+- Rechercher la même collection par COL-1306 et 13.06. La colonne code_atlas et son index ont disparu. Conserver les noms des fichiers.
+- Vérifier les deux illustrations de la fuite chez le plombier et chez le garagiste. L’image dépend de la carte. Vérifier aussi la voix partagée du siphon via le sens. Seules les références des fichiers sont en base.
+
+Repères de la recette 055 — 305 collections, 144 images, 430 cartes dont 282 illustrées, 282 jouables et 282 sélections. Ces effectifs évolueront avec les contenus.
