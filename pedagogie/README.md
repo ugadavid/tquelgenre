@@ -151,3 +151,6 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 **BAZAR-001 · [Compteurs MySQL](outils/bazar001/README.md)**
+
+
+**BAZAR-002 · [Préfixes et objets MySQL](outils/bazar002/README.md)**

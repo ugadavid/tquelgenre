@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>Le Bazar · TQuel Genre ?</title>
+<link rel="stylesheet" href="nuit.css?v=002"><script src="bazar.js?v=002" defer></script></head>
+<body><header><a href="../" title="Retour au cockpit"><span class="eyes">◉◉</span> Y a quelqu’un ?</a><span class="slash">/</span><strong>Le Bazar</strong><button id="help" aria-label="Aide">?</button></header>
+<main>
+<section id="sky">
+<svg viewBox="0 0 1100 274" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="skyline" x2="0.9" y2="0.7"><stop stop-color="#181c48"/><stop offset=".58" stop-color="#37317c"/><stop offset="1" stop-color="#8c61ba"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#ffe8be" stop-opacity=".55"/><stop offset="1" stop-color="#ffe8be" stop-opacity="0"/></radialGradient>
+<pattern id="star" width="206" height="114" patternUnits="userSpaceOnUse" fill="#ffffeb"><circle cx="13" cy="21" r="1"/><circle cx="46" cy="69" r="1.5"/><circle cx="176" cy="45" r="1.2"/><circle cx="109" cy="94" r="1"/><path d="M91 13l1.5 5 5 1-5 1-1.5 5-1.4-5-5-1 5-1Z"/></pattern>
+<g id="tree"><path d="M0 0l-10 23h5l-11 20h8l-12 24h40L8 43h8L5 23h5Z"/></g>
+</defs>
+<path fill="url(#skyline)" d="M0 0H1100V274H0z"/>
+<path fill="url(#star)" opacity=".72" d="M0 0H1100V274H0z"/>
+<circle cx="719" cy="89" r="147" fill="url(#aura)"/>
+<path d="M735 40A46 46 0 1 0 770 104A44 44 0 0 1 735 40" fill="#ffe7a7"/>
+<path fill="#f3c1ff" opacity=".27" d="M220 273L420 209L497 225L671 139L739 183L933 80L1003 139L1100 76V274Z"/>
+<path fill="#5c499a" d="M0 274Q400 160 550 226Q690 120 862 200L1100 126V274Z"/>
+<path fill="#392f77" d="M0 274Q290 198 477 246Q690 188 796 222Q925 174 1100 157V274Z"/>
+<g fill="#29255c"><use href="#tree" x="581" y="215"/><use href="#tree" x="610" y="190"/><use href="#tree" x="643" y="217"/><use href="#tree" x="1067" y="155"/><use href="#tree" x="1032" y="178"/><path d="M0 274Q401 208 611 252Q826 210 1100 194V274Z"/></g>
+<path fill="#151c3c" d="M0 274Q520 271 745 241T1100 227V274Z"/>
+<g fill="#ffe48a"><path d="M632 56l3 13 13 3-13 3-3 13-3-13-13-3 13-3Z"/><path d="M1026 47l2 9 9 2-9 2-2 9-2-9-9-2 9-2Z"/></g>
+</svg>
+<div class="copy"><div class="tag">TQuel Genre ? <span>·</span> MySQL</div>
+<h1>Dans la base</h1>
+<p id="summary">Gustave fait les comptes…</p>
+</div>
+<div class="bird"><img id="owl" src="../gustave.png" alt="Gustave"><span id="digits" hidden></span></div>
+</section>
+<div class="tools"><h2>Objets par catégorie</h2><button id="refresh"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M21 11a9 9 0 1 0-3 8M21 4v7h-7"/></svg> Actualiser</button></div>
+<div id="status" role="status" hidden></div>
+<section id="cards" aria-label="Compteurs MySQL"></section>
+<section id="browse" hidden></section><footer><span id="stamp" aria-live="polite"></span><span>Objets visibles par le compte MySQL · Lecture seule</span></footer>
+</main>
+<dialog id="guide"><div class="tools"><h2>Le Bazar</h2><button id="close">Fermer ×</button></div><nav></nav><p></p></dialog>
+</body></html>
