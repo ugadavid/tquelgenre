@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La fraise · Les quatre films | TQuel Genre ?</title>
+<title>Les films · TQuel Genre ?</title>
 <style>
 @font-face{font-family:Nu;src:url(../../swipe/labo/assets/fonts/nu-ad443e4799.ttf);font-display:swap}
 *{box-sizing:border-box}body{margin:0;color:#28203e;background:#f7f6fc;font:700 16px Nu,system-ui,sans-serif}
@@ -18,48 +18,117 @@ p{font-size:14px;color:#675e7b}#jumps button{font-size:14px;padding:8px 11px}
 @media(max-width:620px){header{font-size:13px}b{font-size:17px}main{margin:16px auto}button,#save{padding:9px 12px}video{height:min(61vh,150vw)}article.wide video{height:auto;aspect-ratio:16/9}article.square video{height:auto;aspect-ratio:1}article.portrait video{height:auto;aspect-ratio:4/5}}
 </style>
 <header><b>TQuel <span>Genre ?</span></b><a href="../atelier.html">← Atelier des formats</a></header>
-<main><section><div><small>CINÉMA　/　01</small><h1>La fraise</h1></div><nav id="choices" aria-label="Format"></nav></section>
-<article><video playsinline controls preload="auto" aria-label="La fraise"></video><div role="status" id="status">Chargement…</div></article>
+<style>
+main{margin:16px auto}h1{font-size:clamp(23px,3vw,34px)}
+#strip{display:grid;grid-template-columns:repeat(11,minmax(80px,1fr));gap:7px;overflow-x:auto;padding:5px 3px 9px}
+#strip button{padding:0;position:relative;overflow:hidden;border:0;border-radius:9px;aspect-ratio:16/9;background:#352857}
+#strip img{width:100%;display:block}
+#strip span{position:absolute;bottom:2px;left:2px;background:#1f163bd9;color:white;font-size:12px;padding:1px 5px;border-radius:5px}
+#strip [aria-pressed=true]{outline:3px solid #7341d9;outline-offset:1px}
+select{max-width:52vw;border:0;padding:8px;border-radius:9px;font:inherit;color:#28203e}
+header{gap:12px;padding:10px 4%}header a{margin-left:auto;font-size:14px}video{height:min(56vh,620px)}
+section{margin:10px 0}#spec{font-size:14px}#jumps button.active{background:#e8dfff;border-color:#c5abfc;color:#482685}
+#save[hidden]{display:none}#jumps small{font-size:11px;letter-spacing:0;margin-right:6px}
+@media(max-width:620px){header a{display:none}header b{font-size:16px}select{font-size:14px}main{margin:10px auto}#spec{font-size:12px}#save{font-size:14px}#choices{display:grid;grid-template-columns:repeat(4,1fr);width:100%}#strip{grid-template-columns:repeat(11,88px)}#jumps button{padding:6px 8px}article.vertical video{height:auto;max-height:62vh;aspect-ratio:9/16}}
+</style>
+<main><nav id="strip" aria-label="Choisir le film"></nav>
+<section><h1></h1><nav id="choices" aria-label="Format"></nav></section>
+<article><video playsinline controls preload="auto"></video><div role="status" id="status">Chargement…</div></article>
 <section><span id="spec"></span><a id="save" hidden>Télécharger le MP4 ↓</a></section>
 <nav id="jumps" aria-label="Scènes"></nav>
-<p>Change de format pour comparer le même instant. Les quatre vidéos reprennent le son original et durent 29,6 secondes.</p></main>
+<p>Change de format pour comparer le même instant. Choisis un autre film pour le voir dès le début dans ce format.</p>
+<footer><a href="../atelier.html">Atelier des formats</a></footer>
+</main>
 <script>
-const versions=[["16x9", 1920, 1080, 4, 9817300], ["9x16", 1080, 1920, 3, 8865147], ["1x1", 1080, 1080, 3, 6158973], ["4x5", 1080, 1350, 3, 7090963]]
-const get=x=>document.querySelector(x),v=get('video'),msg=get('#status'),save=get('#save'),cache={}
-let ticket=0,time=0,running=false,ready=false
-async function select(i){
- const token=++ticket
+const local=false,films=[["fraise","La fraise","TQG-SOC-004-La-fraise",[[0,"La fraise"],[4.3,"Coup de cœur"],[8.5,"La carte"],[12.1,"La faute"],[14.6,"La colère"],[18.6,"Correction"],[22.5,"Logo"],[27.45,"La fuite"]],[["16x9",1920,1080,4,9817300],["9x16",1080,1920,3,8865147],["1x1",1080,1080,3,6158973],["4x5",1080,1350,3,7090963]]],["canape","Le canapé","TQG-SOC-005-canape",[[0,"Départ"],[4.7,"Le mot"],[6.1,"Le canapé"],[10,"Le choix"],[14,"Fin de carte"],[18.6,"Arrivée"],[22.9,"Logo"],[27,"Épilogue"]],[["16x9",1920,1080,2,5617085],["9x16",1080,1920,2,4319986],["1x1",1080,1080,2,3972277],["4x5",1080,1350,2,4112144]]],["fourmi","La fourmi","TQG-SOC-005-fourmi",[[0,"Départ"],[5,"La scène"],[11.7,"La pancarte"],[15,"Réaction"],[18.9,"Je savais"],[21,"Logo"],[25,"La…"],[27,"Ma !"]],[["16x9",1920,1080,2,5930966],["9x16",1080,1920,2,5020095],["1x1",1080,1080,2,4088838],["4x5",1080,1350,2,4437067]]],["apres-midi","Après-midi","TQG-SOC-005-apres-midi",[[0,"Départ"],[4,"La carte"],[6.6,"Hésitation"],[11,"Échange"],[16,"Le choix"],[19.5,"Les deux"],[22.4,"Logo"],[27,"Épilogue"]],[["16x9",1920,1080,3,6391982],["9x16",1080,1920,2,4455231],["1x1",1080,1080,2,3969853],["4x5",1080,1350,2,4151152]]],["concert","Le concert clandestin","TQG-SOC-005-concert",[[0,"Départ"],[3.5,"Le concert"],[7,"En rythme"],[13,"Alerte"],[17.7,"POC !"],[19.5,"Retour"],[21,"Logo"],[27.6,"Encore ?"]],[["16x9",1920,1080,5,14984932],["9x16",1080,1920,4,9267975],["1x1",1080,1080,3,8676886],["4x5",1080,1350,3,8958271]]],["lecture","La lecture clandestine","TQG-SOC-005-lecture",[[0,"Départ"],[4.4,"Lecture"],[8.6,"Alerte"],[11,"Retour"],[13,"Le doute"],[21,"Logo"],[25.8,"Rotation"],[27,"Facile !"]],[["16x9",1920,1080,3,8909072],["9x16",1080,1920,3,7912550],["1x1",1080,1080,3,6783348],["4x5",1080,1350,3,7221917]]],["cinema","Le cinéma clandestin","TQG-SOC-005-cinema",[[0,"Départ"],[4,"Séance"],[7.4,"Projection"],[10,"Alerte"],[15,"Retour"],[20.55,"CROC !"],[22.1,"Logo"],[26,"La suite ?"]],[["16x9",1920,1080,4,9147761],["9x16",1080,1920,3,6267452],["1x1",1080,1080,2,5746803],["4x5",1080,1350,2,5875908]]],["triche","La triche","TQG-SOC-005-triche",[[0,"Départ"],[4.7,"La partie"],[6.5,"Alerte"],[10.7,"Le front"],[14,"Les manches"],[20.1,"Cinq as ?"],[22,"Logo"],[27,"Six."]],[["16x9",1920,1080,3,6799754],["9x16",1080,1920,2,4764473],["1x1",1080,1080,2,4435313],["4x5",1080,1350,2,4540389]]],["sieste","La sieste","TQG-SOC-005-sieste",[[0,"Départ"],[2.2,"Tapotements"],[5,"La plume"],[8,"Le réveil"],[12,"Cymbales"],[18.9,"Crac !"],[22,"Logo"],[28.5,"Chut…"]],[["16x9",1920,1080,3,6013295],["9x16",1080,1920,2,4172914],["1x1",1080,1080,2,3812988],["4x5",1080,1350,2,3948899]]],["mutation","La mutation","TQG-SOC-005-mutation",[[0,"Départ"],[2,"La valise"],[10.5,"Doudou"],[17.6,"Câlin"],[19.5,"Suspendue"],[22,"Logo"],[27.7,"Je de…"],[29.9,"Annulée"]],[["16x9",1920,1080,3,7500660],["9x16",1080,1920,2,5976903],["1x1",1080,1080,2,5345105],["4x5",1080,1350,2,5619629]]],["voyage","Le grand voyage","TQG-SOC-005-voyage",[[0,"Les mots"],[12,"Après-midi"],[18.9,"Plume"],[24,"Décollage"],[31,"Nuages"],[35.3,"Archipel"],[38.8,"Phare"],[40.8,"Horloge"],[42.8,"Forêt"],[44.8,"Observatoire"],[46.8,"Moulin"],[48.8,"Marché"],[50,"Retour"],[59.6,"Valise"]],[["16x9",1920,1080,10,28360994],["9x16",1080,1920,7,20004817],["1x1",1080,1080,6,17474313],["4x5",1080,1350,7,18445688]]]]
+const get=x=>document.querySelector(x),v=get('video'),msg=get('#status'),save=get('#save'),cache=new Map()
+const menu=document.createElement('select'),strip=get('#strip'),jumps=get('#jumps')
+menu.setAttribute('aria-label','Film')
+get('header').append(menu)
+if(local)get('footer').remove()
+let film=-1,format=0,time=0,running=false,ready=false,request=0,controller
+function mark(){
+ const at=ready?v.currentTime:time
+ const marks=films[film][3]
+ Array.from(jumps.children).forEach((el,k)=>el.classList.toggle('active',at>=marks[k][0]&&at<(marks[k+1]?.[0]??Infinity)))
+}
+v.ontimeupdate=()=>{if(ready)mark()}
+function setFilm(n){
+ film=n;time=0;menu.value=n
+ const [slug,title,prefix,marks]=films[n]
+ get('h1').textContent=title
+ document.title=title+' · TQuel Genre ?'
+ v.setAttribute('aria-label',title)
+ Array.from(strip.children).forEach((el,j)=>el.setAttribute('aria-pressed',j===n))
+ const card=strip.children[n]
+ strip.scrollLeft=card.offsetLeft-strip.offsetLeft-strip.clientWidth/2+card.clientWidth/2
+ jumps.replaceChildren()
+ for(const [at,label] of marks){
+  let b=document.createElement('button'),stamp=document.createElement('small')
+  stamp.textContent='0:'+String(Math.floor(at)).padStart(2,'0')
+  b.append(stamp,label)
+  b.onclick=()=>{time=at;if(ready)v.currentTime=at;mark()}
+  jumps.append(b)
+ }
+}
+async function select(n,i){
+ const token=++request
  if(ready){time=v.ended?0:v.currentTime;running=!v.paused}
- ready=false;v.pause();save.hidden=true;msg.hidden=false;msg.textContent='Chargement…'
- const [name,w,h,n,size]=versions[i]
- history.replaceState(null,'','#'+name)
+ ready=false;v.pause();v.onloadedmetadata=v.onerror=null
+ controller?.abort();controller=new AbortController()
+ const signal=controller.signal
+ save.hidden=true;msg.hidden=false;msg.textContent='Chargement…'
+ if(film!==n)setFilm(n)
+ format=i;mark()
+ const [slug,title,prefix,marks,versions]=films[n]
+ const [name,w,h,count,size]=versions[i]
+ const file=prefix+'-'+name+'.mp4'
+ const hash='#'+slug+'/'+name
+ try{history.replaceState(null,'',hash)}catch{}
  get('article').className=['wide','vertical','square','portrait'][i]
  get('#spec').textContent=w+' × '+h+'　·　30 i/s　·　'+(size/1e6).toFixed(1).replace('.',',')+' Mo'
  Array.from(get('#choices').children).forEach((el,j)=>el.setAttribute('aria-pressed',j===i))
- const file='TQG-SOC-004-La-fraise-'+name+'.mp4'
+ v.removeAttribute('src');v.load()
  try{
- if(!cache[name]){
- const pieces=await Promise.all(Array.from({length:n},async(_,j)=>{
- const res=await fetch(n===1?file:file+'.0'+j)
+ let url=local?'MP4/'+file:cache.get(file)
+ if(!url){
+ let loaded=0
+ const pieces=await Promise.all(Array.from({length:count},async(_,j)=>{
+ const res=await fetch(file+'.'+String(j).padStart(2,'0'),{signal})
  if(!res.ok)throw Error()
- return res.arrayBuffer()}))
+ const part=await res.arrayBuffer()
+ loaded+=part.byteLength
+ if(token===request)msg.textContent='Chargement · '+Math.round(100*loaded/size)+' %'
+ return part}))
+ if(token!==request)return
  const blob=new Blob(pieces,{type:'video/mp4'})
  if(blob.size!==size)throw Error()
- cache[name]=URL.createObjectURL(blob)
+ url=URL.createObjectURL(blob)
+ if(cache.size>=4){let oldest=cache.keys().next().value;URL.revokeObjectURL(cache.get(oldest));cache.delete(oldest)}
+ cache.set(file,url)
  }
- if(token!==ticket)return
+ if(token!==request)return
  v.onloadedmetadata=async()=>{
- if(token!==ticket)return
- v.currentTime=time;ready=true;msg.hidden=true
- if(running)try{await v.play()}catch{running=false}
+ if(token!==request||v.readyState<1)return
+ v.currentTime=Math.min(time,v.duration);ready=true;msg.hidden=true
+ if(running)try{await v.play()}catch{if(token===request)running=false}
  }
- v.onerror=()=>{msg.textContent='Lecture indisponible. Télécharge le MP4.';msg.hidden=false}
- v.src=save.href=cache[name];save.download=file;save.hidden=false
- }catch{if(token===ticket)msg.textContent='Chargement interrompu. Clique à nouveau sur le format.'}
+ v.onerror=()=>{if(token===request&&v.error){msg.textContent='Lecture indisponible. Télécharge le MP4.';msg.hidden=false}}
+ save.href=url;save.download=file;save.hidden=false;v.src=url
+ }catch{if(token===request)msg.textContent='Chargement interrompu. Clique à nouveau sur le format.'}
 }
-versions.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name.replace('x',':');b.onclick=()=>select(i);get('#choices').append(b)})
-for(let [at,label] of [[0,'Début'],[8.5,'La carte'],[12.1,'La faute'],[14.6,'La colère'],[18.6,'Correction'],[26.8,'La fuite']]){
- let b=document.createElement('button');b.textContent=label;b.onclick=()=>{time=at;if(ready)v.currentTime=at};get('#jumps').append(b)
+films.forEach(([slug,title],n)=>{
+ let b=document.createElement('button'),im=new Image(),num=document.createElement('span')
+ num.textContent=String(n+1).padStart(2,'0');im.alt='';im.src=slug+'.jpg'
+ b.append(im,num);b.title=title;b.setAttribute('aria-label',title);strip.append(b)
+ b.onclick=()=>select(n,format)
+ menu.add(new Option(num.textContent+' · '+title,n))
+})
+menu.onchange=()=>select(+menu.value,format)
+films[0][4].forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name.replace('x',':');b.onclick=()=>select(film,i);get('#choices').append(b)})
+function openHash(){
+ const [slug,ratio]=location.hash.slice(1).split('/')
+ select(Math.max(0,films.findIndex(f=>f[0]===slug)),Math.max(0,films[0][4].findIndex(f=>f[0]===(ratio||slug))))
 }
-select(Math.max(0,versions.findIndex(([name])=>name===location.hash.slice(1))))
+window.onhashchange=openHash;openHash()
 </script></html>

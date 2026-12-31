@@ -2,6 +2,22 @@
 
 [Voir La fraise](https://ugadavid.github.io/tquelgenre/cinema/fraise.html) · [Le voyage interactif de l’Atelier](https://ugadavid.github.io/tquelgenre/swipe/atelier/?v=020&scene=arch.voyage#bureau)
 
+## TQG-SOC-005 · Les 44 MP4
+
+[Ouvrir le lecteur](https://ugadavid.github.io/tquelgenre/cinema/exports/) · [La triche en vertical](https://ugadavid.github.io/tquelgenre/cinema/exports/#triche/9x16) · [Le grand voyage en paysage](https://ugadavid.github.io/tquelgenre/cinema/exports/#voyage/16x9)
+
+Choisir un titre dans le menu ou dans la rangée de vignettes. Changer de film garde le format et revient au début. Changer de format conserve la position. Chaque repère ouvre une scène. Le lien dans la barre d’adresse partage le film et le format. Les anciens liens de La fraise restent valables.
+
+Le lecteur assemble le MP4 sélectionné à la demande et conserve en mémoire jusqu’à quatre vidéos. Le téléchargement fournit un fichier complet. Les dimensions sont celles du tableau SOC-004. La piste AAC vient de chaque film original. Le grand voyage conserve le mixage sans voix off.
+
+| Films | Durée | Images par format |
+|---|---:|---:|
+| La fraise à La sieste | 29,6 s | 888 |
+| La mutation | 33 s | 990 |
+| Le grand voyage | 60 s | 1 800 |
+
+Pour régénérer les dix nouveaux films avec les dépendances indiquées en SOC-004, exécuter `python cinema/exports/serie.py` puis `python cinema/exports/catalogue.py`. Utiliser le même dossier OUTPUT pour les deux commandes. Un dossier vide permet un rendu complet. Le premier script reprend les fichiers manquants et accepte aussi des numéros, par exemple `python cinema/exports/serie.py 7 8` pour La triche et La sieste. Le second script actualise les vignettes, les morceaux de 3 000 000 octets et les données du lecteur. Les originaux de La fraise peuvent rester sous leur forme segmentée.
+
 ## TQG-SOC-004 · La fraise en MP4
 
 [Voir les quatre exports](https://ugadavid.github.io/tquelgenre/cinema/exports/) · [Ouvrir en vertical](https://ugadavid.github.io/tquelgenre/cinema/exports/#9x16)
