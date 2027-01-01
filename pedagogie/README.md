@@ -252,3 +252,8 @@ Le fil pédagogique travaille dans `pedagogie/`. Le fil graphique poursuit le La
 
 
 [055 · Identifiant unique des collections](php055/README.md) après 054. Retrait de code_atlas et de son index. Recherche par COL-1306 ou 13.06, médias inchangés.
+
+
+## [056 · Étapes manuelles et archivage du Jardin](php056/README.md)
+
+1er janvier 2027 · Retrait demandé du Jardin et des règles dynamiques en V1. Cette décision remplace les contrôles antérieurs concernant les branches, les règles et les exclusions. Préserver la recherche, les étapes manuelles, les médias et les groupes. Diagnostic attendu 13/13 avec les illustrations. Tests synthétiques réussis, sauvegarde et validation OVH à faire. Conserver la 055 comme référence jusqu’à confirmation.

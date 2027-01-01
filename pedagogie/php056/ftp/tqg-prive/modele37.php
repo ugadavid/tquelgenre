@@ -1,0 +1,62 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__.'/modele35.php';
+function rev37(PDO $db,bool $lock=false):string{
+ $h=revision35($db,$lock);
+ $tail=$lock&&$db->getAttribute(PDO::ATTR_DRIVER_NAME)==='mysql'?' FOR UPDATE':'';
+ foreach(['SELECT * FROM irl32_audio ORDER BY id'] as $s)
+  $h=hash('sha256',$h.json_encode($db->query($s.$tail)->fetchAll(PDO::FETCH_NUM),JSON_THROW_ON_ERROR));
+ return $h;
+}
+function read37(PDO $db,string $folder):array{
+ $r=read35($db,$folder);
+ $r['revision']=rev37($db);
+ $r['extra']=[];
+ foreach($db->query('SELECT id,favori,note,relecture FROM irl32_sens',PDO::FETCH_ASSOC) as $row){
+  $r['extra'][$row['id']]=[
+   'pin'=>(bool)$row['favori'],'note'=>$row['note']??'',
+   'relecture'=>(bool)$row['relecture']
+  ];
+ }
+ foreach(list38($db) as $item)$r["extra"][$item["sens_id"]]["audioMime"]="audio/wav";
+ return $r;
+}
+function write37(PDO $db,array $v):array{
+ $db->beginTransaction();
+ try{
+  must35(is_int($i=$v['id']??null)&&is_array($a=$v['changes']??null)&&count($a)>0);
+  if(rev37($db,true)!==($v['revision']??null))throw new Conflict35();
+  $run=function($sql,...$args)use($db){$q=$db->prepare($sql);$q->execute($args);return $q;};
+  $s=$run('SELECT s.*,g.forme,g.api,z.accepte_m,z.accepte_f FROM irl32_sens s JOIN irl32_graphie g ON g.id=s.graphie_id JOIN irl32_v_genres z ON z.sens_id=s.id WHERE s.id=?',$i)->fetch(PDO::FETCH_ASSOC);
+  must35((bool)$s);
+  $identity=['name','definition','api','genre'];
+  if(array_intersect(array_keys($a),$identity)){
+   apply35($db,['op'=>'editSense','sense'=>$i,'forme'=>$a['name']??$s['forme'],'definition'=>$a['definition']??$s['definition']??'','api'=>$a['api']??(isset($a['name'])&&$a['name']!==$s['forme']?'':($s['api']??'')),'genres'=>$a['genre']??(($s['accepte_m']?'M':'').($s['accepte_f']?'F':''))]);
+  }
+  foreach($a as $k=>$val){
+   if(in_array($k,$identity,true)){must35(is_string($val));continue;}
+   if($k==='note'){
+    lexCheck35(is_string($val)&&preg_match('/\A[^\x00]{0,64}\z/u',$val),'Note limitée à 64 caractères.');
+    $run('UPDATE irl32_sens SET note=? WHERE id=?',trim($val)===''?null:trim($val),$i);
+   }elseif($k==='relecture'){
+    must35(is_bool($val));
+    $run('UPDATE irl32_sens SET relecture=? WHERE id=?',(int)$val,$i);
+   }elseif($k==='pin'){
+    must35(is_bool($val));
+    $run('UPDATE irl32_sens SET favori=? WHERE id=?',(int)$val,$i);
+   }elseif(preg_match('/^u([0-9]+)$/D',$k,$p)){
+    $u=(int)$p[1];
+    must35(is_array($val)&&array_is_list($val)&&count($val)<=500&&(int)$run('SELECT sens_id FROM irl32_carte WHERE id=?',$u)->fetchColumn()===$i);
+    $ranks=$run('SELECT rang FROM irl32_exemple WHERE carte_id=? ORDER BY rang',$u)->fetchAll(PDO::FETCH_COLUMN);
+    must35(count($val)>=count($ranks));$last=$ranks?max($ranks):0;
+    foreach($val as $j=>$phrase){
+     must35(is_string($phrase)&&trim($phrase)!==''&&preg_match('/^[^\x00]{1,150}$/Du',$phrase));
+     if(isset($ranks[$j]))$run('UPDATE irl32_exemple SET phrase=? WHERE carte_id=? AND rang=?',trim($phrase),$u,$ranks[$j]);
+     else $run('INSERT INTO irl32_exemple(carte_id,rang,phrase) VALUES(?,?,?)',$u,++$last,trim($phrase));
+    }
+   }else throw new InvalidArgumentException();
+  }
+  $rev=rev37($db);$db->commit();return ['revision'=>$rev,'dest'=>$i];
+ }catch(Throwable $e){if($db->inTransaction())$db->rollBack();throw $e;}
+}
+

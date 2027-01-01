@@ -1,0 +1,58 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>Le Jardin · Contrôle de sauvegarde</title>
+<style>
+body{font:16px/1.5 system-ui;color:#29254d;background:#f6f6ff;margin:5vh auto;padding:16px;max-width:660px}
+header{background:linear-gradient(125deg,#cbf9ef,#e8e5ff,#ffe5ef);padding:24px;border-radius:22px}
+h1{margin:.25em 0;line-height:1.15}input{max-width:100%}input::file-selector-button{border:0;border-radius:12px;padding:13px;background:#643dd7;color:white;font-weight:bold;cursor:pointer}
+li{display:flex;justify-content:space-between;padding:10px 15px;background:white;margin:5px 0;border-radius:12px;gap:12px;flex-wrap:wrap}ul{padding:0}b{color:#087458} .bad{color:#b42647}small{font-weight:600}output{font-weight:bold}
+</style>
+<header><small>TQuel Genre ?　/　056　·　Contrôle local</small><h1>🌱 La sauvegarde du Jardin</h1>
+<p>Choisis ton export SQL complet de phpMyAdmin, non compressé, avec structure, données et vues. Le fichier reste sur ton ordinateur.</p>
+<input aria-label="Export SQL" type=file accept=".sql" id=file></header>
+<ul id=rows></ul><output id=result aria-live=polite></output>
+<p>Ce contrôle compte les lignes du Jardin dans les INSERT et repère les définitions de vues. Il ne teste pas la restauration complète. Garde l’export original et les fichiers FTP de la 055.</p>
+<script>
+function inspect56(sql){
+ const counts={noeud:644,arete:544,sens_noeud:596,collection_noeud:300,regle_etape:0}
+ const report=[]
+ for(const [name,expected] of Object.entries(counts)){
+  const table='irl32_'+name
+  const created=new RegExp('^CREATE TABLE (?:IF NOT EXISTS )?`?'+table+'`?\\s*\\(','im').test(sql)
+  const insert=new RegExp('^INSERT INTO `?'+table+'`?\\s*(?:\\([^)]*\\)\\s*)?VALUES\\s*','gim')
+  let n=0,match
+  while((match=insert.exec(sql))){
+   let quoted=false,depth=0,end=false
+   for(let i=insert.lastIndex;i<sql.length;i++){
+    const c=sql[i]
+    if(quoted && c==='\\'){i++;continue}
+    if(c==="'"){quoted=!quoted;continue}
+    if(quoted)continue
+    if(c==='(')depth++
+    if(c===')'&&--depth===0)n++
+    if(c===';'&&depth===0){insert.lastIndex=i+1;end=true;break}
+   }
+   if(!end)throw Error('Export incomplet ou format non reconnu.')
+  }
+  report.push([table,created?n+' / '+expected:'Structure absente',created&&n===expected])
+ }
+ for(const v of ['branche','dynamique','selection']){
+  const name='irl32_v_'+v
+  const ok=new RegExp('^CREATE [^;]*?\\bVIEW\\s+`?'+name+'`?\\s+AS\\b','im').test(sql)
+  report.push([name,ok?'Vue présente':'Vue introuvable',ok])
+ }
+ return report
+}
+document.querySelector('#file').onchange=async e=>{
+ const rows=document.querySelector('#rows'),result=document.querySelector('#result')
+ rows.replaceChildren();result.textContent='Lecture…'
+ try{
+  const report=inspect56(await e.target.files[0].text())
+  for(const [name,count,ok] of report){
+   const li=document.createElement('li'),b=document.createElement('b')
+   b.textContent=count;b.className=ok?'':'bad';li.append(name,b);rows.append(li)
+  }
+  result.textContent=report.every(r=>r[2])?'2 084 lignes et trois vues repérées. Conserve cet export. Passe au contrôle SQL 01.':'Arrêt avant migration. Vérifie le format et le contenu de l’export.'
+ }catch(err){result.textContent='Arrêt. '+err.message}
+}
+</script></html>

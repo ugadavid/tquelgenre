@@ -77,3 +77,8 @@ David confirme sur OVH la migration SQL, le transfert FTP et le diagnostic **13/
 - Vérifier les deux illustrations de la fuite chez le plombier et chez le garagiste. L’image dépend de la carte. Vérifier aussi la voix partagée du siphon via le sens. Seules les références des fichiers sont en base.
 
 Repères de la recette 055 — 305 collections, 144 images, 430 cartes dont 282 illustrées, 282 jouables et 282 sélections. Ces effectifs évolueront avec les contenus.
+
+
+## [056 · Étapes manuelles et archivage du Jardin](php056/README.md)
+
+1er janvier 2027 · Retrait demandé du Jardin et des règles dynamiques en V1. Cette décision remplace les contrôles antérieurs concernant les branches, les règles et les exclusions. Préserver la recherche, les étapes manuelles, les médias et les groupes. Diagnostic attendu 13/13 avec les illustrations. Tests synthétiques réussis, sauvegarde et validation OVH à faire. Conserver la 055 comme référence jusqu’à confirmation.
