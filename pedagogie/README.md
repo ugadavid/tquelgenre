@@ -281,4 +281,8 @@ Validation des phrases en PHP, fk_exemple_carte, lecture directe des exemples et
 
 ## [061 · Contraintes et index](php061/README.md)
 
-Définitions identiques admises pour une graphie, index simple, quatre CHECK textuels retirés et quatre CHECK métier conservés. Vue simplifiée et modele35.php adapté. Tests locaux réussis. Recette OVH en attente.
+Définitions identiques admises pour une graphie, index simple, quatre CHECK textuels retirés et quatre CHECK métier conservés. Vue simplifiée et modele35.php adapté. Tests locaux réussis. David confirme la 061 sur OVH, 9 tables, 1 vue, 4 CHECK et diagnostic 13/13.
+
+## [062 · Bibliothèque intégrée](php062/README.md)
+
+Édition des groupes, collections, étapes, cartes et sens dans la 039. Conserver les API et la 035. Quatre nouveaux fichiers puis index.html. Recette Chromium avec API simulées réussie, validation OVH attendue.
