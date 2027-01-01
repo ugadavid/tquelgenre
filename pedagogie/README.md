@@ -271,4 +271,9 @@ Unicité sur etape_id et sens_id, index et clés étrangères harmonisés. Prés
 
 ## [059 · Genre par sens](php059/README.md)
 
-0 masculin, 1 féminin, NULL les deux. Choix explicite obligatoire en création. Conserver les deux réponses pour MF et le partage audio uniquement entre graphies et genres compatibles. Remplacer les associations et la vue des genres après contrôle par sens. Tests locaux réussis. Recette OVH en attente, 9 tables et 2 vues attendues.
+0 masculin, 1 féminin, NULL les deux. Choix explicite obligatoire en création. Conserver les deux réponses pour MF et le partage audio uniquement entre graphies et genres compatibles. Remplacer les associations et la vue des genres après contrôle par sens. Tests locaux réussis. David confirme la 059 sur OVH, 9 tables, 2 vues et diagnostic 13/13.
+
+
+## [060 · Exemples](php060/README.md)
+
+Validation des phrases en PHP, fk_exemple_carte, lecture directe des exemples et retrait de la vue après transfert de quatre PHP privés. Tests locaux réussis. Recette OVH en attente, 9 tables et 1 vue attendues.
