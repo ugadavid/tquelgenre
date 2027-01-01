@@ -1,0 +1,16 @@
+body[data-kind]{background:linear-gradient(145deg,color-mix(in srgb,var(--wash) 42%,#fafaff),#fafaff 80%) fixed;min-height:100vh}
+#app>header{background:#ffffffed;border-bottom:1px solid #e8e4f6;z-index:5;backdrop-filter:blur(12px)}
+nav .on{background:var(--wash);color:var(--ink);box-shadow:inset 3px 0 var(--edge)}
+#app aside{border-top-color:var(--edge)}
+#app>main>section:only-child,main:not(.wide):has(aside[hidden])>section{grid-column:2/-1}
+#app #edition62{min-width:0}
+#state{max-width:190px;overflow-wrap:anywhere}
+@media(max-width:1150px){
+ main:not(.wide):has(aside[hidden])>section{grid-column:1/-1}
+ #app>header>div:last-child>button:nth-child(2){display:inline-block}
+}
+@media(max-width:780px){
+ #app>header{grid-template-columns:minmax(0,1fr) auto;gap:5px}
+ #app>header button{padding:8px;font-size:12px}
+ #app>header #q{min-width:0;width:100%;font-size:14px}
+}

@@ -110,4 +110,9 @@ Définitions identiques admises pour une graphie, index simple, quatre CHECK tex
 
 ## [062 · Bibliothèque intégrée](php062/README.md)
 
-Édition des groupes, collections, étapes, cartes et sens dans la 039. Conserver les API et la 035. Quatre nouveaux fichiers puis index.html. Recette Chromium avec API simulées réussie, validation OVH attendue.
+Édition des groupes, collections, étapes, cartes et sens dans la 039. Conserver les API et la 035. Quatre nouveaux fichiers puis index.html. David confirme la 062 sur OVH, effectifs rétablis, diagnostic 13/13.
+
+
+## [063 · Repères visuels](php063/README.md)
+
+062 validée sur OVH. Couleurs par niveau, codes et fil d’Ariane, commandes unifiées. 063 testée sous Chromium avec API simulées, transfert OVH à faire.
