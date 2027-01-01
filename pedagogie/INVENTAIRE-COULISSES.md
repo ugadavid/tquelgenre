@@ -124,3 +124,7 @@ Définitions identiques admises pour une graphie, index simple, quatre CHECK tex
 ## [065 · Modules PHP des Coulisses](php065/README.md)
 
 064 validée sur OVH, diagnostic 13/13 et favori persistant. 065 testée en local, validation OVH attendue avant retrait des six anciens PHP.
+
+## [066 · Accueil des Coulisses sous /admin/](php066/README.md)
+
+065 validée sur OVH, six anciens PHP retirés, diagnostic 13/13. 066 testée localement sous Chromium, validation OVH attendue avant de déplacer le dossier 039.
