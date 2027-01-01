@@ -295,3 +295,7 @@ Définitions identiques admises pour une graphie, index simple, quatre CHECK tex
 ## [064 · Retrait des révisions globales](php064/README.md)
 
 063 installée, admin/035 et definitions35.json retirés, diagnostic 13/13. 064 testée en local, validation OVH attendue.
+
+## [065 · Modules PHP des Coulisses](php065/README.md)
+
+064 validée sur OVH, diagnostic 13/13 et favori persistant. 065 testée en local, validation OVH attendue avant retrait des six anciens PHP.
