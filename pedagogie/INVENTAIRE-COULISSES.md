@@ -132,3 +132,7 @@ Définitions identiques admises pour une graphie, index simple, quatre CHECK tex
 ## [067 · Diagnostic des médias actifs](php067/README.md)
 
 066 validée sur OVH, 039 retirée. 067 testée localement. Conserver les archives sur ZI. Validation OVH attendue avant retrait du catalogue et des anciens dossiers.
+
+## [068 · Stockage et diagnostic](php068/README.md)
+
+067 validée sur OVH, archives sauvegardées sur ZI et retirées du répertoire actif. 068 testée localement. Renommer images33 en images sans modifier les références SQL. Validation OVH attendue.
