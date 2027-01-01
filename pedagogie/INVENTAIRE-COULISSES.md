@@ -128,3 +128,7 @@ Définitions identiques admises pour une graphie, index simple, quatre CHECK tex
 ## [066 · Accueil des Coulisses sous /admin/](php066/README.md)
 
 065 validée sur OVH, six anciens PHP retirés, diagnostic 13/13. 066 testée localement sous Chromium, validation OVH attendue avant de déplacer le dossier 039.
+
+## [067 · Diagnostic des médias actifs](php067/README.md)
+
+066 validée sur OVH, 039 retirée. 067 testée localement. Conserver les archives sur ZI. Validation OVH attendue avant retrait du catalogue et des anciens dossiers.

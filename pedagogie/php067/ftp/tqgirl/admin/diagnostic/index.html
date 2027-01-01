@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; font-src data:; img-src data:">
+<title>Diagnostic · Les Coulisses de TQuel Genre ?</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main>
+<header><div class="logo">TQuel <span>Genre</span> ?</div><small>LES COULISSES</small><span class="space"></span><button hidden id="bye">Déconnexion</button></header>
+<section class="hero"><div><strong>✦ &nbsp; Coulisses</strong><h1>Allô, le plombier ?</h1><p id="subtitle">Diagnostic des Coulisses</p></div><div class="duo"></div></section>
+<noscript>Active JavaScript pour ouvrir le diagnostic.</noscript>
+<section id="status" role="status">Vérification de la session…</section>
+<form hidden id="login" method="post"><h2>Bienvenue dans les Coulisses !</h2>
+<p>Entre ta clé d’administration pour retrouver le siphon.</p>
+<label for="key">Clé d’administration</label><div class="row"><input type="password" id="key" autocomplete="current-password" maxlength="128" required><button class="primary" type="submit">Ouvrir le diagnostic →</button></div>
+<small>La clé est créée par le configurateur local. Le mot de passe MySQL reste côté serveur.</small></form>
+<div class="row"><button id="retry" hidden>Réessayer</button></div>
+<div hidden id="dashboard">
+<div class="row"><h2 class="space">État de l’installation</h2><button id="refresh" class="primary">↻ Actualiser</button><button id="copy">Copier le bilan</button></div>
+<div id="metrics"></div>
+<section class="pink"><div class="row"><h2 class="space">07A · Un siphon</h2><b id="tag"></b></div><blockquote id="quote"></blockquote><details><summary id="openExamples">Exemples d’usage</summary><ol id="examples"></ol></details></section>
+<section><h2>Serveur et schéma</h2><p id="versions"></p><div id="infra"></div><p id="missing"></p></section>
+<section><h2>Contrôles du socle et du corpus</h2><p>Les fichiers référencés par la Galerie et le Studio sont vérifiés à chaque contrôle.</p><table><thead><tr><th>Contrôle</th><th>Prévu</th><th>Lu</th><th>État</th></tr></thead><tbody id="report"></tbody></table></section>
+</div>
+<footer>Les Coulisses · Lecture seule</footer>
+</main></body></html>
