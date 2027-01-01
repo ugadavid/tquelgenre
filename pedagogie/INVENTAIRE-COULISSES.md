@@ -91,4 +91,9 @@ Après la 056, retirer uniquement la table vide irl32_exclusion_etape. Le diagno
 
 ## [058 · Un sens par étape](php058/README.md)
 
-Unicité sur etape_id et sens_id, index et clés étrangères harmonisés. Préserver les cartes du même sens dans plusieurs étapes, les exemples multiples et les homographes. Retirer v_jouable et v_selection après validation du PHP. Diagnostic 13/13 attendu, 10 tables et 3 vues. Tests locaux réussis, validation OVH en attente.
+Unicité sur etape_id et sens_id, index et clés étrangères harmonisés. Préserver les cartes du même sens dans plusieurs étapes, les exemples multiples et les homographes. Retirer v_jouable et v_selection après validation du PHP. Diagnostic 13/13 attendu, 10 tables et 3 vues. David confirme la 058 sur OVH, 10 tables, 3 vues et diagnostic 13/13.
+
+
+## [059 · Genre par sens](php059/README.md)
+
+0 masculin, 1 féminin, NULL les deux. Choix explicite obligatoire en création. Conserver les deux réponses pour MF et le partage audio uniquement entre graphies et genres compatibles. Remplacer les associations et la vue des genres après contrôle par sens. Tests locaux réussis. Recette OVH en attente, 9 tables et 2 vues attendues.
