@@ -81,4 +81,9 @@ Repères de la recette 055 — 305 collections, 144 images, 430 cartes dont 282 
 
 ## [056 · Étapes manuelles et archivage du Jardin](php056/README.md)
 
-1er janvier 2027 · Retrait demandé du Jardin et des règles dynamiques en V1. Cette décision remplace les contrôles antérieurs concernant les branches, les règles et les exclusions. Préserver la recherche, les étapes manuelles, les médias et les groupes. Diagnostic attendu 13/13 avec les illustrations. Tests synthétiques réussis, sauvegarde et validation OVH à faire. Conserver la 055 comme référence jusqu’à confirmation.
+1er janvier 2027 · Retrait demandé du Jardin et des règles dynamiques en V1. Cette décision remplace les contrôles antérieurs concernant les branches, les règles et les exclusions. Préserver la recherche, les étapes manuelles, les médias et les groupes. Diagnostic attendu 13/13 avec les illustrations. David confirme la 056 sur OVH, 11 tables, 5 vues et diagnostic 13/13.
+
+
+## [057 · Retrait des exclusions](php057/README.md)
+
+Après la 056, retirer uniquement la table vide irl32_exclusion_etape. Le diagnostic attend 10 tables et 5 vues. Refus sur table non vide et diagnostic testés sur données simulées. Validation OVH à confirmer.
