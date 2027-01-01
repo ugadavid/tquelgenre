@@ -276,4 +276,9 @@ Unicité sur etape_id et sens_id, index et clés étrangères harmonisés. Prés
 
 ## [060 · Exemples](php060/README.md)
 
-Validation des phrases en PHP, fk_exemple_carte, lecture directe des exemples et retrait de la vue après transfert de quatre PHP privés. Tests locaux réussis. Recette OVH en attente, 9 tables et 1 vue attendues.
+Validation des phrases en PHP, fk_exemple_carte, lecture directe des exemples et retrait de la vue après transfert de quatre PHP privés. Tests locaux réussis. David confirme la 060 sur OVH, 9 tables, 1 vue et diagnostic 13/13.
+
+
+## [061 · Contraintes et index](php061/README.md)
+
+Définitions identiques admises pour une graphie, index simple, quatre CHECK textuels retirés et quatre CHECK métier conservés. Vue simplifiée et modele35.php adapté. Tests locaux réussis. Recette OVH en attente.
