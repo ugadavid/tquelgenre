@@ -291,3 +291,7 @@ Définitions identiques admises pour une graphie, index simple, quatre CHECK tex
 ## [063 · Repères visuels](php063/README.md)
 
 062 validée sur OVH. Couleurs par niveau, codes et fil d’Ariane, commandes unifiées. 063 testée sous Chromium avec API simulées, transfert OVH à faire.
+
+## [064 · Retrait des révisions globales](php064/README.md)
+
+063 installée, admin/035 et definitions35.json retirés, diagnostic 13/13. 064 testée en local, validation OVH attendue.
